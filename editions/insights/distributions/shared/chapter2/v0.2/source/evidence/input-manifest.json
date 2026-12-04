@@ -1,0 +1,77 @@
+{
+  "底稿": {
+    "名称": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "SHA256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "物理页": "37—58",
+    "书内页": "13—34",
+    "分章提取SHA256": "1fcac7ea6411e49feda72935d1cde0c952037d368476bf4ee5c5ab347d158d5d"
+  },
+  "仓库提交": "32451a5b6252e1bd29f34ab9ea8f8b07b330dea3",
+  "宪法起点": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "海报合订": {
+    "名称": "GOSD2026_系列海报合订本_第01-21期_105页_v1.0.pdf",
+    "SHA256": "b1ceb11c66e22da94d89244a61c5a7d44e5ab0af3c805130f8cee20cdab4f30d"
+  },
+  "海报源包": [
+    {
+      "期": 4,
+      "文件": "GOSD_2026_Series04_Editable_v0.4.zip",
+      "SHA256": "151409a7a0306b2e8d7c6921444c4a2a5994bc0f32f73e6fa430b9eb56a4eb52",
+      "数据": "evidence/chapter21/poster-data-verified.json"
+    },
+    {
+      "期": 5,
+      "文件": "GOSD_2026_Series05_Editable_v0.4.zip",
+      "SHA256": "81dfc6d20eeedf9065e2d46a7b655c6a7f5461ed258a523a24704eb66a4a4a9c",
+      "数据": "evidence/chapter22/poster-data-verified.json"
+    },
+    {
+      "期": 6,
+      "文件": "GOSD_2026_Series06_Editable_v0.3.zip",
+      "SHA256": "5355c0ae5e7b0eb53ec843df3e0f26fe0cb795cb2b313ece84d317c0104cfe96",
+      "数据": "evidence/chapter23/data/poster-ready-verified.json"
+    },
+    {
+      "期": 7,
+      "文件": "GOSD_2026_Series07_Editable_v0.3.zip",
+      "SHA256": "7d215ae6558c87cd0f034fac6d00f6ea11e171808752cfa155cde593c54a0000",
+      "数据": "evidence/chapter24/talent-data-verified.json"
+    },
+    {
+      "期": 8,
+      "文件": "GOSD_2026_Series08_Editable_v0.3.zip",
+      "SHA256": "fdc1493890d85517628160ac2edaf0fcbb45bc7aeca9e90de825dce0ead19aab",
+      "数据": "evidence/chapter25/asset-data-verified.json"
+    },
+    {
+      "期": 9,
+      "文件": "GOSD_2026_Series09_Editable_v0.2.zip",
+      "SHA256": "d050d8787d3cd58787a0f33e4b33d040494d932fe51f78c2c6643b55ab967c0a",
+      "数据": "evidence/chapter26/data/source/analysis_metadata.json"
+    }
+  ],
+  "主统计期": [
+    "2025-07-01",
+    "2026-06-30"
+  ],
+  "状态": "第二章 v0.2，作者评审稿",
+  "前版": {
+    "版本": "第二章 v0.1",
+    "PDF_SHA256": "141cdc60027b9a121497da4ddf77ee958ef1d1276767b23cefcd737ede520625"
+  },
+  "对照附件": {
+    "文件": "GOSD_2026_Series09_04_ZH_v0.2_share.jpg",
+    "SHA256": "543fcacf8ca15185a8c55a4285b90e7c331d7cabcfbd50abaa3fbe5530bae083",
+    "原始数据": "data/transition.json",
+    "指引": "第34页的地图、条形与格阵按白底印刷重绘"
+  },
+  "3.4与4.1小节源包": {
+    "文件": "GOSD_2026_3.4与4.1_完整小节与可编辑源包_v0.3.zip",
+    "SHA256": "eed9c603c31d0716357102541979db961fa6f55ad4366726d9c0f83951d76751",
+    "采用范围": "3.4.1 主期中国项目前20、期后11月前10、同月全球榜交叉核对、项目标识"
+  },
+  "3.4主期归档": {
+    "路径": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/34/data/34/table-3-4-3_china_project_openrank_top30.csv",
+    "SHA256": "0404833c5d4b3d59ab56395db435ebed517a250ed3cbfe51c7ece287ffb7a0f3"
+  }
+}

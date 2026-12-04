@@ -1,0 +1,183 @@
+{
+  "OpenHarmony": {
+    "file": "logo-01.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/openharmony.png",
+    "archive_sha256": "338191cd87e216e7d49493a35bed17f4c146912bad1f6b98cad7189f320c16a6",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/openharmony.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "CANN": {
+    "file": "logo-02.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/cann.png",
+    "archive_sha256": "17348daff2f865398444afba3d501aec5d716ad437adaf6139b4313ac7fa90cf",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/cann.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "Ascend": {
+    "file": "logo-03.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/ascend.png",
+    "archive_sha256": "8c1d90c284b2589a4f0f61cc5983b3396c472ee75ae5d5b3928b13ac924a456d",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/ascend.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "openEuler": {
+    "file": "logo-04.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/openeuler.png",
+    "archive_sha256": "2960f53df0272e361969cb3147ba7d1b41582048074446c894bf7f7256157955",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/openeuler.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "openJiuwen": {
+    "file": "logo-05.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/openjiuwen.png",
+    "archive_sha256": "a1c2c02a960a432e487a312f92d1c13b122a49143ab5cb7e7a5f6f2f785b5dfd",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/openjiuwen.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "openUBMC": {
+    "file": "logo-06.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/openubmc.png",
+    "archive_sha256": "e937217d786f852bae7de8810feb36d9b9b93cf73f137b1d3d68bc4e432ea08c",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/openubmc.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "Cangjie": {
+    "file": "logo-07.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/cangjie.png",
+    "archive_sha256": "a564031ba3cdf3074295a6306b7833d04fbe709c88a4e713628b486487d55996",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/cangjie.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "FlagOS": {
+    "file": "logo-08.png",
+    "width": 320,
+    "height": 118,
+    "origin": "assets/marks-20261204/flagos.png",
+    "archive_sha256": "bfbfc7952003a4eaf8322deec9c3848bc876e8a23952cd514776889a5991047c",
+    "url": "https://flagos.io/logo.svg",
+    "origin_note": "COSSI 项目标识原件"
+  },
+  "MindSpore": {
+    "file": "logo-09.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/mindspore.png",
+    "archive_sha256": "8ffd1b0d2de365526366370c8a385a56835e878297e0c826db0a31d63b45c5ee",
+    "url": "https://oss.open-digger.cn/logos/companies/huawei/mindspore.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "AgentScope": {
+    "file": "logo-10.png",
+    "width": 240,
+    "height": 240,
+    "origin": "assets/marks-20261204/agentscope.png",
+    "archive_sha256": "a890833702e43e27a63affeaaa6cac8004d9234f64baae5f46cd1f69e54429c0",
+    "url": "https://oss.open-digger.cn/logos/companies/alibaba/agent_scope.png",
+    "origin_note": "OpenShare 项目榜提供的项目标识"
+  },
+  "PaddlePaddle": {
+    "file": "logo-11.png",
+    "width": 128,
+    "height": 128,
+    "origin": "assets/rank-logos/r31.png",
+    "archive_sha256": "b6ba9e6e926168b3b87266d9406a5d649943bbc9331d7c37aed8e05cd755f4d8"
+  },
+  "Ant Design": {
+    "file": "logo-12.png",
+    "width": 200,
+    "height": 200,
+    "origin": "assets/rank-logos/r33.png",
+    "archive_sha256": "6ecaecdc266be23d7ee88f7624b28c882fde4e15225d2f12fba4562d8846a08f"
+  },
+  "openGauss": {
+    "file": "logo-13.png",
+    "width": 32,
+    "height": 32,
+    "origin": "assets/rank-logos/r34.png",
+    "archive_sha256": "3f3a0068b959ac34ca0f2f96f3eefc069898ce7b494fb0fe336b24fa99f25068"
+  },
+  "魔搭": {
+    "file": "logo-14.png",
+    "width": 128,
+    "height": 128,
+    "origin": "assets/rank-logos/r35.png",
+    "archive_sha256": "0a5c77455d2212e5f069f2da7036b8fed146de1c7c0669b7ada87af1d6d7319a"
+  },
+  "TiDB": {
+    "file": "logo-15.png",
+    "width": 1309,
+    "height": 595,
+    "origin": "assets/rank-logos/r36.png",
+    "archive_sha256": "1a491df70e8bd3e80bd9c4e68535fcce43c9069c09f51b08b0a53b2da883aa49"
+  },
+  "verl": {
+    "file": "logo-16.png",
+    "width": 420,
+    "height": 420,
+    "origin": "assets/rank-logos/r37.png",
+    "archive_sha256": "d756a78a11430f82affe5f5c25a61bfe94618ed07ec500998a300a011db5d0c2"
+  },
+  "1Panel": {
+    "file": "logo-17.png",
+    "width": 476,
+    "height": 500,
+    "origin": "assets/rank-logos/r38.png",
+    "archive_sha256": "769a6a05617c5f63a8bff897c9124c06a8d7350ffdca84c98df4371cb310dc30"
+  },
+  "openKylin": {
+    "file": "logo-18.png",
+    "width": 64,
+    "height": 46,
+    "origin": "assets/rank-logos/r39.png",
+    "archive_sha256": "e60457242f44e41f289af5b37273cf3cfd8cc940bc22508379562a02c574d9db"
+  },
+  "StarRocks": {
+    "file": "logo-19.png",
+    "width": 196,
+    "height": 216,
+    "origin": "assets/rank-logos/r40.png",
+    "archive_sha256": "0e4ca816f7a176ef4631efe0e86b8fbcd285462bd00cb03c5bf8e16ea12af2be"
+  },
+  "RAGFlow": {
+    "file": "logo-20.png",
+    "width": 112,
+    "height": 114,
+    "origin": "assets/rank-logos/r41.png",
+    "archive_sha256": "ccff05bd4371cb74c7c2637ac76a596825f760328fecba0c8c1933fbb19f30b0"
+  },
+  "香山处理器": {
+    "file": "logo-21.png",
+    "width": 392,
+    "height": 306,
+    "origin": "assets/rank-logos/r42.png",
+    "archive_sha256": "1ed4590fed26ac715a2719996d292dff199b8a440967cf49aba8856f1c5bdcd7"
+  },
+  "龙蜥": {
+    "file": "logo-22.png",
+    "width": 118,
+    "height": 118,
+    "origin": "assets/rank-logos/r43.png",
+    "archive_sha256": "34c15844a4078746e976b43c3d43b30d7c8340d3519142a44dbf92189d9f6483"
+  },
+  "Coze": {
+    "file": "logo-23.png",
+    "width": 225,
+    "height": 222,
+    "origin": "assets/rank-logos/r44.png",
+    "archive_sha256": "5ca5e7f0ec33eb3c87c7c2f18488f926b640304068d2028b6502398c3d5f50cd"
+  }
+}

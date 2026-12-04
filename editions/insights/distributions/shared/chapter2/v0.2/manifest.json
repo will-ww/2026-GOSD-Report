@@ -1,0 +1,44 @@
+{
+  "content_id": "gosd-2026-essential-chapter2-zh-v0.2",
+  "parent_content_id": "gosd-2026-essential-content-v1.7",
+  "edition": "essential",
+  "distribution": "cossi",
+  "language": "zh-CN",
+  "version": "0.2",
+  "status": "accepted_section",
+  "approved_on": "2026-12-04",
+  "publication_date": null,
+  "scope": "第二章 2.1—2.6，正文第 13—34 页",
+  "main_window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "source_repository_commit": "32451a5b6252e1bd29f34ab9ea8f8b07b330dea3",
+  "research_baseline_commit": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "sync_scope": {
+    "cossi/zh-CN": "accepted_section",
+    "cossi/en": "not_applied",
+    "community/zh-CN": "not_applied",
+    "community/en": "planned"
+  },
+  "pdf_in_repository": false,
+  "review": "../../../../reviews/2026-12-04-chapter2-cossi-print.md",
+  "sources": "source/evidence/input-manifest.json",
+  "validation": "source/evidence/print-verification.json",
+  "reference_outputs": [
+    {
+      "role": "approved_section",
+      "filename": "GOSD_2026_第二章_全球开源生态地图_评审稿_v0.2.pdf",
+      "pages": 22,
+      "bytes": 5863056,
+      "sha256": "9646af409327261944c4a861b572e57761a789d03b48afb578615e70ad7b0450"
+    }
+  ],
+  "external_input": {
+    "名称": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "SHA256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "物理页": "37—58",
+    "书内页": "13—34",
+    "分章提取SHA256": "1fcac7ea6411e49feda72935d1cde0c952037d368476bf4ee5c5ab347d158d5d"
+  }
+}

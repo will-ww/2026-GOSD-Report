@@ -1,0 +1,502 @@
+[
+  {
+    "scope": "region",
+    "name": "欧洲",
+    "year": 2022,
+    "pdf_or_direct_derivation": 43095,
+    "archive": 43095,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "欧洲",
+    "year": 2025,
+    "pdf_or_direct_derivation": 55133,
+    "archive": 55133,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "欧洲",
+    "year": 2026,
+    "pdf_or_direct_derivation": 58000,
+    "archive": 58000,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "美国",
+    "year": 2022,
+    "pdf_or_direct_derivation": 27011,
+    "archive": 27011,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "美国",
+    "year": 2025,
+    "pdf_or_direct_derivation": 34556,
+    "archive": 34556,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "美国",
+    "year": 2026,
+    "pdf_or_direct_derivation": 35000,
+    "archive": 35000,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "中国",
+    "year": 2022,
+    "pdf_or_direct_derivation": 9472,
+    "archive": 9472,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "中国",
+    "year": 2025,
+    "pdf_or_direct_derivation": 12118,
+    "archive": 12118,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "中国",
+    "year": 2026,
+    "pdf_or_direct_derivation": 13100,
+    "archive": 13100,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "南方六国",
+    "year": 2022,
+    "pdf_or_direct_derivation": 6604,
+    "archive": 6604,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "南方六国",
+    "year": 2025,
+    "pdf_or_direct_derivation": 8449,
+    "archive": 8449,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "南方六国",
+    "year": 2026,
+    "pdf_or_direct_derivation": 9032,
+    "archive": 9032,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "印度",
+    "year": 2022,
+    "pdf_or_direct_derivation": 5475,
+    "archive": 5475,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "印度",
+    "year": 2025,
+    "pdf_or_direct_derivation": 7004,
+    "archive": 7004,
+    "match": true
+  },
+  {
+    "scope": "region",
+    "name": "印度",
+    "year": 2026,
+    "pdf_or_direct_derivation": 7515,
+    "archive": 7515,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "北京",
+    "year": 2022,
+    "pdf_or_direct_derivation": 790,
+    "archive": 790,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "北京",
+    "year": 2025,
+    "pdf_or_direct_derivation": 902,
+    "archive": 902,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "北京",
+    "year": 2026,
+    "pdf_or_direct_derivation": 971,
+    "archive": 971,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "上海",
+    "year": 2022,
+    "pdf_or_direct_derivation": 738,
+    "archive": 738,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "上海",
+    "year": 2025,
+    "pdf_or_direct_derivation": 795,
+    "archive": 795,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "上海",
+    "year": 2026,
+    "pdf_or_direct_derivation": 913,
+    "archive": 913,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "杭州",
+    "year": 2022,
+    "pdf_or_direct_derivation": 350,
+    "archive": 350,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "杭州",
+    "year": 2025,
+    "pdf_or_direct_derivation": 414,
+    "archive": 414,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "杭州",
+    "year": 2026,
+    "pdf_or_direct_derivation": 486,
+    "archive": 486,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "深圳",
+    "year": 2022,
+    "pdf_or_direct_derivation": 292,
+    "archive": 292,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "深圳",
+    "year": 2025,
+    "pdf_or_direct_derivation": 319,
+    "archive": 319,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "深圳",
+    "year": 2026,
+    "pdf_or_direct_derivation": 346,
+    "archive": 346,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "台北",
+    "year": 2022,
+    "pdf_or_direct_derivation": 241,
+    "archive": 241,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "台北",
+    "year": 2025,
+    "pdf_or_direct_derivation": 259,
+    "archive": 259,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "台北",
+    "year": 2026,
+    "pdf_or_direct_derivation": 269,
+    "archive": 269,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "成都",
+    "year": 2022,
+    "pdf_or_direct_derivation": 126,
+    "archive": 126,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "成都",
+    "year": 2025,
+    "pdf_or_direct_derivation": 164,
+    "archive": 164,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "成都",
+    "year": 2026,
+    "pdf_or_direct_derivation": 181,
+    "archive": 181,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "广州",
+    "year": 2022,
+    "pdf_or_direct_derivation": 132,
+    "archive": 132,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "广州",
+    "year": 2025,
+    "pdf_or_direct_derivation": 149,
+    "archive": 149,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "广州",
+    "year": 2026,
+    "pdf_or_direct_derivation": 159,
+    "archive": 159,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "武汉",
+    "year": 2022,
+    "pdf_or_direct_derivation": 72,
+    "archive": 72,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "武汉",
+    "year": 2025,
+    "pdf_or_direct_derivation": 91,
+    "archive": 91,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "武汉",
+    "year": 2026,
+    "pdf_or_direct_derivation": 105,
+    "archive": 105,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "南京",
+    "year": 2022,
+    "pdf_or_direct_derivation": 73,
+    "archive": 73,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "南京",
+    "year": 2025,
+    "pdf_or_direct_derivation": 92,
+    "archive": 92,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "南京",
+    "year": 2026,
+    "pdf_or_direct_derivation": 99,
+    "archive": 99,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "苏州",
+    "year": 2022,
+    "pdf_or_direct_derivation": 54,
+    "archive": 54,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "苏州",
+    "year": 2025,
+    "pdf_or_direct_derivation": 57,
+    "archive": 57,
+    "match": true
+  },
+  {
+    "scope": "city",
+    "name": "苏州",
+    "year": 2026,
+    "pdf_or_direct_derivation": 61,
+    "archive": 61,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 1,
+    "pdf": 35005,
+    "archive": 35005,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 2,
+    "pdf": 14157,
+    "archive": 14157,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 3,
+    "pdf": 12653,
+    "archive": 12653,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 4,
+    "pdf": 9810,
+    "archive": 9810,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 5,
+    "pdf": 7744,
+    "archive": 7744,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 6,
+    "pdf": 7571,
+    "archive": 7571,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 7,
+    "pdf": 6665,
+    "archive": 6665,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 8,
+    "pdf": 5245,
+    "archive": 5245,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 9,
+    "pdf": 4821,
+    "archive": 4821,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 10,
+    "pdf": 4463,
+    "archive": 4463,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 11,
+    "pdf": 4272,
+    "archive": 4272,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 12,
+    "pdf": 3438,
+    "archive": 3438,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 13,
+    "pdf": 3271,
+    "archive": 3271,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 14,
+    "pdf": 2942,
+    "archive": 2942,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 15,
+    "pdf": 2908,
+    "archive": 2908,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 16,
+    "pdf": 2667,
+    "archive": 2667,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 17,
+    "pdf": 2416,
+    "archive": 2416,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 18,
+    "pdf": 2289,
+    "archive": 2289,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 19,
+    "pdf": 1717,
+    "archive": 1717,
+    "match": true
+  },
+  {
+    "scope": "global_top20",
+    "rank": 20,
+    "pdf": 1664,
+    "archive": 1664,
+    "match": true
+  }
+]

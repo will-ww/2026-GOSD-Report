@@ -1,0 +1,16 @@
+{
+  "report": "references/current-report/GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+  "pdf_sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+  "repository": "https://github.com/will-ww/2026-GOSD-Report",
+  "head": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "branch_verified": "2026-11-21",
+  "edition": "COSSI zh-CN v1.7",
+  "physical_to_printed_offset": 24,
+  "references": [
+    "Report section guide p.xvii",
+    "Chapter 2 opening p.13 and conclusion p.34",
+    "Chapter 3 opening p.35",
+    "Rank examples pp.37,40,44,47,51,54",
+    "User supplied map-and-bar example and region-rank-and-waffle example"
+  ]
+}

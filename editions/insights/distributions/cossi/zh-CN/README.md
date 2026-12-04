@@ -1,5 +1,7 @@
 # COSSI — 中文 v1.7 · 144 页 · A4 纵向
 
+作者于 2026 年 12 月 4 日通过 COSSI 中文第二章 v0.2。分册含六类生态地图，覆盖书页 13—34，共 22 页。 [第二章源稿与批准记录](../../shared/chapter2/v0.2/README.md)
+
 2026-11-18：作者已通过本语言年度变化专题及全文整合，并授权入库。机构缩写保持 CCOSI；封面保持 CCOSI 在前、奇点在后。机构介绍保留中国通信学会承接秘书处，以及王伟的指定秘书长联系方式。
 
 [当前版本配置](edition.json) · [八大变化双语源](../../shared/annual-changes/v1/README.md) · [批准记录](../../../reviews/2026-11-18-bilingual-annual-changes.md) · [发行总入口](../../README.md)

@@ -1,0 +1,1900 @@
+{
+  "meta": {
+    "version": "series07-v0.1 PDF extraction",
+    "extraction_date": "2026-11-19 Asia/Shanghai",
+    "report_file": "references/current-report/GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "report_sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "report_pages": {
+      "section24_printed": [
+        25,
+        26
+      ],
+      "section24_physical": [
+        49,
+        50
+      ],
+      "method_printed": 110,
+      "method_physical": 134
+    },
+    "status": "PDF visible values cross-checked against archived raw CSV; 2023/2024 exact source values added, not interpolated",
+    "source_repository_head": "cf424104f5b9b677b16faf4f38a188edf072687e",
+    "raw_sources": [
+      {
+        "path": "series07-talent-v01/evidence/repository/reports/print-v1.1/upstream-source/GOSD_2026_Chapter2_Merged_v0.1_Source/GOSD_2026_Chapter2_Merged_v0.1/upstream/2.4/data/24/raw/five_region_talent.csv",
+        "sha256": "6e19b581dfb3c0449cf968f31b9c3066dfbfb042de0754f893383ae732969a71"
+      },
+      {
+        "path": "series07-talent-v01/evidence/repository/reports/print-v1.1/upstream-source/GOSD_2026_Chapter2_Merged_v0.1_Source/GOSD_2026_Chapter2_Merged_v0.1/upstream/2.4/data/24/raw/ten_city_talent.csv",
+        "sha256": "162c9448d705a3f8445a69459d063a2c29cd7109434383156817dcba30145de2"
+      },
+      {
+        "path": "series07-talent-v01/evidence/repository/reports/print-v1.1/upstream-source/GOSD_2026_Chapter2_Merged_v0.1_Source/GOSD_2026_Chapter2_Merged_v0.1/upstream/2.4/data/24/raw/global_talent.csv",
+        "sha256": "3ae9ec6fe54cf514e3d47b75270976e8f6759a3c5e0b73e6d772222297ef8408"
+      }
+    ],
+    "source_warning": "This is inherited archive used by report; source agreement does not verify missing selection/execution records."
+  },
+  "definition": {
+    "metric": "个人全域 OpenRank",
+    "selection": "前5%",
+    "meaning": "协作影响较高的参与者；反映开源协作中的参与位置",
+    "not_a": "完整的专业能力评价",
+    "pending": [
+      "比较总体",
+      "得分窗口",
+      "并列处理",
+      "身份去重执行记录",
+      "机器人剔除执行记录"
+    ]
+  },
+  "global_snapshot": {
+    "period": "2026-07",
+    "period_type": "期后观察",
+    "unit": "人",
+    "coverage": "原生归档175个国家/地区条目；海报国家前20按正文表保留",
+    "source": "图2-11①②，正文第25页",
+    "countries": [
+      {
+        "rank": 1,
+        "name": "美国",
+        "iso3": "USA",
+        "count": 35005
+      },
+      {
+        "rank": 2,
+        "name": "德国",
+        "iso3": "DEU",
+        "count": 14157
+      },
+      {
+        "rank": 3,
+        "name": "中国",
+        "iso3": "CHN",
+        "count": 12653
+      },
+      {
+        "rank": 4,
+        "name": "英国",
+        "iso3": "GBR",
+        "count": 9810
+      },
+      {
+        "rank": 5,
+        "name": "法国",
+        "iso3": "FRA",
+        "count": 7744
+      },
+      {
+        "rank": 6,
+        "name": "印度",
+        "iso3": "IND",
+        "count": 7571
+      },
+      {
+        "rank": 7,
+        "name": "加拿大",
+        "iso3": "CAN",
+        "count": 6665
+      },
+      {
+        "rank": 8,
+        "name": "巴西",
+        "iso3": "BRA",
+        "count": 5245
+      },
+      {
+        "rank": 9,
+        "name": "日本",
+        "iso3": "JPN",
+        "count": 4821
+      },
+      {
+        "rank": 10,
+        "name": "荷兰",
+        "iso3": "NLD",
+        "count": 4463
+      },
+      {
+        "rank": 11,
+        "name": "韩国",
+        "iso3": "KOR",
+        "count": 4272
+      },
+      {
+        "rank": 12,
+        "name": "波兰",
+        "iso3": "POL",
+        "count": 3438
+      },
+      {
+        "rank": 13,
+        "name": "澳大利亚",
+        "iso3": "AUS",
+        "count": 3271
+      },
+      {
+        "rank": 14,
+        "name": "瑞士",
+        "iso3": "CHE",
+        "count": 2942
+      },
+      {
+        "rank": 15,
+        "name": "西班牙",
+        "iso3": "ESP",
+        "count": 2908
+      },
+      {
+        "rank": 16,
+        "name": "俄罗斯",
+        "iso3": "RUS",
+        "count": 2667
+      },
+      {
+        "rank": 17,
+        "name": "意大利",
+        "iso3": "ITA",
+        "count": 2416
+      },
+      {
+        "rank": 18,
+        "name": "瑞典",
+        "iso3": "SWE",
+        "count": 2289
+      },
+      {
+        "rank": 19,
+        "name": "乌克兰",
+        "iso3": "UKR",
+        "count": 1717
+      },
+      {
+        "rank": 20,
+        "name": "挪威",
+        "iso3": "NOR",
+        "count": 1664
+      }
+    ],
+    "archive_rows": [
+      {
+        "region_code": "US",
+        "region_name": "United States",
+        "count": 35005,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "DE",
+        "region_name": "Germany",
+        "count": 14157,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CN",
+        "region_name": "China",
+        "count": 12653,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GB",
+        "region_name": "United Kingdom",
+        "count": 9810,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "FR",
+        "region_name": "France",
+        "count": 7744,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IN",
+        "region_name": "India",
+        "count": 7571,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CA",
+        "region_name": "Canada",
+        "count": 6665,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BR",
+        "region_name": "Brazil",
+        "count": 5245,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "JP",
+        "region_name": "Japan",
+        "count": 4821,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NL",
+        "region_name": "Netherlands",
+        "count": 4463,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KR",
+        "region_name": "South Korea",
+        "count": 4272,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PL",
+        "region_name": "Poland",
+        "count": 3438,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AU",
+        "region_name": "Australia",
+        "count": 3271,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CH",
+        "region_name": "Switzerland",
+        "count": 2942,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ES",
+        "region_name": "Spain",
+        "count": 2908,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "RU",
+        "region_name": "Russia",
+        "count": 2667,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IT",
+        "region_name": "Italy",
+        "count": 2416,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SE",
+        "region_name": "Sweden",
+        "count": 2289,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "UA",
+        "region_name": "Ukraine",
+        "count": 1717,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NO",
+        "region_name": "Norway",
+        "count": 1664,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CZ",
+        "region_name": "Czechia",
+        "count": 1624,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AT",
+        "region_name": "Austria",
+        "count": 1457,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BE",
+        "region_name": "Belgium",
+        "count": 1424,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "VN",
+        "region_name": "Vietnam",
+        "count": 1306,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AR",
+        "region_name": "Argentina",
+        "count": 1243,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "FI",
+        "region_name": "Finland",
+        "count": 1224,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ID",
+        "region_name": "Indonesia",
+        "count": 1214,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "DK",
+        "region_name": "Denmark",
+        "count": 1213,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PT",
+        "region_name": "Portugal",
+        "count": 1086,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SG",
+        "region_name": "Singapore",
+        "count": 844,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NG",
+        "region_name": "Nigeria",
+        "count": 810,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NZ",
+        "region_name": "New Zealand",
+        "count": 801,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TR",
+        "region_name": "Turkey",
+        "count": 779,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IL",
+        "region_name": "Israel",
+        "count": 749,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CO",
+        "region_name": "Colombia",
+        "count": 651,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MX",
+        "region_name": "Mexico",
+        "count": 631,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LK",
+        "region_name": "Sri Lanka",
+        "count": 617,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BD",
+        "region_name": "Bangladesh",
+        "count": 615,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "RO",
+        "region_name": "Romania",
+        "count": 585,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "HU",
+        "region_name": "Hungary",
+        "count": 574,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BG",
+        "region_name": "Bulgaria",
+        "count": 513,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PH",
+        "region_name": "Philippines",
+        "count": 505,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KE",
+        "region_name": "Kenya",
+        "count": 498,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IE",
+        "region_name": "Ireland",
+        "count": 487,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ZA",
+        "region_name": "South Africa",
+        "count": 464,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GR",
+        "region_name": "Greece",
+        "count": 463,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "HK",
+        "region_name": "Hong Kong",
+        "count": 439,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TH",
+        "region_name": "Thailand",
+        "count": 438,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PK",
+        "region_name": "Pakistan",
+        "count": 435,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "RS",
+        "region_name": "Serbia",
+        "count": 424,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "EG",
+        "region_name": "Egypt",
+        "count": 391,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CL",
+        "region_name": "Chile",
+        "count": 308,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "EE",
+        "region_name": "Estonia",
+        "count": 283,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IR",
+        "region_name": "Iran",
+        "count": 280,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AE",
+        "region_name": "United Arab Emirates",
+        "count": 278,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NP",
+        "region_name": "Nepal",
+        "count": 267,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SK",
+        "region_name": "Slovakia",
+        "count": 263,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BY",
+        "region_name": "Belarus",
+        "count": 262,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "HR",
+        "region_name": "Croatia",
+        "count": 259,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GE",
+        "region_name": "Georgia",
+        "count": 258,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GH",
+        "region_name": "Ghana",
+        "count": 236,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MY",
+        "region_name": "Malaysia",
+        "count": 232,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PE",
+        "region_name": "Peru",
+        "count": 229,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LT",
+        "region_name": "Lithuania",
+        "count": 223,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SI",
+        "region_name": "Slovenia",
+        "count": 204,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CR",
+        "region_name": "Costa Rica",
+        "count": 165,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KZ",
+        "region_name": "Kazakhstan",
+        "count": 164,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MA",
+        "region_name": "Morocco",
+        "count": 154,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "UY",
+        "region_name": "Uruguay",
+        "count": 151,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AM",
+        "region_name": "Armenia",
+        "count": 142,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CY",
+        "region_name": "Cyprus",
+        "count": 137,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "RW",
+        "region_name": "Rwanda",
+        "count": 124,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "UZ",
+        "region_name": "Uzbekistan",
+        "count": 124,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LV",
+        "region_name": "Latvia",
+        "count": 123,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "VE",
+        "region_name": "Venezuela",
+        "count": 121,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CM",
+        "region_name": "Cameroon",
+        "count": 108,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ET",
+        "region_name": "Ethiopia",
+        "count": 107,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "UG",
+        "region_name": "Uganda",
+        "count": 107,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LU",
+        "region_name": "Luxembourg",
+        "count": 103,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TN",
+        "region_name": "Tunisia",
+        "count": 101,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "EC",
+        "region_name": "Ecuador",
+        "count": 97,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IS",
+        "region_name": "Iceland",
+        "count": 84,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BO",
+        "region_name": "Bolivia",
+        "count": 79,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "DO",
+        "region_name": "Dominican Republic",
+        "count": 68,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "DZ",
+        "region_name": "Algeria",
+        "count": 66,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MG",
+        "region_name": "Madagascar",
+        "count": 66,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BA",
+        "region_name": "Bosnia and Herzegovina",
+        "count": 63,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MK",
+        "region_name": "North Macedonia",
+        "count": 63,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MD",
+        "region_name": "Moldova",
+        "count": 62,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SA",
+        "region_name": "Saudi Arabia",
+        "count": 60,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KH",
+        "region_name": "Cambodia",
+        "count": 58,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TZ",
+        "region_name": "Tanzania",
+        "count": 57,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ME",
+        "region_name": "Montenegro",
+        "count": 55,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GT",
+        "region_name": "Guatemala",
+        "count": 47,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PY",
+        "region_name": "Paraguay",
+        "count": 42,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MM",
+        "region_name": "Myanmar",
+        "count": 37,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KG",
+        "region_name": "Kyrgyzstan",
+        "count": 36,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MT",
+        "region_name": "Malta",
+        "count": 36,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AZ",
+        "region_name": "Azerbaijan",
+        "count": 35,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CU",
+        "region_name": "Cuba",
+        "count": 35,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SV",
+        "region_name": "El Salvador",
+        "count": 35,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PR",
+        "region_name": "Puerto Rico",
+        "count": 35,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "JO",
+        "region_name": "Jordan",
+        "count": 32,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LB",
+        "region_name": "Lebanon",
+        "count": 32,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NI",
+        "region_name": "Nicaragua",
+        "count": 31,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CD",
+        "region_name": "Democratic Republic of the Congo",
+        "count": 28,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "YE",
+        "region_name": "Yemen",
+        "count": 28,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "IQ",
+        "region_name": "Iraq",
+        "count": 26,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MU",
+        "region_name": "Mauritius",
+        "count": 25,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AO",
+        "region_name": "Angola",
+        "count": 23,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PA",
+        "region_name": "Panama",
+        "count": 23,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ZM",
+        "region_name": "Zambia",
+        "count": 22,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MW",
+        "region_name": "Malawi",
+        "count": 21,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MZ",
+        "region_name": "Mozambique",
+        "count": 21,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "QA",
+        "region_name": "Qatar",
+        "count": 21,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "HN",
+        "region_name": "Honduras",
+        "count": 19,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SN",
+        "region_name": "Senegal",
+        "count": 18,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ZW",
+        "region_name": "Zimbabwe",
+        "count": 17,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AF",
+        "region_name": "Afghanistan",
+        "count": 16,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AL",
+        "region_name": "Albania",
+        "count": 15,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "AD",
+        "region_name": "Andorra",
+        "count": 15,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BJ",
+        "region_name": "Benin",
+        "count": 15,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SY",
+        "region_name": "Syria",
+        "count": 15,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MN",
+        "region_name": "Mongolia",
+        "count": 14,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TT",
+        "region_name": "Trinidad and Tobago",
+        "count": 14,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "OM",
+        "region_name": "Oman",
+        "count": 13,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "JM",
+        "region_name": "Jamaica",
+        "count": 12,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TG",
+        "region_name": "Togo",
+        "count": 12,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PS",
+        "region_name": "Palestine",
+        "count": 11,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LI",
+        "region_name": "Liechtenstein",
+        "count": 8,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NA",
+        "region_name": "Namibia",
+        "count": 8,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BS",
+        "region_name": "Bahamas",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BH",
+        "region_name": "Bahrain",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BW",
+        "region_name": "Botswana",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "HT",
+        "region_name": "Haiti",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "ML",
+        "region_name": "Mali",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SD",
+        "region_name": "Sudan",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TJ",
+        "region_name": "Tajikistan",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TM",
+        "region_name": "Turkmenistan",
+        "count": 6,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BI",
+        "region_name": "Burundi",
+        "count": 5,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CV",
+        "region_name": "Cabo Verde",
+        "count": 5,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SZ",
+        "region_name": "Eswatini",
+        "count": 5,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GL",
+        "region_name": "Greenland",
+        "count": 4,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KW",
+        "region_name": "Kuwait",
+        "count": 4,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LY",
+        "region_name": "Libya",
+        "count": 4,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MV",
+        "region_name": "Maldives",
+        "count": 4,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SR",
+        "region_name": "Suriname",
+        "count": 4,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BZ",
+        "region_name": "Belize",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BT",
+        "region_name": "Bhutan",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CI",
+        "region_name": "Côte d'Ivoire",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "XK",
+        "region_name": "Kosovo",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LA",
+        "region_name": "Laos",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MC",
+        "region_name": "Monaco",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "NE",
+        "region_name": "Niger",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "KP",
+        "region_name": "North Korea",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SM",
+        "region_name": "San Marino",
+        "count": 3,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BB",
+        "region_name": "Barbados",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "BF",
+        "region_name": "Burkina Faso",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GM",
+        "region_name": "Gambia",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GY",
+        "region_name": "Guyana",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LS",
+        "region_name": "Lesotho",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "CG",
+        "region_name": "Republic of the Congo",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "WS",
+        "region_name": "Samoa",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SO",
+        "region_name": "Somalia",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SS",
+        "region_name": "South Sudan",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TL",
+        "region_name": "Timor-Leste",
+        "count": 2,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GA",
+        "region_name": "Gabon",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "GN",
+        "region_name": "Guinea",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "LR",
+        "region_name": "Liberia",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "MR",
+        "region_name": "Mauritania",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "PG",
+        "region_name": "Papua New Guinea",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SC",
+        "region_name": "Seychelles",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "SB",
+        "region_name": "Solomon Islands",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TO",
+        "region_name": "Tonga",
+        "count": 1,
+        "as_of": "2026-07"
+      },
+      {
+        "region_code": "TV",
+        "region_name": "Tuvalu",
+        "count": 1,
+        "as_of": "2026-07"
+      }
+    ],
+    "geography_note": "原表中国CN=12653，香港HK=439另列；不要擅自合加改变报告榜单，地图中国几何含台湾，台北在中国固定十城内。地区总量聚合规则继续待核。"
+  },
+  "regions_annual": {
+    "period": "2022—2026报告年度",
+    "unit": "人",
+    "source": "图2-11③④，正文第25页",
+    "southern_six": [
+      "巴西",
+      "印度尼西亚",
+      "越南",
+      "菲律宾",
+      "埃及",
+      "南非"
+    ],
+    "boundary": "五组比较，不构成全球完整互斥分区；不能与2026年7月快照拼接；印度单列",
+    "series": [
+      {
+        "name": "欧洲",
+        "2022": 43095,
+        "2026": 58000,
+        "2025_derived": 55133,
+        "cumulative_growth_percent_displayed": 34.6,
+        "latest_net_change": 2867,
+        "latest_growth_percent_displayed": 5.2,
+        "latest_year_pair": [
+          2025,
+          2026
+        ],
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 43095
+          },
+          {
+            "year": 2023,
+            "count": 48818
+          },
+          {
+            "year": 2024,
+            "count": 51851
+          },
+          {
+            "year": 2025,
+            "count": 55133
+          },
+          {
+            "year": 2026,
+            "count": 58000
+          }
+        ],
+        "index_2022_100": [
+          {
+            "year": 2022,
+            "index": 100.0
+          },
+          {
+            "year": 2023,
+            "index": 113.27996287272305
+          },
+          {
+            "year": 2024,
+            "index": 120.31790230885254
+          },
+          {
+            "year": 2025,
+            "index": 127.93363499245852
+          },
+          {
+            "year": 2026,
+            "index": 134.58637893027034
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "2022": 27011,
+        "2026": 35000,
+        "2025_derived": 34556,
+        "cumulative_growth_percent_displayed": 29.6,
+        "latest_net_change": 444,
+        "latest_growth_percent_displayed": 1.3,
+        "latest_year_pair": [
+          2025,
+          2026
+        ],
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 27011
+          },
+          {
+            "year": 2023,
+            "count": 30598
+          },
+          {
+            "year": 2024,
+            "count": 32499
+          },
+          {
+            "year": 2025,
+            "count": 34556
+          },
+          {
+            "year": 2026,
+            "count": 35000
+          }
+        ],
+        "index_2022_100": [
+          {
+            "year": 2022,
+            "index": 100.0
+          },
+          {
+            "year": 2023,
+            "index": 113.27977490651956
+          },
+          {
+            "year": 2024,
+            "index": 120.31764836548074
+          },
+          {
+            "year": 2025,
+            "index": 127.93306430713413
+          },
+          {
+            "year": 2026,
+            "index": 129.57683906556588
+          }
+        ]
+      },
+      {
+        "name": "中国",
+        "2022": 9472,
+        "2026": 13100,
+        "2025_derived": 12118,
+        "cumulative_growth_percent_displayed": 38.3,
+        "latest_net_change": 982,
+        "latest_growth_percent_displayed": 8.1,
+        "latest_year_pair": [
+          2025,
+          2026
+        ],
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 9472
+          },
+          {
+            "year": 2023,
+            "count": 10730
+          },
+          {
+            "year": 2024,
+            "count": 11397
+          },
+          {
+            "year": 2025,
+            "count": 12118
+          },
+          {
+            "year": 2026,
+            "count": 13100
+          }
+        ],
+        "index_2022_100": [
+          {
+            "year": 2022,
+            "index": 100.0
+          },
+          {
+            "year": 2023,
+            "index": 113.28125
+          },
+          {
+            "year": 2024,
+            "index": 120.32305743243244
+          },
+          {
+            "year": 2025,
+            "index": 127.93496621621621
+          },
+          {
+            "year": 2026,
+            "index": 138.30236486486487
+          }
+        ]
+      },
+      {
+        "name": "南方六国",
+        "2022": 6604,
+        "2026": 9032,
+        "2025_derived": 8449,
+        "cumulative_growth_percent_displayed": 36.8,
+        "latest_net_change": 583,
+        "latest_growth_percent_displayed": 6.9,
+        "latest_year_pair": [
+          2025,
+          2026
+        ],
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 6604
+          },
+          {
+            "year": 2023,
+            "count": 7481
+          },
+          {
+            "year": 2024,
+            "count": 7946
+          },
+          {
+            "year": 2025,
+            "count": 8449
+          },
+          {
+            "year": 2026,
+            "count": 9032
+          }
+        ],
+        "index_2022_100": [
+          {
+            "year": 2022,
+            "index": 100.0
+          },
+          {
+            "year": 2023,
+            "index": 113.27983040581466
+          },
+          {
+            "year": 2024,
+            "index": 120.32101756511206
+          },
+          {
+            "year": 2025,
+            "index": 127.93761356753483
+          },
+          {
+            "year": 2026,
+            "index": 136.76559660811628
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "2022": 5475,
+        "2026": 7515,
+        "2025_derived": 7004,
+        "cumulative_growth_percent_displayed": 37.3,
+        "latest_net_change": 511,
+        "latest_growth_percent_displayed": 7.3,
+        "latest_year_pair": [
+          2025,
+          2026
+        ],
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 5475
+          },
+          {
+            "year": 2023,
+            "count": 6202
+          },
+          {
+            "year": 2024,
+            "count": 6587
+          },
+          {
+            "year": 2025,
+            "count": 7004
+          },
+          {
+            "year": 2026,
+            "count": 7515
+          }
+        ],
+        "index_2022_100": [
+          {
+            "year": 2022,
+            "index": 100.0
+          },
+          {
+            "year": 2023,
+            "index": 113.27853881278538
+          },
+          {
+            "year": 2024,
+            "index": 120.31050228310502
+          },
+          {
+            "year": 2025,
+            "index": 127.9269406392694
+          },
+          {
+            "year": 2026,
+            "index": 137.26027397260273
+          }
+        ]
+      }
+    ],
+    "china_us_ratio": {
+      "2022_displayed_percent": 35.1,
+      "2026_displayed_percent": 37.4
+    }
+  },
+  "cities_annual": {
+    "period": "2022—2026报告年度",
+    "unit": "人",
+    "coverage": "中国固定十城样本",
+    "source": "图2-12，正文第26页",
+    "boundary": "不是全国城市排名；城市人数变化不等于人才迁移、留存或政策效果；不得用3590除全国快照12653",
+    "cities": [
+      {
+        "rank_2026_within_fixed_sample": 1,
+        "name": "北京",
+        "2026": 971,
+        "2022_derived": 790,
+        "2025_derived": 902,
+        "cumulative_net_change": 181,
+        "cumulative_growth_percent_displayed": 22.9,
+        "latest_net_change": 69,
+        "latest_growth_percent_displayed": 7.6,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 790
+          },
+          {
+            "year": 2023,
+            "count": 842
+          },
+          {
+            "year": 2024,
+            "count": 830
+          },
+          {
+            "year": 2025,
+            "count": 902
+          },
+          {
+            "year": 2026,
+            "count": 971
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 2,
+        "name": "上海",
+        "2026": 913,
+        "2022_derived": 738,
+        "2025_derived": 795,
+        "cumulative_net_change": 175,
+        "cumulative_growth_percent_displayed": 23.7,
+        "latest_net_change": 118,
+        "latest_growth_percent_displayed": 14.8,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 738
+          },
+          {
+            "year": 2023,
+            "count": 781
+          },
+          {
+            "year": 2024,
+            "count": 808
+          },
+          {
+            "year": 2025,
+            "count": 795
+          },
+          {
+            "year": 2026,
+            "count": 913
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 3,
+        "name": "杭州",
+        "2026": 486,
+        "2022_derived": 350,
+        "2025_derived": 414,
+        "cumulative_net_change": 136,
+        "cumulative_growth_percent_displayed": 38.9,
+        "latest_net_change": 72,
+        "latest_growth_percent_displayed": 17.4,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 350
+          },
+          {
+            "year": 2023,
+            "count": 388
+          },
+          {
+            "year": 2024,
+            "count": 421
+          },
+          {
+            "year": 2025,
+            "count": 414
+          },
+          {
+            "year": 2026,
+            "count": 486
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 4,
+        "name": "深圳",
+        "2026": 346,
+        "2022_derived": 292,
+        "2025_derived": 319,
+        "cumulative_net_change": 54,
+        "cumulative_growth_percent_displayed": 18.5,
+        "latest_net_change": 27,
+        "latest_growth_percent_displayed": 8.5,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 292
+          },
+          {
+            "year": 2023,
+            "count": 310
+          },
+          {
+            "year": 2024,
+            "count": 302
+          },
+          {
+            "year": 2025,
+            "count": 319
+          },
+          {
+            "year": 2026,
+            "count": 346
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 5,
+        "name": "台北",
+        "2026": 269,
+        "2022_derived": 241,
+        "2025_derived": 259,
+        "cumulative_net_change": 28,
+        "cumulative_growth_percent_displayed": 11.6,
+        "latest_net_change": 10,
+        "latest_growth_percent_displayed": 3.9,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 241
+          },
+          {
+            "year": 2023,
+            "count": 250
+          },
+          {
+            "year": 2024,
+            "count": 247
+          },
+          {
+            "year": 2025,
+            "count": 259
+          },
+          {
+            "year": 2026,
+            "count": 269
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 6,
+        "name": "成都",
+        "2026": 181,
+        "2022_derived": 126,
+        "2025_derived": 164,
+        "cumulative_net_change": 55,
+        "cumulative_growth_percent_displayed": 43.7,
+        "latest_net_change": 17,
+        "latest_growth_percent_displayed": 10.4,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 126
+          },
+          {
+            "year": 2023,
+            "count": 144
+          },
+          {
+            "year": 2024,
+            "count": 139
+          },
+          {
+            "year": 2025,
+            "count": 164
+          },
+          {
+            "year": 2026,
+            "count": 181
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 7,
+        "name": "广州",
+        "2026": 159,
+        "2022_derived": 132,
+        "2025_derived": 149,
+        "cumulative_net_change": 27,
+        "cumulative_growth_percent_displayed": 20.5,
+        "latest_net_change": 10,
+        "latest_growth_percent_displayed": 6.7,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 132
+          },
+          {
+            "year": 2023,
+            "count": 141
+          },
+          {
+            "year": 2024,
+            "count": 138
+          },
+          {
+            "year": 2025,
+            "count": 149
+          },
+          {
+            "year": 2026,
+            "count": 159
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 8,
+        "name": "武汉",
+        "2026": 105,
+        "2022_derived": 72,
+        "2025_derived": 91,
+        "cumulative_net_change": 33,
+        "cumulative_growth_percent_displayed": 45.8,
+        "latest_net_change": 14,
+        "latest_growth_percent_displayed": 15.4,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 72
+          },
+          {
+            "year": 2023,
+            "count": 80
+          },
+          {
+            "year": 2024,
+            "count": 88
+          },
+          {
+            "year": 2025,
+            "count": 91
+          },
+          {
+            "year": 2026,
+            "count": 105
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 9,
+        "name": "南京",
+        "2026": 99,
+        "2022_derived": 73,
+        "2025_derived": 92,
+        "cumulative_net_change": 26,
+        "cumulative_growth_percent_displayed": 35.6,
+        "latest_net_change": 7,
+        "latest_growth_percent_displayed": 7.6,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 73
+          },
+          {
+            "year": 2023,
+            "count": 82
+          },
+          {
+            "year": 2024,
+            "count": 79
+          },
+          {
+            "year": 2025,
+            "count": 92
+          },
+          {
+            "year": 2026,
+            "count": 99
+          }
+        ]
+      },
+      {
+        "rank_2026_within_fixed_sample": 10,
+        "name": "苏州",
+        "2026": 61,
+        "2022_derived": 54,
+        "2025_derived": 57,
+        "cumulative_net_change": 7,
+        "cumulative_growth_percent_displayed": 13.0,
+        "latest_net_change": 4,
+        "latest_growth_percent_displayed": 7.0,
+        "annual_counts": [
+          {
+            "year": 2022,
+            "count": 54
+          },
+          {
+            "year": 2023,
+            "count": 56
+          },
+          {
+            "year": 2024,
+            "count": 58
+          },
+          {
+            "year": 2025,
+            "count": 57
+          },
+          {
+            "year": 2026,
+            "count": 61
+          }
+        ]
+      }
+    ],
+    "summary_displayed": {
+      "2026_total": 3590,
+      "beijing_shanghai_share_percent": 52.5,
+      "five_year_net_change": 722,
+      "beijing_shanghai_change_share_percent": 49.3
+    },
+    "summary_derived": {
+      "2022_total": 2868,
+      "2025_total": 3242,
+      "latest_net_change_total": 348,
+      "beijing_shanghai_count": 1884,
+      "other_eight_count": 1706,
+      "beijing_shanghai_five_year_net_change": 356,
+      "other_eight_five_year_net_change": 366,
+      "other_eight_count_share_percent": 47.5,
+      "other_eight_change_share_percent": 50.7
+    }
+  },
+  "unsupported_stories": [
+    "国际人才迁移、回流或城市间流动",
+    "高校/企业人才归属结构",
+    "人才专业能力或职业级别分类",
+    "2030人才预测情景",
+    "直接归因于培养或政策的增减效果"
+  ]
+}

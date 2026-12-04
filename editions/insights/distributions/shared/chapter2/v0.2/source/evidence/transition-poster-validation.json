@@ -1,0 +1,313 @@
+{
+  "checks": [
+    {
+      "section": "3.1",
+      "check": "top3 report value",
+      "value": "50,883.80",
+      "pass": true
+    },
+    {
+      "section": "3.1",
+      "check": "top3 report value",
+      "value": "36,398.10",
+      "pass": true
+    },
+    {
+      "section": "3.1",
+      "check": "top3 report value",
+      "value": "22,618.10",
+      "pass": true
+    },
+    {
+      "section": "3.1",
+      "check": "waffle count",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "section": "3.2",
+      "check": "top3 report value",
+      "value": "167,060.3",
+      "pass": true
+    },
+    {
+      "section": "3.2",
+      "check": "top3 report value",
+      "value": "141,253.6",
+      "pass": true
+    },
+    {
+      "section": "3.2",
+      "check": "top3 report value",
+      "value": "82,517.7",
+      "pass": true
+    },
+    {
+      "section": "3.2",
+      "check": "waffle count",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "section": "3.3",
+      "check": "top3 report value",
+      "value": "196,128.27",
+      "pass": true
+    },
+    {
+      "section": "3.3",
+      "check": "top3 report value",
+      "value": "99,965.35",
+      "pass": true
+    },
+    {
+      "section": "3.3",
+      "check": "top3 report value",
+      "value": "81,247.51",
+      "pass": true
+    },
+    {
+      "section": "3.3",
+      "check": "waffle count",
+      "value": 20,
+      "pass": true
+    },
+    {
+      "section": "3.4",
+      "check": "top3 report value",
+      "value": "75,809.4",
+      "pass": true
+    },
+    {
+      "section": "3.4",
+      "check": "top3 report value",
+      "value": "29,382.1",
+      "pass": true
+    },
+    {
+      "section": "3.4",
+      "check": "top3 report value",
+      "value": "26,437.8",
+      "pass": true
+    },
+    {
+      "section": "3.4",
+      "check": "waffle count",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "section": "3.5",
+      "check": "top3 report value",
+      "value": "7,047.5",
+      "pass": true
+    },
+    {
+      "section": "3.5",
+      "check": "top3 report value",
+      "value": "2,607.1",
+      "pass": true
+    },
+    {
+      "section": "3.5",
+      "check": "top3 report value",
+      "value": "2,146.4",
+      "pass": true
+    },
+    {
+      "section": "3.5",
+      "check": "waffle count",
+      "value": 30,
+      "pass": true
+    },
+    {
+      "section": "3.6",
+      "check": "top3 report value",
+      "value": "19,362.3",
+      "pass": true
+    },
+    {
+      "section": "3.6",
+      "check": "top3 report value",
+      "value": "14,365.8",
+      "pass": true
+    },
+    {
+      "section": "3.6",
+      "check": "top3 report value",
+      "value": "13,908.8",
+      "pass": true
+    },
+    {
+      "section": "3.6",
+      "check": "waffle count",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "section": "2.1",
+      "check": "map quantity in report",
+      "country": "US",
+      "value": "494.14",
+      "pass": true
+    },
+    {
+      "section": "2.1",
+      "check": "map quantity in report",
+      "country": "IN",
+      "value": "285.09",
+      "pass": true
+    },
+    {
+      "section": "2.1",
+      "check": "map quantity in report",
+      "country": "CN",
+      "value": "250.48",
+      "pass": true
+    },
+    {
+      "section": "2.1",
+      "check": "map quantity in report",
+      "country": "BR",
+      "value": "193.45",
+      "pass": true
+    },
+    {
+      "section": "2.1",
+      "check": "map quantity in report",
+      "country": "DE",
+      "value": "141.90",
+      "pass": true
+    },
+    {
+      "section": "2.2",
+      "check": "map quantity in report",
+      "country": "US",
+      "value": "332.10",
+      "pass": true
+    },
+    {
+      "section": "2.2",
+      "check": "map quantity in report",
+      "country": "DE",
+      "value": "110.77",
+      "pass": true
+    },
+    {
+      "section": "2.2",
+      "check": "map quantity in report",
+      "country": "CN",
+      "value": "93.68",
+      "pass": true
+    },
+    {
+      "section": "2.2",
+      "check": "map quantity in report",
+      "country": "GB",
+      "value": "78.85",
+      "pass": true
+    },
+    {
+      "section": "2.2",
+      "check": "map quantity in report",
+      "country": "IN",
+      "value": "66.58",
+      "pass": true
+    },
+    {
+      "section": "2.3",
+      "check": "map quantity in report",
+      "country": "US",
+      "value": "144.78",
+      "pass": true
+    },
+    {
+      "section": "2.3",
+      "check": "map quantity in report",
+      "country": "CN",
+      "value": "53.07",
+      "pass": true
+    },
+    {
+      "section": "2.3",
+      "check": "map quantity in report",
+      "country": "NL",
+      "value": "5.51",
+      "pass": true
+    },
+    {
+      "section": "2.3",
+      "check": "map quantity in report",
+      "country": "DE",
+      "value": "3.16",
+      "pass": true
+    },
+    {
+      "section": "2.3",
+      "check": "map quantity in report",
+      "country": "GB",
+      "value": "2.32",
+      "pass": true
+    },
+    {
+      "section": "2.4",
+      "check": "map quantity in report",
+      "country": "US",
+      "value": "35,005",
+      "pass": true
+    },
+    {
+      "section": "2.4",
+      "check": "map quantity in report",
+      "country": "DE",
+      "value": "14,157",
+      "pass": true
+    },
+    {
+      "section": "2.4",
+      "check": "map quantity in report",
+      "country": "CN",
+      "value": "12,653",
+      "pass": true
+    },
+    {
+      "section": "2.4",
+      "check": "map quantity in report",
+      "country": "GB",
+      "value": "9,810",
+      "pass": true
+    },
+    {
+      "section": "2.4",
+      "check": "map quantity in report",
+      "country": "FR",
+      "value": "7,744",
+      "pass": true
+    },
+    {
+      "section": "2.6",
+      "check": "industry quantity in report",
+      "sector": "信息业",
+      "value": 604,
+      "pass": true
+    },
+    {
+      "section": "2.6",
+      "check": "industry quantity in report",
+      "sector": "教育服务",
+      "value": 427,
+      "pass": true
+    },
+    {
+      "section": "2.6",
+      "check": "industry quantity in report",
+      "sector": "专业科技服务",
+      "value": 393,
+      "pass": true
+    }
+  ],
+  "passed": 47,
+  "failed": 0,
+  "waffle_total": 450,
+  "note": "Grid grouping is category order, not original rank order. Country/territory code aggregation follows the report."
+}

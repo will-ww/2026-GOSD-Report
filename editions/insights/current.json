@@ -81,6 +81,10 @@
     {
       "content_id": "gosd-2026-essential-front-chapter1-zh-v0.3",
       "manifest": "distributions/shared/front-chapter1/v0.3/manifest.json"
+    },
+    {
+      "content_id": "gosd-2026-essential-chapter2-zh-v0.2",
+      "manifest": "distributions/shared/chapter2/v0.2/manifest.json"
     }
   ]
 }

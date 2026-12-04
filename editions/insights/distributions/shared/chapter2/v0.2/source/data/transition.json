@@ -1,0 +1,348 @@
+{
+  "maps": [
+    {
+      "section": "2.1",
+      "title": "活跃地图",
+      "alias": "V-Map",
+      "color": "#8BDBFA",
+      "kind": "bubble",
+      "points": {
+        "US": 494.14,
+        "IN": 285.09,
+        "CN": 250.48,
+        "BR": 193.45,
+        "DE": 141.9
+      },
+      "unit": "万人",
+      "window": "主期 · 前五国缩览",
+      "question": "谁在参与，增长在哪里？",
+      "source": "用户附件1；报告第二章"
+    },
+    {
+      "section": "2.2",
+      "title": "贡献地图",
+      "alias": "C-Map",
+      "color": "#74D5CB",
+      "kind": "bubble",
+      "points": {
+        "US": 332.1,
+        "DE": 110.77,
+        "CN": 93.68,
+        "GB": 78.85,
+        "IN": 66.58
+      },
+      "unit": "万 OpenRank",
+      "window": "主期 · 前五国缩览",
+      "question": "哪些地区在共同建设？",
+      "source": "用户附件1；报告第二章"
+    },
+    {
+      "section": "2.3",
+      "title": "项目影响地图",
+      "alias": "I-Map",
+      "color": "#F4CD7A",
+      "kind": "bubble",
+      "points": {
+        "US": 144.78,
+        "CN": 53.07,
+        "NL": 5.51,
+        "DE": 3.16,
+        "GB": 2.32
+      },
+      "unit": "万 OpenRank",
+      "window": "主期 · 前五国缩览",
+      "question": "协作影响汇聚在哪里？",
+      "source": "用户附件1；报告第二章"
+    },
+    {
+      "section": "2.4",
+      "title": "人才地图",
+      "alias": "T-Map",
+      "color": "#C5A5EA",
+      "kind": "bubble",
+      "points": {
+        "US": 35005,
+        "DE": 14157,
+        "CN": 12653,
+        "GB": 9810,
+        "FR": 7744
+      },
+      "unit": "人",
+      "window": "2026.07快照 · 期后",
+      "question": "重要参与者在哪里积累？",
+      "source": "报告第25页"
+    },
+    {
+      "section": "2.5",
+      "title": "资产地图",
+      "alias": "A-Map",
+      "color": "#8BDBFA",
+      "kind": "asset",
+      "window": "代码2026Q2分布缩览",
+      "question": "代码、模型与数据由谁供给？",
+      "source": "报告第27—30页；归档代码地图"
+    },
+    {
+      "section": "2.6",
+      "title": "行业地图",
+      "alias": "",
+      "color": "#F19B86",
+      "kind": "industry",
+      "bars": [
+        [
+          "信息业",
+          604
+        ],
+        [
+          "教育服务",
+          427
+        ],
+        [
+          "专业科技服务",
+          393
+        ]
+      ],
+      "unit": "个仓库",
+      "window": "2026.11文本快照 · 期后",
+      "question": "开放资源通向哪些行业？",
+      "source": "报告第31页，2025年创建组3,461仓库中前三类"
+    }
+  ],
+  "rankings": [
+    {
+      "section": "3.1",
+      "title": "行政区划",
+      "top3": [
+        [
+          "加利福尼亚州",
+          50883.8
+        ],
+        [
+          "英格兰",
+          36398.1
+        ],
+        [
+          "纽约州",
+          22618.1
+        ]
+      ],
+      "groups": [
+        [
+          "美国",
+          25
+        ],
+        [
+          "中国",
+          7
+        ],
+        [
+          "其他",
+          68
+        ]
+      ],
+      "n": 100,
+      "caption": "100个入榜地区 · 32国",
+      "metric": "OpenRank",
+      "source_page": 37,
+      "period": "统计期待核",
+      "unit": "行政区条目"
+    },
+    {
+      "section": "3.2",
+      "title": "企业",
+      "top3": [
+        [
+          "微软",
+          167060.3
+        ],
+        [
+          "华为",
+          141253.6
+        ],
+        [
+          "谷歌",
+          82517.7
+        ]
+      ],
+      "groups": [
+        [
+          "美国",
+          70
+        ],
+        [
+          "中国",
+          12
+        ],
+        [
+          "其他",
+          18
+        ]
+      ],
+      "n": 100,
+      "caption": "100家企业 · 15国",
+      "metric": "OpenRank",
+      "source_page": 40,
+      "period": "主期",
+      "unit": "企业"
+    },
+    {
+      "section": "3.3",
+      "title": "基金会",
+      "top3": [
+        [
+          "Linux及子基金会",
+          196128.27
+        ],
+        [
+          "开放原子",
+          99965.35
+        ],
+        [
+          "Apache",
+          81247.51
+        ]
+      ],
+      "groups": [
+        [
+          "美国",
+          13
+        ],
+        [
+          "中国",
+          1
+        ],
+        [
+          "其他",
+          6
+        ]
+      ],
+      "n": 20,
+      "caption": "20个榜单条目 · 6国",
+      "metric": "OpenRank",
+      "source_page": 44,
+      "period": "2026.11.10标签回溯主期",
+      "unit": "榜单条目",
+      "notes": "Linux基金会简称对应原榜Linux基金会及子基金会。标签可能重叠。"
+    },
+    {
+      "section": "3.4",
+      "title": "项目",
+      "top3": [
+        [
+          "OpenHarmony",
+          75809.4
+        ],
+        [
+          "Azure",
+          29382.1
+        ],
+        [
+          "C#/.Net",
+          26437.8
+        ]
+      ],
+      "groups": [
+        [
+          "美国",
+          69
+        ],
+        [
+          "中国",
+          7
+        ],
+        [
+          "其他",
+          15
+        ],
+        [
+          "未识别",
+          9
+        ]
+      ],
+      "n": 100,
+      "caption": "100个项目 · 91项可定位",
+      "metric": "OpenRank",
+      "source_page": 47,
+      "period": "主期",
+      "unit": "项目"
+    },
+    {
+      "section": "3.5",
+      "title": "新势力",
+      "top3": [
+        [
+          "OpenClaw",
+          7047.5
+        ],
+        [
+          "cann/ops-transformer",
+          2607.1
+        ],
+        [
+          "cann/ops-nn",
+          2146.4
+        ]
+      ],
+      "groups": [
+        [
+          "AtomGit",
+          20
+        ],
+        [
+          "GitHub",
+          10
+        ]
+      ],
+      "n": 30,
+      "caption": "新仓库30席 · 另见项目榜",
+      "metric": "OpenRank",
+      "source_page": 51,
+      "period": "主期，创建资格及迁移待核",
+      "unit": "新仓库",
+      "notes": "OpenClaw对应openclaw/openclaw；平台不代表国别。"
+    },
+    {
+      "section": "3.6",
+      "title": "模型",
+      "top3": [
+        [
+          "FLUX.1-dev",
+          19362.3
+        ],
+        [
+          "SDXL 1.0 Base",
+          14365.8
+        ],
+        [
+          "Qwen2.5-7B",
+          13908.8
+        ]
+      ],
+      "groups": [
+        [
+          "美国",
+          50
+        ],
+        [
+          "中国",
+          37
+        ],
+        [
+          "其他",
+          7
+        ],
+        [
+          "未识别",
+          6
+        ]
+      ],
+      "n": 100,
+      "caption": "100个版本 · 94项可定位",
+      "metric": "ModelRank",
+      "source_page": 54,
+      "period": "2026.06快照",
+      "unit": "模型版本",
+      "notes": "SDXL 1.0 Base对应stable-diffusion-xl-base-1.0。"
+    }
+  ]
+}

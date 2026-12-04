@@ -1,0 +1,50 @@
+{
+  "复核日": "2026-12-04",
+  "资料范围": "团体标准核查官方可检索条款。IEEE 两个项目以 IEEE SA 项目登记及 2026-09-25 立项记录为准。",
+  "条目": [
+    {
+      "文件": "T/CESA 1270.5—2023",
+      "位置": "§8.3.1、§8.3.2 及资料性附录 C",
+      "用途": "五类协作行为及统计、网络评价规则。开平方根和按仓库影响分配属于 OpenDigger 与报告的实现。",
+      "URL": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNzA0#page=16"
+    },
+    {
+      "文件": "T/CESA 1270.3—2023",
+      "位置": "资料性附录 C",
+      "用途": "协作影响力的全域计算示例。",
+      "URL": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21"
+    },
+    {
+      "文件": "IEEE P4209",
+      "位置": "项目登记",
+      "状态": "Active PAR，2026-09-25 立项，期后进展",
+      "URL": "https://standards.ieee.org/ieee/4209/12744/"
+    },
+    {
+      "文件": "IEEE P4210",
+      "位置": "项目登记",
+      "状态": "Active PAR，2026-09-25 立项，期后进展",
+      "URL": "https://standards.ieee.org/ieee/4210/12745/"
+    },
+    {
+      "文件": "IEEE SA 立项会议决定",
+      "位置": "2026-09-25",
+      "URL": "https://standards.ieee.org/about/sasb/sba/25sep2026/"
+    },
+    {
+      "文件": "OpenDigger 活跃度",
+      "位置": "Activity 开源实现",
+      "URL": "https://open-digger.cn/docs/user-docs/metrics/activity"
+    },
+    {
+      "文件": "OpenDigger 社区 OpenRank",
+      "位置": "项目内协作网络",
+      "URL": "https://open-digger.cn/docs/user-docs/metrics/community-openrank"
+    },
+    {
+      "文件": "OpenDigger 全域 OpenRank",
+      "位置": "跨项目协作",
+      "URL": "https://open-digger.cn/docs/user-docs/metrics/global-openrank"
+    }
+  ]
+}

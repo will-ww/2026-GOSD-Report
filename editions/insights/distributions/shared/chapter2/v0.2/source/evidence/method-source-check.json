@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-11-18T14:20:30.887185+00:00",
+  "reader": "s06_method_check",
+  "sources": [
+    {
+      "path": "series06-influence-v01/evidence/repository/current-pdf-methods/physical-125-printed-101.txt",
+      "sha256": "7cee46bdbff1f15b2e894fd76ad89fae5d24fc3664ea5b3410374f5ac33e11da"
+    },
+    {
+      "path": "references/series05-approved/source-bundle/evidence/methods/opendigger/src/scripts/importNormalizedCommunityOpenrank.ts",
+      "sha256": "3e80dc7732bdc19d2fc1d4ced5127dbadbd0fedfafe1631e36e77f3457900821"
+    },
+    {
+      "path": "references/series05-approved/source-bundle/evidence/methods/opendigger/src/dataProduction/openshareOverview.ts",
+      "sha256": "6f0e420d2d6fced0bad0b05beec21613507ea42cc1bba981490b690d5aedac94"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://open-digger.cn/docs/user-docs/metrics/openrank"
+    },
+    {
+      "url": "https://open-digger.cn/docs/user-docs/metrics/global-openrank"
+    },
+    {
+      "url": "https://open-digger.cn/docs/user-docs/metrics/community-openrank"
+    },
+    {
+      "url": "https://open-digger.cn/blog/2025-08-09-openrank-introduction"
+    }
+  ]
+}
