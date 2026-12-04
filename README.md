@@ -1,6 +1,10 @@
 # 2026-GOSD-Report
 2026-Global-Open-Source-Development-Report 学术风格重构版
 
+## 最新获批分册（2026 年 12 月 4 日）
+
+2026 年 12 月 4 日，作者通过 COSSI 中文清洁印刷分册 v0.3，范围为封面、前置与第一章，共 36 页。分册保留约 370 万跨平台活跃开发者估计，目录细化到 27 个二级小节，更新第一章模型复用图解与图文编号。 [源稿与重建入口](editions/insights/distributions/shared/front-chapter1/v0.3/README.md) · [评审记录](editions/insights/reviews/2026-12-04-front-chapter1-clean-print.md)
+
 ## 当前发行版本（2026年11月18日）
 
 **[COSSI／Community 发行入口](editions/insights/distributions/README.md)**。COSSI 中英文新增“八大变化”专题，并已完成全文整合、目录和导航联动。

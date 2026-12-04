@@ -1,0 +1,24 @@
+﻿内容,来源定位,采用内容,时间及边界,发布方,网址或底表
+开篇品牌与国际合作宣言,第 01—02 期,GOSD、OSDGs、OSDI 标识，三项摘要及宣言结构,2026.11 发布系列，采用正式合订前 7 张；早期海报预告日期不作为发行日期。,内部材料,poster-01-03.json
+1.1—1.3 章节回写,第 03 期 v0.4,双向光环、三类资源、17/9/4 关系、29 项候选指标及六图转场,合订第 8—12 张。2.6 行业地图沿用最终版六主题。,内部材料,poster-01-03.json
+参与与贡献,原书图 2-1、2-4、2-8,摘要：中国约 370 万跨平台活跃开发者＝250.48 万 GitHub 观察＋国内平台去重补充约 120 万。中国贡献和项目影响分别为 93.68 万与 53.07 万 OpenRank。,主期 2025.07—2026.06。跨平台补充为中国规模估计，国别排序使用同一 GitHub 口径。见图 2-1、附录第 9 节。,COSSI v1.7,edition.json
+基座与派生发布,原书图 5-5,"10,943 对；中国基座来源 53.8%，美国派生发布 68.7%",2026-09-13；仅统计可识别两端的跨国关系。,COSSI v1.7,edition.json
+PR 与 Copilot,Octoverse 2026 · Developers are reshaping their workflow,3 月 17% 到 9 月超过 40%。Copilot 月活用户 35% 至 55%。智能体参与 PR 的两周内合入比例，2 月 83%、9 月 90%，参照组两次均约 86%。,2026.09 属期后；Copilot 采用来源同比，覆盖 GitHub 公开及私有仓库。,GitHub,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+DeepSeek 五项基础工具,open-infra-index,FlashMLA、DeepGEMM、DeepEP、DualPipe、3FS,2025.02，历史案例。,DeepSeek,https://github.com/deepseek-ai/open-infra-index
+DeepSeek V3.2,官方发布日期与能力描述,推理与工具调用,2025-12-01，主期内。,DeepSeek,https://api-docs.deepseek.com/news/news251201/
+输出复用,技术博客 2025-05-14 表 2,"19,840,970、8,917,167、1,212,994 条训练样本",主期前的历史披露；计生成样本，不作后续性能归因。,NVIDIA,https://developer.nvidia.com/blog/build-custom-reasoning-models-with-advanced-open-post-training-datasets/
+基座衍生,State of Open Models · Summer 2026,"Qwen 151,448 个衍生仓库",期后夏季快照，仓库数和训练样本数分别计。,Hugging Face,https://huggingface.co/blog/state-of-open-models-summer-2026
+可持续发展目标,SDGs,17 项目标；SDG 图轮沿用已发布海报来源,共同目标，不构成本报告获得认可的证据。,联合国,https://sdgs.un.org/goals
+模型开源开放分级标准,工信部行业标准公告附件，第 134 页、第 465 项,SJ/T 12304—2026 已于 2026.12.01 实施,2026.12.04 定点复核，属期后进展。其余标准保持原页注明的核对日期。,工业和信息化部,https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134
+数字公共品标准,DPG Standard,九项条件；中文概述 CC BY-SA 4.0,核查核心数字方案，适用性和核准状态由正式标准及评估记录确定。,DPGA,https://github.com/DPGAlliance/dpg-standard
+公共能力条件,AI Systems as Digital Public Goods,复用 v1.7 图 1-4 中段原图。可获得、可复用、可维护、有成效为本报告待检验的四项条件。,2026.06，研究参照；公共效果需实施数据。,UNU,https://unu.edu/publication/ai-systems-digital-public-goods
+开源治理期后观察,2026 世界人工智能大会主席声明,期后政策框：责任、企业自主选择与知识产权,2026-07-17；政策主张不记入主期实施成果。,中国常驻联合国代表团,https://un.china-mission.gov.cn/chn/zgyw/202607/t20260717_11984707.htm
+指标与品牌,研究框架及第 03 期,四支柱、十方向、29 项候选指标，D01—D10 原版标识,研究目录；逐项定义和可测状态见附录。,GOSD,content/indicators.json
+网络指标,OpenDigger 全域 OpenRank,参与、活跃度、贡献及项目影响的对象区别,网络分值；不外推技术质量或社会绩效。,OpenDigger,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+工具与基础设施,已评审 4.1 v0.3,原始工具层 86 仓的 48 仓创建比例；更新后 90+67=157 仓,原始名录 2026-09-27；报告扩展样本统计 155 仓有主期值、109 仓满 12 月。,GOSD,landscape157.csv
+项目与仓库,3.4、4.1 v0.3,技术全景与项目榜的佐证，留在上轮已评审小节及配套资料。,2026-11 项目榜 vs 主期单仓累计；各仓六个有值月。,OpenShare / OpenDigger,monthly-update-provenance.json
+六仓高活跃账号,3.4.3 样本,vLLM 与 SGLang 同月重叠 21 人,报告主期；限所选高活跃账号，不外推直接合作。,GOSD,accounts_pairwise_intersections.csv
+如何采用本报告的方法,COSSI v1.7 原前置 xiv 页,政府与地区、企业与机构、基金会与社区；四类评价记录,本轮补入选择对象、处理缺失与复算、责任和观察时点。,GOSD,edition.json
+全书结构与阅读路径,COSSI v1.7 原前置 xvii 页,六章、五段主线、四个视角、原版图标和全部 27 节,第一章更新为 1—12 页。目录为前置 vii—viii。,GOSD,content/toc.json
+图 1-3 印刷版 · 数学模型衍生,5.2系列23第1图,两份模型说明页声明的两个直接基座关系,版本谱系；不作年度新增,千问、英伟达,5.2_千问与英伟达_固定模型卡.csv
+图 1-3 印刷版 · 模型家族,2026年夏季公开报告第4节,"Qwen 衍生仓库151,448",2026年8月期后快照；单位为仓库,Hugging Face,https://huggingface.co/blog/state-of-open-models-summer-2026

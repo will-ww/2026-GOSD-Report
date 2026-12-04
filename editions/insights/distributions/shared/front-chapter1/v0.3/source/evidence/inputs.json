@@ -1,0 +1,51 @@
+{
+  "底稿": {
+    "名称": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "SHA256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "登记": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/editions/insights/distributions/cossi/zh-CN/edition.json"
+  },
+  "已评审小节": {
+    "名称": "GOSD_2026_3.4与4.1_完整小节评审稿_v0.3.pdf",
+    "SHA256": "b027a62d0d9601ad6414017cd0a7583b59b04536ffec667a9a13e81bb2b42d80",
+    "页数": 9
+  },
+  "海报": {
+    "合订本": "GOSD2026_系列海报合订本_第01-21期_105页_v1.0.pdf",
+    "SHA256": "b1ceb11c66e22da94d89244a61c5a7d44e5ab0af3c805130f8cee20cdab4f30d",
+    "采用范围": "第 01—03 期，共 12 张；第 04 期核对章末转场"
+  },
+  "正式源件": [
+    {
+      "文件": "GOSD_2026_Day0-1_Dark_Editable_Source_v0.2.zip",
+      "SHA256": "b33b243fadbc05c3bf74fa393a173fa4f764b9c49a5cbb0619b97c122846a12a"
+    },
+    {
+      "文件": "GOSD_2026_Day1_Series02_Editable_v0.3.zip",
+      "SHA256": "468097f4745d0d7aead045a3bf62863868573d5e808c1674d7d69d503688a503"
+    },
+    {
+      "文件": "GOSD_2026_Series03_Editable_v0.4.zip",
+      "SHA256": "e6e1ffbb2f50032bc5508f0279b0e66cc85260a3e3a396c6864c8b8f472c2beb"
+    }
+  ],
+  "治理起点": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "本轮工作仓提交": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "状态": "中文清洁印刷版 v0.3，2026-12-04。重点分册为封面、前置与第一章。",
+  "上轮送审分册": {
+    "名称": "GOSD_2026_封面至第一章_评审稿_v0.1.pdf",
+    "SHA256": "70bda1601a78b9938773a7c8515d6de904b12158dd822a7feadbabac595a14d3"
+  },
+  "直接前版": {
+    "文件": "GOSD_2026_封面至第一章_评审稿_v0.2.pdf",
+    "SHA256": "fc6b2348317434cd8c258ceabe7422c4b2f85c63b58588a4359cd74336e8ed51"
+  },
+  "5.2海报": {
+    "系列": "23",
+    "文件": "GOSD_2026_系列23_5.2_网络与影响力_发布包_v0.2.zip",
+    "SHA256": "69172557f2403e900603e165246ac975c233fd7c200b0058e8149e6c7b2a2f6d",
+    "PDF": "GOSD_2026_5.2_网络与影响力_四图发布评审版_v0.2.pdf",
+    "PDF_SHA256": "ee35284066686a8bdda4edb8c4fd6922e7288c042b603289f3c94b94be859173",
+    "采用页": "图 1《一个模型，怎样成为下一个模型的起点？》",
+    "采用数据": "04_数据底表/04_数学模型链路_固定版本.csv"
+  }
+}

@@ -1,0 +1,158 @@
+﻿主平台,平台全景序,平台大类序,平台子类序,技术大类,编码,功能子类,项目 / 组件,有值月数,本平台累计分,收录依据,主仓标识,项目页面,AtomGit 月文件,计量说明
+GitHub,2,1,1,智能体应用与工具,A01,代码助手,Claude Code,12,9241.592849999999,基表,anthropics/claude-code,https://github.com/anthropics/claude-code,,4.1 原始月表
+GitHub,5,3,2,智能体应用与工具,A01,代码助手,OpenCode,12,4829.04457,基表,anomalyco/opencode,https://github.com/anomalyco/opencode,,4.1 原始月表
+GitHub,7,4,3,智能体应用与工具,A01,代码助手,Gemini CLI,12,4670.81925,基表,google-gemini/gemini-cli,https://github.com/google-gemini/gemini-cli,,4.1 原始月表
+GitHub,8,5,4,智能体应用与工具,A01,代码助手,Codex,12,4523.77949,基表,openai/codex,https://github.com/openai/codex,,4.1 原始月表
+GitHub,27,13,5,智能体应用与工具,A01,代码助手,cline,12,1545.147365,基表,cline/cline,https://github.com/cline/cline,,4.1 原始月表
+GitHub,33,16,6,智能体应用与工具,A01,代码助手,Goose,12,1258.773523,基表,aaif-goose/goose,https://github.com/aaif-goose/goose,,4.1 原始月表
+GitHub,47,23,7,智能体应用与工具,A01,代码助手,Kilo Code,12,1042.273331,基表,Kilo-Org/kilocode,https://github.com/Kilo-Org/kilocode,,4.1 原始月表
+GitHub,66,36,8,智能体应用与工具,A01,代码助手,OpenHands,12,693.687241,基表,OpenHands/OpenHands,https://github.com/OpenHands/OpenHands,,4.1 原始月表
+GitHub,69,37,9,智能体应用与工具,A01,代码助手,Qwen Code,12,669.493905,基表,QwenLM/qwen-code,https://github.com/QwenLM/qwen-code,,4.1 原始月表
+GitHub,78,41,10,智能体应用与工具,A01,代码助手,Pi,8,588.010314,基表,earendil-works/pi,https://github.com/earendil-works/pi,,4.1 原始月表
+GitHub,87,45,11,智能体应用与工具,A01,代码助手,Copilot CLI,10,521.053345,基表,github/copilot-cli,https://github.com/github/copilot-cli,,4.1 原始月表
+GitHub,137,78,12,智能体应用与工具,A01,代码助手,DeepSeek-Reasonix,3,66.4651883,基表,esengine/DeepSeek-Reasonix,https://github.com/esengine/DeepSeek-Reasonix,,4.1 原始月表
+GitHub,142,83,13,智能体应用与工具,A01,代码助手,kimi-code,2,39.766778,基表,MoonshotAI/kimi-code,https://github.com/MoonshotAI/kimi-code,,4.1 原始月表
+GitHub,144,85,14,智能体应用与工具,A01,代码助手,MiniMax Code,1,2.0109007,基表,MiniMax-AI/minimax-code,https://github.com/MiniMax-AI/minimax-code,,4.1 原始月表
+AtomGit,11,3,1,智能体应用与工具,A01,代码助手,AtomCode CLI,3,148.02,指定增补,atomgit_atomcode/atomcode,https://gitcode.com/atomgit_atomcode/atomcode,https://oss.open-digger.cn/atomgit/atomgit_atomcode/atomcode/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,,,,智能体应用与工具,A01,代码助手,DeepSeek Harness,0,,基表,deepseek-ai/deepseek-harness,https://github.com/deepseek-ai/deepseek-harness,,4.1 原始月表
+GitHub,,,,智能体应用与工具,A01,代码助手,ZCode,0,,基表,zai-org/ZCode,https://github.com/zai-org/ZCode,,4.1 原始月表
+GitHub,86,44,1,智能体应用与工具,A02,编码工作流,cc-switch,11,528.4521293,基表,farion1231/cc-switch,https://github.com/farion1231/cc-switch,,4.1 原始月表
+GitHub,88,46,2,智能体应用与工具,A02,编码工作流,Oh My OpenAgent,7,519.5366309999999,基表,code-yeongyu/oh-my-openagent,https://github.com/code-yeongyu/oh-my-openagent,,4.1 原始月表
+GitHub,109,62,3,智能体应用与工具,A02,编码工作流,spec-kit,10,349.305089,基表,github/spec-kit,https://github.com/github/spec-kit,,4.1 原始月表
+GitHub,118,64,4,智能体应用与工具,A02,编码工作流,T3 Code,4,292.24463000000003,基表,pingdotgg/t3code,https://github.com/pingdotgg/t3code,,4.1 原始月表
+GitHub,124,69,5,智能体应用与工具,A02,编码工作流,superpowers,9,206.3006165,基表,obra/superpowers,https://github.com/obra/superpowers,,4.1 原始月表
+GitHub,129,72,6,智能体应用与工具,A02,编码工作流,Everything Claude Code,6,131.808641,基表,affaan-m/ECC,https://github.com/affaan-m/ECC,,4.1 原始月表
+GitHub,143,84,7,智能体应用与工具,A02,编码工作流,herdr,4,30.649243000000002,基表,herdrdev/herdr,https://github.com/herdrdev/herdr,,4.1 原始月表
+GitHub,3,2,1,智能体应用与工具,A03,个人助手,OpenClaw,8,7047.4598555,基表,openclaw/openclaw,https://github.com/openclaw/openclaw,,4.1 原始月表
+GitHub,21,10,2,智能体应用与工具,A03,个人助手,Hermes Agent,5,1765.386559,基表,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,,4.1 原始月表
+GitHub,40,19,3,智能体应用与工具,A03,个人助手,LobeHub,12,1119.933261,基表,lobehub/lobehub,https://github.com/lobehub/lobehub,,4.1 原始月表
+GitHub,51,27,4,智能体应用与工具,A03,个人助手,AstrBot,12,961.433437,基表,AstrBotDevs/AstrBot,https://github.com/AstrBotDevs/AstrBot,,4.1 原始月表
+GitHub,97,51,5,智能体应用与工具,A03,个人助手,ZeroClaw,5,437.859388,基表,zeroclaw-labs/zeroclaw,https://github.com/zeroclaw-labs/zeroclaw,,4.1 原始月表
+GitHub,99,53,6,智能体应用与工具,A03,个人助手,nanobot,5,427.889237,基表,HKUDS/nanobot,https://github.com/HKUDS/nanobot,,4.1 原始月表
+GitHub,105,58,7,智能体应用与工具,A03,个人助手,QwenPaw,5,377.86228700000004,基表,agentscope-ai/QwenPaw,https://github.com/agentscope-ai/QwenPaw,,4.1 原始月表
+GitHub,17,8,1,智能体应用与工具,A04,聊天工作区,Cherry Studio,12,2336.954785,基表,CherryHQ/cherry-studio,https://github.com/CherryHQ/cherry-studio,,4.1 原始月表
+GitHub,24,11,2,智能体应用与工具,A04,聊天工作区,Open WebUI,12,1738.650603,基表,open-webui/open-webui,https://github.com/open-webui/open-webui,,4.1 原始月表
+GitHub,56,32,3,智能体应用与工具,A04,聊天工作区,LibreChat,12,816.102186,基表,danny-avila/LibreChat,https://github.com/danny-avila/LibreChat,,4.1 原始月表
+GitHub,28,14,1,智能体应用与工具,A05,多智能体协作,Mastra,12,1525.36396,基表,mastra-ai/mastra,https://github.com/mastra-ai/mastra,,4.1 原始月表
+GitHub,50,26,2,智能体应用与工具,A05,多智能体协作,deer-flow,12,995.055398,基表,bytedance/deer-flow,https://github.com/bytedance/deer-flow,,4.1 原始月表
+GitHub,103,56,3,智能体应用与工具,A05,多智能体协作,Paperclip,4,386.600953,基表,paperclipai/paperclip,https://github.com/paperclipai/paperclip,,4.1 原始月表
+GitHub,127,71,4,智能体应用与工具,A05,多智能体协作,multica,6,150.0693254,基表,multica-ai/multica,https://github.com/multica-ai/multica,,4.1 原始月表
+GitHub,138,79,5,智能体应用与工具,A05,多智能体协作,orca,4,65.8198641,基表,stablyai/orca,https://github.com/stablyai/orca,,4.1 原始月表
+GitHub,10,6,1,智能体应用与工具,A06,工作流搭建,n8n,12,3187.71944,基表,n8n-io/n8n,https://github.com/n8n-io/n8n,,4.1 原始月表
+GitHub,11,7,2,智能体应用与工具,A06,工作流搭建,Dify,12,3117.29493,基表,langgenius/dify,https://github.com/langgenius/dify,,4.1 原始月表
+GitHub,42,20,3,智能体应用与工具,A06,工作流搭建,Langflow,12,1077.532537,基表,langflow-ai/langflow,https://github.com/langflow-ai/langflow,,4.1 原始月表
+GitHub,54,30,4,智能体应用与工具,A06,工作流搭建,activepieces,12,923.912103,基表,activepieces/activepieces,https://github.com/activepieces/activepieces,,4.1 原始月表
+GitHub,95,49,5,智能体应用与工具,A06,工作流搭建,Flowise,12,447.566879,基表,FlowiseAI/Flowise,https://github.com/FlowiseAI/Flowise,,4.1 原始月表
+AtomGit,10,2,1,智能体应用与工具,A06,工作流搭建,openJiuwen Studio,6,213.79,既有项目,openJiuwen/agent-studio,https://gitcode.com/openJiuwen/agent-studio,https://oss.open-digger.cn/atomgit/openJiuwen/agent-studio/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,20,9,1,智能体应用与工具,A07,智能体开发框架,Vercel AI SDK,12,1808.3451459999999,基表,vercel/ai,https://github.com/vercel/ai,,4.1 原始月表
+GitHub,31,15,2,智能体应用与工具,A07,智能体开发框架,Pydantic AI,12,1268.093291,基表,pydantic/pydantic-ai,https://github.com/pydantic/pydantic-ai,,4.1 原始月表
+GitHub,38,18,3,智能体应用与工具,A07,智能体开发框架,LangChain,12,1150.979963,基表,langchain-ai/langchain,https://github.com/langchain-ai/langchain,,4.1 原始月表
+GitHub,45,22,4,智能体应用与工具,A07,智能体开发框架,agno,12,1055.930094,基表,agno-agi/agno,https://github.com/agno-agi/agno,,4.1 原始月表
+GitHub,48,24,5,智能体应用与工具,A07,智能体开发框架,Deep Agents,12,1017.25,3.5 补录,langchain-ai/deepagents,https://github.com/langchain-ai/deepagents,,3.5 主期仓库结果（两位小数），公开逐月文件复核
+GitHub,52,28,6,智能体应用与工具,A07,智能体开发框架,Google ADK,12,958.761032,基表,google/adk-python,https://github.com/google/adk-python,,4.1 原始月表
+GitHub,55,31,7,智能体应用与工具,A07,智能体开发框架,LiveKit Agents,12,880.179953,基表,livekit/agents,https://github.com/livekit/agents,,4.1 原始月表
+GitHub,58,33,8,智能体应用与工具,A07,智能体开发框架,Microsoft Agent Framework,12,768.9638199,基表,microsoft/agent-framework,https://github.com/microsoft/agent-framework,,4.1 原始月表
+GitHub,64,35,9,智能体应用与工具,A07,智能体开发框架,Koog,12,713.972792,基表,JetBrains/koog,https://github.com/JetBrains/koog,,4.1 原始月表
+GitHub,79,42,10,智能体应用与工具,A07,智能体开发框架,Pipecat,12,585.704009,基表,pipecat-ai/pipecat,https://github.com/pipecat-ai/pipecat,,4.1 原始月表
+GitHub,84,43,11,智能体应用与工具,A07,智能体开发框架,crewAI,12,541.018237,基表,crewAIInc/crewAI,https://github.com/crewAIInc/crewAI,,4.1 原始月表
+GitHub,96,50,12,智能体应用与工具,A07,智能体开发框架,CopilotKit,12,445.185325,基表,CopilotKit/CopilotKit,https://github.com/CopilotKit/CopilotKit,,4.1 原始月表
+AtomGit,6,1,1,智能体应用与工具,A07,智能体开发框架,openJiuwen Core,6,389.47,既有项目,openJiuwen/agent-core,https://gitcode.com/openJiuwen/agent-core,https://oss.open-digger.cn/atomgit/openJiuwen/agent-core/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,26,12,1,智能体应用与工具,A08,记忆与知识检索,RAGFlow,12,1595.337874,基表,infiniflow/ragflow,https://github.com/infiniflow/ragflow,,4.1 原始月表
+GitHub,35,17,2,智能体应用与工具,A08,记忆与知识检索,Milvus,12,1172.981986,基表,milvus-io/milvus,https://github.com/milvus-io/milvus,,4.1 原始月表
+GitHub,77,40,3,智能体应用与工具,A08,记忆与知识检索,OpenViking,6,595.705396,基表,volcengine/OpenViking,https://github.com/volcengine/OpenViking,,4.1 原始月表
+GitHub,101,54,4,智能体应用与工具,A08,记忆与知识检索,mem0,12,411.898682,基表,mem0ai/mem0,https://github.com/mem0ai/mem0,,4.1 原始月表
+GitHub,108,61,5,智能体应用与工具,A08,记忆与知识检索,Cognee,12,350.51058,基表,topoteretes/cognee,https://github.com/topoteretes/cognee,,4.1 原始月表
+GitHub,132,74,6,智能体应用与工具,A08,记忆与知识检索,hindsight,7,117.864035,基表,vectorize-io/hindsight,https://github.com/vectorize-io/hindsight,,4.1 原始月表
+GitHub,133,75,7,智能体应用与工具,A08,记忆与知识检索,supermemory,12,107.0498414,基表,supermemoryai/supermemory,https://github.com/supermemoryai/supermemory,,4.1 原始月表
+GitHub,139,80,8,智能体应用与工具,A08,记忆与知识检索,seekdb,8,51.2703371,基表,oceanbase/seekdb,https://github.com/oceanbase/seekdb,,4.1 原始月表
+GitHub,140,81,9,智能体应用与工具,A08,记忆与知识检索,headroom,6,42.5543014,基表,headroomlabs-ai/headroom,https://github.com/headroomlabs-ai/headroom,,4.1 原始月表
+GitHub,92,47,1,智能体应用与工具,A09,工具连接协议,MCP Context Forge,12,493.962708,基表,IBM/mcp-context-forge,https://github.com/IBM/mcp-context-forge,,4.1 原始月表
+GitHub,104,57,2,智能体应用与工具,A09,工具连接协议,ToolHive,12,385.856218,基表,stacklok/toolhive,https://github.com/stacklok/toolhive,,4.1 原始月表
+GitHub,106,59,3,智能体应用与工具,A09,工具连接协议,MCP,12,373.458103,基表,modelcontextprotocol/servers,https://github.com/modelcontextprotocol/servers,,4.1 原始月表
+GitHub,107,60,4,智能体应用与工具,A09,工具连接协议,A2UI,10,360.80892183,基表,a2ui-project/a2ui,https://github.com/a2ui-project/a2ui,,4.1 原始月表
+GitHub,119,65,5,智能体应用与工具,A09,工具连接协议,AG-UI,12,262.917548,基表,ag-ui-protocol/ag-ui,https://github.com/ag-ui-protocol/ag-ui,,4.1 原始月表
+GitHub,120,66,6,智能体应用与工具,A09,工具连接协议,AgentGateway,12,252.051396,基表,agentgateway/agentgateway,https://github.com/agentgateway/agentgateway,,4.1 原始月表
+GitHub,122,67,7,智能体应用与工具,A09,工具连接协议,A2A,12,222.8712333,基表,a2aproject/A2A,https://github.com/a2aproject/A2A,,4.1 原始月表
+GitHub,135,76,8,智能体应用与工具,A09,工具连接协议,Agent Skills,9,96.37961080000001,基表,anthropics/skills,https://github.com/anthropics/skills,,4.1 原始月表
+GitHub,71,38,1,智能体应用与工具,A10,网页与电脑操作,Browser Use,12,652.636296,基表,browser-use/browser-use,https://github.com/browser-use/browser-use,,4.1 原始月表
+GitHub,98,52,2,智能体应用与工具,A10,网页与电脑操作,Lark CLI,4,429.268387,基表,larksuite/cli,https://github.com/larksuite/cli,,4.1 原始月表
+GitHub,113,63,3,智能体应用与工具,A10,网页与电脑操作,firecrawl,12,315.9887145,基表,firecrawl/firecrawl,https://github.com/firecrawl/firecrawl,,4.1 原始月表
+GitHub,126,70,4,智能体应用与工具,A10,网页与电脑操作,CUA,12,151.819261,基表,trycua/cua,https://github.com/trycua/cua,,4.1 原始月表
+GitHub,131,73,5,智能体应用与工具,A10,网页与电脑操作,Agent Browser,6,117.874961,基表,vercel-labs/agent-browser,https://github.com/vercel-labs/agent-browser,,4.1 原始月表
+GitHub,141,82,6,智能体应用与工具,A10,网页与电脑操作,page-agent,9,40.76454205,基表,alibaba/page-agent,https://github.com/alibaba/page-agent,,4.1 原始月表
+GitHub,44,21,1,智能体应用与工具,A11,隔离运行环境,Warp,12,1073.737621,基表,warpdotdev/warp,https://github.com/warpdotdev/warp,,4.1 原始月表
+GitHub,49,25,2,智能体应用与工具,A11,隔离运行环境,coder,12,1012.546383,基表,coder/coder,https://github.com/coder/coder,,4.1 原始月表
+GitHub,102,55,3,智能体应用与工具,A11,隔离运行环境,daytona,12,405.455853,基表,daytonaio/daytona,https://github.com/daytonaio/daytona,,4.1 原始月表
+GitHub,123,68,4,智能体应用与工具,A11,隔离运行环境,agent-sandbox,11,210.229494,基表,kubernetes-sigs/agent-sandbox,https://github.com/kubernetes-sigs/agent-sandbox,,4.1 原始月表
+GitHub,136,77,5,智能体应用与工具,A11,隔离运行环境,OpenSandbox,7,82.2362171,基表,opensandbox-group/OpenSandbox,https://github.com/opensandbox-group/OpenSandbox,,4.1 原始月表
+GitHub,53,29,1,智能体应用与工具,A12,运行检查与评估,Langfuse,12,953.710524,基表,langfuse/langfuse,https://github.com/langfuse/langfuse,,4.1 原始月表
+GitHub,60,34,2,智能体应用与工具,A12,运行检查与评估,Opik,12,759.278543,基表,comet-ml/opik,https://github.com/comet-ml/opik,,4.1 原始月表
+GitHub,74,39,3,智能体应用与工具,A12,运行检查与评估,Arize Phoenix,12,614.584974,基表,Arize-ai/phoenix,https://github.com/Arize-ai/phoenix,,4.1 原始月表
+GitHub,94,48,4,智能体应用与工具,A12,运行检查与评估,promptfoo,12,464.969391,基表,promptfoo/promptfoo,https://github.com/promptfoo/promptfoo,,4.1 原始月表
+GitHub,13,6,1,模型基础设施,M01,模型请求入口,LiteLLM,12,2969.77449,基表,BerriAI/litellm,https://github.com/BerriAI/litellm,,4.1 原始月表
+GitHub,73,35,2,模型基础设施,M01,模型请求入口,New API,12,631.672791,基表,QuantumNous/new-api,https://github.com/QuantumNous/new-api,,4.1 原始月表
+GitHub,80,38,3,模型基础设施,M01,模型请求入口,higress,12,578.656595,基表,higress-group/higress,https://github.com/higress-group/higress,,4.1 原始月表
+GitHub,128,57,4,模型基础设施,M01,模型请求入口,OmniRoute,5,141.077226,基表,diegosouzapw/OmniRoute,https://github.com/diegosouzapw/OmniRoute,,4.1 原始月表
+GitHub,14,7,1,模型基础设施,M02,服务部署,ollama,12,2902.97947,基表,ollama/ollama,https://github.com/ollama/ollama,,4.1 原始月表
+GitHub,19,11,2,模型基础设施,M02,服务部署,NVIDIA Dynamo,12,1863.51365,基表,ai-dynamo/dynamo,https://github.com/ai-dynamo/dynamo,,4.1 原始月表
+GitHub,116,53,3,模型基础设施,M02,服务部署,llm-d,12,305.883922,基表,llm-d/llm-d,https://github.com/llm-d/llm-d,,4.1 原始月表
+GitHub,4,2,1,模型基础设施,M03,模型推理引擎,vLLM,12,6959.38733,基表,vllm-project/vllm,https://github.com/vllm-project/vllm,,4.1 原始月表
+GitHub,6,3,2,模型基础设施,M03,模型推理引擎,SGLang,12,4759.66992,基表,sgl-project/sglang,https://github.com/sgl-project/sglang,,4.1 原始月表
+GitHub,9,4,3,模型基础设施,M03,模型推理引擎,TensorRT-LLM,12,3405.7392,基表,NVIDIA/TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM,,4.1 原始月表
+GitHub,15,8,4,模型基础设施,M03,模型推理引擎,llama.cpp,12,2847.10985,基表,ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,,4.1 原始月表
+GitHub,22,12,5,模型基础设施,M03,模型推理引擎,OpenVINO,12,1753.235756,基表,openvinotoolkit/openvino,https://github.com/openvinotoolkit/openvino,,4.1 原始月表
+GitHub,25,14,6,模型基础设施,M03,模型推理引擎,ONNX Runtime,12,1612.701401,基表,microsoft/onnxruntime,https://github.com/microsoft/onnxruntime,,4.1 原始月表
+GitHub,65,30,7,模型基础设施,M03,模型推理引擎,vLLM Omni,9,703.1432038,基表,vllm-project/vllm-omni,https://github.com/vllm-project/vllm-omni,,4.1 原始月表
+GitHub,68,32,8,模型基础设施,M03,模型推理引擎,LMCache,12,685.146936,基表,LMCache/LMCache,https://github.com/LMCache/LMCache,,4.1 原始月表
+AtomGit,5,5,1,模型基础设施,M03,模型推理引擎,MindIE-LLM,6,396.11,高于 Studio,Ascend/MindIE-LLM,https://gitcode.com/Ascend/MindIE-LLM,https://oss.open-digger.cn/atomgit/Ascend/MindIE-LLM/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,18,10,1,模型基础设施,M04,反馈训练与环境,verl,12,2247.851888,基表,verl-project/verl,https://github.com/verl-project/verl,,4.1 原始月表
+GitHub,62,28,2,模型基础设施,M04,反馈训练与环境,TRL,12,722.841509,基表,huggingface/trl,https://github.com/huggingface/trl,,4.1 原始月表
+GitHub,75,36,3,模型基础设施,M04,反馈训练与环境,NeMo RL,12,605.045678,基表,NVIDIA-NeMo/RL,https://github.com/NVIDIA-NeMo/RL,,4.1 原始月表
+GitHub,93,46,4,模型基础设施,M04,反馈训练与环境,AReaL,12,482.359772,基表,areal-project/AReaL,https://github.com/areal-project/AReaL,,4.1 原始月表
+GitHub,110,48,5,模型基础设施,M04,反馈训练与环境,RLinf,11,326.26588200000003,基表,RLinf/RLinf,https://github.com/RLinf/RLinf,,4.1 原始月表
+GitHub,130,58,6,模型基础设施,M04,反馈训练与环境,OpenEnv,9,121.870346,基表,huggingface/OpenEnv,https://github.com/huggingface/OpenEnv,,4.1 原始月表
+GitHub,43,23,1,模型基础设施,M05,示例微调,ms-swift,12,1074.138366,基表,modelscope/ms-swift,https://github.com/modelscope/ms-swift,,4.1 原始月表
+GitHub,63,29,2,模型基础设施,M05,示例微调,Unsloth,12,715.746877,基表,unslothai/unsloth,https://github.com/unslothai/unsloth,,4.1 原始月表
+GitHub,83,41,3,模型基础设施,M05,示例微调,LLaMA Factory,12,550.3002145,基表,hiyouga/LlamaFactory,https://github.com/hiyouga/LlamaFactory,,4.1 原始月表
+GitHub,1,1,1,模型基础设施,M06,训练与并行计算,PyTorch,12,9423.00602,基表,pytorch/pytorch,https://github.com/pytorch/pytorch,,4.1 原始月表
+GitHub,29,15,2,模型基础设施,M06,训练与并行计算,PaddlePaddle,12,1469.385739,基表,PaddlePaddle/Paddle,https://github.com/PaddlePaddle/Paddle,,4.1 原始月表
+GitHub,30,16,3,模型基础设施,M06,训练与并行计算,JAX,12,1453.153975,基表,jax-ml/jax,https://github.com/jax-ml/jax,,4.1 原始月表
+GitHub,67,31,4,模型基础设施,M06,训练与并行计算,Megatron-LM,12,687.110334,基表,NVIDIA/Megatron-LM,https://github.com/NVIDIA/Megatron-LM,,4.1 原始月表
+GitHub,91,45,5,模型基础设施,M06,训练与并行计算,tensorflow,12,496.991303,基表,tensorflow/tensorflow,https://github.com/tensorflow/tensorflow,,4.1 原始月表
+GitHub,111,49,6,模型基础设施,M06,训练与并行计算,DeepSpeed,12,322.986248,基表,deepspeedai/DeepSpeed,https://github.com/deepspeedai/DeepSpeed,,4.1 原始月表
+AtomGit,2,2,1,模型基础设施,M06,训练与并行计算,MindSpore,7,1823.16,高于 Studio,mindspore/mindspore,https://gitcode.com/mindspore/mindspore,https://oss.open-digger.cn/atomgit/mindspore/mindspore/openrank.json,OpenDigger AtomGit 按主期有值月加总
+AtomGit,4,4,2,模型基础设施,M06,训练与并行计算,MindSpeed-LLM,10,671.85,高于 Studio,Ascend/MindSpeed-LLM,https://gitcode.com/Ascend/MindSpeed-LLM,https://oss.open-digger.cn/atomgit/Ascend/MindSpeed-LLM/openrank.json,OpenDigger AtomGit 按主期有值月加总
+AtomGit,9,8,3,模型基础设施,M06,训练与并行计算,HyperParallel,6,268.16,高于 Studio,mindspore/hyper-parallel,https://gitcode.com/mindspore/hyper-parallel,https://oss.open-digger.cn/atomgit/mindspore/hyper-parallel/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,37,20,1,模型基础设施,M07,训练检查与评估,MLflow,12,1161.820617,基表,mlflow/mlflow,https://github.com/mlflow/mlflow,,4.1 原始月表
+GitHub,57,25,2,模型基础设施,M07,训练检查与评估,Weights & Biases,12,811.58464,基表,wandb/wandb,https://github.com/wandb/wandb,,4.1 原始月表
+AtomGit,7,6,1,模型基础设施,M07,训练检查与评估,MindStudio Probe,9,295.35,高于 Studio,Ascend/msprobe,https://gitcode.com/Ascend/msprobe,https://oss.open-digger.cn/atomgit/Ascend/msprobe/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,61,27,1,模型基础设施,M08,机器人开发工具,LeRobot,12,758.103439,基表,huggingface/lerobot,https://github.com/huggingface/lerobot,,4.1 原始月表
+GitHub,112,50,2,模型基础设施,M08,机器人开发工具,OpenMind OM1,12,317.148879,基表,OpenMind/OM1,https://github.com/OpenMind/OM1,,4.1 原始月表
+GitHub,85,42,1,模型基础设施,M09,数据标注,Label Studio,11,531.5097176,基表,HumanSignal/label-studio,https://github.com/HumanSignal/label-studio,,4.1 原始月表
+GitHub,100,47,2,模型基础设施,M09,数据标注,CVAT,12,423.93023,基表,cvat-ai/cvat,https://github.com/cvat-ai/cvat,,4.1 原始月表
+GitHub,12,5,1,模型基础设施,M10,数据连接与整理,Apache Airflow,12,3110.49842,基表,apache/airflow,https://github.com/apache/airflow,,4.1 原始月表
+GitHub,39,21,2,模型基础设施,M10,数据连接与整理,airbyte,12,1142.564122,基表,airbytehq/airbyte,https://github.com/airbytehq/airbyte,,4.1 原始月表
+GitHub,59,26,3,模型基础设施,M10,数据连接与整理,docling,12,764.263374,基表,docling-project/docling,https://github.com/docling-project/docling,,4.1 原始月表
+GitHub,134,59,4,模型基础设施,M10,数据连接与整理,markitdown,12,105.0717959,基表,microsoft/markitdown,https://github.com/microsoft/markitdown,,4.1 原始月表
+GitHub,34,18,1,模型基础设施,M11,数据治理,Apache Iceberg,12,1239.278975,基表,apache/iceberg,https://github.com/apache/iceberg,,4.1 原始月表
+GitHub,36,19,2,模型基础设施,M11,数据治理,OpenMetadata,12,1170.98406,基表,open-metadata/OpenMetadata,https://github.com/open-metadata/OpenMetadata,,4.1 原始月表
+GitHub,46,24,3,模型基础设施,M11,数据治理,DataHub,12,1046.203654,基表,datahub-project/datahub,https://github.com/datahub-project/datahub,,4.1 原始月表
+GitHub,70,33,4,模型基础设施,M11,数据治理,Apache Gravitino,12,657.862366,基表,apache/gravitino,https://github.com/apache/gravitino,,4.1 原始月表
+GitHub,72,34,5,模型基础设施,M11,数据治理,Apache Hudi,12,639.538373,基表,apache/hudi,https://github.com/apache/hudi,,4.1 原始月表
+GitHub,82,40,6,模型基础设施,M11,数据治理,Delta Lake,12,561.741128,基表,delta-io/delta,https://github.com/delta-io/delta,,4.1 原始月表
+GitHub,89,43,7,模型基础设施,M11,数据治理,Apache Paimon,12,519.06687,基表,apache/paimon,https://github.com/apache/paimon,,4.1 原始月表
+GitHub,32,17,1,模型基础设施,M12,编译与加速,triton,12,1262.008169,基表,triton-lang/triton,https://github.com/triton-lang/triton,,4.1 原始月表
+GitHub,41,22,2,模型基础设施,M12,编译与加速,flashinfer,12,1083.973497,基表,flashinfer-ai/flashinfer,https://github.com/flashinfer-ai/flashinfer,,4.1 原始月表
+GitHub,76,37,3,模型基础设施,M12,编译与加速,Transformer Engine,12,604.505869,基表,NVIDIA/TransformerEngine,https://github.com/NVIDIA/TransformerEngine,,4.1 原始月表
+GitHub,81,39,4,模型基础设施,M12,编译与加速,OpenXLA,12,565.08232,基表,openxla/xla,https://github.com/openxla/xla,,4.1 原始月表
+GitHub,90,44,5,模型基础设施,M12,编译与加速,NVIDIA Model Optimizer,12,506.841767,基表,NVIDIA/Model-Optimizer,https://github.com/NVIDIA/Model-Optimizer,,4.1 原始月表
+GitHub,114,51,6,模型基础设施,M12,编译与加速,CUTLASS,12,310.3363615,基表,NVIDIA/cutlass,https://github.com/NVIDIA/cutlass,,4.1 原始月表
+GitHub,115,52,7,模型基础设施,M12,编译与加速,FlashAttention,12,306.807123,基表,Dao-AILab/flash-attention,https://github.com/Dao-AILab/flash-attention,,4.1 原始月表
+GitHub,125,56,8,模型基础设施,M12,编译与加速,DeepEP,12,162.0939102,基表,deepseek-ai/DeepEP,https://github.com/deepseek-ai/DeepEP,,4.1 原始月表
+AtomGit,1,1,1,模型基础设施,M12,编译与加速,CANN ops-transformer,10,2607.14,高于 Studio,cann/ops-transformer,https://gitcode.com/cann/ops-transformer,https://oss.open-digger.cn/atomgit/cann/ops-transformer/openrank.json,OpenDigger AtomGit 按主期有值月加总
+GitHub,16,9,1,模型基础设施,M13,算力调度,ray,12,2557.75314,基表,ray-project/ray,https://github.com/ray-project/ray,,4.1 原始月表
+GitHub,23,13,2,模型基础设施,M13,算力调度,Apache Spark,12,1744.14234,基表,apache/spark,https://github.com/apache/spark,,4.1 原始月表
+GitHub,117,54,3,模型基础设施,M13,算力调度,volcano,12,304.89851699999997,基表,volcano-sh/volcano,https://github.com/volcano-sh/volcano,,4.1 原始月表
+GitHub,121,55,4,模型基础设施,M13,算力调度,kserve,12,240.74536799999998,基表,kserve/kserve,https://github.com/kserve/kserve,,4.1 原始月表
+AtomGit,3,3,1,模型基础设施,M13,算力调度,MindCluster,11,691.48,高于 Studio,Ascend/mind-cluster,https://gitcode.com/Ascend/mind-cluster,https://oss.open-digger.cn/atomgit/Ascend/mind-cluster/openrank.json,OpenDigger AtomGit 按主期有值月加总
+AtomGit,8,7,1,模型基础设施,M14,服务器带外管理,openUBMC manifest,12,274.51,12月4日评审指定；官方固件集成入口，主期累计高于九问 Studio,openUBMC/manifest,https://atomgit.com/openUBMC/manifest,https://oss.open-digger.cn/atomgit/openUBMC/manifest/openrank.json,产品集成仓主期 12 个月公开月值累计；与项目所有仓库的 11 月月榜分分列。

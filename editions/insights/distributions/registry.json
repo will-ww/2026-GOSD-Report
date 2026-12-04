@@ -67,5 +67,11 @@
     }
   ],
   "review": "../reviews/2026-11-18-bilingual-annual-changes.md",
-  "historical_common_body_manifest": "shared/content-baseline.json"
+  "historical_common_body_manifest": "shared/content-baseline.json",
+  "accepted_section_revisions": [
+    {
+      "content_id": "gosd-2026-essential-front-chapter1-zh-v0.3",
+      "manifest": "shared/front-chapter1/v0.3/manifest.json"
+    }
+  ]
 }

@@ -1,0 +1,46 @@
+{
+  "日期": "2026-12-04",
+  "选择页": "https://open-share.com/insight/open-leaderboard?scope=China&unit=Project&timeType=month&time=2026-11&search=&page=1",
+  "核对用同月全球页": "https://open-share.com/insight/open-leaderboard?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+  "官网元数据": "https://selfoss.open-digger.cn/open_leaderboard/meta.json",
+  "官网元数据更新时间_北京时间": "2026-12-01 22:23:52",
+  "元数据时间戳": 1796135032765,
+  "月榜数据URL": {
+    "china": "https://selfoss.open-digger.cn/open_leaderboard/china/project/month/202611/data.json?v=1796135032765",
+    "global": "https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json?v=1796135032765"
+  },
+  "完整返回行数": {
+    "中国": 287,
+    "全球": 300
+  },
+  "页码规则": "前端一页 10 条，按 rank 展示。月度路径取 YYYY 后接不补零的月号。",
+  "前端源": "https://github.com/frank-zsy/frontend/blob/a0d05d20fff09db5ffcd06884f014f7dcc6dfca2/src/pages/insight/domain/leaderboard.ts",
+  "原始JSON哈希": {
+    "openshare-china-project-202611.json": "5abc46aca0a28a906af0a22198db361eaf29d18d58b98117ed994d15c36b9296",
+    "openshare-global-project-202611.json": "5e3b7c4fc7b44920150c70d12798fbfe20b51f24f984e2ac510ae2edd27460fa",
+    "openshare-meta-20261204.json": "43aba3d91ae8e46a33becbe54c50764a5862e947cc96e116fe5d5d7afe868ae9"
+  },
+  "新增仓": {
+    "主平台": "AtomGit",
+    "平台全景序": "8",
+    "平台大类序": "7",
+    "平台子类序": "1",
+    "技术大类": "模型基础设施",
+    "编码": "M14",
+    "功能子类": "服务器带外管理",
+    "项目 / 组件": "openUBMC manifest",
+    "有值月数": "12",
+    "本平台累计分": "274.51",
+    "收录依据": "12月4日评审指定；官方固件集成入口，主期累计高于九问 Studio",
+    "主仓标识": "openUBMC/manifest",
+    "项目页面": "https://atomgit.com/openUBMC/manifest",
+    "AtomGit 月文件": "https://oss.open-digger.cn/atomgit/openUBMC/manifest/openrank.json",
+    "计量说明": "产品集成仓主期 12 个月公开月值累计；与项目所有仓库的 11 月月榜分分列。"
+  },
+  "新增仓原始月文件": "https://oss.open-digger.cn/atomgit/openUBMC/manifest/openrank.json",
+  "新增仓原始月文件SHA256": "4e1f21bfe89d9d98d89064a517171969e30393388a649aa800ad26414416f39c",
+  "平台合计": "7779.04",
+  "AG分类首两类份额": "0.6903563935909829490528394249",
+  "原始全景145仓25类": "蚂蚁开源与 inclusionAI 原固定框架。在第四功能组新增报告扩展子类 M14 服务器带外管理。",
+  "区域覆盖": "沿用 2026.11.10 锁定的 96 个可比标签；新纳入的主仓没有该快照的地域记录。"
+}

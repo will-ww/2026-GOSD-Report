@@ -2,9 +2,13 @@
 
 管理基线 v2.0 · 2026-11-18。当前 COSSI 中文全文 v1.7（144 页，A4）和英文全文 v0.6（158 页，A3）已获作者认可。Community 中文保持此前四 Logo v1.4（140 页），英文仍在筹备。
 
+## 最新获批分册
+
+2026 年 12 月 4 日，作者通过 COSSI 中文清洁印刷分册 v0.3，范围为封面、前置与第一章，共 36 页。分册保留约 370 万跨平台活跃开发者估计，目录细化到 27 个二级小节，更新第一章模型复用图解与图文编号。 [中文分册及图表源](distributions/shared/front-chapter1/v0.3/README.md) · [评审记录](reviews/2026-12-04-front-chapter1-clean-print.md)
+
 ## 当前全文与发行版本
 
-[发行总入口](distributions/README.md) · [中文 COSSI](distributions/cossi/zh-CN/README.md) · [English COSSI](distributions/cossi/en/README.md) · [八大变化双语专题](distributions/shared/annual-changes/v1/README.md) · [最新批准记录](reviews/2026-11-18-bilingual-annual-changes.md)
+[发行总入口](distributions/README.md) · [中文 COSSI](distributions/cossi/zh-CN/README.md) · [English COSSI](distributions/cossi/en/README.md) · [八大变化双语专题](distributions/shared/annual-changes/v1/README.md) · [全文批准记录](reviews/2026-11-18-bilingual-annual-changes.md)
 
 中英文共用八项故事与数字源，按语言分别排版；目录、页码、衔接和导航随全文合并更新。当前内容修订见 `distributions/shared/content-2026-11-18.json`。旧的 118 页正文逐页一致性结论仅指 2026-11-16 的中文基线对，不能外推到当前新增专题后的版本。
 

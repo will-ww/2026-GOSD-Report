@@ -121,6 +121,18 @@ class Review:
             except OSError as exc:
                 self.require(False, f"Cannot inspect {name}: {exc}")
 
+    def section_revisions(self, origin, data):
+        manifests = {}
+        for pointer in data.get("accepted_section_revisions", []):
+            content_id = pointer.get("content_id")
+            if not self.require(isinstance(content_id, str) and content_id and content_id not in manifests,
+                                "Expected a distinct section content ID"):
+                continue
+            path = self.path(origin, pointer.get("manifest"), f"{content_id} section manifest")
+            if path:
+                manifests[content_id] = path
+        return manifests
+
     def run(self):
         """Schema 2 allows independently accepted languages and frozen editions."""
         reg_path=self.root/'registry.json'
@@ -135,6 +147,21 @@ class Review:
         self.equal(current.get('main_window'),WINDOW,'current main period')
         self.equal(current.get('pdf_in_repository'),False,'current PDF exclusion')
         self.equal(self.path(current_path,current.get('distribution_registry'),'registry pointer'),reg_path,'registry target')
+        sections = self.section_revisions(reg_path, reg)
+        self.equal(sections, self.section_revisions(current_path, current), "accepted section pointers")
+        for content_id, path in sections.items():
+            section = self.load(path)
+            self.equal(section.get("content_id"), content_id, "section content ID")
+            self.equal(section.get("status"), "accepted_section", f"{content_id} approval")
+            self.equal(section.get("pdf_in_repository"), False, f"{content_id} PDF exclusion")
+            self.equal(section.get("main_window"), WINDOW, f"{content_id} main period")
+            for key in ("review", "sources", "validation"):
+                self.path(path, section.get(key), f"{content_id} {key}")
+            outputs = section.get("reference_outputs", [])
+            primary = [item for item in outputs if item.get("role") == "approved_section"]
+            self.equal(len(primary), 1, f"{content_id} primary approved artifact")
+            for item in outputs:
+                self.hash(item.get("sha256"), f"{content_id} {item.get('role')} fingerprint")
         for origin,data in [(reg_path,reg),(current_path,current)]:
             self.path(origin,data.get('review'),'current approval')
         content_path=self.path(reg_path,reg.get('shared_content_manifest'),'current shared content')

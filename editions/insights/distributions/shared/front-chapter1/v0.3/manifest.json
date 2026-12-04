@@ -1,0 +1,62 @@
+{
+  "content_id": "gosd-2026-essential-front-chapter1-zh-v0.3",
+  "parent_content_id": "gosd-2026-essential-content-v1.7",
+  "edition": "essential",
+  "distribution": "cossi",
+  "language": "zh-CN",
+  "version": "0.3",
+  "status": "accepted_section",
+  "approved_on": "2026-12-04",
+  "publication_date": null,
+  "scope": "封面、全部前置页、第一章 1.1—1.3（正文第 1—12 页）",
+  "main_window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "source_repository_commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "research_baseline_commit": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "sync_scope": {
+    "cossi/zh-CN": "accepted_section",
+    "cossi/en": "not_applied",
+    "community/zh-CN": "not_applied",
+    "community/en": "planned"
+  },
+  "pdf_in_repository": false,
+  "review": "../../../../reviews/2026-12-04-front-chapter1-clean-print.md",
+  "sources": "source/evidence/inputs.json",
+  "validation": "source/evidence/validation.json",
+  "reference_outputs": [
+    {
+      "role": "approved_section",
+      "filename": "GOSD_2026_封面至第一章_清洁印刷版_v0.3.pdf",
+      "pages": 36,
+      "bytes": 14933056,
+      "sha256": "4718d40841bc752bd979f66f645b5bc7f84d67944aa41fa70123e266d28976b3"
+    },
+    {
+      "role": "reading_companion",
+      "filename": "GOSD_2026_COSSI_Print_Companion_v0.3.pdf",
+      "pages": 145,
+      "bytes": 66453616,
+      "sha256": "0b5fa47d178974e0498dc81af5b3de60c8d41def6dc92c41f6f38de34531b650"
+    },
+    {
+      "role": "press_proof",
+      "filename": "GOSD_2026_关键图件_原尺寸彩色与灰度校样_v0.3.pdf",
+      "pages": 2,
+      "bytes": 765010,
+      "sha256": "c7211e2e5bcec2f5bd33136d6a46e2c454af16109d67a451ffda6d63159f5e1d"
+    }
+  ],
+  "annual_data_sha256": "de5601591fb62d8962281bb2b20166a053e59cfbf4e562020c72534254929e0c",
+  "external_media": [
+    {
+      "filename": "ai-original.png",
+      "sha256": "f9844b7e8dcab9979c156bc3c42e9361dcc96187ce2714354eb84cf306d169e9"
+    },
+    {
+      "filename": "sdg-wheel.png",
+      "sha256": "17729a9b5f24fd0033afdc008bda52fa6949c7fe107650c11cabe6e6597e13ac"
+    }
+  ]
+}

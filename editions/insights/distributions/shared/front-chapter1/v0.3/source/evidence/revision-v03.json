@@ -1,0 +1,68 @@
+{
+  "版本": "v0.3",
+  "日期": "2026-12-04",
+  "范围": "封面、全部前置页与第一章共36个A4页面。全书合并本145页，第2章起接续既有正文和3.4、4.1样张。",
+  "工作仓提交": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "前一分册": {
+    "文件": "GOSD_2026_封面至第一章_评审稿_v0.2.pdf",
+    "SHA256": "fc6b2348317434cd8c258ceabe7422c4b2f85c63b58588a4359cd74336e8ed51"
+  },
+  "5.2海报": {
+    "系列": "23",
+    "文件": "GOSD_2026_系列23_5.2_网络与影响力_发布包_v0.2.zip",
+    "SHA256": "69172557f2403e900603e165246ac975c233fd7c200b0058e8149e6c7b2a2f6d",
+    "PDF": "GOSD_2026_5.2_网络与影响力_四图发布评审版_v0.2.pdf",
+    "PDF_SHA256": "ee35284066686a8bdda4edb8c4fd6922e7288c042b603289f3c94b94be859173",
+    "采用页": "图 1《一个模型，怎样成为下一个模型的起点？》",
+    "采用数据": "04_数据底表/04_数学模型链路_固定版本.csv"
+  },
+  "数据": [
+    {
+      "陈述": "Llama-Nemotron 数据集中按来源模型列示的三组生成记录。",
+      "时间": "历史案例，2025-05-14",
+      "来源": "NVIDIA 表 2",
+      "链接": "https://developer.nvidia.com/blog/build-custom-reasoning-models-with-advanced-open-post-training-datasets/",
+      "单位": "条训练记录，三组均为来源子集",
+      "数值": {
+        "Qwen-2.5-Math-7B-Instruct": 19840970,
+        "Qwen-2.5-Coder-32B-Instruct": 8917167,
+        "DeepSeek-R1": 1212994
+      }
+    },
+    {
+      "陈述": "千问通用版 → 千问数学版 → 英伟达 OpenMath-Nemotron-7B。",
+      "来源": "第23期图1及两份固定版模型卡的base_model声明",
+      "单位": "版本间直接派生关系",
+      "底表": "5.2_千问与英伟达_固定模型卡.csv"
+    },
+    {
+      "陈述": "基于千问家族的衍生模型仓库。",
+      "时间": "2026-08-14 夏季报告，期后快照",
+      "来源": "Hugging Face, State of Open Models, Summer 2026, §4",
+      "链接": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+      "单位": "个衍生模型仓库，包含转换格式等",
+      "数值": 151448
+    }
+  ],
+  "编号": [
+    {
+      "角色": "图中的观察对象",
+      "样式": "实心圆、浅色数字"
+    },
+    {
+      "角色": "正文中的对应解读",
+      "样式": "空心圆、深色数字"
+    },
+    {
+      "角色": "示例开发者与仓库",
+      "样式": "圆形与方形沿用图例；浅底配深色字"
+    }
+  ],
+  "印刷参考": {
+    "机构": "Round Table on Information Access for People with Print Disabilities",
+    "文件": "Guidelines for Producing Clear Print, 2022",
+    "网址": "https://printdisability.org/wp-content/uploads/2022/06/Guidelines-for-Producing-Clear-Print-2022-PDF-FINAL.pdf",
+    "采用": "参考文字与底色的明度对比原则。实心与空心的分工属于本报告的版式选择。"
+  },
+  "复核关注": "用办公室双面打印或承印纸样核看小字号圆标、浅底网络的层次，以及第5页两种实际复用能否独立读懂。"
+}

@@ -76,5 +76,11 @@
       "config": "distributions/cossi/en/edition.json"
     }
   },
-  "review": "reviews/2026-11-18-bilingual-annual-changes.md"
+  "review": "reviews/2026-11-18-bilingual-annual-changes.md",
+  "accepted_section_revisions": [
+    {
+      "content_id": "gosd-2026-essential-front-chapter1-zh-v0.3",
+      "manifest": "distributions/shared/front-chapter1/v0.3/manifest.json"
+    }
+  ]
 }
