@@ -1,0 +1,9 @@
+﻿依据,对象,观察窗口,定义、分母和边界,来源链接
+配对下载,Hugging Face 7 月 1 日周快照,截至 2026-07-01 的滚动近 30 天,千强中 999 仓按完整 ID 成功配对，downloads 与 likes 均逐仓相等。主图 94/94 完整匹配。#342 的原榜取值为零，周表缺同名仓。,https://huggingface.co/datasets/hfmlsoc/hub_weekly_snapshots/blob/3bb29583d4712952f4e4444f88e8c68aec4232d4/models/2026-07-01/models.parquet
+主期末,六月 MR 全球千强,2026-06,"1,000 个模型仓，按原始 monthly_rank 进入。score_normalized 是展示的 MR 分值。",http://47.100.76.186:9529/api/modelrank/?sort_by=score_normalized&page=1&page_size=100&month=2026-06
+月榜下载,同一六月榜单的 downloads 字段,2026-06,千强各仓均有字段，16 仓记录为零。下载量是平台可观察的文件获取计数。,https://huggingface.co/docs/hub/models-download-stats
+任务级别,27 项细分归入六大任务域,2026-06,千强中 891 仓确定任务，另 109 仓未分组。94 仓主图的下载统计与 891 仓扩展表分别计算各自分母。,
+任务主图,覆盖任务与参数档组首,2026-06,六大域先纳入各细分任务 MR 组首，再按域内 MR 补足展示，得 91 仓。加入 3.6 六档组首后去重为 94 仓。,
+尺寸,已核的总参数六档,2026-06 名单，规格回查,主样本 94 仓有 84 仓可分档。千强扩展范围可核 395 仓。直接分列两个口径。,
+地域,两张任务主图的发布账户,六月主图及期后核查,地域部分按入图的 94 仓计算，资料缺失保留未识别组。账户不等同于下载者或训练方。,
+历史对照,十月按下载取样的冻结表,2026-10-02（期后）,六月与十月通过完整仓名精确对照。按十月六类各取 16 仓的独立资料位于工作簿后半部分。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv

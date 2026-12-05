@@ -1,0 +1,733 @@
+﻿项目,GitHub 仓,DB-Engines 条目,月份,DB-Engines 热度,GitHub 全域 OpenRank
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-07,118.825,315.4334
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-08,114.268,313.70868
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-09,118.256,323.20566
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-10,116.668,313.8183
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-11,113.973,308.63675
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2025-12,109.828,296.34866
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-01,107.147,285.1845
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-02,106.461,278.84467
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-03,103.58,265.6033
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-04,99.511,266.01974
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-05,96.02,233.95586
+Elasticsearch,elastic/elasticsearch,Elasticsearch,2026-06,94.651,181.08054
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-07,18.542,320.4459
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-08,18.853,316.29352
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-09,20.149,311.9172
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-10,20.179,289.40057
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-11,21.125,275.52176
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2025-12,21.283,266.50705
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-01,21.772,261.3291
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-02,22.367,248.71812
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-03,22.014,244.8255
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-04,22.872,237.05362
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-05,23.486,198.50674
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,2026-06,24.299,163.01183
+YDB,ydb-platform/ydb,YDB,2025-07,0.514,225.37428
+YDB,ydb-platform/ydb,YDB,2025-08,0.419,230.51929
+YDB,ydb-platform/ydb,YDB,2025-09,0.431,230.92279
+YDB,ydb-platform/ydb,YDB,2025-10,0.415,225.73097
+YDB,ydb-platform/ydb,YDB,2025-11,0.415,202.2055
+YDB,ydb-platform/ydb,YDB,2025-12,0.415,209.25713
+YDB,ydb-platform/ydb,YDB,2026-01,0.415,199.17174
+YDB,ydb-platform/ydb,YDB,2026-02,0.415,191.45012
+YDB,ydb-platform/ydb,YDB,2026-03,0.415,173.67528
+YDB,ydb-platform/ydb,YDB,2026-04,0.416,168.66135
+YDB,ydb-platform/ydb,YDB,2026-05,0.416,143.21407
+YDB,ydb-platform/ydb,YDB,2026-06,0.416,113.09103
+Apache Doris,apache/doris,Apache Doris,2025-07,0.565,241.2758
+Apache Doris,apache/doris,Apache Doris,2025-08,0.508,231.3816
+Apache Doris,apache/doris,Apache Doris,2025-09,0.495,230.11403
+Apache Doris,apache/doris,Apache Doris,2025-10,0.541,207.18553
+Apache Doris,apache/doris,Apache Doris,2025-11,0.525,192.53938
+Apache Doris,apache/doris,Apache Doris,2025-12,0.486,185.86731
+Apache Doris,apache/doris,Apache Doris,2026-01,0.45,177.08942
+Apache Doris,apache/doris,Apache Doris,2026-02,0.424,150.77574
+Apache Doris,apache/doris,Apache Doris,2026-03,0.394,146.28114
+Apache Doris,apache/doris,Apache Doris,2026-04,0.37,134.62598
+Apache Doris,apache/doris,Apache Doris,2026-05,0.382,114.42271
+Apache Doris,apache/doris,Apache Doris,2026-06,0.388,95.589096
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-07,4.346,195.9651
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-08,4.274,185.36365
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-09,5.035,179.19804
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-10,4.578,172.48444
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-11,5.054,161.06029
+CockroachDB,cockroachdb/cockroach,CockroachDB,2025-12,4.761,169.9083
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-01,4.542,163.7112
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-02,4.201,158.03275
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-03,3.813,157.19052
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-04,3.688,147.43272
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-05,3.7,115.09777
+CockroachDB,cockroachdb/cockroach,CockroachDB,2026-06,4.155,63.103626
+StarRocks,StarRocks/starrocks,StarRocks,2025-07,1.309,181.16043
+StarRocks,StarRocks/starrocks,StarRocks,2025-08,1.283,174.04349
+StarRocks,StarRocks/starrocks,StarRocks,2025-09,1.33,168.5431
+StarRocks,StarRocks/starrocks,StarRocks,2025-10,1.24,152.3161
+StarRocks,StarRocks/starrocks,StarRocks,2025-11,1.422,143.015
+StarRocks,StarRocks/starrocks,StarRocks,2025-12,1.588,144.2606
+StarRocks,StarRocks/starrocks,StarRocks,2026-01,1.662,135.13107
+StarRocks,StarRocks/starrocks,StarRocks,2026-02,1.634,119.549385
+StarRocks,StarRocks/starrocks,StarRocks,2026-03,1.53,112.54633
+StarRocks,StarRocks/starrocks,StarRocks,2026-04,1.703,103.82118
+StarRocks,StarRocks/starrocks,StarRocks,2026-05,1.613,87.33655
+StarRocks,StarRocks/starrocks,StarRocks,2026-06,1.735,84.403564
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-07,3.984,136.9029
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-08,3.696,140.1757
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-09,3.988,143.64278
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-10,3.849,146.22089
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-11,4.133,141.49843
+ScyllaDB,scylladb/scylladb,ScyllaDB,2025-12,4.289,137.11804
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-01,4.287,136.50499
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-02,4.488,126.7262
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-03,4.43,112.12765
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-04,4.543,112.08277
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-05,4.447,96.04879
+ScyllaDB,scylladb/scylladb,ScyllaDB,2026-06,4.733,87.64842
+Trino,trinodb/trino,Trino,2025-07,5.264,108.30642
+Trino,trinodb/trino,Trino,2025-08,5.833,112.229355
+Trino,trinodb/trino,Trino,2025-09,6.583,109.59665
+Trino,trinodb/trino,Trino,2025-10,6.345,127.34396
+Trino,trinodb/trino,Trino,2025-11,6.571,123.3331
+Trino,trinodb/trino,Trino,2025-12,6.936,124.8717
+Trino,trinodb/trino,Trino,2026-01,6.992,113.03718
+Trino,trinodb/trino,Trino,2026-02,7.024,121.39017
+Trino,trinodb/trino,Trino,2026-03,6.845,126.58452
+Trino,trinodb/trino,Trino,2026-04,7.09,118.049255
+Trino,trinodb/trino,Trino,2026-05,7.037,108.88911
+Trino,trinodb/trino,Trino,2026-06,7.002,114.48039
+TiDB,pingcap/tidb,TiDB,2025-07,3.628,142.42805
+TiDB,pingcap/tidb,TiDB,2025-08,3.381,133.97697
+TiDB,pingcap/tidb,TiDB,2025-09,3.42,129.79128
+TiDB,pingcap/tidb,TiDB,2025-10,3.187,117.91398
+TiDB,pingcap/tidb,TiDB,2025-11,3.155,112.56163
+TiDB,pingcap/tidb,TiDB,2025-12,3.201,135.43852
+TiDB,pingcap/tidb,TiDB,2026-01,3.873,128.66972
+TiDB,pingcap/tidb,TiDB,2026-02,3.335,114.79896
+TiDB,pingcap/tidb,TiDB,2026-03,3.35,96.431465
+TiDB,pingcap/tidb,TiDB,2026-04,3.258,90.34647
+TiDB,pingcap/tidb,TiDB,2026-05,3.373,73.478775
+TiDB,pingcap/tidb,TiDB,2026-06,3.957,48.525517
+Milvus,milvus-io/milvus,Milvus,2025-07,3.358,131.13017
+Milvus,milvus-io/milvus,Milvus,2025-08,3.829,116.5136
+Milvus,milvus-io/milvus,Milvus,2025-09,4.517,107.86238
+Milvus,milvus-io/milvus,Milvus,2025-10,4.534,102.03004
+Milvus,milvus-io/milvus,Milvus,2025-11,4.695,107.231186
+Milvus,milvus-io/milvus,Milvus,2025-12,5.003,102.7858
+Milvus,milvus-io/milvus,Milvus,2026-01,5.535,98.91479
+Milvus,milvus-io/milvus,Milvus,2026-02,5.734,90.05695
+Milvus,milvus-io/milvus,Milvus,2026-03,6.022,90.98611
+Milvus,milvus-io/milvus,Milvus,2026-04,6.392,89.4254
+Milvus,milvus-io/milvus,Milvus,2026-05,6.327,76.66145
+Milvus,milvus-io/milvus,Milvus,2026-06,6.367,59.38411
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-07,2.029,125.365166
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-08,2.001,116.89317
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-09,2.126,111.26554
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-10,2.131,113.941246
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-11,2.2,107.07522
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2025-12,2.146,106.2082
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-01,2.089,98.39495
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-02,2.06,91.04886
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-03,1.976,82.46711
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-04,2.003,66.48267
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-05,1.987,65.50866
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2026-06,2.084,45.094616
+Prometheus,prometheus/prometheus,Prometheus,2025-07,7.124,93.7797
+Prometheus,prometheus/prometheus,Prometheus,2025-08,7.306,94.62863
+Prometheus,prometheus/prometheus,Prometheus,2025-09,7.923,80.74007
+Prometheus,prometheus/prometheus,Prometheus,2025-10,7.477,94.06299
+Prometheus,prometheus/prometheus,Prometheus,2025-11,7.922,108.37309
+Prometheus,prometheus/prometheus,Prometheus,2025-12,8.095,93.8417
+Prometheus,prometheus/prometheus,Prometheus,2026-01,8.203,124.14782
+Prometheus,prometheus/prometheus,Prometheus,2026-02,8.605,102.10916
+Prometheus,prometheus/prometheus,Prometheus,2026-03,8.71,68.81758
+Prometheus,prometheus/prometheus,Prometheus,2026-04,9.068,78.166794
+Prometheus,prometheus/prometheus,Prometheus,2026-05,9.057,65.29106
+Prometheus,prometheus/prometheus,Prometheus,2026-06,8.959,66.79681
+Apache Pinot,apache/pinot,Apache Pinot,2025-07,0.488,108.5668
+Apache Pinot,apache/pinot,Apache Pinot,2025-08,0.545,108.63535
+Apache Pinot,apache/pinot,Apache Pinot,2025-09,0.629,96.60147
+Apache Pinot,apache/pinot,Apache Pinot,2025-10,0.636,91.84615
+Apache Pinot,apache/pinot,Apache Pinot,2025-11,0.656,82.37773
+Apache Pinot,apache/pinot,Apache Pinot,2025-12,0.659,82.77125
+Apache Pinot,apache/pinot,Apache Pinot,2026-01,0.649,73.36593
+Apache Pinot,apache/pinot,Apache Pinot,2026-02,0.64,76.194
+Apache Pinot,apache/pinot,Apache Pinot,2026-03,0.625,71.72586
+Apache Pinot,apache/pinot,Apache Pinot,2026-04,0.606,75.0749
+Apache Pinot,apache/pinot,Apache Pinot,2026-05,0.591,83.139755
+Apache Pinot,apache/pinot,Apache Pinot,2026-06,0.573,87.42328
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-07,17.299,117.48182
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-08,18.483,112.40299
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-09,19.931,114.365906
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-10,19.304,109.69303
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-11,19.127,92.65091
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2025-12,19.786,81.97652
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-01,19.897,72.530716
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-02,20.045,68.75603
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-03,20.273,59.42881
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-04,20.733,65.37778
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-05,20.425,65.416725
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,2026-06,20.421,39.22919
+DuckDB,duckdb/duckdb,DuckDB,2025-07,7.149,109.92063
+DuckDB,duckdb/duckdb,DuckDB,2025-08,7.899,103.75398
+DuckDB,duckdb/duckdb,DuckDB,2025-09,8.696,97.9268
+DuckDB,duckdb/duckdb,DuckDB,2025-10,8.937,91.278336
+DuckDB,duckdb/duckdb,DuckDB,2025-11,9.111,90.90124
+DuckDB,duckdb/duckdb,DuckDB,2025-12,9.45,90.596306
+DuckDB,duckdb/duckdb,DuckDB,2026-01,9.778,83.43283
+DuckDB,duckdb/duckdb,DuckDB,2026-02,9.988,72.99088
+DuckDB,duckdb/duckdb,DuckDB,2026-03,9.414,66.17981
+DuckDB,duckdb/duckdb,DuckDB,2026-04,9.656,64.60794
+DuckDB,duckdb/duckdb,DuckDB,2026-05,9.586,51.643013
+DuckDB,duckdb/duckdb,DuckDB,2026-06,10.295,35.14342
+PrestoDB,prestodb/presto,Presto,2025-07,6.047,103.22709
+PrestoDB,prestodb/presto,Presto,2025-08,6.035,109.186615
+PrestoDB,prestodb/presto,Presto,2025-09,6.481,100.68693
+PrestoDB,prestodb/presto,Presto,2025-10,6.216,97.76993
+PrestoDB,prestodb/presto,Presto,2025-11,6.129,86.416306
+PrestoDB,prestodb/presto,Presto,2025-12,6.121,84.291695
+PrestoDB,prestodb/presto,Presto,2026-01,6.153,79.33823
+PrestoDB,prestodb/presto,Presto,2026-02,5.852,69.23467
+PrestoDB,prestodb/presto,Presto,2026-03,5.789,61.952576
+PrestoDB,prestodb/presto,Presto,2026-04,5.928,51.311825
+PrestoDB,prestodb/presto,Presto,2026-05,6.058,40.85799
+PrestoDB,prestodb/presto,Presto,2026-06,6.105,31.386122
+MariaDB,MariaDB/server,MariaDB,2025-07,95.442,67.517555
+MariaDB,MariaDB/server,MariaDB,2025-08,93.593,72.96315
+MariaDB,MariaDB/server,MariaDB,2025-09,91.46,71.108826
+MariaDB,MariaDB/server,MariaDB,2025-10,87.768,63.38976
+MariaDB,MariaDB/server,MariaDB,2025-11,87.362,59.04708
+MariaDB,MariaDB/server,MariaDB,2025-12,87.589,62.4612
+MariaDB,MariaDB/server,MariaDB,2026-01,87.724,65.72187
+MariaDB,MariaDB/server,MariaDB,2026-02,86.085,68.603294
+MariaDB,MariaDB/server,MariaDB,2026-03,86.998,76.52734
+MariaDB,MariaDB/server,MariaDB,2026-04,86.41,73.63958
+MariaDB,MariaDB/server,MariaDB,2026-05,82.743,68.00229
+MariaDB,MariaDB/server,MariaDB,2026-06,81.22,41.902267
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-07,0.708,79.925354
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-08,0.675,82.71988
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-09,0.641,72.1036
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-10,0.653,69.70775
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-11,0.659,67.65399
+RisingWave,risingwavelabs/risingwave,RisingWave,2025-12,0.632,67.814255
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-01,0.65,67.83152
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-02,0.614,63.82303
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-03,0.646,56.15817
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-04,0.704,46.416878
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-05,0.729,47.471024
+RisingWave,risingwavelabs/risingwave,RisingWave,2026-06,0.768,36.37696
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-07,1.547,85.56627
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-08,1.505,77.78168
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-09,1.753,60.344757
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-10,1.568,66.55269
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-11,2.113,62.962967
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2025-12,1.889,53.500896
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-01,1.981,54.818707
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-02,1.966,54.617313
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-03,1.841,48.240276
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-04,2.006,43.592773
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-05,1.845,38.599365
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,2026-06,1.713,33.50385
+Apache HBase,apache/hbase,Apache HBase,2025-07,22.725,50.88496
+Apache HBase,apache/hbase,Apache HBase,2025-08,22.079,55.220226
+Apache HBase,apache/hbase,Apache HBase,2025-09,21.392,60.52004
+Apache HBase,apache/hbase,Apache HBase,2025-10,20.168,61.15189
+Apache HBase,apache/hbase,Apache HBase,2025-11,19.317,54.92856
+Apache HBase,apache/hbase,Apache HBase,2025-12,18.965,57.12246
+Apache HBase,apache/hbase,Apache HBase,2026-01,18.947,61.329575
+Apache HBase,apache/hbase,Apache HBase,2026-02,18.34,55.44779
+Apache HBase,apache/hbase,Apache HBase,2026-03,19.178,56.63461
+Apache HBase,apache/hbase,Apache HBase,2026-04,18.811,55.462833
+Apache HBase,apache/hbase,Apache HBase,2026-05,19.762,48.077377
+Apache HBase,apache/hbase,Apache HBase,2026-06,20.946,51.542603
+CUBRID,CUBRID/cubrid,Cubrid,2025-07,1.04,51.028843
+CUBRID,CUBRID/cubrid,Cubrid,2025-08,1.006,54.038708
+CUBRID,CUBRID/cubrid,Cubrid,2025-09,0.971,56.639744
+CUBRID,CUBRID/cubrid,Cubrid,2025-10,0.937,60.665874
+CUBRID,CUBRID/cubrid,Cubrid,2025-11,0.903,60.48979
+CUBRID,CUBRID/cubrid,Cubrid,2025-12,0.866,57.692924
+CUBRID,CUBRID/cubrid,Cubrid,2026-01,0.856,51.48479
+CUBRID,CUBRID/cubrid,Cubrid,2026-02,0.853,56.00567
+CUBRID,CUBRID/cubrid,Cubrid,2026-03,0.867,55.515755
+CUBRID,CUBRID/cubrid,Cubrid,2026-04,0.866,54.64505
+CUBRID,CUBRID/cubrid,Cubrid,2026-05,0.874,47.69515
+CUBRID,CUBRID/cubrid,Cubrid,2026-06,0.849,45.89527
+Apache Flink,apache/flink,Apache Flink,2025-07,12.425,82.523674
+Apache Flink,apache/flink,Apache Flink,2025-08,12.038,68.57743
+Apache Flink,apache/flink,Apache Flink,2025-09,13.035,61.803364
+Apache Flink,apache/flink,Apache Flink,2025-10,11.647,54.289333
+Apache Flink,apache/flink,Apache Flink,2025-11,11.914,52.99744
+Apache Flink,apache/flink,Apache Flink,2025-12,12.425,43.71575
+Apache Flink,apache/flink,Apache Flink,2026-01,11.646,48.011333
+Apache Flink,apache/flink,Apache Flink,2026-02,11.62,49.92583
+Apache Flink,apache/flink,Apache Flink,2026-03,10.246,47.146717
+Apache Flink,apache/flink,Apache Flink,2026-04,9.096,45.561726
+Apache Flink,apache/flink,Apache Flink,2026-05,9.71,39.480045
+Apache Flink,apache/flink,Apache Flink,2026-06,10.593,30.162432
+etcd,etcd-io/etcd,etcd,2025-07,6.891,69.69833
+etcd,etcd-io/etcd,etcd,2025-08,6.886,66.1498
+etcd,etcd-io/etcd,etcd,2025-09,7.443,71.9362
+etcd,etcd-io/etcd,etcd,2025-10,7.346,57.89795
+etcd,etcd-io/etcd,etcd,2025-11,7.729,52.345375
+etcd,etcd-io/etcd,etcd,2025-12,7.717,45.544163
+etcd,etcd-io/etcd,etcd,2026-01,7.617,49.728268
+etcd,etcd-io/etcd,etcd,2026-02,7.428,46.85694
+etcd,etcd-io/etcd,etcd,2026-03,7.112,35.608646
+etcd,etcd-io/etcd,etcd,2026-04,7.113,41.27634
+etcd,etcd-io/etcd,etcd,2026-05,6.917,42.361584
+etcd,etcd-io/etcd,etcd,2026-06,7.016,36.949177
+Valkey,valkey-io/valkey,Valkey,2025-07,1.467,67.11986
+Valkey,valkey-io/valkey,Valkey,2025-08,1.497,65.198006
+Valkey,valkey-io/valkey,Valkey,2025-09,1.731,58.6149
+Valkey,valkey-io/valkey,Valkey,2025-10,1.796,53.881973
+Valkey,valkey-io/valkey,Valkey,2025-11,1.921,46.626717
+Valkey,valkey-io/valkey,Valkey,2025-12,2.079,52.123795
+Valkey,valkey-io/valkey,Valkey,2026-01,2.265,57.241158
+Valkey,valkey-io/valkey,Valkey,2026-02,2.302,49.84622
+Valkey,valkey-io/valkey,Valkey,2026-03,2.331,45.713764
+Valkey,valkey-io/valkey,Valkey,2026-04,2.414,44.570118
+Valkey,valkey-io/valkey,Valkey,2026-05,2.343,37.340508
+Valkey,valkey-io/valkey,Valkey,2026-06,2.473,35.29585
+Weaviate,weaviate/weaviate,Weaviate,2025-07,2.146,63.385494
+Weaviate,weaviate/weaviate,Weaviate,2025-08,2.279,63.362762
+Weaviate,weaviate/weaviate,Weaviate,2025-09,2.908,60.174572
+Weaviate,weaviate/weaviate,Weaviate,2025-10,3.315,55.02985
+Weaviate,weaviate/weaviate,Weaviate,2025-11,3.725,46.031773
+Weaviate,weaviate/weaviate,Weaviate,2025-12,4.179,45.065063
+Weaviate,weaviate/weaviate,Weaviate,2026-01,4.611,45.169292
+Weaviate,weaviate/weaviate,Weaviate,2026-02,4.74,41.062103
+Weaviate,weaviate/weaviate,Weaviate,2026-03,4.519,41.281494
+Weaviate,weaviate/weaviate,Weaviate,2026-04,4.419,33.2427
+Weaviate,weaviate/weaviate,Weaviate,2026-05,4.243,39.433945
+Weaviate,weaviate/weaviate,Weaviate,2026-06,4.553,28.024412
+Qdrant,qdrant/qdrant,Qdrant,2025-07,2.538,57.384617
+Qdrant,qdrant/qdrant,Qdrant,2025-08,2.925,61.081497
+Qdrant,qdrant/qdrant,Qdrant,2025-09,3.437,59.28006
+Qdrant,qdrant/qdrant,Qdrant,2025-10,3.737,53.51535
+Qdrant,qdrant/qdrant,Qdrant,2025-11,4.084,46.189877
+Qdrant,qdrant/qdrant,Qdrant,2025-12,4.394,47.81437
+Qdrant,qdrant/qdrant,Qdrant,2026-01,4.742,41.792473
+Qdrant,qdrant/qdrant,Qdrant,2026-02,4.855,40.518337
+Qdrant,qdrant/qdrant,Qdrant,2026-03,4.791,43.14904
+Qdrant,qdrant/qdrant,Qdrant,2026-04,4.985,38.95381
+Qdrant,qdrant/qdrant,Qdrant,2026-05,5.158,35.36725
+Qdrant,qdrant/qdrant,Qdrant,2026-06,5.582,25.566877
+Chroma,chroma-core/chroma,Chroma,2025-07,2.001,73.56364
+Chroma,chroma-core/chroma,Chroma,2025-08,2.216,63.961334
+Chroma,chroma-core/chroma,Chroma,2025-09,2.366,54.000854
+Chroma,chroma-core/chroma,Chroma,2025-10,2.424,50.77227
+Chroma,chroma-core/chroma,Chroma,2025-11,2.41,50.99036
+Chroma,chroma-core/chroma,Chroma,2025-12,2.571,47.47252
+Chroma,chroma-core/chroma,Chroma,2026-01,2.598,44.81617
+Chroma,chroma-core/chroma,Chroma,2026-02,2.895,41.109005
+Chroma,chroma-core/chroma,Chroma,2026-03,2.724,39.412792
+Chroma,chroma-core/chroma,Chroma,2026-04,2.862,37.151783
+Chroma,chroma-core/chroma,Chroma,2026-05,2.892,23.468351
+Chroma,chroma-core/chroma,Chroma,2026-06,2.961,17.179375
+RavenDB,ravendb/ravendb,RavenDB,2025-07,2.586,55.075535
+RavenDB,ravendb/ravendb,RavenDB,2025-08,2.52,53.86328
+RavenDB,ravendb/ravendb,RavenDB,2025-09,2.424,54.954735
+RavenDB,ravendb/ravendb,RavenDB,2025-10,2.494,51.520947
+RavenDB,ravendb/ravendb,RavenDB,2025-11,2.433,50.196857
+RavenDB,ravendb/ravendb,RavenDB,2025-12,2.414,45.229877
+RavenDB,ravendb/ravendb,RavenDB,2026-01,2.384,45.332245
+RavenDB,ravendb/ravendb,RavenDB,2026-02,2.372,44.63404
+RavenDB,ravendb/ravendb,RavenDB,2026-03,2.346,42.14708
+RavenDB,ravendb/ravendb,RavenDB,2026-04,2.317,34.880886
+RavenDB,ravendb/ravendb,RavenDB,2026-05,2.289,29.894114
+RavenDB,ravendb/ravendb,RavenDB,2026-06,2.283,21.212624
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-07,3.771,54.45376
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-08,3.911,57.724976
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-09,4.289,55.45425
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-10,4.586,54.26773
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-11,4.76,46.646927
+TimescaleDB,timescale/timescaledb,TimescaleDB,2025-12,4.905,42.803375
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-01,5.389,38.849773
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-02,5.596,34.277622
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-03,5.417,34.39787
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-04,5.492,33.100727
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-05,5.623,27.762482
+TimescaleDB,timescale/timescaledb,TimescaleDB,2026-06,6.039,22.723207
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-07,1.435,60.263695
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-08,1.539,57.818085
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-09,1.687,59.045425
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-10,1.644,43.8351
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-11,1.751,40.66621
+Apache IoTDB,apache/iotdb,Apache IoTDB,2025-12,1.845,40.06095
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-01,1.809,38.44937
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-02,1.773,35.15761
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-03,1.72,40.03609
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-04,1.678,32.953506
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-05,1.638,30.078554
+Apache IoTDB,apache/iotdb,Apache IoTDB,2026-06,1.749,22.5923
+Apache Hive,apache/hive,Apache Hive,2025-07,75.743,68.763275
+Apache Hive,apache/hive,Apache Hive,2025-08,71.034,60.20161
+Apache Hive,apache/hive,Apache Hive,2025-09,76.096,53.507996
+Apache Hive,apache/hive,Apache Hive,2025-10,75.221,45.340736
+Apache Hive,apache/hive,Apache Hive,2025-11,72.87,41.165302
+Apache Hive,apache/hive,Apache Hive,2025-12,75.436,42.513546
+Apache Hive,apache/hive,Apache Hive,2026-01,73.481,38.031574
+Apache Hive,apache/hive,Apache Hive,2026-02,73.001,37.217163
+Apache Hive,apache/hive,Apache Hive,2026-03,72.949,34.7568
+Apache Hive,apache/hive,Apache Hive,2026-04,74.133,32.32172
+Apache Hive,apache/hive,Apache Hive,2026-05,74.7,21.029253
+Apache Hive,apache/hive,Apache Hive,2026-06,71.538,13.618083
+RocksDB,facebook/rocksdb,RocksDB,2025-07,3.118,52.748375
+RocksDB,facebook/rocksdb,RocksDB,2025-08,2.924,54.03935
+RocksDB,facebook/rocksdb,RocksDB,2025-09,3.331,53.719227
+RocksDB,facebook/rocksdb,RocksDB,2025-10,2.843,49.35089
+RocksDB,facebook/rocksdb,RocksDB,2025-11,3.436,46.038094
+RocksDB,facebook/rocksdb,RocksDB,2025-12,3.254,41.977524
+RocksDB,facebook/rocksdb,RocksDB,2026-01,3.566,39.270866
+RocksDB,facebook/rocksdb,RocksDB,2026-02,3.389,40.102688
+RocksDB,facebook/rocksdb,RocksDB,2026-03,3.419,35.398846
+RocksDB,facebook/rocksdb,RocksDB,2026-04,3.756,32.85593
+RocksDB,facebook/rocksdb,RocksDB,2026-05,3.502,23.164957
+RocksDB,facebook/rocksdb,RocksDB,2026-06,3.766,14.626628
+QuestDB,questdb/questdb,QuestDB,2025-07,3.241,60.765766
+QuestDB,questdb/questdb,QuestDB,2025-08,3.053,45.254913
+QuestDB,questdb/questdb,QuestDB,2025-09,3.506,41.66898
+QuestDB,questdb/questdb,QuestDB,2025-10,3.588,41.32783
+QuestDB,questdb/questdb,QuestDB,2025-11,3.562,41.327896
+QuestDB,questdb/questdb,QuestDB,2025-12,3.564,37.00885
+QuestDB,questdb/questdb,QuestDB,2026-01,3.575,37.64111
+QuestDB,questdb/questdb,QuestDB,2026-02,3.658,39.887024
+QuestDB,questdb/questdb,QuestDB,2026-03,3.664,36.70067
+QuestDB,questdb/questdb,QuestDB,2026-04,3.743,35.12212
+QuestDB,questdb/questdb,QuestDB,2026-05,3.589,29.846807
+QuestDB,questdb/questdb,QuestDB,2026-06,3.656,23.314934
+Apache Druid,apache/druid,Apache Druid,2025-07,3.531,47.42639
+Apache Druid,apache/druid,Apache Druid,2025-08,3.486,48.92526
+Apache Druid,apache/druid,Apache Druid,2025-09,3.776,44.158752
+Apache Druid,apache/druid,Apache Druid,2025-10,3.634,40.49683
+Apache Druid,apache/druid,Apache Druid,2025-11,3.592,39.920162
+Apache Druid,apache/druid,Apache Druid,2025-12,3.696,40.529617
+Apache Druid,apache/druid,Apache Druid,2026-01,3.632,38.132294
+Apache Druid,apache/druid,Apache Druid,2026-02,3.569,37.01
+Apache Druid,apache/druid,Apache Druid,2026-03,3.496,35.43724
+Apache Druid,apache/druid,Apache Druid,2026-04,3.458,30.175755
+Apache Druid,apache/druid,Apache Druid,2026-05,3.472,25.514978
+Apache Druid,apache/druid,Apache Druid,2026-06,3.489,18.957317
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-07,0.494,46.241566
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-08,0.499,41.26826
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-09,0.55,40.740536
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-10,0.553,37.152744
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-11,0.53,36.061646
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2025-12,0.539,34.290646
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-01,0.536,36.365788
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-02,0.542,37.75226
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-03,0.54,34.542046
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-04,0.562,32.41562
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-05,0.557,29.002508
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,2026-06,0.547,26.176743
+Tarantool,tarantool/tarantool,Tarantool,2025-07,1.337,40.86128
+Tarantool,tarantool/tarantool,Tarantool,2025-08,1.288,38.653812
+Tarantool,tarantool/tarantool,Tarantool,2025-09,1.373,35.299305
+Tarantool,tarantool/tarantool,Tarantool,2025-10,1.314,35.915173
+Tarantool,tarantool/tarantool,Tarantool,2025-11,1.391,41.038387
+Tarantool,tarantool/tarantool,Tarantool,2025-12,1.39,40.712456
+Tarantool,tarantool/tarantool,Tarantool,2026-01,1.365,40.60459
+Tarantool,tarantool/tarantool,Tarantool,2026-02,1.316,36.613464
+Tarantool,tarantool/tarantool,Tarantool,2026-03,1.319,35.241623
+Tarantool,tarantool/tarantool,Tarantool,2026-04,1.294,36.3114
+Tarantool,tarantool/tarantool,Tarantool,2026-05,1.285,25.078238
+Tarantool,tarantool/tarantool,Tarantool,2026-06,1.273,18.76646
+Vespa,vespa-engine/vespa,Vespa,2025-07,0.864,42.46214
+Vespa,vespa-engine/vespa,Vespa,2025-08,0.938,42.115154
+Vespa,vespa-engine/vespa,Vespa,2025-09,1.012,38.622482
+Vespa,vespa-engine/vespa,Vespa,2025-10,0.98,36.54594
+Vespa,vespa-engine/vespa,Vespa,2025-11,0.927,34.988213
+Vespa,vespa-engine/vespa,Vespa,2025-12,0.972,37.19028
+Vespa,vespa-engine/vespa,Vespa,2026-01,1,34.16929
+Vespa,vespa-engine/vespa,Vespa,2026-02,0.944,40.67032
+Vespa,vespa-engine/vespa,Vespa,2026-03,0.925,35.660976
+Vespa,vespa-engine/vespa,Vespa,2026-04,0.939,33.18585
+Vespa,vespa-engine/vespa,Vespa,2026-05,0.881,32.60578
+Vespa,vespa-engine/vespa,Vespa,2026-06,0.903,12.867068
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-07,0.138,42.466953
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-08,0.148,45.259945
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-09,0.122,43.83347
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-10,0.115,37.719036
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-11,0.102,37.967613
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2025-12,0.105,35.493702
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-01,0.101,36.91442
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-02,0.097,31.07024
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-03,0.097,28.249659
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-04,0.136,25.617842
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-05,0.141,22.116032
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,2026-06,0.14,21.432812
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-07,108.757,35.094833
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-08,108.512,47.482952
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-09,106.981,45.935867
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-10,105.165,41.183144
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-11,102.712,35.422432
+Apache Cassandra,apache/cassandra,Apache Cassandra,2025-12,101.551,35.68745
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-01,100.839,40.605488
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-02,101.601,36.11203
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-03,101.878,30.567156
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-04,102.619,27.740906
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-05,101.668,19.882437
+Apache Cassandra,apache/cassandra,Apache Cassandra,2026-06,102.971,12.149829
+Vitess,vitessio/vitess,Vitess,2025-07,1.029,54.98897
+Vitess,vitessio/vitess,Vitess,2025-08,1.129,41.67202
+Vitess,vitessio/vitess,Vitess,2025-09,1.256,36.853714
+Vitess,vitessio/vitess,Vitess,2025-10,1.313,36.32526
+Vitess,vitessio/vitess,Vitess,2025-11,1.239,29.076675
+Vitess,vitessio/vitess,Vitess,2025-12,1.305,29.667707
+Vitess,vitessio/vitess,Vitess,2026-01,1.386,28.770214
+Vitess,vitessio/vitess,Vitess,2026-02,1.456,29.082329
+Vitess,vitessio/vitess,Vitess,2026-03,1.509,31.799454
+Vitess,vitessio/vitess,Vitess,2026-04,1.435,29.553535
+Vitess,vitessio/vitess,Vitess,2026-05,1.48,25.757383
+Vitess,vitessio/vitess,Vitess,2026-06,1.549,21.14937
+ArangoDB,arangodb/arangodb,Arango,2025-07,2.834,32.798393
+ArangoDB,arangodb/arangodb,Arango,2025-08,2.905,31.685278
+ArangoDB,arangodb/arangodb,Arango,2025-09,2.938,36.077312
+ArangoDB,arangodb/arangodb,Arango,2025-10,2.915,36.137505
+ArangoDB,arangodb/arangodb,Arango,2025-11,2.972,34.456066
+ArangoDB,arangodb/arangodb,Arango,2025-12,3.021,37.152245
+ArangoDB,arangodb/arangodb,Arango,2026-01,3.312,28.883148
+ArangoDB,arangodb/arangodb,Arango,2026-02,3.465,38.461426
+ArangoDB,arangodb/arangodb,Arango,2026-03,3.437,36.492325
+ArangoDB,arangodb/arangodb,Arango,2026-04,3.652,32.841896
+ArangoDB,arangodb/arangodb,Arango,2026-05,3.665,27.744522
+ArangoDB,arangodb/arangodb,Arango,2026-06,3.521,15.653852
+Redis,redis/redis,Redis,2025-07,149.716,40.670177
+Redis,redis/redis,Redis,2025-08,147.19,46.05905
+Redis,redis/redis,Redis,2025-09,145.174,33.249054
+Redis,redis/redis,Redis,2025-10,142.332,35.502632
+Redis,redis/redis,Redis,2025-11,145.089,35.653934
+Redis,redis/redis,Redis,2025-12,142.479,32.9087
+Redis,redis/redis,Redis,2026-01,144.156,30.982786
+Redis,redis/redis,Redis,2026-02,147.039,32.064922
+Redis,redis/redis,Redis,2026-03,145.189,30.87311
+Redis,redis/redis,Redis,2026-04,146.534,30.23966
+Redis,redis/redis,Redis,2026-05,147.628,24.089153
+Redis,redis/redis,Redis,2026-06,150.02,14.109314
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-07,0.744,42.70199
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-08,0.737,36.543262
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-09,0.756,36.62829
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-10,0.713,31.554705
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-11,0.707,33.77894
+MatrixOne,matrixorigin/matrixone,MatrixOne,2025-12,0.723,32.375587
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-01,0.72,30.273506
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-02,0.723,32.084442
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-03,0.701,27.15791
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-04,0.699,27.134148
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-05,0.678,26.945702
+MatrixOne,matrixorigin/matrixone,MatrixOne,2026-06,0.651,21.542456
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-07,0.252,36.087044
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-08,0.247,38.58533
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-09,0.254,37.79074
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-10,0.254,34.781277
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-11,0.246,32.841015
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2025-12,0.252,31.935963
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-01,0.238,31.978273
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-02,0.23,28.242046
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-03,0.233,28.189157
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-04,0.23,23.70042
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-05,0.229,21.060675
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,2026-06,0.231,17.304127
+Comdb2,bloomberg/comdb2,Comdb2,2025-07,0.335,26.637688
+Comdb2,bloomberg/comdb2,Comdb2,2025-08,0.336,25.52728
+Comdb2,bloomberg/comdb2,Comdb2,2025-09,0.341,27.6207
+Comdb2,bloomberg/comdb2,Comdb2,2025-10,0.347,28.58217
+Comdb2,bloomberg/comdb2,Comdb2,2025-11,0.347,29.357534
+Comdb2,bloomberg/comdb2,Comdb2,2025-12,0.347,30.108608
+Comdb2,bloomberg/comdb2,Comdb2,2026-01,0.347,26.770695
+Comdb2,bloomberg/comdb2,Comdb2,2026-02,0.347,28.945875
+Comdb2,bloomberg/comdb2,Comdb2,2026-03,0.348,29.350256
+Comdb2,bloomberg/comdb2,Comdb2,2026-04,0.348,30.910915
+Comdb2,bloomberg/comdb2,Comdb2,2026-05,0.348,29.89615
+Comdb2,bloomberg/comdb2,Comdb2,2026-06,0.348,30.235971
+Databend,databendlabs/databend,Databend,2025-07,0.3,36.29945
+Databend,databendlabs/databend,Databend,2025-08,0.29,38.80308
+Databend,databendlabs/databend,Databend,2025-09,0.296,36.825855
+Databend,databendlabs/databend,Databend,2025-10,0.303,28.074842
+Databend,databendlabs/databend,Databend,2025-11,0.294,24.567135
+Databend,databendlabs/databend,Databend,2025-12,0.295,23.153402
+Databend,databendlabs/databend,Databend,2026-01,0.304,34.10338
+Databend,databendlabs/databend,Databend,2026-02,0.3,36.704018
+Databend,databendlabs/databend,Databend,2026-03,0.278,30.108412
+Databend,databendlabs/databend,Databend,2026-04,0.304,20.94843
+Databend,databendlabs/databend,Databend,2026-05,0.268,16.653685
+Databend,databendlabs/databend,Databend,2026-06,0.267,10.065832
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-07,1.057,40.762035
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-08,1.142,41.44509
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-09,1.279,40.526207
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-10,1.266,34.55167
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-11,1.369,30.773283
+SurrealDB,surrealdb/surrealdb,SurrealDB,2025-12,1.398,28.850742
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-01,1.349,26.412664
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-02,1.378,27.32488
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-03,1.412,27.101618
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-04,1.487,20.995907
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-05,1.458,9.374429
+SurrealDB,surrealdb/surrealdb,SurrealDB,2026-06,1.41,4.901757
+Memgraph,memgraph/memgraph,Memgraph,2025-07,2.526,28.63252
+Memgraph,memgraph/memgraph,Memgraph,2025-08,2.366,25.754713
+Memgraph,memgraph/memgraph,Memgraph,2025-09,2.437,28.80225
+Memgraph,memgraph/memgraph,Memgraph,2025-10,2.256,25.9336
+Memgraph,memgraph/memgraph,Memgraph,2025-11,2.171,25.474173
+Memgraph,memgraph/memgraph,Memgraph,2025-12,2.186,26.148077
+Memgraph,memgraph/memgraph,Memgraph,2026-01,2.031,29.996
+Memgraph,memgraph/memgraph,Memgraph,2026-02,1.949,29.668716
+Memgraph,memgraph/memgraph,Memgraph,2026-03,1.926,33.0043
+Memgraph,memgraph/memgraph,Memgraph,2026-04,1.832,28.634163
+Memgraph,memgraph/memgraph,Memgraph,2026-05,1.685,26.730324
+Memgraph,memgraph/memgraph,Memgraph,2026-06,1.764,15.5060425
+InfluxDB,influxdata/influxdb,InfluxDB,2025-07,22.648,41.732235
+InfluxDB,influxdata/influxdb,InfluxDB,2025-08,22.597,39.37665
+InfluxDB,influxdata/influxdb,InfluxDB,2025-09,23.753,33.996727
+InfluxDB,influxdata/influxdb,InfluxDB,2025-10,21.908,31.299974
+InfluxDB,influxdata/influxdb,InfluxDB,2025-11,22.085,25.78815
+InfluxDB,influxdata/influxdb,InfluxDB,2025-12,21.919,24.44945
+InfluxDB,influxdata/influxdb,InfluxDB,2026-01,21.916,28.19651
+InfluxDB,influxdata/influxdb,InfluxDB,2026-02,21.47,23.5485
+InfluxDB,influxdata/influxdb,InfluxDB,2026-03,20.735,22.089926
+InfluxDB,influxdata/influxdb,InfluxDB,2026-04,20.489,20.81896
+InfluxDB,influxdata/influxdb,InfluxDB,2026-05,20.856,15.963076
+InfluxDB,influxdata/influxdb,InfluxDB,2026-06,21.603,9.718554
+FoundationDB,apple/foundationdb,FoundationDB,2025-07,0.917,31.137774
+FoundationDB,apple/foundationdb,FoundationDB,2025-08,0.904,30.547333
+FoundationDB,apple/foundationdb,FoundationDB,2025-09,0.97,30.312279
+FoundationDB,apple/foundationdb,FoundationDB,2025-10,0.939,29.586237
+FoundationDB,apple/foundationdb,FoundationDB,2025-11,0.922,29.781347
+FoundationDB,apple/foundationdb,FoundationDB,2025-12,0.941,25.576818
+FoundationDB,apple/foundationdb,FoundationDB,2026-01,0.909,25.039524
+FoundationDB,apple/foundationdb,FoundationDB,2026-02,0.916,24.58963
+FoundationDB,apple/foundationdb,FoundationDB,2026-03,0.913,21.396791
+FoundationDB,apple/foundationdb,FoundationDB,2026-04,0.902,23.498938
+FoundationDB,apple/foundationdb,FoundationDB,2026-05,0.924,21.442982
+FoundationDB,apple/foundationdb,FoundationDB,2026-06,0.894,16.019182
+CrateDB,crate/crate,CrateDB,2025-07,0.623,40.514133
+CrateDB,crate/crate,CrateDB,2025-08,0.644,30.476171
+CrateDB,crate/crate,CrateDB,2025-09,0.654,29.590736
+CrateDB,crate/crate,CrateDB,2025-10,0.659,27.117083
+CrateDB,crate/crate,CrateDB,2025-11,0.623,25.063192
+CrateDB,crate/crate,CrateDB,2025-12,0.614,21.79599
+CrateDB,crate/crate,CrateDB,2026-01,0.618,22.235518
+CrateDB,crate/crate,CrateDB,2026-02,0.612,23.045639
+CrateDB,crate/crate,CrateDB,2026-03,0.596,19.295912
+CrateDB,crate/crate,CrateDB,2026-04,0.598,20.253748
+CrateDB,crate/crate,CrateDB,2026-05,0.586,21.540956
+CrateDB,crate/crate,CrateDB,2026-06,0.579,19.582857
+Firebird,FirebirdSQL/firebird,Firebird,2025-07,17.015,34.77871
+Firebird,FirebirdSQL/firebird,Firebird,2025-08,17.404,34.312336
+Firebird,FirebirdSQL/firebird,Firebird,2025-09,16.537,30.637955
+Firebird,FirebirdSQL/firebird,Firebird,2025-10,17.416,27.485651
+Firebird,FirebirdSQL/firebird,Firebird,2025-11,17.045,26.1498
+Firebird,FirebirdSQL/firebird,Firebird,2025-12,16.89,24.300879
+Firebird,FirebirdSQL/firebird,Firebird,2026-01,16.578,22.1544
+Firebird,FirebirdSQL/firebird,Firebird,2026-02,17.124,22.772058
+Firebird,FirebirdSQL/firebird,Firebird,2026-03,17.438,19.611313
+Firebird,FirebirdSQL/firebird,Firebird,2026-04,17.162,18.997324
+Firebird,FirebirdSQL/firebird,Firebird,2026-05,17.56,15.2369375
+Firebird,FirebirdSQL/firebird,Firebird,2026-06,17.714,9.835304
+Dolt,dolthub/dolt,Dolt,2025-07,0.611,27.968857
+Dolt,dolthub/dolt,Dolt,2025-08,0.63,27.206827
+Dolt,dolthub/dolt,Dolt,2025-09,0.63,26.0684
+Dolt,dolthub/dolt,Dolt,2025-10,0.695,22.308008
+Dolt,dolthub/dolt,Dolt,2025-11,0.747,25.81504
+Dolt,dolthub/dolt,Dolt,2025-12,0.784,23.168808
+Dolt,dolthub/dolt,Dolt,2026-01,0.825,23.972597
+Dolt,dolthub/dolt,Dolt,2026-02,0.855,29.310518
+Dolt,dolthub/dolt,Dolt,2026-03,0.877,24.688961
+Dolt,dolthub/dolt,Dolt,2026-04,0.904,22.954401
+Dolt,dolthub/dolt,Dolt,2026-05,0.925,20.838207
+Dolt,dolthub/dolt,Dolt,2026-06,1.008,11.485796
+Infinispan,infinispan/infinispan,Infinispan,2025-07,1.906,28.878674
+Infinispan,infinispan/infinispan,Infinispan,2025-08,1.94,24.68591
+Infinispan,infinispan/infinispan,Infinispan,2025-09,2.045,22.039782
+Infinispan,infinispan/infinispan,Infinispan,2025-10,1.945,28.624643
+Infinispan,infinispan/infinispan,Infinispan,2025-11,1.99,28.440262
+Infinispan,infinispan/infinispan,Infinispan,2025-12,1.947,27.072508
+Infinispan,infinispan/infinispan,Infinispan,2026-01,1.933,24.336098
+Infinispan,infinispan/infinispan,Infinispan,2026-02,1.938,25.595036
+Infinispan,infinispan/infinispan,Infinispan,2026-03,1.89,20.679647
+Infinispan,infinispan/infinispan,Infinispan,2026-04,1.868,17.87988
+Infinispan,infinispan/infinispan,Infinispan,2026-05,1.854,15.542284
+Infinispan,infinispan/infinispan,Infinispan,2026-06,1.833,14.911527
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-07,1.237,27.324326
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-08,1.274,25.942284
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-09,1.483,21.809187
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-10,1.426,20.524008
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-11,1.491,20.861471
+Meilisearch,meilisearch/meilisearch,Meilisearch,2025-12,1.468,23.188936
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-01,1.526,20.908186
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-02,1.537,19.977491
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-03,1.473,19.46219
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-04,1.429,16.630215
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-05,1.498,15.145476
+Meilisearch,meilisearch/meilisearch,Meilisearch,2026-06,1.558,12.940638
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-07,2.206,24.219027
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-08,2.284,23.240297
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-09,2.551,25.22192
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-10,2.347,15.429036
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-11,2.347,15.054774
+Apache Accumulo,apache/accumulo,Apache Accumulo,2025-12,2.415,15.624998
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-01,2.424,13.186193
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-02,2.526,15.547474
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-03,2.479,16.363714
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-04,2.486,14.54378
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-05,2.42,12.09556
+Apache Accumulo,apache/accumulo,Apache Accumulo,2026-06,2.439,9.22841
+Citus,citusdata/citus,Citus,2025-07,1.903,21.70794
+Citus,citusdata/citus,Citus,2025-08,1.967,22.972303
+Citus,citusdata/citus,Citus,2025-09,2.209,19.957506
+Citus,citusdata/citus,Citus,2025-10,2.194,21.3362
+Citus,citusdata/citus,Citus,2025-11,2.227,19.59915
+Citus,citusdata/citus,Citus,2025-12,2.212,18.565779
+Citus,citusdata/citus,Citus,2026-01,2.235,19.547718
+Citus,citusdata/citus,Citus,2026-02,2.251,13.26516
+Citus,citusdata/citus,Citus,2026-03,2.232,11.07372
+Citus,citusdata/citus,Citus,2026-04,2.183,7.5082083
+Citus,citusdata/citus,Citus,2026-05,2.217,7.2830806
+Citus,citusdata/citus,Citus,2026-06,2.147,4.136288
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-07,1.101,20.002275
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-08,1.073,15.199489
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-09,1.15,19.227604
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-10,1.085,17.85308
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-11,1.049,16.014786
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2025-12,1.115,16.095825
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-01,1.175,14.887424
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-02,1.132,13.864743
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-03,1.086,8.908961
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-04,1.051,10.601079
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-05,1.01,8.384667
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),2026-06,1.021,6.252874
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-07,1.832,29.90593
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-08,2.001,22.730822
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-09,2.18,13.033557
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-10,2.132,14.423945
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-11,2.138,12.295315
+Apache Phoenix,apache/phoenix,Apache Phoenix,2025-12,2.159,11.7099
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-01,2.161,9.881087
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-02,2.164,13.485503
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-03,2.109,11.272466
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-04,2.092,10.319802
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-05,2.078,8.301897
+Apache Phoenix,apache/phoenix,Apache Phoenix,2026-06,2.062,6.828593
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-07,0.281,22.043924
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-08,0.23,19.055874
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-09,0.228,24.866121
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-10,0.226,20.685793
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-11,0.224,16.156206
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2025-12,0.222,11.907045
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-01,0.22,9.463355
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-02,0.218,10.477524
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-03,0.216,9.6218405
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-04,0.214,5.2525096
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-05,0.212,3.0193062
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,2026-06,0.212,7.0817633
+Apache Sedona,apache/sedona,Apache Sedona,2025-07,0.427,23.698677
+Apache Sedona,apache/sedona,Apache Sedona,2025-08,0.516,20.553053
+Apache Sedona,apache/sedona,Apache Sedona,2025-09,0.65,10.543634
+Apache Sedona,apache/sedona,Apache Sedona,2025-10,0.616,13.237044
+Apache Sedona,apache/sedona,Apache Sedona,2025-11,0.7,14.714842
+Apache Sedona,apache/sedona,Apache Sedona,2025-12,0.768,10.186017
+Apache Sedona,apache/sedona,Apache Sedona,2026-01,0.826,8.029626
+Apache Sedona,apache/sedona,Apache Sedona,2026-02,0.774,6.620807
+Apache Sedona,apache/sedona,Apache Sedona,2026-03,0.704,7.761499
+Apache Sedona,apache/sedona,Apache Sedona,2026-04,0.705,6.8449545
+Apache Sedona,apache/sedona,Apache Sedona,2026-05,0.643,7.3962083
+Apache Sedona,apache/sedona,Apache Sedona,2026-06,0.663,5.499698

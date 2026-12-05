@@ -1,0 +1,1326 @@
+{
+ "lerobot/smolvla_base": {
+  "revision": "c83c3163b8ca9b7e67c509fffd9121e66cb96205",
+  "card_sha256": "adb98360b162fe40b6f7995d21c1a4250bd51ddd094973234e290482a35ea4ce",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 450046176,
+    "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+    "url": "https://huggingface.co/lerobot/smolvla_base/blob/c83c3163b8ca9b7e67c509fffd9121e66cb96205/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 3273552,
+     "BF16": 446772624
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3273552,
+    "BF16": 446772624
+   },
+   "total": 450046176
+  },
+  "special": {
+   "model_id": "lerobot/smolvla_base",
+   "total_parameters": 450046176,
+   "size_code": "S01",
+   "scope": "六月完整机器人策略；单独额外的预处理/后处理器归一化统计量不计",
+   "method": "固定整模原权重文件头逐张量维度计数",
+   "url": "https://huggingface.co/lerobot/smolvla_base/blob/c83c3163b8ca9b7e67c509fffd9121e66cb96205/model.safetensors",
+   "revision": "c83c3163b8ca9b7e67c509fffd9121e66cb96205",
+   "time_note": "六月千强所用历史修订，修改于 2026-01-22；2026-11-29 复核。",
+   "evidence": "500个浮点权重张量；剔除缓冲{}；header SHA-256 feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde"
+  }
+ },
+ "Qwen/Qwen3.5-9B-Base": {
+  "revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+  "card_sha256": "e5fb9a49c5b5eea08839180eef484c97743be241189ccb4a1f4d830514c1f0cb",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen3.5-9B-Base/blob/68c46c4b3498877f3ef123c856ecfde50c39f404/model.safetensors.index.json",
+   "sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+   "metadata": {
+    "total_size": 19306216416
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 9653100528,
+    "F32": 3840
+   },
+   "total": 9653104368
+  },
+  "special": null
+ },
+ "Qwen/Qwen2.5-VL-3B-Instruct": {
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "card_sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/model.safetensors.index.json",
+   "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+   "metadata": {
+    "total_size": 7509245952
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 3754622976
+   },
+   "total": 3754622976
+  },
+  "special": null
+ },
+ "OnomaAIResearch/Illustrious-xl-early-release-v0": {
+  "revision": "dca0dac303e6dc4b0c31d8001bc685b89b5d0204",
+  "card_sha256": "0205e7c1d93c5c4fd6a2045ebf9ae3cd333684074385130d5b9e5aef3e051b45",
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F16": 2567463684
+   },
+   "total": 2567463684
+  },
+  "special": {
+   "model_id": "OnomaAIResearch/Illustrious-xl-early-release-v0",
+   "total_parameters": 3468837868,
+   "size_code": "S02",
+   "scope": "原始 SDXL 基础版权重：一套主模型，含两个文本编码器、VAE 和 U-Net，按默认未加 GUIDED 的整模文件计。",
+   "method": "固定原权重文件头逐张量计数",
+   "url": "https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0/blob/dca0dac303e6dc4b0c31d8001bc685b89b5d0204/Illustrious-XL-v0.1.safetensors",
+   "revision": "dca0dac303e6dc4b0c31d8001bc685b89b5d0204",
+   "time_note": "六月千强所用历史修订，修改于 2025-02-13；2026-11-29 复核。",
+   "evidence": "组件权重 {'conditioner.embedders.0': 123060480, 'conditioner.embedders.1': 694659841, 'first_stage_model': 83653863, 'model': 2567463684}。总数与 SDXL Base 相等。header SHA-256 8a8ac7641853c5417190b4ffd44344a0c0047e9af8970cfe92c9513ace9e4d7c"
+  }
+ },
+ "Qwen/Qwen3.6-27B": {
+  "revision": "6a9e13bd6fc8f0983b9b99948120bc37f49c13e9",
+  "card_sha256": "bb936d6da51014f1edc9aa4cf9abf28d98695b7616ad56adfeeebfa752051d3d",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/model.safetensors.index.json",
+   "sha256": "a8ad2c26fb707ff8c245806315b03e3b4b74595528492423af5dae0ce39b4d9b",
+   "metadata": {
+    "total_size": 55562855904.0
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 27781427952
+   },
+   "total": 27781427952
+  },
+  "special": null
+ },
+ "google/gemma-4-12B": {
+  "revision": "56820d7d8cbe8e47975a53325439ed272e91cff2",
+  "card_sha256": "5c0ed75607b744cd0efad516698a4e54613d46cb6bdb9e8534512923d6abc022",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 11959730224,
+    "header_sha256": "d8b49f990225888acc5734bd55e2c269404d24b5a7dc2d3122be4f75500d8fb4",
+    "url": "https://huggingface.co/google/gemma-4-12B/blob/56820d7d8cbe8e47975a53325439ed272e91cff2/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 11959730224
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 11959730224
+   },
+   "total": 11959730224
+  },
+  "special": null
+ },
+ "google/gemma-4-12B-it": {
+  "revision": "5926caa4ec0cac5cbfadaf4077420520de1d5205",
+  "card_sha256": "90fe018915b02f8a95fbb53ec75c9cb7bfe3b7c49ea232a79328a8854f988332",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 11959730224,
+    "header_sha256": "d8b49f990225888acc5734bd55e2c269404d24b5a7dc2d3122be4f75500d8fb4",
+    "url": "https://huggingface.co/google/gemma-4-12B-it/blob/5926caa4ec0cac5cbfadaf4077420520de1d5205/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 11959730224
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 11959730224
+   },
+   "total": 11959730224
+  },
+  "special": null
+ },
+ "google/gemma-3-4b-it": {
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "card_sha256": null,
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 4300079472
+   },
+   "total": 4300079472
+  },
+  "special": null
+ },
+ "KBlueLeaf/kohaku-xl-beta5": {
+  "revision": "c47f015305f82b7ae043f3bb7ef5f88487c20991",
+  "card_sha256": "5e19452d23c8d763b95aee6643804d5787b0852a993bcc6886afdcaec1227241",
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": [
+   {
+    "file": "text_encoder/pytorch_model.bin",
+    "n": 123060480,
+    "header_sha256": "3a7a986086f7181ae753fbd89b0bc934b642dc9d5a577685fcded11b2ffded94",
+    "url": "https://huggingface.co/KBlueLeaf/kohaku-xl-beta5/blob/c47f015305f82b7ae043f3bb7ef5f88487c20991/text_encoder/pytorch_model.bin"
+   },
+   {
+    "file": "text_encoder_2/pytorch_model.bin",
+    "n": 694659840,
+    "header_sha256": "3ae92ac80d0dde74fc70f85c7815eaa926222229680a23ec14c5d5c1a8a9fc47",
+    "url": "https://huggingface.co/KBlueLeaf/kohaku-xl-beta5/blob/c47f015305f82b7ae043f3bb7ef5f88487c20991/text_encoder_2/pytorch_model.bin"
+   },
+   {
+    "file": "unet/diffusion_pytorch_model.bin",
+    "n": 2567463684,
+    "header_sha256": "931bdfa41b0a3138a686d6dc0eacf061bcb1b2d0494946b80096c265273a82c1",
+    "url": "https://huggingface.co/KBlueLeaf/kohaku-xl-beta5/blob/c47f015305f82b7ae043f3bb7ef5f88487c20991/unet/diffusion_pytorch_model.bin"
+   },
+   {
+    "file": "vae/diffusion_pytorch_model.bin",
+    "n": 83653863,
+    "header_sha256": "0fac408854ddf88c0af4f76617cd1d251c317d813e816fa124f27cc367861b00",
+    "url": "https://huggingface.co/KBlueLeaf/kohaku-xl-beta5/blob/c47f015305f82b7ae043f3bb7ef5f88487c20991/vae/diffusion_pytorch_model.bin"
+   }
+  ],
+  "hf_weights": null,
+  "special": null
+ },
+ "google/gemma-3-4b-pt": {
+  "revision": "cc012e0a6d0787b4adcc0fa2c4da74402494554d",
+  "card_sha256": null,
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 4300079472
+   },
+   "total": 4300079472
+  },
+  "special": null
+ },
+ "Qwen/Qwen3.6-35B-A3B": {
+  "revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+  "card_sha256": "c4ddaa065649ff6352648f64747a16eda31726f3e34add94ce04abb461c77b75",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/model.safetensors.index.json",
+   "sha256": "41b9356101ebf8e7519e150dc811f80c4226e727301fbb032b890f006ed0be83",
+   "metadata": {
+    "total_size": 71903645408.0
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 35951822704
+   },
+   "total": 35951822704
+  },
+  "special": null
+ },
+ "Qwen/Qwen3.5-4B-Base": {
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "card_sha256": "76ead24ea3de5a52610c755ffa0b6e7cb51e3c413f124a3776bc6f16b694474e",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen3.5-4B-Base/blob/1001bb4d826a52d1f399e183466143f4da7b741b/model.safetensors.index.json",
+   "sha256": "eae340074abb0a5f31a6621f7ae8e8248a7c1790df04a722c4e4b70c2a6d1dbb",
+   "metadata": {
+    "total_size": 9319737856
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 4659861248,
+    "F32": 3840
+   },
+   "total": 4659865088
+  },
+  "special": null
+ },
+ "google/gemma-4-31B-it": {
+  "revision": "3548789868c5356dbf307c98e6f609007b82b3eb",
+  "card_sha256": "b08a9d144bd455cf968b3466d98eaa704a765a3aff255fe6a5304da1fc426d5c",
+  "index": {
+   "url": "https://huggingface.co/google/gemma-4-31B-it/blob/3548789868c5356dbf307c98e6f609007b82b3eb/model.safetensors.index.json",
+   "sha256": "d4aff3b976d69c123a29d1c085d7ba4de1ac3f4ca1726a7f81e1b11462a64ea2",
+   "metadata": {
+    "total_parameters": 32682372656,
+    "total_size": 62546177752
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 31273088876
+   },
+   "total": 31273088876
+  },
+  "special": {
+   "model_id": "google/gemma-4-31B-it",
+   "total_parameters": 32682372656,
+   "size_code": "S05",
+   "scope": "视觉模块与语言模块，发布方的全模型参数索引",
+   "method": "分片索引 metadata.total_parameters",
+   "url": "https://huggingface.co/google/gemma-4-31B-it/blob/3548789868c5356dbf307c98e6f609007b82b3eb/model.safetensors.index.json",
+   "revision": "3548789868c5356dbf307c98e6f609007b82b3eb",
+   "time_note": "六月千强所用历史修订，修改于 2026-06-03；2026-11-29 复核。",
+   "evidence": "metadata.total_parameters=32682372656。按发布者显式整模计数；safetensors API 的存储元素口径另列。"
+  }
+ },
+ "google/gemma-4-31B": {
+  "revision": "02e15e4990e8c452f8543fb26beff15b1daf8f3d",
+  "card_sha256": "e8b096dfd55be5c76f9bbe8e760d8e47dfa3644a8dc234d4b24256e5f87032c4",
+  "index": {
+   "url": "https://huggingface.co/google/gemma-4-31B/blob/02e15e4990e8c452f8543fb26beff15b1daf8f3d/model.safetensors.index.json",
+   "sha256": "d4aff3b976d69c123a29d1c085d7ba4de1ac3f4ca1726a7f81e1b11462a64ea2",
+   "metadata": {
+    "total_parameters": 32682372656,
+    "total_size": 62546177752
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 31273088876
+   },
+   "total": 31273088876
+  },
+  "special": null
+ },
+ "distilbert/distilbert-base-uncased": {
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "card_sha256": "b925a22d8efd7a29608a0e10d3f2fb33d5d80df7de4ac6e34093853cd8e0274e",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 66985530,
+    "header_sha256": "61359c64aa9cff65eae1c1f689c2d639b27347696a629aea5cdc0cd849fc5c35",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased/blob/12040accade4e8a0f71eabdb258fecc2e7e948be/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 66985530
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 66985530
+   },
+   "total": 66985530
+  },
+  "special": null
+ },
+ "google/gemma-4-E4B": {
+  "revision": "a24c9379fd3839ae84e97f0b6aa3152fce9bd033",
+  "card_sha256": "a9e5fd9f9f4844d7e6f23e06fef6e9c6b90a3c666cd0c6f92ce72e1d9001c0ac",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 7996157418,
+    "header_sha256": "3d3bfac0fbdf7bd65981df4033efb7690240a8fe6f92eb2f3e3846b289a6f994",
+    "url": "https://huggingface.co/google/gemma-4-E4B/blob/a24c9379fd3839ae84e97f0b6aa3152fce9bd033/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 7996157418
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 7996156490
+   },
+   "total": 7996156490
+  },
+  "special": null
+ },
+ "google/gemma-4-E4B-it": {
+  "revision": "fee6332c1abaafb77f6f9624236c63aa2f1d0187",
+  "card_sha256": "b2472e75e0ab958980e2a78924ace0f075c9904748f2ee66c38192ff4869df9f",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 7996157418,
+    "header_sha256": "3d3bfac0fbdf7bd65981df4033efb7690240a8fe6f92eb2f3e3846b289a6f994",
+    "url": "https://huggingface.co/google/gemma-4-E4B-it/blob/fee6332c1abaafb77f6f9624236c63aa2f1d0187/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 7996157418
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 7996156490
+   },
+   "total": 7996156490
+  },
+  "special": {
+   "model_id": "google/gemma-4-E4B-it",
+   "total_parameters": 8000000000,
+   "size_code": "S03",
+   "scope": "含嵌入的发布方规模标称；不取 effective 参数量",
+   "method": "固定模型卡 Total Parameters 表",
+   "url": "https://huggingface.co/google/gemma-4-E4B-it/blob/fee6332c1abaafb77f6f9624236c63aa2f1d0187/README.md",
+   "revision": "fee6332c1abaafb77f6f9624236c63aa2f1d0187",
+   "time_note": "六月千强所用历史修订，修改于 2026-06-03；2026-11-29 复核。",
+   "evidence": "E4B 列明示 8B with embeddings；4.5B effective 是不同口径。六月浮点主文件约 7.996B。"
+  }
+ },
+ "google/gemma-4-26B-A4B-it": {
+  "revision": "20da991ab4afab98e8f910c4a2e8f4fbefc404ad",
+  "card_sha256": "0f9f13d5264b92c49684b9d71b00d2f922cfbf9e72744716d8465745deaee93a",
+  "index": {
+   "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/20da991ab4afab98e8f910c4a2e8f4fbefc404ad/model.safetensors.index.json",
+   "sha256": "907826a6e46ff454272bd6db1fee629d5531a2303be22986d825a0871d7dc7a7",
+   "metadata": {
+    "total_parameters": 26544131376,
+    "total_size": 51611872412
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 25805936206
+   },
+   "total": 25805936206
+  },
+  "special": {
+   "model_id": "google/gemma-4-26B-A4B-it",
+   "total_parameters": 26544131376,
+   "size_code": "S04",
+   "scope": "视觉模块与语言模块，发布方的全模型参数索引",
+   "method": "分片索引 metadata.total_parameters",
+   "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/20da991ab4afab98e8f910c4a2e8f4fbefc404ad/model.safetensors.index.json",
+   "revision": "20da991ab4afab98e8f910c4a2e8f4fbefc404ad",
+   "time_note": "六月千强所用历史修订，修改于 2026-06-03；2026-11-29 复核。",
+   "evidence": "metadata.total_parameters=26544131376。按发布者显式整模计数；safetensors API 的存储元素口径另列。"
+  }
+ },
+ "google/embeddinggemma-300m": {
+  "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+  "card_sha256": null,
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 302863104
+   },
+   "total": 302863104
+  },
+  "special": null
+ },
+ "openai/whisper-tiny": {
+  "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+  "card_sha256": "57a3bbbbf1e79369e4d1ced790812a1723b43a256c1b43fc70cc2f3339ae9881",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 37760640,
+    "header_sha256": "744e61eebf34b84a8833576e85214b702a3225ea7fe8732315a77e3e9d3ce065",
+    "url": "https://huggingface.co/openai/whisper-tiny/blob/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 37760640
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 37760640
+   },
+   "total": 37760640
+  },
+  "special": null
+ },
+ "intfloat/multilingual-e5-large-instruct": {
+  "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+  "card_sha256": "41676700d80691ac2f4397ee2b546ef58f9e3236af2f3d0770ab0fa61940ce51",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 559890432,
+    "header_sha256": "3457d02d66316bde089b737de70f8bfd33e8bdd2f5571936e744902b54086f41",
+    "url": "https://huggingface.co/intfloat/multilingual-e5-large-instruct/blob/274baa43b0e13e37fafa6428dbc7938e62e5c439/model.safetensors",
+    "tensor_dtype_totals": {
+     "F16": 559890432
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F16": 559890432
+   },
+   "total": 559890432
+  },
+  "special": null
+ },
+ "openai/whisper-medium": {
+  "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e",
+  "card_sha256": "9786b24c89712d0fda4de8f8addda520b4a74ed46e34aaea476cbce5de050d2d",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 763857920,
+    "header_sha256": "c1999510ed40c470a597cc588f5c8d7b02d8ed5c81d883be927b53031bcd46a5",
+    "url": "https://huggingface.co/openai/whisper-medium/blob/abdf7c39ab9d0397620ccaea8974cc764cd0953e/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 763857920
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 763857920
+   },
+   "total": 763857920
+  },
+  "special": null
+ },
+ "openai/whisper-base": {
+  "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+  "card_sha256": "72895b74a093b6a84ded3eecb5d9c8ebaa2d271d16d37ee0fb0115b6fe62c36c",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 72593920,
+    "header_sha256": "2c61a166b6e499e5ed1def779b4a601829366f0dee97e84b4f5deecbd0639583",
+    "url": "https://huggingface.co/openai/whisper-base/blob/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 72593920
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 72593920
+   },
+   "total": 72593920
+  },
+  "special": null
+ },
+ "facebook/metaclip-2-worldwide-giant-378": {
+  "revision": "e9d9811e217dea80c5bef109d3a34cc42d3123d0",
+  "card_sha256": "b34418dcd251476f9fd5700998c43a366d3e5dac5e391c173c5f236e0dd7e589",
+  "index": {
+   "url": "https://huggingface.co/facebook/metaclip-2-worldwide-giant-378/blob/e9d9811e217dea80c5bef109d3a34cc42d3123d0/model.safetensors.index.json",
+   "sha256": "1f06d8c837a1a63a213a707b462a6795b2df448e02cdfc800a69d52c44281871",
+   "metadata": {
+    "total_parameters": 3631197057,
+    "total_size": 14524788228
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3631197056
+   },
+   "total": 3631197056
+  },
+  "special": null
+ },
+ "facebook/metaclip-2-worldwide-huge-378": {
+  "revision": "2baff0da4b1f2fa6559db35137826bd7fba4b8e7",
+  "card_sha256": "36615b3027ccf79e1f6406d88198c286aa14f0b48daa320e966ad1d3acdcbc91",
+  "index": {
+   "url": "https://huggingface.co/facebook/metaclip-2-worldwide-huge-378/blob/2baff0da4b1f2fa6559db35137826bd7fba4b8e7/model.safetensors.index.json",
+   "sha256": "350d2c251d1869dabf1d17b50f493e7de521814ebf5100190697bb8fd5d774f9",
+   "metadata": {
+    "total_parameters": 1859389185,
+    "total_size": 7437556740
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 1859389184
+   },
+   "total": 1859389185
+  },
+  "special": null
+ },
+ "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+  "revision": "58edf8cada9e398793dca955574a48cbb7f18be2",
+  "card_sha256": "023953714bc8541390994257494d21484994d84e45e01cd96304f0b5f9e770a2",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 134734080,
+    "header_sha256": "a55ed44c99d38aab46581255bf54adfa5faae0848d5007e88d89fda11ae3576a",
+    "url": "https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1/blob/58edf8cada9e398793dca955574a48cbb7f18be2/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 134734080
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   },
+   {
+    "standard_file": "2_Dense/model.safetensors",
+    "n": 393216,
+    "header_sha256": "8a762c753dae71fedbb962603be3407cfeec76b059fa5d8694d66795d59b3e63",
+    "url": "https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1/blob/58edf8cada9e398793dca955574a48cbb7f18be2/2_Dense/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 393216
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 134734080
+   },
+   "total": 134734080
+  },
+  "special": null
+ },
+ "nreimers/MiniLM-L6-H384-uncased": {
+  "revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0",
+  "card_sha256": "4c0efe99b6adc8fac8ed3af25f7fcb81ce0e832bd4543158c39bdb6c65d2f63e",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "pytorch_model.bin",
+    "n": 22713216,
+    "header_sha256": "e7b4a510c20efdeb0bd8a89e11213c504cb6a5e3f6279ef5e515779a82bd5881",
+    "url": "https://huggingface.co/nreimers/MiniLM-L6-H384-uncased/blob/3276f0fac9d818781d7a1327b3ff818fc4e643c0/pytorch_model.bin",
+    "n_tensors": 103,
+    "excluded": [
+     "embeddings.position_ids"
+    ],
+    "kind": "PyTorch ZIP static"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ },
+ "openai/whisper-large-v2": {
+  "revision": "ae4642769ce2ad8fc292556ccea8e901f1530655",
+  "card_sha256": "09efecdc032557c1c1f8a2c3a0a321f3e9063db24ac984d41a98680dfdb6e2ed",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 1543304960,
+    "header_sha256": "91470fb3c925b9cec403e873c7932e05131be96bc8ea3a7cc8739ecd026085f1",
+    "url": "https://huggingface.co/openai/whisper-large-v2/blob/ae4642769ce2ad8fc292556ccea8e901f1530655/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 1543304960
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 1543304960
+   },
+   "total": 1543304960
+  },
+  "special": null
+ },
+ "lerobot/pi05_base": {
+  "revision": "7de663972b7817d2c4cf2d84c821153dfea772e9",
+  "card_sha256": "00eb52c2acb6c70d9acb1a812e5fd800268fb8c9bf31debf9e64447943444978",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 3616757520,
+    "header_sha256": "c04b846b2d2b043945649a1a36b94a1798fa85c2ac0c1eeb3c63ea9b356b0215",
+    "url": "https://huggingface.co/lerobot/pi05_base/blob/7de663972b7817d2c4cf2d84c821153dfea772e9/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 3616757520
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3616757520
+   },
+   "total": 3616757520
+  },
+  "special": {
+   "model_id": "lerobot/pi05_base",
+   "total_parameters": 3616757520,
+   "size_code": "S02",
+   "scope": "六月完整机器人策略；单独额外的预处理/后处理器归一化统计量不计",
+   "method": "固定整模原权重文件头逐张量维度计数",
+   "url": "https://huggingface.co/lerobot/pi05_base/blob/7de663972b7817d2c4cf2d84c821153dfea772e9/model.safetensors",
+   "revision": "7de663972b7817d2c4cf2d84c821153dfea772e9",
+   "time_note": "六月千强所用历史修订，修改于 2026-06-03；2026-11-29 复核。",
+   "evidence": "812个浮点权重张量；剔除缓冲{}；header SHA-256 c04b846b2d2b043945649a1a36b94a1798fa85c2ac0c1eeb3c63ea9b356b0215"
+  }
+ },
+ "perplexity-ai/pplx-embed-v1-0.6b": {
+  "revision": "2c4d510dd4a732063c31a0f70193e35067b51fd8",
+  "card_sha256": "a93b396552ebd0448259bf4b74605fcb6cbd46aeaf792e40b9bfaf22a2a4448e",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 596049920,
+    "header_sha256": "5aabc3993c7674d6c03bd581a346ab67e08add7e82f5ac4e239d6bcc751c26ac",
+    "url": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b/blob/2c4d510dd4a732063c31a0f70193e35067b51fd8/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 596049920
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 596049920
+   },
+   "total": 596049920
+  },
+  "special": null
+ },
+ "nvidia/nemotron-3.5-asr-streaming-0.6b": {
+  "revision": "c9bd53605b8b385d186177a93a9dddfbe2e67bef",
+  "card_sha256": "a39e96946eaf0561825c0fc07c6088666bc9e063e4f03657e83688125a579a09",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 637997088,
+    "header_sha256": "5db88a7dcfbf7b7dad57232563a025496075b4499bb35cfb9724ae764aa05495",
+    "url": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/blob/c9bd53605b8b385d186177a93a9dddfbe2e67bef/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 637997088
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 637997088
+   },
+   "total": 637997088
+  },
+  "special": null
+ },
+ "facebook/nllb-200-distilled-600M": {
+  "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "card_sha256": "0964c46d35be00825c73b3a9ca212043b4b4e4f38e18e88c22e4490d31f9f1a3",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "pytorch_model.bin",
+    "n": 615073792,
+    "header_sha256": "a9e542468225c71d7d095e3d50b8b9c14db2febe8eaed03b89ebc6d097cab1ef",
+    "url": "https://huggingface.co/facebook/nllb-200-distilled-600M/blob/f8d333a098d19b4fd9a8b18f94170487ad3f821d/pytorch_model.bin",
+    "n_tensors": 509,
+    "excluded": [
+     "model.encoder.embed_tokens.weight",
+     "model.decoder.embed_tokens.weight",
+     "lm_head.weight"
+    ],
+    "kind": "PyTorch ZIP static"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ },
+ "canopylabs/orpheus-3b-0.1-pretrained": {
+  "revision": "bf0cce99761b2f5857b3d85829691f696bf20cb0",
+  "card_sha256": null,
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3782980608
+   },
+   "total": 3782980608
+  },
+  "special": null
+ },
+ "Qwen/Qwen3-ASR-1.7B": {
+  "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+  "card_sha256": "5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50",
+  "index": {
+   "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/model.safetensors.index.json",
+   "sha256": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60",
+   "metadata": {
+    "format": "pt"
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 2349217408
+   },
+   "total": 2349217408
+  },
+  "special": null
+ },
+ "canopylabs/orpheus-3b-0.1-ft": {
+  "revision": "4206a56e5a68cf6cf96900a8a78acd3370c02eb6",
+  "card_sha256": null,
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3782986752
+   },
+   "total": 3782986752
+  },
+  "special": null
+ },
+ "nvidia/parakeet-tdt-0.6b-v3": {
+  "revision": "7c35754d166cca382ad1e53e68b01e7c575f3a1d",
+  "card_sha256": "10171089d00553522fe3f51d5a7fa600cbdc7005a98d12b6eaabc056b05d1b8d",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 627008134,
+    "header_sha256": "8e09446adb800a8de25737d973ac276b574e962a2f7d110f9a77b76a8cd46fe2",
+    "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/7c35754d166cca382ad1e53e68b01e7c575f3a1d/model.safetensors",
+    "tensor_dtype_totals": {
+     "I64": 24,
+     "F32": 627057286
+    },
+    "excluded_total": 49176,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 627057286
+   },
+   "total": 627057286
+  },
+  "special": null
+ },
+ "indobenchmark/indobert-base-p1": {
+  "revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2",
+  "card_sha256": "4f99e0b3b1cb8da2783b6f2c74950177228152672b5ca6b1e74e1b5f4fb678f3",
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ },
+ "google/vit-base-patch16-224-in21k": {
+  "revision": "b4569560a39a0f1af58e3ddaf17facf20ab919b0",
+  "card_sha256": "84af54abe161ae2ad3cd5862bfb47ebc5e502398f3b243470a1681aca4b6c611",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 86389248,
+    "header_sha256": "d1a459fdb4d16746376f1317454e9cbaf72297896f73502a57fc9dcdb9798d48",
+    "url": "https://huggingface.co/google/vit-base-patch16-224-in21k/blob/b4569560a39a0f1af58e3ddaf17facf20ab919b0/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 86389248
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 86389248
+   },
+   "total": 86389248
+  },
+  "special": null
+ },
+ "kyutai/hibiki-zero-3b-pytorch-bf16": {
+  "revision": "73175ce6243f8ad66b2138b0264a80044b35c1bd",
+  "card_sha256": "c0482e28804df5f881b747997dd83313d4a17bbd36a00fd06c7fbf1de0af3ca8",
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": [
+   {
+    "file": "hibiki-pytorch-77f82164@110.safetensors",
+    "n": 3131686912,
+    "header_sha256": "e8d440cf60e006b88f0e61d1f20e48b6d2f6fc14f6c19c0ca2d8b794e94d6af4",
+    "url": "https://huggingface.co/kyutai/hibiki-zero-3b-pytorch-bf16/blob/73175ce6243f8ad66b2138b0264a80044b35c1bd/hibiki-pytorch-77f82164@110.safetensors"
+   },
+   {
+    "file": "mimi-pytorch-e351c8d8@125.safetensors",
+    "n": 96085825,
+    "header_sha256": "ec30eb84e7a32c11b2913db3d89595da90a422320dea3b66a3b39e16f821cc93",
+    "url": "https://huggingface.co/kyutai/hibiki-zero-3b-pytorch-bf16/blob/73175ce6243f8ad66b2138b0264a80044b35c1bd/mimi-pytorch-e351c8d8@125.safetensors"
+   }
+  ],
+  "hf_weights": null,
+  "special": null
+ },
+ "ibm-granite/granite-embedding-107m-multilingual": {
+  "revision": "d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+  "card_sha256": "965ca920eeee9d263046d84173264d6bc1e2cd922c00d2c5d501a1a9d4e20a79",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 106994304,
+    "header_sha256": "dfa9f9cfb1303eabab1feda5b06a061ad92537cccf5f6a794d36fdf132bbe0a9",
+    "url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/blob/d6cffd338414d6a1c1f5decfad5fec62eebc90d5/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 106994304
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 106994304
+   },
+   "total": 106994304
+  },
+  "special": null
+ },
+ "ibm-granite/granite-embedding-278m-multilingual": {
+  "revision": "a9cb5338491faf32b73dd17b714a31821c021bbf",
+  "card_sha256": "5f899714f04d612484d6daeb2c9f9ab93680382ccaa95090643cc691f11c6633",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 278043648,
+    "header_sha256": "bf6f9ceb6ad0adca70e3cfeaa151d346cf8a95eec118acc15a2456cdcdbd8b50",
+    "url": "https://huggingface.co/ibm-granite/granite-embedding-278m-multilingual/blob/a9cb5338491faf32b73dd17b714a31821c021bbf/model.safetensors",
+    "tensor_dtype_totals": {
+     "BF16": 278043648
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 278043648
+   },
+   "total": 278043648
+  },
+  "special": null
+ },
+ "monologg/kobert": {
+  "revision": "38279184ba645e8c94d709fbe92eb5bcb47312c1",
+  "card_sha256": "f0895254e5799254c16162bd629928781ee02880eb84871a592783e2fcac5af3",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 92186880,
+    "header_sha256": "1c2bc69a15a39e05e0ffdfe0e10ebf899ba2ad489cb94ef09c86f17dd1ef8ca0",
+    "url": "https://huggingface.co/monologg/kobert/blob/38279184ba645e8c94d709fbe92eb5bcb47312c1/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 92186880
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 92186880
+   },
+   "total": 92186880
+  },
+  "special": null
+ },
+ "microsoft/MiniLM-L12-H384-uncased": {
+  "revision": "44acabbec0ef496f6dbc93adadea57f376b7c0ec",
+  "card_sha256": "57d6772ba7a25afe078fc96042c029779100ba2ab483f95ca6193255ee1d9379",
+  "index": null,
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ },
+ "openai/privacy-filter": {
+  "revision": "7ffa9a043d54d1be65afb281eddf0ffbe629385b",
+  "card_sha256": "48318ff48819858192dbb59f106dd709c3017e447bcc540807df66840a03a695",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 1399486865,
+    "header_sha256": "03a0078861d3e3515c823fe067cf3441d1b24c069684862b1511325a18823dbe",
+    "url": "https://huggingface.co/openai/privacy-filter/blob/7ffa9a043d54d1be65afb281eddf0ffbe629385b/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 112,
+     "BF16": 1399486753
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 112,
+    "BF16": 1399486753
+   },
+   "total": 1399486865
+  },
+  "special": null
+ },
+ "nvidia/GR00T-N1.5-3B": {
+  "revision": "869830fc749c35f34771aa5209f923ac57e4564e",
+  "card_sha256": "947358d87020b44859f540103eefd0f38786f304a073bd08c0cdd24b46b3937d",
+  "index": {
+   "url": "https://huggingface.co/nvidia/GR00T-N1.5-3B/blob/869830fc749c35f34771aa5209f923ac57e4564e/model.safetensors.index.json",
+   "sha256": "c631078eb34b96026e1e6afa3050e1e13651d06a943853ae9f2c99cac65704c8",
+   "metadata": {
+    "total_size": 5448327040
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "BF16": 2724163520
+   },
+   "total": 2724163520
+  },
+  "special": null
+ },
+ "lerobot/smolvla_robotwin": {
+  "revision": "967623a0f38c7e1236c66b3893c830398d793ff7",
+  "card_sha256": "9df72435441fecf591d4b41cee8169f5de565a12a03ed921345b24ff052abf85",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 450046176,
+    "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+    "url": "https://huggingface.co/lerobot/smolvla_robotwin/blob/967623a0f38c7e1236c66b3893c830398d793ff7/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 3273552,
+     "BF16": 446772624
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 3273552,
+    "BF16": 446772624
+   },
+   "total": 450046176
+  },
+  "special": null
+ },
+ "allenai/MolmoAct2-SO100_101": {
+  "revision": "152569fe57914d97be91055800035f54e250d009",
+  "card_sha256": "ffef948df9ceeb22dbf2a623457f6f6fbf845a4ad5f99b49a571b5c6a2aaea0f",
+  "index": {
+   "url": "https://huggingface.co/allenai/MolmoAct2-SO100_101/blob/152569fe57914d97be91055800035f54e250d009/model.safetensors.index.json",
+   "sha256": "273799bed0cbdc2c4a7a524c294652a0538c482e5e1148cf403951e836722c06",
+   "metadata": {
+    "total_parameters": 5485309424,
+    "total_size": 21768785088
+   }
+  },
+  "standard_weight_headers": null,
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 5442196272
+   },
+   "total": 5442196272
+  },
+  "special": null
+ },
+ "lerobot/xvla-base": {
+  "revision": "cdb7964e4fe842935d671bfab5a5ebe00a96648c",
+  "card_sha256": "16167261608c149b8f40ae42c78878f0b889efd65b2143f227abdf0395f19c2b",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 879738545,
+    "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+    "url": "https://huggingface.co/lerobot/xvla-base/blob/cdb7964e4fe842935d671bfab5a5ebe00a96648c/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 879738545
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 879738545
+   },
+   "total": 879738545
+  },
+  "special": null
+ },
+ "cross-encoder/ms-marco-MiniLM-L12-v2": {
+  "revision": "7b0235231ca2674cb8ca8f022859a6eba2b1c968",
+  "card_sha256": "3efb007e589b9155d6977f548d9d7be1e7067adff595ce2c5defb33648b2d0e3",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 33360385,
+    "header_sha256": "5ed7f2a3360246dd27b335418d2e3514292ae274bd3d91ba00e9a1c8da8343be",
+    "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2/blob/7b0235231ca2674cb8ca8f022859a6eba2b1c968/model.safetensors",
+    "tensor_dtype_totals": {
+     "I64": 512,
+     "F32": 33360385
+    },
+    "excluded_total": 512,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "I64": 512,
+    "F32": 33360385
+   },
+   "total": 33360897
+  },
+  "special": null
+ },
+ "cross-encoder/ms-marco-MiniLM-L6-v2": {
+  "revision": "c5ee24cb16019beea0893ab7796b1df96625c6b8",
+  "card_sha256": "bc41a5afeb16d46fb7fcf62377891ed523bc4571adc1592ecc442a326a2116e2",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 22713601,
+    "header_sha256": "139aee8a40ef5c2940a73ecc09b3976f08edaf296c858921c3b12cd530e58f76",
+    "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/blob/c5ee24cb16019beea0893ab7796b1df96625c6b8/model.safetensors",
+    "tensor_dtype_totals": {
+     "I64": 512,
+     "F32": 22713601
+    },
+    "excluded_total": 512,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "I64": 512,
+    "F32": 22713601
+   },
+   "total": 22714113
+  },
+  "special": {
+   "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+   "total_parameters": 22713601,
+   "size_code": "S01",
+   "scope": "文本重排单一发布模型，已排除 position_ids 索引",
+   "method": "固定整模原权重文件头逐张量维度计数",
+   "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/blob/c5ee24cb16019beea0893ab7796b1df96625c6b8/model.safetensors",
+   "revision": "c5ee24cb16019beea0893ab7796b1df96625c6b8",
+   "time_note": "六月千强所用历史修订，修改于 2025-08-29；2026-11-29 复核。",
+   "evidence": "105个浮点权重张量；剔除缓冲{'bert.embeddings.position_ids': 512}；header SHA-256 139aee8a40ef5c2940a73ecc09b3976f08edaf296c858921c3b12cd530e58f76"
+  }
+ },
+ "naver-clova-ix/donut-base": {
+  "revision": "a959cf33c20e09215873e338299c900f57047c61",
+  "card_sha256": "d371890110941e3218408714f0d746f0c0beab3c860a6573d6e93c3c43af46cd",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "pytorch_model.bin",
+    "n": 201852024,
+    "header_sha256": "a12abcba99d2ef5b12d67a474292e5ff2849c7407f546ebea1d0ea6d44465293",
+    "url": "https://huggingface.co/naver-clova-ix/donut-base/blob/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin",
+    "n_tensors": 463,
+    "excluded": [
+     "encoder.encoder.layers.0.blocks.0.attention.self.relative_position_index",
+     "encoder.encoder.layers.0.blocks.1.attention.self.relative_position_index",
+     "encoder.encoder.layers.1.blocks.0.attention.self.relative_position_index",
+     "encoder.encoder.layers.1.blocks.1.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.0.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.1.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.2.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.3.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.4.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.5.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.6.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.7.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.8.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.9.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.10.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.11.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.12.attention.self.relative_position_index",
+     "encoder.encoder.layers.2.blocks.13.attention.self.relative_position_index",
+     "encoder.encoder.layers.3.blocks.0.attention.self.relative_position_index",
+     "encoder.encoder.layers.3.blocks.1.attention.self.relative_position_index",
+     "decoder.lm_head.weight"
+    ],
+    "kind": "PyTorch ZIP static"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ },
+ "MIT/ast-finetuned-audioset-10-10-0.4593": {
+  "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+  "card_sha256": "dbc8ce1fc5abd1635d073640d8cb032901bfe264a5e06507f363f10a6112cfc8",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 86594063,
+    "header_sha256": "8ccb9c68d4dd2cb45b59c3ace4088cb04a326e6e047d5dfad9c5f397013cb98e",
+    "url": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/blob/f826b80d28226b62986cc218e5cec390b1096902/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 86594063
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 86594063
+   },
+   "total": 86594063
+  },
+  "special": null
+ },
+ "MCG-NJU/videomae-base": {
+  "revision": "dc740ceda42fce44faed2ea03c6d447db72f6af9",
+  "card_sha256": "1cfd632ad35d864085baeb8cc55168ee1b59592a3a92221c3f7d405374bd0376",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.safetensors",
+    "n": 94210944,
+    "header_sha256": "d4f86a50e5aad5288d6cfca267438957ac5ac40394e2ef8982cb37475d9982ae",
+    "url": "https://huggingface.co/MCG-NJU/videomae-base/blob/dc740ceda42fce44faed2ea03c6d447db72f6af9/model.safetensors",
+    "tensor_dtype_totals": {
+     "F32": 94210944
+    },
+    "excluded_total": 0,
+    "kind": "safetensors"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": {
+   "parameters": {
+    "F32": 94210944
+   },
+   "total": 94210944
+  },
+  "special": null
+ },
+ "allenai/MolmoBot-Img-DROID": {
+  "revision": "768d7e54ab99b750bdec45965ca3760a0f1d1462",
+  "card_sha256": "f54c8ef0729d0aa4340b5027e0db7652416738f05ba2559601dabccac0160814",
+  "index": null,
+  "standard_weight_headers": [
+   {
+    "standard_file": "model.pt",
+    "n": 4997926360,
+    "header_sha256": "c370e6926a9039656a4d5ac11baf05166021c5ded51554d829239297344dee7d",
+    "url": "https://huggingface.co/allenai/MolmoBot-Img-DROID/blob/768d7e54ab99b750bdec45965ca3760a0f1d1462/model.pt",
+    "n_tensors": 1367,
+    "excluded": [],
+    "kind": "PyTorch ZIP static"
+   }
+  ],
+  "component_weights": null,
+  "hf_weights": null,
+  "special": null
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "edition": "0.4",
+  "metrics": {
+    "universe": 1000,
+    "task_classified": 891,
+    "ids": 94,
+    "accounts": 35,
+    "task_count": 27,
+    "archives": 10,
+    "downloads": 492107512,
+    "hf_checked_featured": 94,
+    "month_week_matches_in_top1000": 999,
+    "verified_size": 84,
+    "unassigned_size": 10,
+    "bins": [
+      35,
+      21,
+      19,
+      4,
+      4,
+      1
+    ],
+    "bin_downloads": [
+      361717048,
+      27505815,
+      70947824,
+      12246732,
+      17687131,
+      62034
+    ],
+    "country_downloads": {
+      "Israel": 494244,
+      "Unknown": 855943,
+      "China": 160709412,
+      "Germany": 1022469,
+      "United Kingdom": 1329761,
+      "United States": 327411091,
+      "South Korea": 279205,
+      "France": 5387
+    }
+  },
+  "documents": {
+    "page_count": 6,
+    "links_by_page": [
+      113,
+      96,
+      197,
+      27,
+      15,
+      15
+    ],
+    "cross_map_links": 188,
+    "next_page_links": 5,
+    "embedded_fonts": 7,
+    "workbook_sheets": 27,
+    "png_dimensions": [
+      2400,
+      3400
+    ]
+  }
+}

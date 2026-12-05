@@ -1,0 +1,7 @@
+{
+  "query": "https://api.github.com/repos/pytorch-fdn/landscape/commits?path=landscape.yml&until=2026-06-30T23%3A59%3A59Z&per_page=1",
+  "commit": "e0b1e6b32cdfe37e7176383af0f4529a37d749eb",
+  "committer_date": "2026-06-23T13:15:40Z",
+  "raw_url": "https://raw.githubusercontent.com/pytorch-fdn/landscape/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml",
+  "sha256": "9570d90bc6638edc735380f43a2aeaf0639ed8778f364331bd6d3eb7fda8eba8"
+}

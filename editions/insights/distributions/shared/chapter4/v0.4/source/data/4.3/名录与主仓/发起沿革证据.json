@@ -1,0 +1,640 @@
+[
+ {
+  "key": "86eeb739ede15a",
+  "name": "KCL",
+  "repo": "kcl-lang/kcl",
+  "status": "中国发起",
+  "initiator": "蚂蚁集团早期语言团队",
+  "evidence": "早期设计者在蚂蚁开始设计与实现 KCL，当时为 KusionStack 的子项目。团队另记载上层项目在蚂蚁孵化。",
+  "sources": [
+   {
+    "title": "设计者与开源早期沿革",
+    "url": "https://cloud.tencent.cn/developer/article/2249847"
+   },
+   {
+    "title": "KusionStack 团队回顾",
+    "url": "https://blog.kusionstack.io/kusionstack-joins-the-cncf-sandbox-b03fc8500978"
+   },
+   {
+    "title": "CNCF 项目卡",
+    "url": "https://www.cncf.io/projects/kcl/"
+   }
+  ]
+ },
+ {
+  "key": "f43472888aba92",
+  "name": "Kubean",
+  "repo": "kubean-io/kubean",
+  "status": "中国发起",
+  "initiator": "DaoCloud 道客",
+  "evidence": "道客在自主开源目录中列出该集群生命周期管理项目。",
+  "sources": [
+   {
+    "title": "道客公开发起项目名录",
+    "url": "https://github.com/DaoCloud/.github/blob/main/profile/README_zh.md"
+   },
+   {
+    "title": "DaoCloud 道客 – 开源 AI Infra 创新领导者",
+    "url": "https://www.daocloud.io/?lang=zh-cn"
+   },
+   {
+    "title": "Kubernetes 官方道客案例",
+    "url": "https://kubernetes.io/zh-cn/case-studies/daocloud/"
+   }
+  ]
+ },
+ {
+  "key": "7693bee6d99d4c",
+  "name": "KubeEdge",
+  "repo": "kubeedge/kubeedge",
+  "status": "中国发起",
+  "initiator": "华为",
+  "evidence": "CNCF 中国调查列入起源于中国的华为项目。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "d19535f721b5b7",
+  "name": "KusionStack",
+  "repo": "KusionStack/kusion",
+  "status": "中国发起",
+  "initiator": "蚂蚁集团",
+  "evidence": "CNCF 沙箱综述在 KusionStack 条目中列明 Ant Group 为最初创建者。",
+  "sources": [
+   {
+    "title": "Exploring cloud native projects in sandbox: 13 arrivals from 2024 H2 | CNCF",
+    "url": "https://www.cncf.io/blog/2025/08/11/exploring-cloud-native-projects-in-sandbox-13-arrivals-from-2024-h2/"
+   }
+  ]
+ },
+ {
+  "key": "1cb82b8b54d975",
+  "name": "OpenYurt",
+  "repo": "openyurtio/openyurt",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "CNCF 中国调查将阿里巴巴的 OpenYurt 列为中国发起。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "212bbf0a3e7617",
+  "name": "Dragonfly",
+  "repo": "dragonflyoss/dragonfly",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "CNCF 中国调查列明阿里巴巴，按期末目录的分发项目主仓映射。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "f2f8b2633bc212",
+  "name": "Harbor",
+  "repo": "goharbor/harbor",
+  "status": "中国发起",
+  "initiator": "VMware 中国团队",
+  "evidence": "CNCF 明列 VMware China，采用最初的研发团队。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "3f0cc572a0e935",
+  "name": "Carina",
+  "repo": "carina-io/carina",
+  "status": "中国发起",
+  "initiator": "博云（江苏博云科技）",
+  "evidence": "博云记载 2021 年由其开源 Carina 本地存储方案。",
+  "sources": [
+   {
+    "title": "早期项目与发起方记录",
+    "url": "https://www.bocloud.com.cn/dynamic/show-793.html"
+   },
+   {
+    "title": "CNCF 项目页",
+    "url": "https://www.cncf.io/projects/carina/"
+   }
+  ]
+ },
+ {
+  "key": "0471ca4b74fe15",
+  "name": "CubeFS",
+  "repo": "cubeFS/cubefs",
+  "status": "中国发起",
+  "initiator": "京东",
+  "evidence": "CNCF 记载项目于 2017 年起于京东，早期名称为 ChubaoFS。",
+  "sources": [
+   {
+    "title": "Cloud Native Computing Foundation Announces CubeFS Graduation | CNCF",
+    "url": "https://www.cncf.io/announcements/2025/01/21/cloud-native-computing-foundation-announces-cubefs-graduation/"
+   },
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "43e03cd9493c16",
+  "name": "HwameiStor",
+  "repo": "hwameistor/hwameistor",
+  "status": "中国发起",
+  "initiator": "DaoCloud 道客",
+  "evidence": "道客的自主开源目录列出其本地存储项目。",
+  "sources": [
+   {
+    "title": "道客公开发起项目名录",
+    "url": "https://github.com/DaoCloud/.github/blob/main/profile/README_zh.md"
+   },
+   {
+    "title": "DaoCloud 道客 – 开源 AI Infra 创新领导者",
+    "url": "https://www.daocloud.io/?lang=zh-cn"
+   },
+   {
+    "title": "Kubernetes 官方道客案例",
+    "url": "https://kubernetes.io/zh-cn/case-studies/daocloud/"
+   }
+  ]
+ },
+ {
+  "key": "8f8fe38a18e5f5",
+  "name": "Piraeus Datastore",
+  "repo": "piraeusdatastore/piraeus-operator",
+  "status": "共同发起",
+  "initiator": "DaoCloud、LINBIT",
+  "evidence": "道客和 LINBIT 共同开展此项目，原项目介绍与 CNCF 资料交叉核实。",
+  "sources": [
+   {
+    "title": "2019 年双方联合项目报告",
+    "url": "https://www.cncf.io/wp-content/uploads/2020/08/LINSTOR_August_2019.pdf"
+   },
+   {
+    "title": "Piraeus Datastore | CNCF",
+    "url": "https://www.cncf.io/projects/piraeus-datastore/"
+   },
+   {
+    "title": "项目团队在 CNCF 的联合报告",
+    "url": "https://www.cncf.io/wp-content/uploads/2020/08/LINSTOR_Februar_2020.pdf"
+   }
+  ]
+ },
+ {
+  "key": "7eda0d92e840ce",
+  "name": "Vineyard",
+  "repo": "v6d-io/v6d",
+  "status": "中国发起",
+  "initiator": "阿里巴巴达摩院图计算团队",
+  "evidence": "中国计算机学会披露达摩院图计算负责人同时为 Vineyard 创始人和负责人。",
+  "sources": [
+   {
+    "title": "中国计算机学会论坛与创始人介绍",
+    "url": "https://www.ccf.org.cn/Focus/2022-11-22/778292.shtml"
+   },
+   {
+    "title": "CNCF 项目卡",
+    "url": "https://www.cncf.io/projects/vineyard/"
+   }
+  ]
+ },
+ {
+  "key": "e9fedce927e624",
+  "name": "Inclavare Containers",
+  "repo": "inclavare-containers/inclavare-containers",
+  "status": "中国发起",
+  "initiator": "阿里云、蚂蚁集团",
+  "evidence": "发起方技术文注明由阿里云与蚂蚁研发，并与 Intel 合作，保留合作背景。",
+  "sources": [
+   {
+    "title": "A Brief Discussion about Confidential Computing: Inclavare Containers - Alibaba Cloud Community",
+    "url": "https://www.alibabacloud.com/blog/598670"
+   }
+  ]
+ },
+ {
+  "key": "9a1babd1e1b8f4",
+  "name": "Kuasar",
+  "repo": "kuasar-io/kuasar",
+  "status": "共同发起",
+  "initiator": "华为云、中国农业银行、openEuler、WasmEdge 等",
+  "evidence": "发布资料列出国内机构与开源社区共同发起。依公开署名与跨社区共同发起项目合列。",
+  "sources": [
+   {
+    "title": "项目联合发起公告",
+    "url": "https://kuasar.io/blog/kuasar-joint-opensource/"
+   },
+   {
+    "title": "华为云联合多家单位正式开源云原生多沙箱容器运行时项目Kuasar-华为云",
+    "url": "https://www.huaweicloud.com/news/2023/20230421155101373.html"
+   },
+   {
+    "title": "〖云驻共创〗多沙箱容器运行时Kuasar开发上手实践-云社区-华为云",
+    "url": "https://bbs.huaweicloud.com/blogs/163235d66dea4c9cbdb21f5c7aa58536"
+   }
+  ]
+ },
+ {
+  "key": "88ae7734e8d911",
+  "name": "Kube-OVN",
+  "repo": "kubeovn/kube-ovn",
+  "status": "中国发起",
+  "initiator": "灵雀云",
+  "evidence": "灵雀云列明自己开源的容器网络项目，CNCF 目录提供相应主仓。",
+  "sources": [
+   {
+    "title": "灵雀云与开源 灵雀云",
+    "url": "https://www.alauda.cn/open/about.html"
+   },
+   {
+    "title": "Creating an On-Premise Cluster - Alauda Container Platform",
+    "url": "https://docs.alauda.io/container_platform/4.3/configure_cluster-en.pdf"
+   }
+  ]
+ },
+ {
+  "key": "cc5eca7ccf0c2c",
+  "name": "Spiderpool",
+  "repo": "spidernet-io/spiderpool",
+  "status": "中国发起",
+  "initiator": "DaoCloud 道客",
+  "evidence": "道客将其列入自主开源目录。",
+  "sources": [
+   {
+    "title": "道客公开发起项目名录",
+    "url": "https://github.com/DaoCloud/.github/blob/main/profile/README_zh.md"
+   },
+   {
+    "title": "DaoCloud 道客 – 开源 AI Infra 创新领导者",
+    "url": "https://www.daocloud.io/?lang=zh-cn"
+   },
+   {
+    "title": "Kubernetes 官方道客案例",
+    "url": "https://kubernetes.io/zh-cn/case-studies/daocloud/"
+   }
+  ]
+ },
+ {
+  "key": "66cf0ad9a8e3fc",
+  "name": "Clusternet",
+  "repo": "clusternet/clusternet",
+  "status": "中国发起",
+  "initiator": "腾讯、多点生活、腾讯音乐、富途、微众银行等",
+  "evidence": "首发时公布了联合发起的国内机构。",
+  "sources": [
+   {
+    "title": "早期项目与发起方记录",
+    "url": "https://developer.cloud.tencent.com/news/874563"
+   },
+   {
+    "title": "CNCF 项目页",
+    "url": "https://www.cncf.io/projects/clusternet/"
+   }
+  ]
+ },
+ {
+  "key": "3ea54050d0143f",
+  "name": "Clusterpedia",
+  "repo": "clusterpedia-io/clusterpedia",
+  "status": "中国发起",
+  "initiator": "DaoCloud 道客",
+  "evidence": "道客自主开源目录及社区创始人记录均可核。",
+  "sources": [
+   {
+    "title": "道客公开发起项目名录",
+    "url": "https://github.com/DaoCloud/.github/blob/main/profile/README_zh.md"
+   },
+   {
+    "title": "DaoCloud 道客 – 开源 AI Infra 创新领导者",
+    "url": "https://www.daocloud.io/?lang=zh-cn"
+   },
+   {
+    "title": "KCD Beijing 2025 Transparency Report",
+    "url": "https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf"
+   }
+  ]
+ },
+ {
+  "key": "b3b68d52d76720",
+  "name": "Fluid",
+  "repo": "fluid-cloudnative/fluid",
+  "status": "共同发起",
+  "initiator": "南京大学、阿里云、Alluxio 社区",
+  "evidence": "CNCF 记载三方共同发起，保留国际开源社区的共同角色。",
+  "sources": [
+   {
+    "title": "Fluid Becomes a CNCF Incubating Project | CNCF",
+    "url": "https://www.cncf.io/blog/2026/03/24/fluid-becomes-a-cncf-incubating-project/"
+   }
+  ]
+ },
+ {
+  "key": "35621b8e267832",
+  "name": "HAMi",
+  "repo": "Project-HAMi/HAMi",
+  "status": "中国发起",
+  "initiator": "第四范式",
+  "evidence": "CNCF 在 HAMi 项下列明最初创建机构为第四范式，项目史保存原 vGPU 路径。",
+  "sources": [
+   {
+    "title": "Exploring cloud native projects in sandbox: 13 arrivals from 2024 H2 | CNCF",
+    "url": "https://www.cncf.io/blog/2025/08/11/exploring-cloud-native-projects-in-sandbox-13-arrivals-from-2024-h2/"
+   },
+   {
+    "title": "About HAMi | HAMi",
+    "url": "https://project-hami.io/about"
+   }
+  ]
+ },
+ {
+  "key": "b471b6e663ea1f",
+  "name": "Karmada",
+  "repo": "karmada-io/karmada",
+  "status": "中国发起",
+  "initiator": "华为云、一汽、工行等",
+  "evidence": "CNCF 列出 2021 年联合发起的国内机构，华为云发布史相互印证。",
+  "sources": [
+   {
+    "title": "Karmada brings Kubernetes multi-cloud capabilities to CNCF Incubator | CNCF",
+    "url": "https://www.cncf.io/blog/2023/12/12/karmada-brings-kubernetes-multi-cloud-capabilities-to-cncf-incubator/"
+   },
+   {
+    "title": "华为云发起，开源项目Karmada正式晋级CNCF孵化项目-华为云",
+    "url": "https://www.huaweicloud.com/news/2023/20231214083654475.html"
+   }
+  ]
+ },
+ {
+  "key": "a6acb9b089cd1f",
+  "name": "Koordinator",
+  "repo": "koordinator-sh/koordinator",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "开源时的公告将其追溯到阿里内部混部系统，另有多个组织参与早期社区。",
+  "sources": [
+   {
+    "title": "阿里巴巴云原生混部系统 Koordinator 正式开源-阿里云开发者社区",
+    "url": "https://developer.aliyun.com/article/881929"
+   },
+   {
+    "title": "Koordinator v1.5: continuous optimization, join CNCF Sandbox | Koordinator",
+    "url": "https://koordinator.sh/blog/release-v1.5.0"
+   }
+  ]
+ },
+ {
+  "key": "d1c86ae0662de8",
+  "name": "OpenFunction",
+  "repo": "OpenFunction/OpenFunction",
+  "status": "中国发起",
+  "initiator": "KubeSphere 团队",
+  "evidence": "社区年度回顾列明从该团队孕育的函数平台。",
+  "sources": [
+   {
+    "title": "KubeSphere 2021 Year in Review",
+    "url": "https://www.kubesphere.io/news/kubesphere-2021-year-in-review/"
+   },
+   {
+    "title": "Official Statement on Compliance of Docker Components in KubeSphere",
+    "url": "https://kubesphere.io/news/docker-components-in-kubesphere-en/"
+   }
+  ]
+ },
+ {
+  "key": "f050a625ef7168",
+  "name": "Serverless Devs",
+  "repo": "serverless-devs/serverless-devs",
+  "status": "中国发起",
+  "initiator": "阿里云",
+  "evidence": "阿里云披露 2020 年由其开源该开发工具。CNCF 记录其后进入沙箱。",
+  "sources": [
+   {
+    "title": "阿里云产品历史",
+    "url": "https://www.alibabacloud.com/en/developer/a/cloud-native/cloud-native-activates-new-paradigm"
+   },
+   {
+    "title": "CNCF 项目卡",
+    "url": "https://www.cncf.io/projects/serverless-devs/"
+   }
+  ]
+ },
+ {
+  "key": "0fa97dfe950792",
+  "name": "Volcano",
+  "repo": "volcano-sh/volcano",
+  "status": "中国发起",
+  "initiator": "华为",
+  "evidence": "CNCF 中国调查列明项目在中国诞生、原团队为华为。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "e04c622aee0681",
+  "name": "BFE",
+  "repo": "bfenetworks/bfe",
+  "status": "中国发起",
+  "initiator": "百度",
+  "evidence": "CNCF 中国调查将 BFE 列入在中国诞生的项目，并指明百度。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "0e184d22ed791f",
+  "name": "Higress",
+  "repo": "higress-group/higress",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "源于阿里内部的网关实践，后向外开源，依据项目介绍及团队复盘。",
+  "sources": [
+   {
+    "title": "What Is Higress? | Higress",
+    "url": "https://higress.ai/en/docs/latest/overview/what-is-higress/"
+   },
+   {
+    "title": "回归开源，Java 和 Go 程序员贡献 AI 的内心独白",
+    "url": "https://higress.ai/en/blog/higress-gvr7dx_awbbpb_bwzuqa3vvxw3wrvs/"
+   }
+  ]
+ },
+ {
+  "key": "94c7315a3c4635",
+  "name": "Aeraki Mesh",
+  "repo": "aeraki-mesh/aeraki",
+  "status": "中国发起",
+  "initiator": "腾讯云、百度、灵雀云、腾讯音乐、滴滴等",
+  "evidence": "项目进入 CNCF 时，腾讯云及灵雀云分别公布了联合发起方。",
+  "sources": [
+   {
+    "title": "早期项目与发起方记录",
+    "url": "https://www.alauda.cn/news/detail/id/665.html"
+   },
+   {
+    "title": "CNCF 项目页",
+    "url": "https://www.cncf.io/projects/aeraki-mesh/"
+   }
+  ]
+ },
+ {
+  "key": "5f200eaadd9d9d",
+  "name": "Kmesh",
+  "repo": "kmesh-net/kmesh",
+  "status": "中国发起",
+  "initiator": "华为",
+  "evidence": "CNCF 的沙箱项目介绍直接列明最初创建者。",
+  "sources": [
+   {
+    "title": "Exploring cloud native projects in sandbox: 13 arrivals from 2024 H2 | CNCF",
+    "url": "https://www.cncf.io/blog/2025/08/11/exploring-cloud-native-projects-in-sandbox-13-arrivals-from-2024-h2/"
+   }
+  ]
+ },
+ {
+  "key": "a531a0dc5425fd",
+  "name": "Sermant",
+  "repo": "sermant-io/Sermant",
+  "status": "中国发起",
+  "initiator": "华为云",
+  "evidence": "华为云发布的项目史将其列为本团队开源项目。",
+  "sources": [
+   {
+    "title": "华为云开源项目Sermant正式成为CNCF官方项目-华为云",
+    "url": "https://www.huaweicloud.com/intl/zh-cn/news/20241030102315591.html"
+   }
+  ]
+ },
+ {
+  "key": "7db7e477ea8eac",
+  "name": "openGemini",
+  "repo": "openGemini/openGemini",
+  "status": "中国发起",
+  "initiator": "华为云",
+  "evidence": "华为云公告明确发起，项目介绍说明时序数据库研发。",
+  "sources": [
+   {
+    "title": "华为云发起，openGemini正式成为CNCF官方项目-华为云",
+    "url": "https://www.huaweicloud.com/news/2024/20240709153958154.html"
+   },
+   {
+    "title": "About openGemini | openGemini",
+    "url": "https://docs.opengemini.org/guide/introduction/introduction.html"
+   }
+  ]
+ },
+ {
+  "key": "2dc6f7e0927b05",
+  "name": "TiKV",
+  "repo": "tikv/tikv",
+  "status": "中国发起",
+  "initiator": "PingCAP",
+  "evidence": "CNCF 同时记录了项目发源地与原始团队。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "5dc4111a238239",
+  "name": "KubeVela",
+  "repo": "kubevela/kubevela",
+  "status": "中国发起",
+  "initiator": "阿里巴巴发起",
+  "evidence": "项目方说明最初由阿里发起。CNCF 另记载微软、Upbound 等机构参与了早期开发。",
+  "sources": [
+   {
+    "title": "KubeVela Releases 1.1, Reaching New Peaks in Cloud-Native Continuous Delivery | KubeVela",
+    "url": "https://kubevela.io/blog/2021/10/08/blog-1.1/"
+   },
+   {
+    "title": "KubeVela brings software delivery control plane capabilities to CNCF Incubator | CNCF",
+    "url": "https://www.cncf.io/blog/2023/02/27/kubevela-brings-software-delivery-control-plane-capabilities-to-cncf-incubator/"
+   }
+  ]
+ },
+ {
+  "key": "9eed31a831267f",
+  "name": "OpenKruise",
+  "repo": "openkruise/kruise",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "CNCF 中国调查列明阿里巴巴为最初团队。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "2b9cbc97cd1394",
+  "name": "KubeClipper",
+  "repo": "kubeclipper/kubeclipper",
+  "status": "中国发起",
+  "initiator": "九州未来（99Cloud）",
+  "evidence": "九州未来将 KubeClipper 列为自身发起并主导的开源项目。",
+  "sources": [
+   {
+    "title": "早期项目与发起方记录",
+    "url": "https://99cloud.net/news/2023-6-13-%E6%8C%81%E7%BB%AD%E6%8B%A5%E6%8A%B1%E5%BC%80%E6%BA%90%EF%BC%8C%E4%B9%9D%E5%B7%9E%E6%9C%AA%E6%9D%A5%E8%8E%B7%E9%A2%81%E2%80%9COpenCloudOS%E7%A4%BE%E5%8C%BA%E4%BC%98%E7%A7%80%E8%B4%A1%E7%8C%AE%E4%BC%81%E4%B8%9A%E2%80%9D"
+   },
+   {
+    "title": "CNCF 项目页",
+    "url": "https://www.cncf.io/projects/kubeclipper/"
+   }
+  ]
+ },
+ {
+  "key": "048bcbde62e6ee",
+  "name": "Chaos Mesh",
+  "repo": "chaos-mesh/chaos-mesh",
+  "status": "中国发起",
+  "initiator": "PingCAP",
+  "evidence": "CNCF 中国调查列明发起团队为 PingCAP。",
+  "sources": [
+   {
+    "title": "CNCF Cloud Native Survey China 2020 | CNCF",
+    "url": "https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/"
+   }
+  ]
+ },
+ {
+  "key": "28b7750a761f26",
+  "name": "ChaosBlade",
+  "repo": "chaosblade-io/chaosblade",
+  "status": "中国发起",
+  "initiator": "阿里巴巴",
+  "evidence": "项目记录内部混沌工程实践如何转化为开源实验平台。",
+  "sources": [
+   {
+    "title": "ChaosBlade, From the Chaos Engineering Experiment Tool to the Chaos Engineering Platform | ChaosBlade",
+    "url": "https://chaosblade.io/blog/2022/03/03/ChaosBlade-From-the-Chaos-Engineering-Experiment-Tool-to-the-Chaos-Engineering-Platform/"
+   },
+   {
+    "title": "ChaosBlade Overview | ChaosBlade",
+    "url": "https://chaosblade.io/en/docs/"
+   }
+  ]
+ }
+]

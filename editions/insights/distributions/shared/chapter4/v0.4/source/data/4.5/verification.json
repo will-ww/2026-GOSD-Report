@@ -1,0 +1,79 @@
+{
+  "edition": "v1.0",
+  "catalog_commit": "4c0077134c2b91d6b40efc8326aa0caebfb89618",
+  "catalog_sha256": "31d76b6b5deb4b64393be62f2002a7aaa4be3b266f625811faa38684b7bfd69b",
+  "official_positions": [
+    90,
+    98
+  ],
+  "mapped_official_positions": 49,
+  "mapped_objects": 80,
+  "other_verified_objects": 76,
+  "technical_objects": 156,
+  "governance_groups": [
+    40,
+    2,
+    114
+  ],
+  "dedicated_objects_by_governance": [
+    38,
+    1,
+    51
+  ],
+  "dedicated_github_repositories": 87,
+  "full_year": 15,
+  "partial_months": 59,
+  "no_period_value": 13,
+  "all_four_path_counts_confirmed_on_first_last_and_next_pages": true,
+  "china_case_objects": [
+    "t008",
+    "t027",
+    "t053",
+    "t066",
+    "t073",
+    "t074",
+    "t075",
+    "t082",
+    "t083",
+    "t084",
+    "t102",
+    "t118",
+    "t119",
+    "t120",
+    "t134",
+    "t135",
+    "t140",
+    "t144",
+    "t150",
+    "t151"
+  ],
+  "china_observation_forms": [
+    10,
+    4,
+    4,
+    1,
+    1
+  ],
+  "china_case_coverage": [
+    2,
+    3,
+    5,
+    10
+  ],
+  "pdf_pages": 6,
+  "pdf_links": 399,
+  "pdf_contents_searchable": true,
+  "internal_page_tabs_per_poster": 6,
+  "governance_page_verified_against_object_register": true,
+  "all_six_hd_posters_pixel_matched_to_release_pdf": true,
+  "poster_pixels": [
+    2400,
+    3400
+  ],
+  "mobile_pixels": [
+    1200,
+    1700
+  ],
+  "excel_sheets": 11,
+  "excel_live_evidence_links": 3195
+}

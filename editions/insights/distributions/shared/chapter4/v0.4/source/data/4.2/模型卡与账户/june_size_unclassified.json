@@ -1,0 +1,62 @@
+[
+ {
+  "model_id": "black-forest-labs/FLUX.1-dev",
+  "reason": "公开规格的 12B 描述生成主干，本轮未复核六月整套权重。",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+  "global_rank": 1
+ },
+ {
+  "model_id": "krea/Krea-2-Turbo",
+  "reason": "六月技术报告可确认蒸馏版本已发布，但缺单独的完整参数依据。",
+  "url": "https://huggingface.co/krea/Krea-2-Turbo",
+  "global_rank": 4
+ },
+ {
+  "model_id": "krea/Krea-2-Raw",
+  "reason": "六月技术报告可确认已发布，但未取得六月固定整套权重的可比总数。",
+  "url": "https://huggingface.co/krea/Krea-2-Raw",
+  "global_rank": 5
+ },
+ {
+  "model_id": "Lightricks/LTX-Video",
+  "reason": "同仓包括多种版本与参数规模（2B、13B等）。",
+  "url": "https://huggingface.co/Lightricks/LTX-Video/blob/8984fa25007f376c1a299016d0957a37a2f797bb/README.md",
+  "global_rank": 64
+ },
+ {
+  "model_id": "black-forest-labs/FLUX.2-klein-base-9B",
+  "reason": "缺六月可回溯的整套生成模型及必要组件参数，未按仓名数字归档。",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B",
+  "global_rank": 138
+ },
+ {
+  "model_id": "Wan-AI/Wan2.2-T2V-A14B",
+  "reason": "含高低噪声专家、VAE 及文本编码器；14B 是激活量，未确认整套权重去重总数。",
+  "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/blob/c8c270b13ee05bfa474194ac9fb07a5868a97cea/README.md",
+  "global_rank": 247
+ },
+ {
+  "model_id": "facebook/mms-1b-all",
+  "reason": "同仓包含主干及千余语种适配文件；单仓不存在一个唯一部署配置。",
+  "url": "https://huggingface.co/facebook/mms-1b-all/blob/3d33597edbdaaba14a8e858e2c8caa76e3cec0cd/README.md",
+  "global_rank": 298
+ },
+ {
+  "model_id": "Ultralytics/YOLO11",
+  "reason": "同一仓包含多种尺寸以及检测、分割、姿态任务模型。",
+  "url": "https://huggingface.co/Ultralytics/YOLO11/blob/8b8ac7d1fae7468f85dbf89670dd66f41f485aab/README.md",
+  "global_rank": 472
+ },
+ {
+  "model_id": "ByteDance/Bernini-R",
+  "reason": "同时包含高噪声、低噪声与其他推理依赖，缺完整系统统一计数。",
+  "url": "https://huggingface.co/ByteDance/Bernini-R/blob/bcede06da86c6c0f6e22f977b5eb6a09d5d9f77d/README.md",
+  "global_rank": 547
+ },
+ {
+  "model_id": "HKUSTAudio/AudioX",
+  "reason": "训练检查点与条件编码器/预变换等依赖未能得到完整且无重复的口径。",
+  "url": "https://huggingface.co/HKUSTAudio/AudioX/blob/3d49eff6430b739ba5a28357b1a0eedd843e6711/README.md",
+  "global_rank": 934
+ }
+]

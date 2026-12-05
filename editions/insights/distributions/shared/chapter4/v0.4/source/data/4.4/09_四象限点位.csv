@@ -1,0 +1,63 @@
+﻿数据库,核心仓库,热度条目,DB-Engines 月均,OpenRank 月均,象限,协作分性质,纳入中位数,关注名次,协作名次
+Elasticsearch,elastic/elasticsearch,Elasticsearch,108.26566666666666,281.820005,两项较高,实测,是,2.0,1.0
+ClickHouse,ClickHouse/ClickHouse,ClickHouse,21.41175,261.1275758333333,两项较高,实测,是,7.0,2.0
+YDB,ydb-platform/ydb,YDB,0.4251666666666667,192.77279583333333,协作较高、关注较低,实测,是,56.0,3.0
+Apache Doris,apache/doris,Apache Doris,0.46066666666666667,175.59564466666666,协作较高、关注较低,实测,是,55.0,4.0
+CockroachDB,cockroachdb/cockroach,CockroachDB,4.345583333333333,155.71236716666667,两项较高,实测,是,19.0,5.0
+StarRocks,StarRocks/starrocks,StarRocks,1.5040833333333334,133.84389991666666,协作较高、关注较低,实测,是,39.0,6.0
+ScyllaDB,scylladb/scylladb,ScyllaDB,4.238916666666666,126.39146333333333,两项较高,实测,是,21.0,7.0
+Trino,trinodb/trino,Trino,6.626833333333333,117.34265083333334,两项较高,实测,是,15.0,8.0
+TiDB,pingcap/tidb,TiDB,3.4265,110.36344475,两项较高,实测,是,25.0,9.0
+Milvus,milvus-io/milvus,Milvus,5.19275,97.74849883333333,两项较高,实测,是,17.0,10.0
+YugabyteDB,yugabyte/yugabyte-db,YugabyteDB,2.0693333333333332,94.14545066666666,协作较高、关注较低,实测,是,34.0,11.0
+Prometheus,prometheus/prometheus,Prometheus,8.204083333333333,89.229617,两项较高,实测,是,13.0,12.0
+Apache Pinot,apache/pinot,Apache Pinot,0.6080833333333333,86.47687291666666,协作较高、关注较低,实测,是,53.0,13.0
+OpenSearch,opensearch-project/OpenSearch,OpenSearch,19.643666666666668,83.27586891666667,两项较高,实测,是,9.0,14.0
+DuckDB,duckdb/duckdb,DuckDB,9.16325,79.86459875,两项较高,实测,是,12.0,15.0
+PrestoDB,prestodb/presto,Presto,6.0761666666666665,76.30499825,两项较高,实测,是,16.0,16.0
+MariaDB,MariaDB/server,MariaDB,87.86616666666667,65.90701766666666,两项较高,实测,是,4.0,17.0
+RisingWave,risingwavelabs/risingwave,RisingWave,0.67325,63.166867583333335,协作较高、关注较低,实测,是,50.0,18.0
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,VictoriaMetrics,1.8105833333333334,56.673462,协作较高、关注较低,实测,是,37.0,19.0
+Apache HBase,apache/hbase,Apache HBase,20.0525,55.693577,两项较高,实测,是,8.0,20.0
+CUBRID,CUBRID/cubrid,Cubrid,0.9073333333333333,54.316464,协作较高、关注较低,实测,是,47.0,21.0
+Apache Flink,apache/flink,Apache Flink,11.36625,52.016256166666665,两项较高,实测,是,11.0,22.0
+etcd,etcd-io/etcd,etcd,7.267916666666666,51.36273108333334,两项较高,实测,是,14.0,23.0
+Valkey,valkey-io/valkey,Valkey,2.0515833333333333,51.13107241666667,协作较高、关注较低,实测,是,35.0,24.0
+Weaviate,weaviate/weaviate,Weaviate,3.8030833333333334,46.771955,两项较高,实测,是,22.0,25.0
+Qdrant,qdrant/qdrant,Qdrant,4.269,45.88446316666667,两项较高,实测,是,20.0,26.0
+Chroma,chroma-core/chroma,Chroma,2.5766666666666667,45.32487116666667,两项较高,实测,是,28.0,27.0
+RavenDB,ravendb/ravendb,RavenDB,2.4051666666666667,44.078518333333335,两项较高,实测,是,30.0,28.0
+TimescaleDB,timescale/timescaledb,TimescaleDB,4.9815,41.87189158333333,两项较高,实测,是,18.0,29.0
+Apache IoTDB,apache/iotdb,Apache IoTDB,1.689,41.74640791666667,协作较高、关注较低,实测,是,38.0,30.0
+Apache Hive,apache/hive,Apache Hive,73.85016666666667,40.705588166666665,两项较高,实测,是,5.0,31.0
+RocksDB,facebook/rocksdb,RocksDB,3.3586666666666667,40.27444791666667,关注较高、协作较低,实测,是,26.0,32.0
+QuestDB,questdb/questdb,QuestDB,3.53325,39.155575,关注较高、协作较低,实测,是,24.0,33.0
+Apache Druid,apache/druid,Apache Druid,3.56925,37.22371625,关注较高、协作较低,实测,是,23.0,34.0
+DragonflyDB,dragonflydb/dragonfly,Dragonfly,0.5374166666666667,36.000863583333334,两项较低,实测,是,54.0,35.0
+Tarantool,tarantool/tarantool,Tarantool,1.32875,35.42468233333334,两项较低,实测,是,43.0,36.0
+Vespa,vespa-engine/vespa,Vespa,0.9404166666666667,35.090291083333334,两项较低,实测,是,45.0,37.0
+GreptimeDB,GreptimeTeam/greptimedb,GreptimeDB,0.12016666666666667,34.01181033333334,两项较低,实测,是,61.0,38.0
+Apache Cassandra,apache/cassandra,Apache Cassandra,103.77116666666667,33.98871033333333,关注较高、协作较低,实测,是,3.0,39.0
+Vitess,vitessio/vitess,Vitess,1.3405,32.891385916666664,两项较低,实测,是,41.0,40.0
+ArangoDB,arangodb/arangodb,Arango,3.21975,32.365330666666665,关注较高、协作较低,实测,是,27.0,41.0
+Redis,redis/redis,Redis,146.0455,32.200207666666664,关注较高、协作较低,实测,是,1.0,42.0
+MatrixOne,matrixorigin/matrixone,MatrixOne,0.7126666666666667,31.560078166666667,两项较低,实测,是,49.0,43.0
+Manticore Search,manticoresoftware/manticoresearch,Manticore Search,0.24133333333333334,30.208005583333332,两项较低,实测,是,59.0,44.0
+Comdb2,bloomberg/comdb2,Comdb2,0.34491666666666665,28.661986833333334,两项较低,实测,是,57.0,45.0
+Databend,databendlabs/databend,Databend,0.29158333333333336,28.02562675,两项较低,实测,是,58.0,46.0
+SurrealDB,surrealdb/surrealdb,SurrealDB,1.33375,27.751690166666666,两项较低,实测,是,42.0,47.0
+Memgraph,memgraph/memgraph,Memgraph,2.0940833333333333,27.023739875,两项较低,实测,是,32.0,48.0
+InfluxDB,influxdata/influxdb,InfluxDB,21.831583333333334,26.414892666666667,关注较高、协作较低,实测,是,6.0,49.0
+FoundationDB,apple/foundationdb,FoundationDB,0.9209166666666667,25.744069583333335,两项较低,实测,是,46.0,50.0
+CrateDB,crate/crate,CrateDB,0.6171666666666666,25.04266125,两项较低,实测,是,52.0,51.0
+Firebird,FirebirdSQL/firebird,Firebird,17.156916666666667,23.856055625,关注较高、协作较低,实测,是,10.0,52.0
+Dolt,dolthub/dolt,Dolt,0.7909166666666667,23.815535,两项较低,实测,是,48.0,53.0
+Infinispan,infinispan/infinispan,Infinispan,1.9240833333333334,23.22385425,两项较低,实测,是,36.0,54.0
+Meilisearch,meilisearch/meilisearch,Meilisearch,1.45,20.392867333333335,两项较低,实测,是,40.0,55.0
+Apache Accumulo,apache/accumulo,Apache Accumulo,2.4103333333333334,16.64626525,关注较高、协作较低,实测,是,29.0,56.0
+Citus,citusdata/citus,Citus,2.16475,15.579421075,关注较高、协作较低,实测,是,31.0,57.0
+KurrentDB,kurrent-io/KurrentDB,KurrentDB (aka EventStoreDB),1.0873333333333333,13.94106725,两项较低,实测,是,44.0,58.0
+Apache Phoenix,apache/phoenix,Apache Phoenix,2.0923333333333334,13.682401416666666,两项较低,实测,是,33.0,59.0
+YTsaurus,ytsaurus/ytsaurus,YTsaurus,0.22525,13.302605133333333,两项较低,实测,是,60.0,60.0
+Apache Sedona,apache/sedona,Apache Sedona,0.666,11.25717165,两项较低,实测,是,51.0,61.0
+PostgreSQL,,PostgreSQL,669.49575,139.4,两项较高,估计,否,,

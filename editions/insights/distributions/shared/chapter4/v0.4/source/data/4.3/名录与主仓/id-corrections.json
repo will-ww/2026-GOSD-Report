@@ -1,0 +1,18 @@
+[
+ {
+  "name": "Dragonfly",
+  "repo": "dragonflyoss/dragonfly",
+  "prior_id": 110776471,
+  "verified_id": 309874357,
+  "proof": "https://api.github.com/repos/dragonflyoss/dragonfly",
+  "public_metrics": "https://oss.open-digger.cn/github/dragonflyoss/dragonfly/meta.json"
+ },
+ {
+  "name": "KServe",
+  "repo": "kserve/kserve",
+  "prior_id": 388787505,
+  "verified_id": 178075572,
+  "proof": "https://github.com/kserve/kserve",
+  "public_metrics": "https://oss.open-digger.cn/github/kubeflow/kfserving/meta.json"
+ }
+]

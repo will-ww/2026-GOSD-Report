@@ -1,0 +1,56 @@
+{
+  "content_id": "gosd-2026-essential-chapter4-zh-v0.4",
+  "parent_content_id": "gosd-2026-essential-content-v1.7",
+  "edition": "essential",
+  "distribution": "cossi",
+  "language": "zh-CN",
+  "version": "0.4",
+  "status": "accepted_section",
+  "approved_on": "2026-12-05",
+  "publication_date": null,
+  "scope": "第四章 4.1—4.6，正文第 59—94 页，共 36 页 A4",
+  "main_window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "source_repository_commit": "2e5751800cb33ede5c8af4afb17c2fb714454b7d",
+  "research_baseline_commit": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "sync_scope": {
+    "cossi/zh-CN": "accepted_section",
+    "cossi/en": "not_applied",
+    "community/zh-CN": "not_applied",
+    "community/en": "planned"
+  },
+  "pdf_in_repository": false,
+  "review": "../../../../reviews/2026-12-05-chapter4-cossi-print.md",
+  "sources": "source/evidence/sources.json",
+  "validation": "source/evidence/校验结果.json",
+  "reference_outputs": [
+    {
+      "role": "approved_section",
+      "filename": "GOSD_2026_第四章_全球开源技术全景洞察_评审稿_v0.4.pdf",
+      "pages": 36,
+      "bytes": 26060480,
+      "sha256": "b9c5f5793ec645dfa9e95f6033fad3d1c8b6e661264c998aab3d85616a7e5d08"
+    },
+    {
+      "role": "approved_source_bundle",
+      "filename": "GOSD_2026_第四章_全球开源技术全景洞察_评审源包_v0.4.zip",
+      "sha256": "6bce1419bec1bdc6af817796e2baf8f4c3dde29dc97d83aefd281b7d8d265339",
+      "includes_pdf": true,
+      "in_repository": false
+    }
+  ],
+  "external_inputs": [
+    {
+      "role": "approved_full_print_baseline",
+      "filename": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+      "sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+      "physical_page": 83,
+      "derived_path": "source/assets/chapter-header.pdf",
+      "derived_sha256": "23d76b4af3adb9ddffe95dc937ad41759b0d475b4821dafc1406436e69889328",
+      "generator": "source/make_header.py",
+      "in_repository": false
+    }
+  ]
+}

@@ -1,0 +1,1321 @@
+﻿项目标签,国家或地区,贡献分,地区人数
+:companies/apple/foundationdb,United States,180.37,15
+:companies/apple/foundationdb,China,2.17,4
+:companies/apple/foundationdb,United Kingdom,2.12,2
+:companies/apple/foundationdb,Singapore,1.25,1
+:companies/apple/foundationdb,Netherlands,0.91,1
+:companies/apple/foundationdb,Lithuania,0.62,1
+:companies/apple/foundationdb,France,0.59,1
+:companies/apple/foundationdb,Sweden,0.42,1
+:companies/apple/foundationdb,India,0.39,1
+:companies/apple/foundationdb,Germany,0.18,1
+:companies/apple/foundationdb,Canada,0.08,1
+:companies/linkedin/venice,United States,151.96,8
+:companies/linkedin/venice,United Kingdom,1.66,1
+:companies/linkedin/venice,India,1.48,1
+:companies/meta/rocksdb,United States,42.72,24
+:companies/meta/rocksdb,Canada,9.92,2
+:companies/meta/rocksdb,China,5.66,10
+:companies/meta/rocksdb,United Kingdom,4.81,4
+:companies/meta/rocksdb,Belgium,2.34,1
+:companies/meta/rocksdb,Germany,1.43,3
+:companies/meta/rocksdb,Switzerland,0.66,1
+:companies/meta/rocksdb,Sweden,0.63,1
+:companies/meta/rocksdb,Russia,0.49,1
+:companies/meta/rocksdb,Cyprus,0.36,1
+:companies/meta/rocksdb,France,0.3,1
+:companies/meta/rocksdb,Ireland,0.3,1
+:companies/meta/rocksdb,Czech Rep.,0.3,1
+:companies/meta/rocksdb,Italy,0.3,1
+:companies/meta/rocksdb,Brazil,0.27,1
+:companies/meta/rocksdb,India,0.27,1
+:companies/meta/rocksdb,Austria,0.27,1
+:companies/meta/rocksdb,Morocco,0.08,1
+:companies/meta/velox,United States,217.55,57
+:companies/meta/velox,China,71.01,28
+:companies/meta/velox,Canada,21.16,4
+:companies/meta/velox,India,7.97,10
+:companies/meta/velox,Switzerland,7.73,3
+:companies/meta/velox,United Kingdom,2.74,2
+:companies/meta/velox,Japan,2.31,1
+:companies/meta/velox,Saudi Arabia,1.56,1
+:companies/meta/velox,Germany,0.73,2
+:companies/meta/velox,Spain,0.39,1
+:companies/mongodb/wiredtiger,Australia,224.16,9
+:companies/mongodb/wiredtiger,Armenia,44.73,1
+:companies/mongodb/wiredtiger,United States,32.28,5
+:companies/mongodb/wiredtiger,New Zealand,24.47,2
+:companies/mongodb/wiredtiger,China,0.75,1
+:companies/gridgain/ignite3,Cyprus,40.69,2
+:companies/gridgain/ignite3,Armenia,24.76,3
+:companies/gridgain/ignite3,India,4.96,1
+:companies/gridgain/ignite3,Russia,3.92,1
+:companies/grafana/mimir,Australia,168.61,5
+:companies/grafana/mimir,United States,85.83,22
+:companies/grafana/mimir,Germany,55.8,12
+:companies/grafana/mimir,Norway,49.26,2
+:companies/grafana/mimir,Spain,44.87,6
+:companies/grafana/mimir,Italy,29.77,2
+:companies/grafana/mimir,United Kingdom,28.24,9
+:companies/grafana/mimir,Singapore,18.21,2
+:companies/grafana/mimir,India,5.79,6
+:companies/grafana/mimir,Belgium,3.18,1
+:companies/grafana/mimir,France,3.06,4
+:companies/grafana/mimir,Hungary,3.06,1
+:companies/grafana/mimir,Switzerland,2.85,1
+:companies/grafana/mimir,Turkey,2.69,2
+:companies/grafana/mimir,Canada,2.35,1
+:companies/grafana/mimir,Netherlands,1.81,4
+:companies/grafana/mimir,Latvia,1.73,1
+:companies/grafana/mimir,Japan,1.61,3
+:companies/grafana/mimir,Israel,1.51,1
+:companies/grafana/mimir,Austria,1.49,2
+:companies/grafana/mimir,Saudi Arabia,1.03,1
+:companies/grafana/mimir,Russia,0.8,1
+:companies/grafana/mimir,China,0.72,1
+:companies/grafana/mimir,Czech Rep.,0.64,1
+:companies/grafana/mimir,Sweden,0.36,1
+:companies/grafana/mimir,Paraguay,0.33,1
+:companies/imply/druid,United States,164.47,18
+:companies/imply/druid,Singapore,37.57,2
+:companies/imply/druid,India,8.6,4
+:companies/imply/druid,Ukraine,8,1
+:companies/imply/druid,Hungary,5.64,1
+:companies/imply/druid,Canada,3.14,3
+:companies/imply/druid,China,2.8,3
+:companies/imply/druid,Netherlands,2.77,2
+:companies/imply/druid,Belarus,2.57,1
+:companies/imply/druid,Germany,2.02,2
+:companies/imply/druid,France,1.03,2
+:companies/imply/druid,Czech Rep.,0.82,1
+:companies/imply/druid,Bulgaria,0.61,1
+:companies/imply/druid,United Kingdom,0.55,1
+:companies/imply/druid,Korea,0.5,1
+:companies/imply/druid,Brazil,0.45,1
+:companies/imply/druid,Poland,0.17,1
+:companies/imply/druid,Morocco,0.04,1
+:companies/linkedin/pinot,United States,161.11,17
+:companies/linkedin/pinot,India,20.34,11
+:companies/linkedin/pinot,Spain,13.55,2
+:companies/linkedin/pinot,China,11.63,3
+:companies/linkedin/pinot,United Kingdom,2.82,2
+:companies/linkedin/pinot,Canada,0.68,1
+:companies/linkedin/pinot,Japan,0.52,1
+:companies/linkedin/pinot,Switzerland,0.41,1
+:companies/linkedin/pinot,Turkey,0.3,1
+:companies/meta/hive,India,40.03,8
+:companies/meta/hive,France,32.77,2
+:companies/meta/hive,Hungary,16.96,3
+:companies/meta/hive,Japan,16.52,2
+:companies/meta/hive,United States,15.77,2
+:companies/meta/hive,China,5.42,3
+:companies/meta/hive,Korea,1.4,2
+:companies/meta/hive,Canada,1.37,2
+:companies/meta/hive,Poland,1.03,2
+:companies/meta/hive,Ukraine,0.49,1
+:foundations/apache/lucene,United States,101.45,29
+:foundations/apache/lucene,Poland,34.45,1
+:foundations/apache/lucene,India,29.8,8
+:foundations/apache/lucene,United Kingdom,26.3,5
+:foundations/apache/lucene,Germany,13.49,4
+:foundations/apache/lucene,Ireland,11.89,3
+:foundations/apache/lucene,Netherlands,10.36,5
+:foundations/apache/lucene,China,8.79,8
+:foundations/apache/lucene,Bulgaria,3.91,1
+:foundations/apache/lucene,Canada,3.57,3
+:foundations/apache/lucene,France,3.26,2
+:foundations/apache/lucene,Turkey,1.79,2
+:foundations/apache/lucene,Korea,1.4,4
+:foundations/apache/lucene,Thailand,1.01,1
+:foundations/apache/lucene,Italy,0.95,3
+:foundations/apache/lucene,Russia,0.9,3
+:foundations/apache/lucene,Greece,0.68,1
+:foundations/apache/lucene,Switzerland,0.65,1
+:foundations/apache/lucene,Ukraine,0.32,1
+:foundations/apache/lucene,Sweden,0.25,1
+:foundations/apache/lucene,Peru,0.24,1
+:foundations/apache/lucene,Slovenia,0.21,1
+:foundations/apache/lucene,Morocco,0.08,1
+:companies/databricks/spark,United States,416.11,78
+:companies/databricks/spark,China,248.65,32
+:companies/databricks/spark,Korea,69.27,6
+:companies/databricks/spark,Japan,24.24,4
+:companies/databricks/spark,Serbia,20.39,7
+:companies/databricks/spark,India,18.22,17
+:companies/databricks/spark,Canada,8.26,9
+:companies/databricks/spark,Germany,7.38,13
+:companies/databricks/spark,Netherlands,6.03,7
+:companies/databricks/spark,Poland,3.95,3
+:companies/databricks/spark,France,1.33,4
+:companies/databricks/spark,United Kingdom,1.12,3
+:companies/databricks/spark,New Zealand,1.09,2
+:companies/databricks/spark,Russia,1.02,2
+:companies/databricks/spark,Turkey,0.91,1
+:companies/databricks/spark,Sweden,0.59,1
+:companies/databricks/spark,Spain,0.52,1
+:companies/databricks/spark,Denmark,0.51,1
+:companies/databricks/spark,Italy,0.51,1
+:companies/databricks/spark,Ireland,0.49,1
+:companies/databricks/spark,Belgium,0.46,1
+:companies/databricks/spark,Austria,0.36,1
+:companies/databricks/spark,Greece,0.36,1
+:companies/databricks/spark,Israel,0.3,1
+:companies/databricks/spark,Ukraine,0.26,1
+:companies/databricks/spark,Portugal,0.19,1
+:companies/databricks/spark,Argentina,0.14,1
+:companies/databricks/spark,Estonia,0.09,1
+:companies/databricks/spark,Vietnam,0.08,1
+:companies/dragonflydb/dragonflydb,Israel,86.27,2
+:companies/dragonflydb/dragonflydb,India,31.97,5
+:companies/dragonflydb/dragonflydb,Poland,31.54,1
+:companies/dragonflydb/dragonflydb,Greece,28.24,2
+:companies/dragonflydb/dragonflydb,Ukraine,23.34,1
+:companies/dragonflydb/dragonflydb,Serbia,6.48,1
+:companies/dragonflydb/dragonflydb,France,2.15,6
+:companies/dragonflydb/dragonflydb,Portugal,1.8,2
+:companies/dragonflydb/dragonflydb,China,1.35,4
+:companies/dragonflydb/dragonflydb,United States,1,3
+:companies/dragonflydb/dragonflydb,Germany,0.78,2
+:companies/dragonflydb/dragonflydb,Canada,0.7,2
+:companies/dragonflydb/dragonflydb,United Kingdom,0.69,2
+:companies/dragonflydb/dragonflydb,Czech Rep.,0.64,2
+:companies/dragonflydb/dragonflydb,Hungary,0.34,1
+:companies/dragonflydb/dragonflydb,Norway,0.26,1
+:companies/dragonflydb/dragonflydb,Switzerland,0.26,1
+:companies/dragonflydb/dragonflydb,Dominican Rep.,0.24,1
+:companies/dragonflydb/dragonflydb,Brazil,0.24,1
+:companies/dragonflydb/dragonflydb,Pakistan,0.21,1
+:companies/dragonflydb/dragonflydb,Italy,0.16,1
+:companies/dragonflydb/dragonflydb,Denmark,0.12,1
+:companies/dragonflydb/dragonflydb,Croatia,0.1,1
+:companies/dragonflydb/dragonflydb,Morocco,0.08,1
+:companies/dragonflydb/dragonflydb,Sweden,0.08,1
+:companies/microsoft/hbase,China,141.87,4
+:companies/microsoft/hbase,United States,40.39,10
+:companies/microsoft/hbase,Hungary,32.38,4
+:companies/microsoft/hbase,United Kingdom,20.58,2
+:companies/microsoft/hbase,India,19.78,6
+:companies/microsoft/hbase,Korea,18.95,5
+:companies/microsoft/hbase,Netherlands,17.04,2
+:companies/microsoft/hbase,Belgium,1.95,1
+:companies/microsoft/hbase,Ukraine,1.37,1
+:companies/microsoft/hbase,Ireland,1.3,2
+:companies/microsoft/hbase,Indonesia,1.12,1
+:companies/microsoft/hbase,Germany,0.66,2
+:companies/microsoft/hbase,Austria,0.63,1
+:companies/microsoft/hbase,Japan,0.1,1
+:companies/google/vitess,Netherlands,40.36,3
+:companies/google/vitess,Germany,37.94,3
+:companies/google/vitess,United States,23.15,17
+:companies/google/vitess,India,8.75,7
+:companies/google/vitess,France,5.12,2
+:companies/google/vitess,Canada,2.79,4
+:companies/google/vitess,Portugal,2.72,1
+:companies/google/vitess,United Kingdom,2.51,2
+:companies/google/vitess,Spain,1.92,3
+:companies/google/vitess,Belgium,1.76,1
+:companies/google/vitess,Ireland,1.48,1
+:companies/google/vitess,Kenya,0.71,1
+:companies/google/vitess,Slovenia,0.7,1
+:companies/google/vitess,China,0.66,2
+:companies/google/vitess,Singapore,0.51,1
+:companies/google/vitess,Korea,0.38,1
+:companies/google/vitess,Lithuania,0.27,1
+:companies/google/vitess,Uruguay,0.21,1
+:companies/google/vitess,Turkey,0.19,1
+:companies/google/vitess,Uzbekistan,0.16,1
+:companies/google/vitess,Indonesia,0.15,1
+:companies/google/vitess,Bosnia and Herz.,0.12,1
+:companies/gridgain/ignite,Russia,48.8,5
+:companies/gridgain/ignite,Cyprus,3.22,1
+:companies/gridgain/ignite,United States,1.38,2
+:companies/gridgain/ignite,Germany,0.95,1
+:companies/gridgain/ignite,India,0.59,1
+:companies/gridgain/ignite,Czech Rep.,0.47,1
+:companies/gridgain/ignite,United Kingdom,0.43,1
+:companies/timecho/iotdb,China,99.68,16
+:companies/timecho/iotdb,United States,1.89,3
+:companies/timecho/iotdb,Japan,0.98,1
+:companies/timecho/iotdb,Romania,0.72,1
+:companies/timecho/iotdb,Czech Rep.,0.44,1
+:companies/timecho/iotdb,Kenya,0.43,1
+:companies/timecho/iotdb,Germany,0.41,2
+:companies/timecho/iotdb,India,0.31,1
+:companies/chroma/chroma,United States,107.02,28
+:companies/chroma/chroma,Bulgaria,7.12,1
+:companies/chroma/chroma,India,6.13,15
+:companies/chroma/chroma,China,5.2,4
+:companies/chroma/chroma,Spain,1.37,1
+:companies/chroma/chroma,Germany,1.25,3
+:companies/chroma/chroma,United Kingdom,1.15,2
+:companies/chroma/chroma,Canada,0.52,2
+:companies/chroma/chroma,Netherlands,0.51,2
+:companies/chroma/chroma,Australia,0.5,1
+:companies/chroma/chroma,France,0.31,1
+:companies/chroma/chroma,Italy,0.29,1
+:companies/chroma/chroma,Portugal,0.26,1
+:companies/chroma/chroma,Egypt,0.26,1
+:companies/chroma/chroma,Japan,0.21,1
+:companies/chroma/chroma,Ghana,0.17,1
+:companies/redhat/etcd,United Kingdom,82.22,3
+:companies/redhat/etcd,United States,65.08,28
+:companies/redhat/etcd,Poland,41.86,2
+:companies/redhat/etcd,India,25.44,25
+:companies/redhat/etcd,Switzerland,19.58,1
+:companies/redhat/etcd,China,18.02,13
+:companies/redhat/etcd,Australia,5.66,3
+:companies/redhat/etcd,Italy,4.09,3
+:companies/redhat/etcd,Singapore,2.95,3
+:companies/redhat/etcd,Turkey,2.37,2
+:companies/redhat/etcd,Canada,2.35,4
+:companies/redhat/etcd,France,2.18,4
+:companies/redhat/etcd,Bulgaria,1.48,1
+:companies/redhat/etcd,Finland,0.94,1
+:companies/redhat/etcd,Spain,0.91,2
+:companies/redhat/etcd,Kazakhstan,0.76,1
+:companies/redhat/etcd,Japan,0.54,2
+:companies/redhat/etcd,Netherlands,0.51,2
+:companies/redhat/etcd,Germany,0.47,2
+:companies/redhat/etcd,Lithuania,0.38,1
+:companies/redhat/etcd,Pakistan,0.37,1
+:companies/redhat/etcd,Ukraine,0.36,1
+:companies/redhat/etcd,Morocco,0.35,2
+:companies/redhat/etcd,Cocos (Keeling) Islands,0.28,1
+:companies/redhat/etcd,Austria,0.28,1
+:companies/redhat/etcd,Norway,0.27,1
+:companies/redhat/etcd,Ireland,0.24,1
+:companies/redhat/etcd,Greece,0.2,1
+:companies/redhat/etcd,Russia,0.19,1
+:companies/redhat/etcd,Iran,0.19,1
+:companies/redhat/etcd,New Zealand,0.15,1
+:companies/redhat/etcd,Bangladesh,0.11,1
+:companies/redhat/etcd,Sweden,0.09,1
+:companies/redhat/etcd,Hungary,0.08,1
+:companies/yandex/ytsaurus,Netherlands,87.73,6
+:companies/yandex/ytsaurus,Russia,39.45,20
+:companies/yandex/ytsaurus,Armenia,1.06,2
+:companies/yandex/ytsaurus,Thailand,1.06,1
+:companies/yandex/ytsaurus,Portugal,0.92,1
+:companies/yandex/ytsaurus,Serbia,0.38,1
+:companies/yandex/ytsaurus,Germany,0.34,1
+:companies/baidu/doris,China,860.59,80
+:companies/baidu/doris,Christmas Island,31.42,1
+:companies/baidu/doris,India,3.84,5
+:companies/baidu/doris,United States,2.94,9
+:companies/baidu/doris,Turkey,1.37,2
+:companies/baidu/doris,Sweden,1.08,1
+:companies/baidu/doris,Russia,1.03,1
+:companies/baidu/doris,Vietnam,0.88,4
+:companies/baidu/doris,United Kingdom,0.78,2
+:companies/baidu/doris,Canada,0.66,1
+:companies/baidu/doris,Singapore,0.58,1
+:companies/baidu/doris,Pakistan,0.4,2
+:companies/baidu/doris,France,0.29,2
+:companies/baidu/doris,Israel,0.19,1
+:companies/baidu/doris,Japan,0.11,1
+:companies/baidu/doris,Australia,0.1,1
+:companies/baidu/doris,Morocco,0.04,1
+:projects/datafusion,United States,506.78,101
+:projects/datafusion,India,53.5,38
+:projects/datafusion,China,46.09,34
+:projects/datafusion,Canada,40.16,10
+:projects/datafusion,Malaysia,35.12,1
+:projects/datafusion,Bulgaria,23.75,1
+:projects/datafusion,Sweden,20.97,5
+:projects/datafusion,United Kingdom,17.36,16
+:projects/datafusion,Israel,15.2,3
+:projects/datafusion,Italy,14.66,2
+:projects/datafusion,Spain,14.53,5
+:projects/datafusion,Germany,6.77,16
+:projects/datafusion,Australia,5.81,7
+:projects/datafusion,Turkey,5.64,4
+:projects/datafusion,Japan,4.44,3
+:projects/datafusion,France,4.32,6
+:projects/datafusion,Brazil,2.82,2
+:projects/datafusion,Netherlands,2.64,5
+:projects/datafusion,Belgium,1.86,2
+:projects/datafusion,Kazakhstan,1.68,1
+:projects/datafusion,Singapore,1.54,1
+:projects/datafusion,Korea,1.52,4
+:projects/datafusion,Russia,1.12,3
+:projects/datafusion,Denmark,1.11,2
+:projects/datafusion,Belarus,0.98,1
+:projects/datafusion,Mexico,0.67,1
+:projects/datafusion,Norway,0.61,3
+:projects/datafusion,Romania,0.57,3
+:projects/datafusion,Ghana,0.56,1
+:projects/datafusion,Serbia,0.45,1
+:projects/datafusion,Austria,0.43,2
+:projects/datafusion,Georgia,0.34,1
+:projects/datafusion,Finland,0.32,1
+:projects/datafusion,Ukraine,0.3,1
+:projects/datafusion,Vietnam,0.29,2
+:projects/datafusion,Hungary,0.27,1
+:projects/datafusion,Pakistan,0.22,3
+:projects/datafusion,Honduras,0.2,1
+:projects/datafusion,New Zealand,0.15,1
+:projects/datafusion,Egypt,0.15,1
+:projects/datafusion,Ireland,0.12,1
+:projects/datafusion,Sri Lanka,0.08,1
+:projects/datafusion,Poland,0.08,1
+:projects/datafusion,Thailand,0.08,1
+:projects/datafusion,Switzerland,0.05,1
+:projects/datafusion,Indonesia,0.03,1
+:projects/datafusion,Morocco,0.03,1
+:companies/sphereex/shardingsphere,China,189.32,16
+:companies/sphereex/shardingsphere,Russia,8.77,2
+:companies/sphereex/shardingsphere,India,1.28,2
+:companies/sphereex/shardingsphere,United States,0.93,2
+:companies/sphereex/shardingsphere,Dem. Rep. Congo,0.8,1
+:companies/sphereex/shardingsphere,Bangladesh,0.26,1
+:companies/sphereex/shardingsphere,Korea,0.16,1
+:companies/sphereex/shardingsphere,Turkey,0.12,1
+:companies/alibaba/flink,Germany,99.45,15
+:companies/alibaba/flink,China,92.11,36
+:companies/alibaba/flink,United States,26.32,27
+:companies/alibaba/flink,Netherlands,22.17,3
+:companies/alibaba/flink,United Kingdom,22.11,6
+:companies/alibaba/flink,India,21.93,11
+:companies/alibaba/flink,Austria,9.25,1
+:companies/alibaba/flink,Poland,9.21,5
+:companies/alibaba/flink,Hungary,8.32,2
+:companies/alibaba/flink,Korea,4.88,4
+:companies/alibaba/flink,Israel,4.25,1
+:companies/alibaba/flink,Switzerland,2.01,2
+:companies/alibaba/flink,Czech Rep.,1.92,1
+:companies/alibaba/flink,Brazil,1.38,1
+:companies/alibaba/flink,France,1.26,3
+:companies/alibaba/flink,Canada,0.73,2
+:companies/alibaba/flink,Russia,0.27,1
+:companies/alibaba/flink,Ukraine,0.12,1
+:companies/alibaba/flink,Spain,0.09,1
+:companies/vespa/vespa,Norway,373.36,22
+:companies/vespa/vespa,Lithuania,7.52,2
+:companies/vespa/vespa,United States,2.48,5
+:companies/vespa/vespa,India,1.58,2
+:companies/vespa/vespa,Australia,1.32,2
+:companies/vespa/vespa,Germany,1.17,2
+:companies/vespa/vespa,France,1.03,2
+:companies/vespa/vespa,Brazil,0.82,1
+:companies/vespa/vespa,Spain,0.54,1
+:companies/vespa/vespa,Czech Rep.,0.38,1
+:companies/vespa/vespa,Netherlands,0.24,1
+:companies/vespa/vespa,Ukraine,0.21,1
+:companies/meta/cassandra,United States,141.74,38
+:companies/meta/cassandra,United Kingdom,36.96,9
+:companies/meta/cassandra,Australia,16.13,2
+:companies/meta/cassandra,Sweden,13.67,3
+:companies/meta/cassandra,India,12.66,3
+:companies/meta/cassandra,Portugal,9.71,1
+:companies/meta/cassandra,Canada,9.71,3
+:companies/meta/cassandra,Ukraine,9.23,1
+:companies/meta/cassandra,Poland,5.35,2
+:companies/meta/cassandra,Brazil,5.23,1
+:companies/meta/cassandra,Germany,3.5,2
+:companies/meta/cassandra,China,2.38,2
+:companies/meta/cassandra,France,2.32,4
+:companies/meta/cassandra,Finland,2.11,1
+:companies/meta/cassandra,Dominican Rep.,1.94,1
+:companies/meta/cassandra,Russia,1.01,1
+:companies/meta/cassandra,Kazakhstan,0.31,1
+:companies/meta/cassandra,Japan,0.26,1
+:companies/clockwork/spacetimedb,United States,117.87,20
+:companies/clockwork/spacetimedb,Germany,24.43,13
+:companies/clockwork/spacetimedb,Sweden,16.79,1
+:companies/clockwork/spacetimedb,Russia,6.92,1
+:companies/clockwork/spacetimedb,France,5.4,3
+:companies/clockwork/spacetimedb,United Kingdom,3.72,3
+:companies/clockwork/spacetimedb,Canada,3.33,4
+:companies/clockwork/spacetimedb,Colombia,2.64,2
+:companies/clockwork/spacetimedb,Australia,1.61,3
+:companies/clockwork/spacetimedb,India,1.14,1
+:companies/clockwork/spacetimedb,Korea,0.91,1
+:companies/clockwork/spacetimedb,Spain,0.84,2
+:companies/clockwork/spacetimedb,Malta,0.67,1
+:companies/clockwork/spacetimedb,Belgium,0.43,1
+:companies/clockwork/spacetimedb,Turkey,0.43,1
+:companies/clockwork/spacetimedb,Denmark,0.38,1
+:companies/clockwork/spacetimedb,Norway,0.3,1
+:companies/clockwork/spacetimedb,Lebanon,0.28,1
+:companies/clockwork/spacetimedb,Japan,0.25,1
+:companies/influxdata/influxdb,United States,68.6,15
+:companies/influxdata/influxdb,Canada,6.69,2
+:companies/influxdata/influxdb,Czech Rep.,5.63,3
+:companies/influxdata/influxdb,Japan,3.01,1
+:companies/influxdata/influxdb,Germany,2.43,6
+:companies/influxdata/influxdb,India,1.96,2
+:companies/influxdata/influxdb,Belgium,1.84,1
+:companies/influxdata/influxdb,Australia,1.27,3
+:companies/influxdata/influxdb,China,1.09,4
+:companies/influxdata/influxdb,Italy,1.05,1
+:companies/influxdata/influxdb,Israel,1.01,1
+:companies/influxdata/influxdb,United Kingdom,0.93,2
+:companies/influxdata/influxdb,Norway,0.62,1
+:companies/influxdata/influxdb,Brazil,0.62,1
+:companies/influxdata/influxdb,Netherlands,0.59,2
+:companies/influxdata/influxdb,Poland,0.48,1
+:companies/influxdata/influxdb,Madagascar,0.48,1
+:companies/influxdata/influxdb,Korea,0.35,1
+:companies/influxdata/influxdb,Croatia,0.33,1
+:companies/influxdata/influxdb,Russia,0.19,1
+:companies/influxdata/influxdb,Lithuania,0.19,1
+:companies/influxdata/influxdb,Austria,0.12,1
+:companies/influxdata/influxdb,Indonesia,0.1,1
+:companies/influxdata/influxdb,South Africa,0.1,1
+:companies/mariadb/mariadb,Finland,77.96,4
+:companies/mariadb/mariadb,Australia,57.19,1
+:companies/mariadb/mariadb,Bulgaria,46.64,1
+:companies/mariadb/mariadb,Germany,39.75,7
+:companies/mariadb/mariadb,India,34.82,7
+:companies/mariadb/mariadb,Canada,30.35,7
+:companies/mariadb/mariadb,United States,25.12,12
+:companies/mariadb/mariadb,Spain,9.12,1
+:companies/mariadb/mariadb,Egypt,4.08,3
+:companies/mariadb/mariadb,Mexico,3.47,2
+:companies/mariadb/mariadb,Brazil,2.2,2
+:companies/mariadb/mariadb,Belgium,2.02,1
+:companies/mariadb/mariadb,Czech Rep.,1.82,2
+:companies/mariadb/mariadb,Israel,1.49,1
+:companies/mariadb/mariadb,United Kingdom,1.32,2
+:companies/mariadb/mariadb,Russia,1.08,2
+:companies/mariadb/mariadb,Japan,0.7,2
+:companies/mariadb/mariadb,Netherlands,0.45,1
+:companies/mariadb/mariadb,South Africa,0.4,1
+:companies/mariadb/mariadb,France,0.39,1
+:companies/mariadb/mariadb,China,0.39,1
+:companies/mariadb/mariadb,Tunisia,0.14,1
+:companies/meta/prestodb,United States,187.35,41
+:companies/meta/prestodb,India,86.86,13
+:companies/meta/prestodb,China,11.77,4
+:companies/meta/prestodb,Singapore,2.94,1
+:companies/meta/prestodb,Sweden,1.9,1
+:companies/meta/prestodb,Saudi Arabia,1.43,1
+:companies/meta/prestodb,Switzerland,0.87,1
+:companies/meta/prestodb,Israel,0.84,1
+:companies/meta/prestodb,United Kingdom,0.69,1
+:companies/meta/prestodb,Netherlands,0.62,1
+:companies/meta/prestodb,Indonesia,0.54,1
+:companies/meta/prestodb,Belgium,0.54,1
+:companies/meta/prestodb,Poland,0.2,1
+:companies/databend/databend,China,212.58,20
+:companies/databend/databend,United States,1.02,5
+:companies/databend/databend,United Kingdom,0.82,1
+:companies/databend/databend,Russia,0.36,1
+:companies/databend/databend,Canada,0.33,1
+:companies/databend/databend,Germany,0.3,2
+:companies/databend/databend,Japan,0.25,1
+:companies/databend/databend,Australia,0.25,1
+:companies/databend/databend,Nigeria,0.14,1
+:companies/databend/databend,Brazil,0.14,1
+:companies/databend/databend,Hungary,0.14,1
+:companies/databend/databend,India,0.12,1
+:companies/lancedb/lancedb,United States,52.37,27
+:companies/lancedb/lancedb,Canada,43.92,1
+:companies/lancedb/lancedb,India,7.55,10
+:companies/lancedb/lancedb,China,4.39,8
+:companies/lancedb/lancedb,Germany,2.97,5
+:companies/lancedb/lancedb,Azerbaijan,2.3,1
+:companies/lancedb/lancedb,United Kingdom,1.48,2
+:companies/lancedb/lancedb,Turkey,0.44,1
+:companies/lancedb/lancedb,Italy,0.39,2
+:companies/lancedb/lancedb,Bangladesh,0.39,1
+:companies/lancedb/lancedb,Japan,0.38,1
+:companies/lancedb/lancedb,Kenya,0.34,1
+:companies/lancedb/lancedb,Sweden,0.25,1
+:companies/lancedb/lancedb,Singapore,0.2,1
+:companies/lancedb/lancedb,Nigeria,0.16,1
+:companies/lancedb/lancedb,Korea,0.12,1
+:companies/naver/cubrid,Korea,228.36,11
+:foundations/trino/trino,Poland,212.99,17
+:foundations/trino/trino,United States,80.14,60
+:foundations/trino/trino,India,62.51,30
+:foundations/trino/trino,Canada,38.78,6
+:foundations/trino/trino,Singapore,30,2
+:foundations/trino/trino,Austria,20.3,3
+:foundations/trino/trino,France,17.22,7
+:foundations/trino/trino,Korea,13.4,9
+:foundations/trino/trino,United Kingdom,12.05,8
+:foundations/trino/trino,Germany,11.66,12
+:foundations/trino/trino,Japan,7.78,7
+:foundations/trino/trino,China,7.07,11
+:foundations/trino/trino,Russia,3.81,8
+:foundations/trino/trino,Vietnam,2.85,4
+:foundations/trino/trino,Ukraine,2.78,5
+:foundations/trino/trino,Israel,2.6,4
+:foundations/trino/trino,Serbia,2.58,1
+:foundations/trino/trino,Netherlands,1.81,2
+:foundations/trino/trino,Portugal,1.72,5
+:foundations/trino/trino,Spain,1.49,2
+:foundations/trino/trino,Czech Rep.,1.05,1
+:foundations/trino/trino,Sweden,0.77,2
+:foundations/trino/trino,Belgium,0.71,2
+:foundations/trino/trino,Ireland,0.7,2
+:foundations/trino/trino,Hungary,0.61,1
+:foundations/trino/trino,Turkey,0.49,2
+:foundations/trino/trino,Australia,0.43,1
+:foundations/trino/trino,Cyprus,0.39,1
+:foundations/trino/trino,Denmark,0.33,1
+:foundations/trino/trino,Iran,0.33,1
+:foundations/trino/trino,Italy,0.3,1
+:foundations/trino/trino,Slovenia,0.29,1
+:foundations/trino/trino,Norway,0.21,1
+:foundations/trino/trino,Indonesia,0.21,1
+:foundations/trino/trino,Thailand,0.18,1
+:foundations/trino/trino,United Arab Emirates,0.07,1
+:companies/starrocks/starrocks,China,198.53,50
+:companies/starrocks/starrocks,United States,23.14,26
+:companies/starrocks/starrocks,Korea,16.43,10
+:companies/starrocks/starrocks,Singapore,15.21,1
+:companies/starrocks/starrocks,United Kingdom,7.51,4
+:companies/starrocks/starrocks,Germany,5.86,7
+:companies/starrocks/starrocks,Australia,4.1,7
+:companies/starrocks/starrocks,Canada,3.52,2
+:companies/starrocks/starrocks,Thailand,3.01,2
+:companies/starrocks/starrocks,Ireland,2.48,1
+:companies/starrocks/starrocks,Brazil,2.38,3
+:companies/starrocks/starrocks,India,1.99,5
+:companies/starrocks/starrocks,Czech Rep.,1.93,2
+:companies/starrocks/starrocks,Vietnam,1.45,4
+:companies/starrocks/starrocks,Austria,1.09,1
+:companies/starrocks/starrocks,France,0.71,2
+:companies/starrocks/starrocks,Turkey,0.69,1
+:companies/starrocks/starrocks,New Zealand,0.55,1
+:companies/starrocks/starrocks,Spain,0.53,1
+:companies/starrocks/starrocks,Cocos (Keeling) Islands,0.4,1
+:companies/starrocks/starrocks,Israel,0.39,1
+:companies/starrocks/starrocks,Sweden,0.3,1
+:companies/starrocks/starrocks,Oman,0.26,1
+:companies/starrocks/starrocks,Poland,0.25,1
+:companies/starrocks/starrocks,Netherlands,0.23,1
+:companies/starrocks/starrocks,Saudi Arabia,0.12,1
+:companies/starrocks/starrocks,Mexico,0.11,1
+:companies/taos/tdengine,China,246.78,28
+:companies/taos/tdengine,United States,11.57,2
+:companies/taos/tdengine,Netherlands,2.37,1
+:companies/taos/tdengine,Italy,1.2,1
+:companies/victoriametrics/victoriametrics,United States,133.21,29
+:companies/victoriametrics/victoriametrics,Ukraine,106.06,8
+:companies/victoriametrics/victoriametrics,Czech Rep.,56.35,4
+:companies/victoriametrics/victoriametrics,China,48.01,23
+:companies/victoriametrics/victoriametrics,Austria,24.84,2
+:companies/victoriametrics/victoriametrics,India,11.4,10
+:companies/victoriametrics/victoriametrics,Netherlands,11.13,12
+:companies/victoriametrics/victoriametrics,Russia,10.17,7
+:companies/victoriametrics/victoriametrics,Germany,6.84,17
+:companies/victoriametrics/victoriametrics,France,5.46,11
+:companies/victoriametrics/victoriametrics,Montenegro,4.84,1
+:companies/victoriametrics/victoriametrics,United Kingdom,4.49,10
+:companies/victoriametrics/victoriametrics,Portugal,4.47,6
+:companies/victoriametrics/victoriametrics,Hungary,4.11,1
+:companies/victoriametrics/victoriametrics,Canada,3.85,3
+:companies/victoriametrics/victoriametrics,Sweden,3.6,5
+:companies/victoriametrics/victoriametrics,Singapore,3,3
+:companies/victoriametrics/victoriametrics,Spain,2.54,4
+:companies/victoriametrics/victoriametrics,Peru,2.4,1
+:companies/victoriametrics/victoriametrics,Slovenia,2.19,1
+:companies/victoriametrics/victoriametrics,Indonesia,1.67,3
+:companies/victoriametrics/victoriametrics,Australia,1.63,2
+:companies/victoriametrics/victoriametrics,Philippines,1.41,1
+:companies/victoriametrics/victoriametrics,Nigeria,1.33,2
+:companies/victoriametrics/victoriametrics,Turkey,1.22,1
+:companies/victoriametrics/victoriametrics,Poland,1.2,3
+:companies/victoriametrics/victoriametrics,Norway,1.14,3
+:companies/victoriametrics/victoriametrics,Israel,0.89,3
+:companies/victoriametrics/victoriametrics,Iran,0.76,1
+:companies/victoriametrics/victoriametrics,Vietnam,0.6,1
+:companies/victoriametrics/victoriametrics,Finland,0.59,2
+:companies/victoriametrics/victoriametrics,Saudi Arabia,0.56,1
+:companies/victoriametrics/victoriametrics,Armenia,0.54,2
+:companies/victoriametrics/victoriametrics,Latvia,0.52,1
+:companies/victoriametrics/victoriametrics,Italy,0.52,2
+:companies/victoriametrics/victoriametrics,Switzerland,0.49,1
+:companies/victoriametrics/victoriametrics,Bulgaria,0.41,1
+:companies/victoriametrics/victoriametrics,Belgium,0.38,2
+:companies/victoriametrics/victoriametrics,Ireland,0.38,1
+:companies/victoriametrics/victoriametrics,Korea,0.36,1
+:companies/victoriametrics/victoriametrics,Georgia,0.26,1
+:companies/victoriametrics/victoriametrics,Japan,0.23,2
+:companies/victoriametrics/victoriametrics,New Zealand,0.09,1
+:companies/pingcap/tikv,China,162.38,49
+:companies/pingcap/tikv,United States,9.66,19
+:companies/pingcap/tikv,Germany,5.89,4
+:companies/pingcap/tikv,Japan,2.99,1
+:companies/pingcap/tikv,Netherlands,2.86,4
+:companies/pingcap/tikv,Brazil,1.35,1
+:companies/pingcap/tikv,India,0.84,2
+:companies/pingcap/tikv,Hungary,0.71,1
+:companies/pingcap/tikv,France,0.52,2
+:companies/pingcap/tikv,Nigeria,0.49,1
+:companies/pingcap/tikv,Singapore,0.46,1
+:companies/pingcap/tikv,Australia,0.4,1
+:companies/pingcap/tikv,Czech Rep.,0.33,1
+:companies/pingcap/tikv,Poland,0.3,1
+:companies/pingcap/tikv,Turkey,0.15,1
+:companies/pingcap/tikv,Bulgaria,0.12,1
+:companies/questdb/questdb,United Kingdom,112.51,6
+:companies/questdb/questdb,Croatia,38.7,1
+:companies/questdb/questdb,Bulgaria,25.74,1
+:companies/questdb/questdb,Czech Rep.,24.55,1
+:companies/questdb/questdb,China,24.44,2
+:companies/questdb/questdb,Turkey,20.72,2
+:companies/questdb/questdb,Spain,16.64,2
+:companies/questdb/questdb,France,10.13,2
+:companies/questdb/questdb,India,4.23,8
+:companies/questdb/questdb,United States,4.05,4
+:companies/questdb/questdb,Germany,1.85,2
+:companies/questdb/questdb,Brazil,1.44,3
+:companies/questdb/questdb,Russia,1.1,2
+:companies/questdb/questdb,Singapore,0.43,1
+:companies/questdb/questdb,Canada,0.31,1
+:companies/questdb/questdb,Lithuania,0.26,1
+:companies/questdb/questdb,Japan,0.17,1
+:companies/questdb/questdb,Finland,0.12,1
+:companies/questdb/questdb,Poland,0.12,1
+:companies/questdb/questdb,Italy,0.08,1
+:companies/questdb/questdb,Morocco,0.06,1
+:companies/ravendb/ravendb,Poland,198.17,9
+:companies/ravendb/ravendb,Israel,74.1,4
+:companies/ravendb/ravendb,Argentina,10,1
+:companies/ravendb/ravendb,United States,3.05,5
+:companies/ravendb/ravendb,Finland,0.76,1
+:companies/ravendb/ravendb,Canada,0.64,1
+:companies/ravendb/ravendb,Greece,0.48,2
+:companies/ravendb/ravendb,Germany,0.27,1
+:companies/ravendb/ravendb,Switzerland,0.16,1
+:companies/risingwavelabs/risingwave,Singapore,165.46,11
+:companies/risingwavelabs/risingwave,China,111.97,16
+:companies/risingwavelabs/risingwave,United States,15.37,11
+:companies/risingwavelabs/risingwave,Canada,10.72,2
+:companies/risingwavelabs/risingwave,France,4.11,2
+:companies/risingwavelabs/risingwave,Denmark,3.57,3
+:companies/risingwavelabs/risingwave,Germany,2.67,3
+:companies/risingwavelabs/risingwave,Pakistan,2.14,1
+:companies/risingwavelabs/risingwave,Vietnam,1.64,1
+:companies/risingwavelabs/risingwave,United Kingdom,0.67,1
+:companies/risingwavelabs/risingwave,Israel,0.47,1
+:companies/risingwavelabs/risingwave,Japan,0.41,1
+:companies/risingwavelabs/risingwave,Sweden,0.35,1
+:companies/risingwavelabs/risingwave,Poland,0.24,1
+:companies/risingwavelabs/risingwave,India,0.19,2
+:companies/risingwavelabs/risingwave,Ghana,0.17,1
+:companies/risingwavelabs/risingwave,Ukraine,0.1,1
+:companies/pingcap/tidb,China,515.79,83
+:companies/pingcap/tidb,Japan,30.44,8
+:companies/pingcap/tidb,Netherlands,25.47,3
+:companies/pingcap/tidb,Germany,19.5,3
+:companies/pingcap/tidb,United States,15.4,22
+:companies/pingcap/tidb,Estonia,0.75,1
+:companies/pingcap/tidb,India,0.51,2
+:companies/pingcap/tidb,Australia,0.43,2
+:companies/pingcap/tidb,Korea,0.38,1
+:companies/pingcap/tidb,Israel,0.37,1
+:companies/pingcap/tidb,Indonesia,0.3,1
+:companies/pingcap/tidb,Singapore,0.16,1
+:companies/pingcap/tidb,Russia,0.03,1
+:companies/matrix_origin/matrixone,China,130.69,13
+:companies/matrix_origin/matrixone,Italy,0.1,1
+:companies/greptime/greptimedb,China,197.35,20
+:companies/greptime/greptimedb,United States,28.87,4
+:companies/greptime/greptimedb,Poland,1.79,1
+:companies/greptime/greptimedb,Germany,1.13,1
+:companies/greptime/greptimedb,Malaysia,0.73,1
+:companies/greptime/greptimedb,Canada,0.6,2
+:companies/greptime/greptimedb,Brazil,0.34,1
+:companies/greptime/greptimedb,Indonesia,0.34,1
+:companies/greptime/greptimedb,Norway,0.29,1
+:companies/greptime/greptimedb,India,0.12,2
+:companies/greptime/greptimedb,Korea,0.07,1
+:companies/greptime/greptimedb,Cocos (Keeling) Islands,0.06,1
+:companies/weaviate/weaviate,Poland,101.12,1
+:companies/weaviate/weaviate,Germany,86.51,7
+:companies/weaviate/weaviate,United States,33.23,13
+:companies/weaviate/weaviate,United Kingdom,30.81,4
+:companies/weaviate/weaviate,Austria,26.88,1
+:companies/weaviate/weaviate,Netherlands,26.2,4
+:companies/weaviate/weaviate,Australia,20.88,1
+:companies/weaviate/weaviate,Spain,17.88,1
+:companies/weaviate/weaviate,Brazil,15.51,1
+:companies/weaviate/weaviate,Portugal,12.34,1
+:companies/weaviate/weaviate,India,4.79,9
+:companies/weaviate/weaviate,China,4.1,4
+:companies/weaviate/weaviate,Italy,2.85,3
+:companies/weaviate/weaviate,France,1.61,2
+:companies/weaviate/weaviate,Ireland,1.28,1
+:companies/weaviate/weaviate,Israel,0.87,1
+:companies/weaviate/weaviate,Canada,0.53,1
+:companies/weaviate/weaviate,Argentina,0.38,1
+:companies/weaviate/weaviate,Estonia,0.36,1
+:companies/weaviate/weaviate,Bangladesh,0.23,1
+:companies/weaviate/weaviate,Tunisia,0.19,1
+:companies/weaviate/weaviate,Egypt,0.18,1
+:companies/weaviate/weaviate,Nigeria,0.16,1
+:companies/databricks/neon,United States,152.86,28
+:companies/databricks/neon,Germany,16.48,10
+:companies/databricks/neon,United Kingdom,13.74,13
+:companies/databricks/neon,Cyprus,11.91,2
+:companies/databricks/neon,India,9.06,5
+:companies/databricks/neon,Poland,4.25,4
+:companies/databricks/neon,Portugal,3.83,2
+:companies/databricks/neon,China,3.08,5
+:companies/databricks/neon,Canada,2.89,4
+:companies/databricks/neon,Romania,1.32,1
+:companies/databricks/neon,France,1.3,2
+:companies/databricks/neon,Singapore,1.03,2
+:companies/databricks/neon,Netherlands,0.89,2
+:companies/databricks/neon,Japan,0.83,1
+:companies/databricks/neon,Spain,0.68,1
+:companies/databricks/neon,Belgium,0.57,1
+:companies/databricks/neon,Italy,0.5,1
+:companies/databricks/neon,Georgia,0.42,1
+:companies/databricks/neon,Philippines,0.39,1
+:companies/databricks/neon,Egypt,0.36,1
+:companies/databricks/neon,Vietnam,0.27,1
+:companies/databricks/neon,Bulgaria,0.25,1
+:companies/databricks/neon,South Africa,0.21,1
+:companies/databricks/neon,Bangladesh,0.21,1
+:companies/databricks/neon,Indonesia,0.18,1
+:companies/databricks/neon,Montenegro,0.16,1
+:companies/databricks/neon,Russia,0.15,1
+:companies/databricks/neon,Turkey,0.11,1
+:companies/databricks/neon,Korea,0.1,1
+:foundations/linux_foundation/valkey,United States,318.23,57
+:foundations/linux_foundation/valkey,Canada,210.41,16
+:foundations/linux_foundation/valkey,Sweden,70.21,4
+:foundations/linux_foundation/valkey,China,58.15,11
+:foundations/linux_foundation/valkey,India,50.27,13
+:foundations/linux_foundation/valkey,Israel,43.46,7
+:foundations/linux_foundation/valkey,United Kingdom,19.64,5
+:foundations/linux_foundation/valkey,Germany,18.43,19
+:foundations/linux_foundation/valkey,Korea,12.57,7
+:foundations/linux_foundation/valkey,Russia,10.38,2
+:foundations/linux_foundation/valkey,Finland,9.36,3
+:foundations/linux_foundation/valkey,Netherlands,6.33,6
+:foundations/linux_foundation/valkey,France,5.73,7
+:foundations/linux_foundation/valkey,Portugal,4.66,2
+:foundations/linux_foundation/valkey,Romania,4.1,2
+:foundations/linux_foundation/valkey,Italy,2.12,3
+:foundations/linux_foundation/valkey,Austria,1.83,2
+:foundations/linux_foundation/valkey,Australia,1.7,4
+:foundations/linux_foundation/valkey,Estonia,1.54,3
+:foundations/linux_foundation/valkey,Japan,1.36,2
+:foundations/linux_foundation/valkey,Switzerland,1.15,2
+:foundations/linux_foundation/valkey,Ukraine,1.03,1
+:foundations/linux_foundation/valkey,Denmark,0.98,1
+:foundations/linux_foundation/valkey,Spain,0.89,3
+:foundations/linux_foundation/valkey,Ireland,0.87,1
+:foundations/linux_foundation/valkey,New Zealand,0.84,1
+:foundations/linux_foundation/valkey,Cyprus,0.82,1
+:foundations/linux_foundation/valkey,Poland,0.72,3
+:foundations/linux_foundation/valkey,Brazil,0.7,2
+:foundations/linux_foundation/valkey,Serbia,0.6,1
+:foundations/linux_foundation/valkey,Norway,0.47,2
+:foundations/linux_foundation/valkey,Hungary,0.41,1
+:foundations/linux_foundation/valkey,Georgia,0.4,1
+:foundations/linux_foundation/valkey,Indonesia,0.36,1
+:foundations/linux_foundation/valkey,South Africa,0.36,2
+:foundations/linux_foundation/valkey,Bangladesh,0.32,1
+:foundations/linux_foundation/valkey,Bulgaria,0.32,1
+:foundations/linux_foundation/valkey,Belgium,0.28,1
+:foundations/linux_foundation/valkey,Czech Rep.,0.27,1
+:foundations/linux_foundation/valkey,Iran,0.17,1
+:foundations/linux_foundation/valkey,Lithuania,0.16,1
+:foundations/linux_foundation/valkey,Latvia,0.14,1
+:foundations/linux_foundation/valkey,Turkey,0.14,1
+:foundations/linux_foundation/valkey,Mexico,0.13,1
+:foundations/linux_foundation/valkey,Slovenia,0.13,1
+:foundations/linux_foundation/valkey,Morocco,0.11,1
+:foundations/linux_foundation/valkey,Vietnam,0.11,1
+:companies/cockroachlabs/cockroachdb,United States,588.51,48
+:companies/cockroachlabs/cockroachdb,Canada,125.88,10
+:companies/cockroachlabs/cockroachdb,India,53.95,16
+:companies/cockroachlabs/cockroachdb,United Kingdom,36.57,4
+:companies/cockroachlabs/cockroachdb,Japan,2.01,2
+:companies/cockroachlabs/cockroachdb,China,1.27,2
+:companies/cockroachlabs/cockroachdb,Netherlands,1,1
+:companies/cockroachlabs/cockroachdb,Ghana,0.88,1
+:companies/cockroachlabs/cockroachdb,Uzbekistan,0.63,1
+:companies/cockroachlabs/cockroachdb,Slovenia,0.61,1
+:companies/cockroachlabs/cockroachdb,Australia,0.47,1
+:companies/cockroachlabs/cockroachdb,Russia,0.38,2
+:companies/cockroachlabs/cockroachdb,Switzerland,0.31,1
+:companies/cockroachlabs/cockroachdb,Turkey,0.23,1
+:companies/cockroachlabs/cockroachdb,Belgium,0.19,1
+:companies/cockroachlabs/cockroachdb,Poland,0.16,1
+:companies/cockroachlabs/cockroachdb,Belarus,0.13,1
+:companies/cockroachlabs/cockroachdb,Morocco,0.05,1
+:companies/cockroachlabs/cockroachdb,Pakistan,0.05,1
+:companies/soundcloud/prometheus,Germany,351.63,51
+:companies/soundcloud/prometheus,United Kingdom,246.62,19
+:companies/soundcloud/prometheus,United States,126.19,60
+:companies/soundcloud/prometheus,Hungary,72.7,2
+:companies/soundcloud/prometheus,Belgium,47.73,2
+:companies/soundcloud/prometheus,Norway,44.09,2
+:companies/soundcloud/prometheus,India,34.53,38
+:companies/soundcloud/prometheus,Netherlands,30.79,12
+:companies/soundcloud/prometheus,Brazil,28.78,5
+:companies/soundcloud/prometheus,China,19.87,23
+:companies/soundcloud/prometheus,Canada,12.06,12
+:companies/soundcloud/prometheus,Australia,11.92,8
+:companies/soundcloud/prometheus,Switzerland,8.9,11
+:companies/soundcloud/prometheus,France,8.32,16
+:companies/soundcloud/prometheus,Spain,5.16,10
+:companies/soundcloud/prometheus,Japan,3.6,5
+:companies/soundcloud/prometheus,Nigeria,3.49,5
+:companies/soundcloud/prometheus,Russia,3.42,8
+:companies/soundcloud/prometheus,Lithuania,3.38,2
+:companies/soundcloud/prometheus,Portugal,3.29,5
+:companies/soundcloud/prometheus,Czech Rep.,2.79,4
+:companies/soundcloud/prometheus,Iran,2.2,4
+:companies/soundcloud/prometheus,Pakistan,2.09,3
+:companies/soundcloud/prometheus,Ukraine,1.67,4
+:companies/soundcloud/prometheus,Indonesia,1.43,2
+:companies/soundcloud/prometheus,Argentina,1.08,3
+:companies/soundcloud/prometheus,Korea,1.01,4
+:companies/soundcloud/prometheus,Egypt,0.9,2
+:companies/soundcloud/prometheus,Sweden,0.87,2
+:companies/soundcloud/prometheus,Finland,0.83,2
+:companies/soundcloud/prometheus,Poland,0.7,2
+:companies/soundcloud/prometheus,Vietnam,0.5,2
+:companies/soundcloud/prometheus,New Zealand,0.49,2
+:companies/soundcloud/prometheus,Italy,0.38,2
+:companies/soundcloud/prometheus,Bangladesh,0.38,1
+:companies/soundcloud/prometheus,Austria,0.37,1
+:companies/soundcloud/prometheus,Thailand,0.37,1
+:companies/soundcloud/prometheus,Uzbekistan,0.36,1
+:companies/soundcloud/prometheus,Estonia,0.32,1
+:companies/soundcloud/prometheus,Serbia,0.27,1
+:companies/soundcloud/prometheus,Paraguay,0.26,1
+:companies/soundcloud/prometheus,Israel,0.24,1
+:companies/soundcloud/prometheus,Slovenia,0.24,1
+:companies/soundcloud/prometheus,Colombia,0.21,1
+:companies/soundcloud/prometheus,Latvia,0.19,1
+:companies/soundcloud/prometheus,Nauru,0.13,1
+:companies/soundcloud/prometheus,Turkey,0.07,1
+:companies/soundcloud/prometheus,Morocco,0.07,1
+:companies/redis/redis,Bulgaria,206.91,14
+:companies/redis/redis,United States,171.18,69
+:companies/redis/redis,China,53.57,34
+:companies/redis/redis,Portugal,49.82,4
+:companies/redis/redis,Israel,24.74,9
+:companies/redis/redis,Germany,21.97,16
+:companies/redis/redis,India,14.65,24
+:companies/redis/redis,Korea,10.16,14
+:companies/redis/redis,Turkey,9.2,3
+:companies/redis/redis,Canada,8.97,11
+:companies/redis/redis,France,8.06,11
+:companies/redis/redis,Singapore,7.31,4
+:companies/redis/redis,United Kingdom,6.19,12
+:companies/redis/redis,Netherlands,5.39,7
+:companies/redis/redis,Italy,5.12,7
+:companies/redis/redis,Japan,4.46,4
+:companies/redis/redis,Brazil,3.47,6
+:companies/redis/redis,Spain,3.37,5
+:companies/redis/redis,Russia,2.8,6
+:companies/redis/redis,Pakistan,2.5,3
+:companies/redis/redis,Finland,1.95,2
+:companies/redis/redis,Uzbekistan,1.89,1
+:companies/redis/redis,Sweden,1.79,3
+:companies/redis/redis,Australia,1.69,4
+:companies/redis/redis,Austria,1.23,2
+:companies/redis/redis,Argentina,1.18,3
+:companies/redis/redis,Switzerland,1.15,4
+:companies/redis/redis,Armenia,1.08,1
+:companies/redis/redis,Cyprus,1.06,2
+:companies/redis/redis,Norway,1.01,2
+:companies/redis/redis,Estonia,0.9,2
+:companies/redis/redis,Ethiopia,0.74,1
+:companies/redis/redis,Ghana,0.73,1
+:companies/redis/redis,Madagascar,0.72,1
+:companies/redis/redis,Bangladesh,0.72,1
+:companies/redis/redis,Antarctica,0.65,1
+:companies/redis/redis,Ireland,0.54,1
+:companies/redis/redis,Nepal,0.49,1
+:companies/redis/redis,Ecuador,0.4,1
+:companies/redis/redis,Poland,0.4,1
+:companies/redis/redis,Slovakia,0.39,1
+:companies/redis/redis,New Zealand,0.39,1
+:companies/redis/redis,Tajikistan,0.35,1
+:companies/redis/redis,Ukraine,0.31,2
+:companies/redis/redis,United Arab Emirates,0.29,1
+:companies/redis/redis,Czech Rep.,0.27,1
+:companies/redis/redis,Morocco,0.09,1
+:companies/cratedb/cratedb,Austria,66.68,5
+:companies/cratedb/cratedb,Canada,31.98,1
+:companies/cratedb/cratedb,Germany,31.81,7
+:companies/cratedb/cratedb,France,17.3,2
+:companies/cratedb/cratedb,Bosnia and Herz.,11.99,1
+:companies/cratedb/cratedb,Denmark,10.61,2
+:companies/cratedb/cratedb,United States,7.91,5
+:companies/cratedb/cratedb,Spain,7.7,1
+:companies/cratedb/cratedb,Thailand,2.54,1
+:companies/cratedb/cratedb,New Zealand,1.73,1
+:companies/cratedb/cratedb,Turkey,0.19,1
+:companies/cratedb/cratedb,Czech Rep.,0.09,1
+:companies/cratedb/cratedb,India,0.07,1
+:companies/cratedb/cratedb,Mexico,0.06,1
+:companies/cratedb/cratedb,United Kingdom,0.02,1
+:companies/yugabyte/yugabytedb,India,182.5,29
+:companies/yugabyte/yugabytedb,United States,120.16,26
+:companies/yugabyte/yugabytedb,Canada,8.9,9
+:companies/yugabyte/yugabytedb,Japan,5.7,2
+:companies/yugabyte/yugabytedb,Germany,2.71,1
+:companies/yugabyte/yugabytedb,United Kingdom,1.57,2
+:companies/yugabyte/yugabytedb,Switzerland,0.97,2
+:companies/yugabyte/yugabytedb,Sweden,0.39,1
+:companies/yugabyte/yugabytedb,Belgium,0.33,1
+:companies/yugabyte/yugabytedb,Armenia,0.33,1
+:companies/yugabyte/yugabytedb,Italy,0.12,1
+:companies/yugabyte/yugabytedb,Ukraine,0.12,1
+:companies/yugabyte/yugabytedb,Netherlands,0.1,1
+:companies/yugabyte/yugabytedb,Australia,0.06,1
+:companies/tigerdata/timescaledb,United States,124.38,27
+:companies/tigerdata/timescaledb,Germany,123.92,12
+:companies/tigerdata/timescaledb,Brazil,20.16,6
+:companies/tigerdata/timescaledb,Spain,19.06,10
+:companies/tigerdata/timescaledb,Sweden,16.4,2
+:companies/tigerdata/timescaledb,United Kingdom,14.27,6
+:companies/tigerdata/timescaledb,Austria,11.41,3
+:companies/tigerdata/timescaledb,India,8.04,5
+:companies/tigerdata/timescaledb,Turkey,5.24,2
+:companies/tigerdata/timescaledb,Canada,3.52,3
+:companies/tigerdata/timescaledb,Switzerland,3.2,3
+:companies/tigerdata/timescaledb,Cyprus,2.64,1
+:companies/tigerdata/timescaledb,Korea,2.16,1
+:companies/tigerdata/timescaledb,France,1.76,3
+:companies/tigerdata/timescaledb,China,1.57,4
+:companies/tigerdata/timescaledb,Australia,1.34,4
+:companies/tigerdata/timescaledb,Czech Rep.,1.13,2
+:companies/tigerdata/timescaledb,Portugal,0.93,2
+:companies/tigerdata/timescaledb,Latvia,0.84,3
+:companies/tigerdata/timescaledb,Poland,0.83,2
+:companies/tigerdata/timescaledb,Ukraine,0.76,2
+:companies/tigerdata/timescaledb,Netherlands,0.69,3
+:companies/tigerdata/timescaledb,Denmark,0.61,2
+:companies/tigerdata/timescaledb,Russia,0.51,2
+:companies/tigerdata/timescaledb,Bangladesh,0.35,1
+:companies/tigerdata/timescaledb,Japan,0.33,1
+:companies/tigerdata/timescaledb,Greece,0.31,1
+:companies/tigerdata/timescaledb,Israel,0.24,1
+:companies/tigerdata/timescaledb,Iran,0.21,1
+:companies/tigerdata/timescaledb,Indonesia,0.17,1
+:companies/tigerdata/timescaledb,United Arab Emirates,0.1,1
+:companies/vk/tarantool,Russia,180.57,21
+:companies/vk/tarantool,United Kingdom,27.39,2
+:companies/vk/tarantool,Belarus,13.8,1
+:companies/vk/tarantool,Switzerland,3.14,1
+:companies/vk/tarantool,Philippines,0.95,1
+:companies/vk/tarantool,Bulgaria,0.29,1
+:companies/vk/tarantool,India,0.26,1
+:companies/vk/tarantool,Germany,0.04,1
+:companies/yandex/ydb,Russia,272.99,52
+:companies/yandex/ydb,Netherlands,167.27,10
+:companies/yandex/ydb,Serbia,152.42,7
+:companies/yandex/ydb,United States,51.94,2
+:companies/yandex/ydb,Israel,18.37,1
+:companies/yandex/ydb,Armenia,16.24,1
+:companies/yandex/ydb,Belarus,11.74,1
+:companies/yandex/ydb,Germany,7.74,3
+:companies/yandex/ydb,Thailand,5.91,1
+:companies/yandex/ydb,Iran,0.71,1
+:companies/yandex/ydb,Switzerland,0.64,1
+:companies/yandex/ydb,Kazakhstan,0.22,1
+:companies/qdrant/qdrant,Germany,196.07,22
+:companies/qdrant/qdrant,Netherlands,82.75,6
+:companies/qdrant/qdrant,United States,32.43,15
+:companies/qdrant/qdrant,India,29.08,26
+:companies/qdrant/qdrant,Hungary,16.04,3
+:companies/qdrant/qdrant,China,10.62,16
+:companies/qdrant/qdrant,Spain,6.66,3
+:companies/qdrant/qdrant,United Kingdom,4.02,10
+:companies/qdrant/qdrant,Greece,3.52,3
+:companies/qdrant/qdrant,Bangladesh,3.41,1
+:companies/qdrant/qdrant,Bulgaria,3.11,1
+:companies/qdrant/qdrant,Poland,2.59,3
+:companies/qdrant/qdrant,Indonesia,1.84,2
+:companies/qdrant/qdrant,France,1.83,5
+:companies/qdrant/qdrant,Turkey,1.66,2
+:companies/qdrant/qdrant,Japan,1.52,1
+:companies/qdrant/qdrant,Russia,1.45,2
+:companies/qdrant/qdrant,Italy,1.34,1
+:companies/qdrant/qdrant,Ireland,1.31,1
+:companies/qdrant/qdrant,Australia,1.3,2
+:companies/qdrant/qdrant,Korea,0.69,2
+:companies/qdrant/qdrant,Portugal,0.59,1
+:companies/qdrant/qdrant,Belgium,0.56,1
+:companies/qdrant/qdrant,Malaysia,0.54,1
+:companies/qdrant/qdrant,United Arab Emirates,0.51,1
+:companies/qdrant/qdrant,Israel,0.47,1
+:companies/qdrant/qdrant,Vietnam,0.4,1
+:companies/qdrant/qdrant,Cyprus,0.34,2
+:companies/qdrant/qdrant,Romania,0.3,1
+:companies/qdrant/qdrant,Singapore,0.19,1
+:companies/qdrant/qdrant,Canada,0.19,1
+:companies/qdrant/qdrant,Colombia,0.15,1
+:companies/qdrant/qdrant,Morocco,0.04,1
+:companies/duckdb/duckdb,Netherlands,562.35,35
+:companies/duckdb/duckdb,United States,133.77,153
+:companies/duckdb/duckdb,Germany,46.85,40
+:companies/duckdb/duckdb,France,37.47,22
+:companies/duckdb/duckdb,China,22.74,49
+:companies/duckdb/duckdb,Australia,16.2,18
+:companies/duckdb/duckdb,United Kingdom,12.95,35
+:companies/duckdb/duckdb,Spain,12.46,9
+:companies/duckdb/duckdb,Estonia,9.63,1
+:companies/duckdb/duckdb,Canada,9.58,14
+:companies/duckdb/duckdb,Switzerland,7.06,10
+:companies/duckdb/duckdb,Brazil,6.75,10
+:companies/duckdb/duckdb,India,6.28,17
+:companies/duckdb/duckdb,Japan,6.24,10
+:companies/duckdb/duckdb,Finland,3.8,3
+:companies/duckdb/duckdb,Belgium,2.81,9
+:companies/duckdb/duckdb,Russia,2.54,5
+:companies/duckdb/duckdb,Austria,2.17,5
+:companies/duckdb/duckdb,New Caledonia,2.15,1
+:companies/duckdb/duckdb,Italy,2.09,6
+:companies/duckdb/duckdb,Iran,2.01,1
+:companies/duckdb/duckdb,Denmark,1.84,5
+:companies/duckdb/duckdb,United Arab Emirates,1.83,2
+:companies/duckdb/duckdb,Israel,1.77,4
+:companies/duckdb/duckdb,Czech Rep.,1.75,3
+:companies/duckdb/duckdb,Poland,1.66,6
+:companies/duckdb/duckdb,Norway,1.59,2
+:companies/duckdb/duckdb,Luxembourg,1.43,1
+:companies/duckdb/duckdb,Sweden,1.06,5
+:companies/duckdb/duckdb,Korea,0.9,2
+:companies/duckdb/duckdb,Slovenia,0.72,1
+:companies/duckdb/duckdb,Greece,0.66,1
+:companies/duckdb/duckdb,Egypt,0.61,2
+:companies/duckdb/duckdb,Georgia,0.57,1
+:companies/duckdb/duckdb,Iceland,0.54,1
+:companies/duckdb/duckdb,Vietnam,0.53,2
+:companies/duckdb/duckdb,Ukraine,0.42,2
+:companies/duckdb/duckdb,South Africa,0.42,2
+:companies/duckdb/duckdb,Malaysia,0.34,1
+:companies/duckdb/duckdb,New Zealand,0.32,1
+:companies/duckdb/duckdb,Serbia,0.3,1
+:companies/duckdb/duckdb,Portugal,0.29,2
+:companies/duckdb/duckdb,Uruguay,0.27,1
+:companies/duckdb/duckdb,Turkey,0.25,1
+:companies/duckdb/duckdb,Hungary,0.2,1
+:companies/duckdb/duckdb,Argentina,0.2,1
+:companies/duckdb/duckdb,Peru,0.19,1
+:companies/duckdb/duckdb,Indonesia,0.18,2
+:companies/duckdb/duckdb,Chile,0.18,1
+:companies/duckdb/duckdb,Thailand,0.18,1
+:companies/duckdb/duckdb,Singapore,0.12,1
+:companies/duckdb/duckdb,Nigeria,0.12,1
+:companies/duckdb/duckdb,Mexico,0.09,1
+:companies/duckdb/duckdb,Ireland,0.09,1
+:companies/duckdb/duckdb,Colombia,0.09,1
+:companies/duckdb/duckdb,Bangladesh,0.09,1
+:companies/duckdb/duckdb,Croatia,0.07,1
+:companies/surrealdb/surrealdb,United Kingdom,128.71,13
+:companies/surrealdb/surrealdb,Korea,77.95,1
+:companies/surrealdb/surrealdb,Netherlands,76.98,10
+:companies/surrealdb/surrealdb,Japan,15.28,2
+:companies/surrealdb/surrealdb,Germany,13.63,16
+:companies/surrealdb/surrealdb,United States,10.23,19
+:companies/surrealdb/surrealdb,France,5.5,4
+:companies/surrealdb/surrealdb,Australia,3.45,4
+:companies/surrealdb/surrealdb,Armenia,3.04,1
+:companies/surrealdb/surrealdb,Canada,2.99,7
+:companies/surrealdb/surrealdb,India,2.94,7
+:companies/surrealdb/surrealdb,China,1.64,4
+:companies/surrealdb/surrealdb,Turkey,1.46,2
+:companies/surrealdb/surrealdb,Austria,1.44,4
+:companies/surrealdb/surrealdb,Kenya,1.23,1
+:companies/surrealdb/surrealdb,Brazil,1.18,3
+:companies/surrealdb/surrealdb,Nigeria,1.03,1
+:companies/surrealdb/surrealdb,Singapore,0.81,1
+:companies/surrealdb/surrealdb,Russia,0.77,1
+:companies/surrealdb/surrealdb,Switzerland,0.76,2
+:companies/surrealdb/surrealdb,Mexico,0.69,2
+:companies/surrealdb/surrealdb,New Zealand,0.65,2
+:companies/surrealdb/surrealdb,Czech Rep.,0.55,2
+:companies/surrealdb/surrealdb,Poland,0.52,1
+:companies/surrealdb/surrealdb,Ukraine,0.45,1
+:companies/surrealdb/surrealdb,Spain,0.45,1
+:companies/surrealdb/surrealdb,Panama,0.44,1
+:companies/surrealdb/surrealdb,Egypt,0.43,1
+:companies/surrealdb/surrealdb,Latvia,0.38,1
+:companies/surrealdb/surrealdb,Hungary,0.37,1
+:companies/surrealdb/surrealdb,Dem. Rep. Congo,0.35,1
+:companies/surrealdb/surrealdb,Tanzania,0.32,1
+:companies/surrealdb/surrealdb,Luxembourg,0.3,1
+:companies/surrealdb/surrealdb,Italy,0.29,1
+:companies/surrealdb/surrealdb,Bangladesh,0.22,1
+:companies/surrealdb/surrealdb,Denmark,0.08,1
+:companies/elastic/elasticsearch,United States,407.48,74
+:companies/elastic/elasticsearch,United Kingdom,218.32,23
+:companies/elastic/elasticsearch,Germany,205.37,18
+:companies/elastic/elasticsearch,Canada,126.77,17
+:companies/elastic/elasticsearch,Netherlands,86.67,13
+:companies/elastic/elasticsearch,Sweden,56.84,10
+:companies/elastic/elasticsearch,Italy,55.69,6
+:companies/elastic/elasticsearch,Australia,50.98,6
+:companies/elastic/elasticsearch,Réunion,49.21,1
+:companies/elastic/elasticsearch,Spain,46.82,10
+:companies/elastic/elasticsearch,Greece,39.91,5
+:companies/elastic/elasticsearch,France,39.69,11
+:companies/elastic/elasticsearch,Poland,38.35,6
+:companies/elastic/elasticsearch,Ireland,20.37,5
+:companies/elastic/elasticsearch,Switzerland,16.92,5
+:companies/elastic/elasticsearch,New Zealand,15.96,1
+:companies/elastic/elasticsearch,India,11.48,11
+:companies/elastic/elasticsearch,China,4.53,10
+:companies/elastic/elasticsearch,Hungary,2.97,1
+:companies/elastic/elasticsearch,Singapore,2.61,1
+:companies/elastic/elasticsearch,Korea,2.45,4
+:companies/elastic/elasticsearch,Colombia,2.42,1
+:companies/elastic/elasticsearch,Chile,2.11,1
+:companies/elastic/elasticsearch,Israel,1.91,5
+:companies/elastic/elasticsearch,Czech Rep.,1.86,5
+:companies/elastic/elasticsearch,Japan,1.62,4
+:companies/elastic/elasticsearch,Turkey,1.12,2
+:companies/elastic/elasticsearch,Pakistan,0.68,3
+:companies/elastic/elasticsearch,South Africa,0.67,1
+:companies/elastic/elasticsearch,Brazil,0.6,3
+:companies/elastic/elasticsearch,Bangladesh,0.59,1
+:companies/elastic/elasticsearch,Norway,0.53,2
+:companies/elastic/elasticsearch,Sri Lanka,0.53,1
+:companies/elastic/elasticsearch,Bulgaria,0.44,1
+:companies/elastic/elasticsearch,Russia,0.24,1
+:companies/elastic/elasticsearch,Belgium,0.23,1
+:companies/elastic/elasticsearch,Portugal,0.11,1
+:companies/scylladb/scylladb,Poland,357.67,22
+:companies/scylladb/scylladb,Israel,290.78,6
+:companies/scylladb/scylladb,Dominican Rep.,108.47,1
+:companies/scylladb/scylladb,Romania,91.7,3
+:companies/scylladb/scylladb,Czech Rep.,59.36,2
+:companies/scylladb/scylladb,Russia,30.2,5
+:companies/scylladb/scylladb,Serbia,21.46,1
+:companies/scylladb/scylladb,Brazil,9.74,2
+:companies/scylladb/scylladb,Hungary,9.16,2
+:companies/scylladb/scylladb,Netherlands,8.98,2
+:companies/scylladb/scylladb,Spain,8.22,1
+:companies/scylladb/scylladb,Greece,6.55,1
+:companies/scylladb/scylladb,United Kingdom,5.42,4
+:companies/scylladb/scylladb,United States,4.88,12
+:companies/scylladb/scylladb,Bulgaria,4.3,1
+:companies/scylladb/scylladb,China,3.85,4
+:companies/scylladb/scylladb,Germany,2.24,4
+:companies/scylladb/scylladb,Australia,1.85,2
+:companies/scylladb/scylladb,Singapore,1.55,2
+:companies/scylladb/scylladb,Canada,1.25,3
+:companies/scylladb/scylladb,Switzerland,0.97,2
+:companies/scylladb/scylladb,Bosnia and Herz.,0.76,1
+:companies/scylladb/scylladb,Indonesia,0.42,1
+:companies/scylladb/scylladb,Bangladesh,0.39,1
+:companies/scylladb/scylladb,Azerbaijan,0.39,1
+:companies/scylladb/scylladb,Ireland,0.28,1
+:companies/scylladb/scylladb,India,0.24,2
+:companies/scylladb/scylladb,Kyrgyzstan,0.2,1
+:companies/scylladb/scylladb,Belgium,0.19,1
+:companies/scylladb/scylladb,Korea,0.15,1
+:companies/scylladb/scylladb,Ukraine,0.12,1
+:companies/scylladb/scylladb,Kenya,0.11,1
+:companies/amazon/opensearch,United States,1611.34,180
+:companies/amazon/opensearch,India,165.92,83
+:companies/amazon/opensearch,China,124.97,22
+:companies/amazon/opensearch,Germany,37.92,33
+:companies/amazon/opensearch,Spain,26.09,9
+:companies/amazon/opensearch,Israel,23.75,2
+:companies/amazon/opensearch,Australia,15.94,10
+:companies/amazon/opensearch,Canada,15.38,9
+:companies/amazon/opensearch,Japan,13.97,10
+:companies/amazon/opensearch,Czech Rep.,12.8,6
+:companies/amazon/opensearch,New Zealand,8.56,7
+:companies/amazon/opensearch,Korea,7.53,12
+:companies/amazon/opensearch,France,5.87,9
+:companies/amazon/opensearch,Russia,3.85,2
+:companies/amazon/opensearch,United Kingdom,3.5,11
+:companies/amazon/opensearch,Italy,2.76,4
+:companies/amazon/opensearch,Vietnam,2.74,3
+:companies/amazon/opensearch,Netherlands,2.36,4
+:companies/amazon/opensearch,Poland,1.94,4
+:companies/amazon/opensearch,Portugal,1.8,4
+:companies/amazon/opensearch,Sri Lanka,1.6,2
+:companies/amazon/opensearch,Norway,1.48,2
+:companies/amazon/opensearch,Switzerland,1.28,4
+:companies/amazon/opensearch,United Arab Emirates,1.2,1
+:companies/amazon/opensearch,Brazil,1.14,3
+:companies/amazon/opensearch,Finland,0.88,1
+:companies/amazon/opensearch,Kazakhstan,0.81,1
+:companies/amazon/opensearch,Denmark,0.69,2
+:companies/amazon/opensearch,Oman,0.69,1
+:companies/amazon/opensearch,Ukraine,0.63,1
+:companies/amazon/opensearch,Sweden,0.62,3
+:companies/amazon/opensearch,Cyprus,0.58,1
+:companies/amazon/opensearch,Thailand,0.56,2
+:companies/amazon/opensearch,Austria,0.45,1
+:companies/amazon/opensearch,Ireland,0.38,1
+:companies/amazon/opensearch,Uzbekistan,0.37,1
+:companies/amazon/opensearch,Colombia,0.27,1
+:companies/amazon/opensearch,Singapore,0.21,1
+:companies/amazon/opensearch,Hungary,0.2,1
+:companies/amazon/opensearch,El Salvador,0.16,1
+:companies/amazon/opensearch,Georgia,0.13,1
+:companies/amazon/opensearch,Morocco,0.09,1
+:companies/amazon/opensearch,Slovakia,0.07,1
+:companies/amazon/opensearch,Egypt,0.07,1
+:companies/yandex/clickhouse,Netherlands,1432.05,46
+:companies/yandex/clickhouse,United States,249.39,125
+:companies/yandex/clickhouse,United Kingdom,78.65,36
+:companies/yandex/clickhouse,Spain,73.61,12
+:companies/yandex/clickhouse,Germany,68.79,37
+:companies/yandex/clickhouse,China,58.56,50
+:companies/yandex/clickhouse,India,58.4,39
+:companies/yandex/clickhouse,Singapore,43.97,12
+:companies/yandex/clickhouse,Russia,25.44,31
+:companies/yandex/clickhouse,Portugal,24.42,11
+:companies/yandex/clickhouse,Canada,17.47,23
+:companies/yandex/clickhouse,Australia,14.42,16
+:companies/yandex/clickhouse,France,12.59,24
+:companies/yandex/clickhouse,Hungary,12.38,2
+:companies/yandex/clickhouse,Israel,11.87,3
+:companies/yandex/clickhouse,Poland,11.79,8
+:companies/yandex/clickhouse,Brazil,9.61,11
+:companies/yandex/clickhouse,New Zealand,5.84,4
+:companies/yandex/clickhouse,Ukraine,5.16,6
+:companies/yandex/clickhouse,Korea,4.07,6
+:companies/yandex/clickhouse,Sweden,4.07,8
+:companies/yandex/clickhouse,Turkey,4.03,6
+:companies/yandex/clickhouse,Japan,3.47,5
+:companies/yandex/clickhouse,Egypt,2.73,4
+:companies/yandex/clickhouse,Switzerland,2.72,8
+:companies/yandex/clickhouse,Romania,2.27,3
+:companies/yandex/clickhouse,Nigeria,2.08,1
+:companies/yandex/clickhouse,Finland,2.06,4
+:companies/yandex/clickhouse,Bulgaria,1.81,2
+:companies/yandex/clickhouse,Belgium,1.75,4
+:companies/yandex/clickhouse,Uruguay,1.55,1
+:companies/yandex/clickhouse,Ireland,1.51,1
+:companies/yandex/clickhouse,Austria,1.42,3
+:companies/yandex/clickhouse,Denmark,1.38,3
+:companies/yandex/clickhouse,United Arab Emirates,1.31,3
+:companies/yandex/clickhouse,Czech Rep.,1.29,7
+:companies/yandex/clickhouse,Croatia,1.1,1
+:companies/yandex/clickhouse,Norway,0.95,2
+:companies/yandex/clickhouse,Uzbekistan,0.8,2
+:companies/yandex/clickhouse,Thailand,0.79,2
+:companies/yandex/clickhouse,Argentina,0.79,3
+:companies/yandex/clickhouse,Italy,0.79,4
+:companies/yandex/clickhouse,Iran,0.76,2
+:companies/yandex/clickhouse,Indonesia,0.5,2
+:companies/yandex/clickhouse,Bangladesh,0.49,1
+:companies/yandex/clickhouse,Estonia,0.48,2
+:companies/yandex/clickhouse,Georgia,0.44,2
+:companies/yandex/clickhouse,Lithuania,0.41,1
+:companies/yandex/clickhouse,Kazakhstan,0.4,2
+:companies/yandex/clickhouse,Ethiopia,0.36,1
+:companies/yandex/clickhouse,Chile,0.36,1
+:companies/yandex/clickhouse,Colombia,0.34,1
+:companies/yandex/clickhouse,Cyprus,0.33,2
+:companies/yandex/clickhouse,Greece,0.31,2
+:companies/yandex/clickhouse,Serbia,0.2,2
+:companies/yandex/clickhouse,Pakistan,0.19,2
+:companies/yandex/clickhouse,Latvia,0.18,1
+:companies/yandex/clickhouse,Bosnia and Herz.,0.13,1
+:companies/yandex/clickhouse,Malaysia,0.13,1
+:companies/yandex/clickhouse,Armenia,0.05,1
+:companies/yandex/clickhouse,Morocco,0.02,1

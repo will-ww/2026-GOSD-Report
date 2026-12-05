@@ -1,0 +1,642 @@
+[
+  {
+    "publisher": "allenai",
+    "country": "United States",
+    "profile": "https://huggingface.co/allenai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "argmaxinc",
+    "country": "United States",
+    "profile": "https://huggingface.co/argmaxinc",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "audio-cpp",
+    "country": "United States",
+    "profile": "https://huggingface.co/audio-cpp",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "BAAI",
+    "country": "China",
+    "profile": "https://huggingface.co/BAAI",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "black-forest-labs",
+    "country": "Germany",
+    "profile": "https://huggingface.co/black-forest-labs",
+    "source": "https://bfl.ai/legal/imprint",
+    "method": "注册主体地址",
+    "basis": "图像模型发布方 BFL GmbH 的公开注册地为德国弗赖堡，另有美国团队。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "ByteDance",
+    "country": "China",
+    "profile": "https://huggingface.co/ByteDance",
+    "source": "https://www.congress.gov/crs_external_products/R/PDF/R46543/R46543.17.pdf",
+    "method": "机构归属资料",
+    "basis": "Bernini 官方仓归属 ByteDance。公开研究资料将其总部列为中国北京，公司管理团队同时分布于多个国家与地区。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "canopylabs",
+    "country": "United States",
+    "profile": "https://huggingface.co/canopylabs",
+    "source": "https://www.linkedin.com/company/canopylabsai",
+    "method": "机构公开资料",
+    "basis": "制作者 Canopy Labs 自有机构主页列出旧金山及 canopylabs.ai。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "CMSManhattan",
+    "country": "United States",
+    "profile": "https://huggingface.co/CMSManhattan",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "Comfy-Org",
+    "country": "United States",
+    "profile": "https://huggingface.co/Comfy-Org",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "coqui",
+    "country": "Germany",
+    "profile": "https://huggingface.co/coqui",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "cross-encoder",
+    "country": "United States",
+    "profile": "https://huggingface.co/cross-encoder",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "deepseek-ai",
+    "country": "China",
+    "profile": "https://huggingface.co/deepseek-ai",
+    "source": "https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html",
+    "method": "发布机构声明",
+    "basis": "DeepSeek 官方协议载明运营主体为杭州深度求索人工智能基础技术研究有限公司及其关联公司。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "depth-anything",
+    "country": "China",
+    "profile": "https://huggingface.co/depth-anything",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "distilbert",
+    "country": "United States",
+    "profile": "https://huggingface.co/distilbert",
+    "source": "https://huggingface.co/distilbert",
+    "method": "维护机构公开资料",
+    "basis": "HF 账号声明由 Hugging Face 的 Transformers 团队维护。沿用报告对 Hugging Face 发布组织的美国标签。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "facebook",
+    "country": "United States",
+    "profile": "https://huggingface.co/facebook",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "Falconsai",
+    "country": "United States",
+    "profile": "https://huggingface.co/Falconsai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "google",
+    "country": "United States",
+    "profile": "https://huggingface.co/google",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "hexgrad",
+    "country": "Unknown",
+    "profile": "https://huggingface.co/hexgrad",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "原表未识别",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "HKUSTAudio",
+    "country": "China",
+    "profile": "https://huggingface.co/HKUSTAudio",
+    "source": "https://ais.hkust.edu.hk/node/2400",
+    "method": "高校发布记录",
+    "basis": "香港科技大学官方说明记录 AudioX 由该校团队发布，香港按中国汇总。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "HuggingFaceVLA",
+    "country": "France",
+    "profile": "https://huggingface.co/HuggingFaceVLA",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "ibm-granite",
+    "country": "United States",
+    "profile": "https://huggingface.co/ibm-granite",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "indobenchmark",
+    "country": "Unknown",
+    "profile": "https://huggingface.co/indobenchmark",
+    "source": "https://github.com/IndoNLP/indonlg",
+    "method": "跨国合作，单一归属待核",
+    "basis": "HF 账号链接 IndoNLP。项目由跨国机构合作，未见唯一的发布主体地域声明。印尼语任务本身不作为定位证据。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "intfloat",
+    "country": "China",
+    "profile": "https://huggingface.co/intfloat",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "jonatasgrosman",
+    "country": "Brazil",
+    "profile": "https://huggingface.co/jonatasgrosman",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "KBlueLeaf",
+    "country": "China",
+    "profile": "https://huggingface.co/KBlueLeaf",
+    "source": "https://kblueleaf.net/",
+    "method": "本人公开工作或学习地点",
+    "basis": "账号本人在公开学术主页标明就读台湾地区的新竹清华大学，并关联 Hugging Face 账号。按报告国家口径归入中国（台湾地区），不推断国籍。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "krea",
+    "country": "United States",
+    "profile": "https://huggingface.co/krea",
+    "source": "https://www.krea.ai/business-terms",
+    "method": "公司公开地址",
+    "basis": "Krea 的企业服务条款列出加利福尼亚州旧金山公司通信地址。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "kyutai",
+    "country": "France",
+    "profile": "https://huggingface.co/kyutai",
+    "source": "https://kyutai.org/index",
+    "method": "机构发布材料",
+    "basis": "Kyutai 官方将该研究实验室的所在地列为巴黎。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "laion",
+    "country": "Germany",
+    "profile": "https://huggingface.co/laion",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "lerobot",
+    "country": "United States",
+    "profile": "https://huggingface.co/lerobot",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "Lightricks",
+    "country": "Israel",
+    "profile": "https://huggingface.co/Lightricks",
+    "source": "https://static.lightricks.com/legal/LTX-Studio%20Terms%20of%20Service%20Individuals.pdf",
+    "method": "公司公开地址",
+    "basis": "Lightricks Ltd. 的 2025 年服务条款明确登记公司地址为以色列耶路撒冷。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "lmstudio-community",
+    "country": "United States",
+    "profile": "https://huggingface.co/lmstudio-community",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "MahmoudAshraf",
+    "country": "Egypt",
+    "profile": "https://huggingface.co/MahmoudAshraf",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "MangoGoes",
+    "country": "China",
+    "profile": "https://huggingface.co/MangoGoes",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "MCG-NJU",
+    "country": "China",
+    "profile": "https://huggingface.co/MCG-NJU",
+    "source": "https://mcg.nju.edu.cn/en/index.html",
+    "method": "高校研究组",
+    "basis": "南京大学媒体计算研究组的大学官网明确列出研究组名称与归属。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "meta-llama",
+    "country": "United States",
+    "profile": "https://huggingface.co/meta-llama",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "microsoft",
+    "country": "United States",
+    "profile": "https://huggingface.co/microsoft",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Human-Rights-Transparency-Report-2025.pdf",
+    "method": "机构年报",
+    "basis": "微软 2025 年透明度报告载明公司总部位于美国华盛顿州雷德蒙德。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "MIT",
+    "country": "United States",
+    "profile": "https://huggingface.co/MIT",
+    "source": "https://sls.csail.mit.edu/archives/root/publications/2021/YuanGong_Interspeech-2021.pdf",
+    "method": "高校发布记录",
+    "basis": "该组织自称麻省理工学院。AST 项目的 MIT 官方论文列出美国马萨诸塞州剑桥的团队地址。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "monologg",
+    "country": "South Korea",
+    "profile": "https://huggingface.co/monologg",
+    "source": "https://github.com/monologg",
+    "method": "账号自报公开地点",
+    "basis": "账号公开开发者主页的 location 栏填有韩国首尔。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "moojink",
+    "country": "United States",
+    "profile": "https://huggingface.co/moojink",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "mudler",
+    "country": "Italy",
+    "profile": "https://huggingface.co/mudler",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "naver-clova-ix",
+    "country": "South Korea",
+    "profile": "https://huggingface.co/naver-clova-ix",
+    "source": "https://www.navercorp.com/company/contact",
+    "method": "机构公开地址",
+    "basis": "NAVER CLOVA 的 Donut 研究归属于 NAVER，官方总部地址在韩国城南市。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "nomic-ai",
+    "country": "United States",
+    "profile": "https://huggingface.co/nomic-ai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "nreimers",
+    "country": "Germany",
+    "profile": "https://huggingface.co/nreimers",
+    "source": "https://www.nils-reimers.de/contact/",
+    "method": "本人公开工作或学习地点",
+    "basis": "账号关联的个人主页公开写明所在地为德国达姆施塔特。仅用作账号地域注解。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "nvidia",
+    "country": "United States",
+    "profile": "https://huggingface.co/nvidia",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "OnomaAIResearch",
+    "country": "South Korea",
+    "profile": "https://huggingface.co/OnomaAIResearch",
+    "source": "https://www.linkedin.com/company/onoma-ai/",
+    "method": "机构公开资料",
+    "basis": "Onoma AI 自有机构资料列出首尔总部和公司网址。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "openai",
+    "country": "United States",
+    "profile": "https://huggingface.co/openai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "openai-community",
+    "country": "United States",
+    "profile": "https://huggingface.co/openai-community",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "openvla",
+    "country": "United States",
+    "profile": "https://huggingface.co/openvla",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "ornith-ai",
+    "country": "United States",
+    "profile": "https://huggingface.co/ornith-ai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "patrickjohncyh",
+    "country": "Singapore",
+    "profile": "https://huggingface.co/patrickjohncyh",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "perplexity-ai",
+    "country": "United States",
+    "profile": "https://huggingface.co/perplexity-ai",
+    "source": "https://www.sec.gov/Archives/edgar/data/1972171/000156761923005521/xslFormDX01/primary_doc.xml",
+    "method": "机构登记材料",
+    "basis": "Perplexity AI, Inc. 向美国证券交易委员会提交的登记文件载明主要营业地为加利福尼亚州旧金山。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "pollen-robotics",
+    "country": "France",
+    "profile": "https://huggingface.co/pollen-robotics",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "pyannote",
+    "country": "France",
+    "profile": "https://huggingface.co/pyannote",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "Qwen",
+    "country": "China",
+    "profile": "https://huggingface.co/Qwen",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "RadixArk",
+    "country": "United States",
+    "profile": "https://huggingface.co/RadixArk",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "sentence-transformers",
+    "country": "United States",
+    "profile": "https://huggingface.co/sentence-transformers",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "stabilityai",
+    "country": "United Kingdom",
+    "profile": "https://huggingface.co/stabilityai",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "Systran",
+    "country": "France",
+    "profile": "https://huggingface.co/Systran",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "timm",
+    "country": "United States",
+    "profile": "https://huggingface.co/timm",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "trl-internal-testing",
+    "country": "United States",
+    "profile": "https://huggingface.co/trl-internal-testing",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  },
+  {
+    "publisher": "Ultralytics",
+    "country": "United States",
+    "profile": "https://huggingface.co/Ultralytics",
+    "source": "https://shop.ultralytics.com/policies/contact-information",
+    "method": "公司公开地址",
+    "basis": "Ultralytics Inc. 官方列出的登记通信地址位于美国马里兰州。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "unsloth",
+    "country": "United States",
+    "profile": "https://huggingface.co/unsloth",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "Wan-AI",
+    "country": "China",
+    "profile": "https://huggingface.co/Wan-AI",
+    "source": "https://www.alibabacloud.com/en/press-room/alibaba-releases-wan2-2-to-uplift-cinematic",
+    "method": "机构发布材料",
+    "basis": "阿里巴巴官方发行公告将 Wan2.2 标作其模型；稿件署名发布地为中国杭州。",
+    "observation": "2026.11.29 期后复核；发布记录和下载保留 2026.06 原值",
+    "in_task_posters": true
+  },
+  {
+    "publisher": "zai-org",
+    "country": "China",
+    "profile": "https://huggingface.co/zai-org",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/42/source/fig-4-2-1_model_landscape_recent_downloads.csv",
+    "method": "报告既有账号映射",
+    "basis": "沿用报告 2026.10.02 冻结底表中同一发布账号的地域字段；这是对六月对象的期后元数据注解。",
+    "observation": "2026.10.02 期后冻结表，2026.11.29 对齐同名账号",
+    "in_task_posters": false
+  }
+]

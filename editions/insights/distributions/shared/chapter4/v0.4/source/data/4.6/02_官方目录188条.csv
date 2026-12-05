@@ -1,0 +1,189 @@
+﻿目录序号,条目,身份,官方主类,官方子类,官方第二路径,技术大类,技术子类,接纳日期,图中工程标签,核验主仓,仓库 ID,项目网站,目录仓库入口
+1,NeuralOperator,生态目录,Modeling,AI for Science and Engineering,,建模,科学与工程计算,,科学计算,neuraloperator/neuraloperator,303828458,https://neuraloperator.github.io/dev/index.html,https://github.com/neuraloperator/neuraloperator
+2,PhysicsNeMo,生态目录,Modeling,AI for Science and Engineering,,建模,科学与工程计算,,,NVIDIA/physicsnemo,593782352,https://developer.nvidia.com/physicsnemo,https://github.com/NVIDIA/physicsnemo
+3,PINA,生态目录,Modeling,AI for Science and Engineering,,建模,科学与工程计算,,,mathLab/PINA,1310859847,https://github.com/mathLab/PINA,https://github.com/mathLab/PINA
+4,Albumentations,目录已归档,Modeling,Computer Vision,,,,,,albumentations-team/albumentations,136265021,https://albumentations.ai/docs/,https://github.com/albumentations-team/albumentations
+5,Anomalib,生态目录,Modeling,Computer Vision,,建模,计算机视觉,,,open-edge-platform/anomalib,423775360,https://anomalib.readthedocs.io/en/latest/,https://github.com/openvinotoolkit/anomalib
+6,DeepInverse,生态目录,Modeling,Computer Vision,,建模,计算机视觉,,,deepinv/deepinv,599950865,https://deepinv.github.io/,https://github.com/deepinv/deepinv
+7,Detectron2,目录已归档,Modeling,Computer Vision,,,,,,facebookresearch/detectron2,206660580,https://detectron2.readthedocs.io/en/latest/,https://github.com/facebookresearch/detectron2
+8,docTR,目录已归档,Modeling,Computer Vision,,,,,,mindee/doctr,327949189,https://mindee.github.io/doctr/,https://github.com/mindee/doctr
+9,Kornia,生态目录,Modeling,Computer Vision,,建模,计算机视觉,,,kornia/kornia,145693916,https://kornia.github.io/,https://github.com/kornia/kornia
+10,Lightly,生态目录,Modeling,Computer Vision,,建模,计算机视觉,,,lightly-ai/lightly,303705119,https://docs.lightly.ai/self-supervised-learning/,https://github.com/lightly-ai/lightly
+11,MMEditing,目录已归档,Modeling,Computer Vision,,,,,,open-mmlab/mmagic,203999962,https://mmagic.readthedocs.io/en/latest/,https://github.com/open-mmlab/mmediting
+12,OpenMMLab,目录已归档,Modeling,Computer Vision,,,,,,open-mmlab,,https://openmmlab.com/,https://github.com/open-mmlab
+13,pystiche,目录已归档,Modeling,Computer Vision,,,,,,pystiche/pystiche,208798287,https://github.com/pystiche/pystiche,https://github.com/pystiche/pystiche
+14,raster-vision,目录已归档,Modeling,Computer Vision,,,,,,azavea/raster-vision,80733109,https://docs.rastervision.io/,https://github.com/azavea/raster-vision
+15,torchvision,生态目录,Modeling,Computer Vision,,建模,计算机视觉,,视觉组件,pytorch/vision,73328905,https://pytorch.org/vision/stable/index.html,https://github.com/pytorch/vision
+16,VISSL,目录已归档,Modeling,Computer Vision,,,,,,facebookresearch/vissl,254462843,https://vissl.ai/,https://github.com/facebookresearch/vissl/graphs/commit-activity
+17,AllenNLP,目录已归档,Modeling,Language,,,,,,allenai/allennlp,91356408,https://allenai.org/allennlp,https://github.com/allenai/allennlp
+18,Flair,目录已归档,Modeling,Language,,,,,,flairNLP/flair,136914524,https://github.com/flairNLP/flair,https://github.com/flairNLP/flair
+19,joeynmt,目录已归档,Modeling,Language,,,,,,joeynmt,,https://joeynmt.readthedocs.io/en/latest/#,https://github.com/joeynmt
+20,LitGPT,生态目录,Modeling,Language,,建模,语言,,,Lightning-AI/litgpt,636372163,https://github.com/Lightning-AI/litgpt,https://github.com/Lightning-AI/litgpt
+21,OpenCompass,生态目录,Modeling,Language,,建模,语言,,模型评测,open-compass/opencompass,654124617,https://opencompass.org.cn/home,https://github.com/open-compass/opencompass
+22,ParlAI,目录已归档,Modeling,Language,,,,,,facebookresearch/ParlAI,89266735,https://parl.ai/,https://github.com/facebookresearch/ParlAI
+23,PyTorch-NLP,目录已归档,Modeling,Language,,,,,,PetrochukM/PyTorch-NLP,122806629,https://pytorchnlp.readthedocs.io/en/latest/,https://github.com/PetrochukM/PyTorch-NLP
+24,TextBrewer,目录已归档,Modeling,Language,,,,,,airaria/TextBrewer,242953089,http://textbrewer.hfl-rc.com/,https://github.com/airaria/TextBrewer
+25,torchtune,目录已归档,Modeling,Language,,,,,,meta-pytorch/torchtune,707869465,https://pytorch.org/torchtune/stable/index.html,https://github.com/pytorch/torchtune
+26,torchtext,目录已归档,Modeling,Language,,,,,,pytorch/text,76210069,https://pytorch.org/text/stable/index.html,https://github.com/pytorch/text
+27,Transformers,生态目录,Modeling,Language,,建模,语言,,,huggingface/transformers,155220641,https://huggingface.co/transformers,https://github.com/huggingface/transformers
+28,DGL,目录已归档,Modeling,Specialized,,,,,,dmlc/dgl,130375797,https://www.dgl.ai/,https://github.com/dmlc/dgl/
+29,Diffusers,生态目录,Modeling,Specialized,,建模,专门领域,,,huggingface/diffusers,498011141,https://huggingface.co/docs/diffusers/index,https://github.com/huggingface/diffusers
+30,L5Kit,目录已归档,Modeling,Specialized,,,,,,woven-by-toyota/l5kit,273358581,https://woven-planet.github.io/l5kit/,https://github.com/woven-planet/l5kit
+31,PyPose,目录已归档,Modeling,Specialized,,,,,,pypose/pypose,427079067,https://pypose.org/,https://github.com/pypose/pypose
+32,PyPOTS,生态目录,Modeling,Specialized,,建模,专门领域,,,WenjieDu/PyPOTS,475477908,https://pypots.com/,https://github.com/WenjieDu/PyPOTS
+33,PyTorchVideo,目录已归档,Modeling,Specialized,,,,,,facebookresearch/pytorchvideo,346138085,https://pytorchvideo.org/,https://github.com/facebookresearch/pytorchvideo
+34,SimulAI,目录已归档,Modeling,Specialized,,,,,,IBM/simulai,561364034,https://ibm.github.io/simulai/,https://github.com/IBM/simulai
+35,torchaudio,生态目录,Modeling,Specialized,,建模,专门领域,,,pytorch/audio,90321822,https://pytorch.org/audio/stable/index.html,https://github.com/pytorch/audio
+36,torchrec,生态目录,Modeling,Specialized,,建模,专门领域,,,meta-pytorch/torchrec,385408663,https://pytorch.org/torchrec/,https://github.com/pytorch/torchrec
+37,torchgeo,生态目录,Modeling,Specialized,,建模,专门领域,,,torchgeo/torchgeo,369428935,https://www.osgeo.org/projects/torchgeo/,https://github.com/torchgeo/torchgeo
+38,Clinica DL,目录已归档,Modeling,Medical & Biology,,,,,,aramis-lab/clinicadl,197020652,https://clinicadl.readthedocs.io/en/latest/,https://github.com/aramis-lab/clinicadl
+39,FuseMedML,目录已归档,Modeling,Medical & Biology,,,,,,BiomedSciAI/fuse-med-ml,379590754,https://pytorch.org/ecosystem/,https://github.com/BiomedSciAI/fuse-med-ml
+40,GaNDLF,目录已归档,Modeling,Medical & Biology,,,,,,mlcommons/GaNDLF,342691278,https://www.nature.com/articles/s44172-023-00066-3,https://github.com/mlcommons/gandlf
+41,MONAI,生态目录,Modeling,Medical & Biology,,建模,医学与生命科学,,医学影像,Project-MONAI/MONAI,214485001,https://monai.io/,https://github.com/Project-MONAI
+42,TIAToolbox,生态目录,Modeling,Medical & Biology,,建模,医学与生命科学,,,TissueImageAnalytics/tiatoolbox,267705904,https://warwick.ac.uk/fac/cross_fac/tia/,https://github.com/TissueImageAnalytics/tiatoolbox
+43,torchdrug,目录已归档,Modeling,Medical & Biology,,,,,,DeepGraphLearning/torchdrug,394517440,https://torchdrug.ai/,https://github.com/DeepGraphLearning/torchdrug
+44,TorchIO,生态目录,Modeling,Medical & Biology,,建模,医学与生命科学,,,TorchIO-project/torchio,224148738,http://www.torchio.org/,https://github.com/fepegar/torchio
+45,AdverTorch,目录已归档,Modeling,Adversarial & Robustness,,,,,,BorealisAI/advertorch,159734547,https://advertorch.readthedocs.io/en/latest/,https://github.com/BorealisAI/advertorch
+46,Captum,生态目录,Modeling,Adversarial & Robustness,,建模,对抗与鲁棒性,,,meta-pytorch/captum,204734444,https://captum.ai/docs/introduction.html,https://github.com/pytorch/captum
+47,Ensemble-Pytorch,目录已归档,Modeling,Adversarial & Robustness,,,,,,TorchEnsemble-Community/Ensemble-Pytorch,207798725,https://ensemble-pytorch.readthedocs.io/,https://github.com/TorchEnsemble-Community/Ensemble-Pytorch
+48,pytorchfi,目录已归档,Modeling,Adversarial & Robustness,,,,,,pytorchfi/pytorchfi,184199882,https://pytorchfi.dev/,https://github.com/pytorchfi/pytorchfi
+49,TorchDrift,目录已归档,Modeling,Adversarial & Robustness,,,,,,TorchDrift/TorchDrift,337674742,https://torchdrift.org/,https://github.com/TorchDrift/TorchDrift
+50,MMF,目录已归档,Modeling,Multimodal,,,,,,facebookresearch/mmf,138831170,https://mmf.sh/,https://github.com/facebookresearch/mmf
+51,NeMo,生态目录,Modeling,Multimodal,,建模,多模态,,,NVIDIA-NeMo/Speech,200722670,https://docs.nvidia.com/nemo-framework/user-guide/latest/overview.html,https://github.com/NVIDIA/NeMo
+52,USB,目录已归档,Modeling,Multimodal,,,,,,microsoft/Semi-supervised-learning,488855605,https://usb.readthedocs.io/en/main/,https://github.com/microsoft/Semi-supervised-learning
+53,PyTorch-Points3d,目录已归档,Modeling,3D,,,,,,torch-points3d/torch-points3d,226315888,https://torch-points3d.readthedocs.io/en/latest/,https://github.com/torch-points3d/torch-points3d
+54,PyTorch3D,目录已归档,Modeling,3D,,,,,,facebookresearch/pytorch3d,217433767,https://pytorch3d.org/,https://github.com/facebookresearch/pytorch3d
+55,RoMa,目录已归档,Modeling,3D,,,,,,naver/roma,381220527,https://naver.github.io/roma/,https://github.com/naver/roma
+56,PennyLane,生态目录,Modeling,Quantum,,建模,量子计算,,,PennyLaneAI/pennylane,129936360,https://pennylane.ai/,https://github.com/PennyLaneAI/pennylane
+57,torchrl,生态目录,Modeling,Reinforcement Learning,,建模,强化学习,,,pytorch/rl,454479855,https://pytorch.org/rl/stable/index.html,https://github.com/pytorch/rl
+58,AdaptDL,目录已归档,Training,General,,,,,,petuum/adaptdl,289602346,https://adaptdl.readthedocs.io/en/latest/,https://github.com/petuum/adaptdl
+59,Catalyst,目录已归档,Training,General,,,,,,catalyst-team/catalyst,145385156,https://catalyst-team.com/,https://github.com/catalyst-team/catalyst
+60,ColossalAI,生态目录,Training,General,,训练,通用,,,hpcaitech/ColossalAI,422274596,https://www.colossalai.org/,https://github.com/hpcaitech/ColossalAI
+61,composer,目录已归档,Training,General,,,,,,mosaicml/composer,416157128,http://docs.mosaicml.com/,https://github.com/mosaicml/composer
+62,fastai,生态目录,Training,General,,训练,通用,,,fastai/fastai,102973646,https://docs.fast.ai/,https://github.com/fastai/fastai
+63,Hummingbird,目录已归档,Training,General,,,,,,microsoft/hummingbird,246924744,https://github.com/microsoft/hummingbird,https://github.com/microsoft/hummingbird
+64,Ignite,生态目录,Training,General,,训练,通用,,,pytorch/ignite,111835796,https://pytorch-ignite.ai/,https://github.com/pytorch/ignite
+65,ludwig,目录已归档,Training,General,,,,,,ludwig-ai/ludwig,163346054,https://ludwig.ai/latest/,https://github.com/ludwig-ai/ludwig
+66,Poutyne,目录已归档,Training,General,,,,,,freud14/poutyne,113485248,https://poutyne.org/,https://github.com/GRAAL-Research/poutyne
+67,PyTorch Lightning,生态目录,Training,General,,训练,通用,,,Lightning-AI/pytorch-lightning,178626720,https://lightning.ai/,https://github.com/Lightning-AI/pytorch-lightning
+68,skorch,生态目录,Training,General,,训练,通用,,,skorch-dev/skorch,97533515,https://github.com/skorch-dev/skorch,https://github.com/skorch-dev/skorch
+69,stoke,目录已归档,Training,General,,,,,,StanfordPL/stoke,16772554,https://fidelity.github.io/stoke/,https://github.com/StanfordPL/stoke
+70,torchdistill,目录已归档,Training,General,,,,,,yoshitomo-matsubara/torchdistill,228891845,https://yoshitomo-matsubara.net/torchdistill/,https://github.com/yoshitomo-matsubara/torchdistill
+71,torchdata,生态目录,Training,General,,训练,通用,,,meta-pytorch/data,366851479,https://pytorch.org/data/beta/index.html,https://github.com/pytorch/data
+72,TorchJD,生态目录,Training,General,,训练,通用,,,SimplexLab/TorchJD,809057064,https://torchjd.org/,https://github.com/SimplexLab/TorchJD
+73,TorchMetrics,生态目录,Training,General,,训练,通用,,,Lightning-AI/torchmetrics,323721661,https://lightning.ai/docs/torchmetrics/,https://github.com/Lightning-AI/torchmetrics
+74,Unsloth,生态目录,Training,General,,训练,通用,,,unslothai/unsloth,725205304,https://unsloth.ai/,https://github.com/unslothai/unsloth
+75,baal,目录已归档,Training,Probabilistic & Optimization,,,,,,baal-org/baal,211948492,https://baal.readthedocs.io/,https://github.com/baal-org/baal
+76,BoTorch,生态目录,Training,Probabilistic & Optimization,,训练,概率建模与优化,,,meta-pytorch/botorch,142940093,https://botorch.org/,https://github.com/pytorch/botorch
+77,GPyTorch,生态目录,Training,Probabilistic & Optimization,,训练,概率建模与优化,,,cornellius-gp/gpytorch,93868719,https://arxiv.org/abs/1809.11165,https://github.com/cornellius-gp/gpytorch
+78,Optuna,生态目录,Training,Probabilistic & Optimization,,训练,概率建模与优化,,,optuna/optuna,122299416,https://optuna.org/,https://github.com/optuna/optuna
+79,Pomegranate,目录已归档,Training,Probabilistic & Optimization,,,,,,jmschrei/pomegranate,27089158,https://pomegranate.readthedocs.io/en/latest/,https://github.com/jmschrei/pomegranate
+80,Pyro,目录已归档,Training,Probabilistic & Optimization,,,,,,pyro-ppl/pyro,94506832,https://pyro.ai/,https://github.com/pyro-ppl/pyro
+81,CrypTen,目录已归档,Training,Privacy,,,,,,facebookresearch/CrypTen,202443088,https://crypten.readthedocs.io/en/latest/,https://github.com/facebookresearch/CrypTen
+82,Opacus,生态目录,Training,Privacy,,训练,隐私,,,meta-pytorch/opacus,226441159,https://opacus.ai/,https://github.com/pytorch/opacus
+83,PySyft,目录已归档,Training,Privacy,,,,,,OpenMined/PySyft,97641933,https://www.openmined.org/,https://github.com/OpenMined/PySyft
+84,avalanche,目录已归档,Training,Continuous Learning,,,,,,ContinualAI/avalanche,245145949,http://avalanche.continualai.org/,https://github.com/ContinualAI/avalanche
+85,Renate,目录已归档,Training,Continuous Learning,,,,,,awslabs/Renate,557743180,https://renate.readthedocs.io/en/latest/,https://github.com/awslabs/renate
+86,Flower,生态目录,Training,Federated Learning,,训练,联邦学习,,,flwrlabs/flower,241095326,https://flower.ai/,https://github.com/adap/flower
+87,Substra,目录已归档,Training,Federated Learning,,,,,,Substra,,https://docs.substra.org/,https://github.com/Substra
+88,PFRL,目录已归档,Training,Reinforcement Learning,,,,,,pfnet/pfrl,274629316,https://github.com/pfnet/pfrl,https://github.com/pfnet/pfrl
+89,RLinf,生态目录,Training,Reinforcement Learning,,训练,强化学习,,,RLinf/RLinf,1037741738,https://rlinf.readthedocs.io/,https://github.com/RLinf/RLinf
+90,Stable Baselines3,生态目录,Training,Reinforcement Learning,,训练,强化学习,,,DLR-RM/stable-baselines3,261372860,https://stable-baselines3.readthedocs.io/,https://github.com/DLR-RM/stable-baselines3
+91,PyTorch Geometric,生态目录,Training,Graph,,训练,图学习,,,pyg-team/pytorch_geometric,106024057,https://pyg.org/,https://github.com/pyg-team/pytorch_geometric
+92,PyTorch Geometric Temporal,目录已归档,Training,Graph,,,,,,benedekrozemberczki/pytorch_geometric_temporal,275276531,https://github.com/benedekrozemberczki/pytorch_geometric_temporal,https://github.com/benedekrozemberczki/pytorch_geometric_temporal
+93,PyKale,生态目录,Training,Multimodal,,训练,多模态,,,pykale/pykale,276036730,https://pykale.github.io/,https://github.com/pykale/pykale
+94,PyTorch Metric Learning,目录已归档,Training,Self supervised,,,,,,KevinMusgrave/pytorch-metric-learning,217113590,https://kevinmusgrave.github.io/pytorch-metric-learning/,https://github.com/KevinMusgrave/pytorch-metric-learning
+95,AReaL,生态目录,Training,Distributed,,训练,分布式,,,areal-project/AReaL,937952934,https://github.com/inclusionAI/AReaL,https://github.com/inclusionAI/AReaL
+96,Kubeflow Trainer,生态目录,Training,Distributed,,训练,分布式,,,kubeflow/trainer,95700338,https://www.kubeflow.org/docs/components/trainer/,https://github.com/kubeflow/trainer
+97,verl,生态目录,Training,Distributed,,训练,分布式,,强化学习,verl-project/verl,881221486,https://verl.readthedocs.io/en/latest/,https://github.com/volcengine/verl
+98,TorchQuantum,目录已归档,Training,Quantum,,,,,,mit-han-lab/torchquantum,336063986,https://hanruiwanghw.wixsite.com/torchquantum,https://github.com/mit-han-lab/torchquantum
+99,einops,生态目录,Optimizations,General,,优化,通用,,,arogozhnikov/einops,149832847,https://einops.rocks/,https://github.com/arogozhnikov/einops
+100,higher,目录已归档,Optimizations,General,,,,,,facebookresearch/higher,206856753,https://higher.readthedocs.io/en/latest/.,https://github.com/facebookresearch/higher
+101,ivy,生态目录,Optimizations,General,,优化,通用,,,djl11/ivy,330914717,https://ivy.dev/,https://github.com/ivy-llc/ivy
+102,KTransformers,生态目录,Optimizations,General,,优化,通用,,,kvcache-ai/ktransformers,833984877,https://kvcache-ai.github.io/ktransformers/,https://github.com/kvcache-ai/ktransformers
+103,LitServe,生态目录,Optimizations,General,,优化,通用,,,Lightning-AI/LitServe,730728120,https://lightning.ai/docs/litserve/home,https://github.com/Lightning-AI/LitServe
+104,LMCache,生态目录,Optimizations,General,,优化,通用,,推理缓存,LMCache/LMCache,807305060,https://lmcache.ai/,https://github.com/LMCache/LMCache
+105,Mooncake,生态目录,Optimizations,General,,优化,通用,,,kvcache-ai/Mooncake,819733173,https://kvcache-ai.github.io/Mooncake/,https://github.com/kvcache-ai/Mooncake
+106,neural-compressor,生态目录,Optimizations,General,,优化,通用,,,intel/neural-compressor,281528773,https://intel.github.io/neural-compressor/latest/docs/source/Welcome.html,https://github.com/intel/neural-compressor
+107,ONNX,生态目录,Optimizations,General,,优化,通用,,,onnx/onnx,102692863,https://onnx.ai/,https://github.com/onnx/onnx
+108,Perforated,生态目录,Optimizations,General,,优化,通用,,,PerforatedAI/PerforatedAI,1004380510,https://www.perforatedai.com/,https://github.com/PerforatedAI/PerforatedAI
+109,tensordict,生态目录,Optimizations,General,,优化,通用,,,pytorch/tensordict,554065369,https://pytorch.org/tensordict/stable/index.html,https://github.com/pytorch/tensordict
+110,TensorLy,生态目录,Optimizations,General,,优化,通用,,,tensorly/tensorly,71603727,http://tensorly.org/,https://github.com/tensorly/tensorly
+111,torchao,生态目录,Optimizations,General,,优化,通用,,量化,pytorch/ao,714073518,https://pytorch.org/blog/pytorch-native-architecture-optimization/,https://github.com/pytorch/ao
+112,torcharrow,目录已归档,Optimizations,General,,,,,,pytorch/torcharrow,410996252,https://pytorch.org/torcharrow/beta/index.html,https://github.com/pytorch/torcharrow
+113,Torchopt,目录已归档,Optimizations,General,,,,,,metaopt/torchopt,479489097,https://torchopt.readthedocs.io/en/latest/,https://github.com/metaopt/TorchOpt
+114,TorchServe,目录已归档,Optimizations,General,,,,,,pytorch/serve,212488700,https://github.com/pytorch/serve,https://github.com/pytorch/serve
+115,SGLang,生态目录,Optimizations,General,,优化,通用,,模型推理,sgl-project/sglang,740303686,https://docs.sglang.ai/,https://github.com/sgl-project/sglang
+116,Zeus,生态目录,Optimizations,General,,优化,通用,,,ml-energy/zeus,524510459,https://ml.energy/zeus/,https://github.com/ml-energy/zeus
+117,Depyf,目录已归档,Optimizations,Compilers & Runtimes,,,,,,thuml/depyf,683917057,https://depyf.readthedocs.io/en/latest/,https://github.com/thuml/depyf
+118,FlagGems,生态目录,Optimizations,Compilers & Runtimes,,优化,编译器与运行时,,算子库,flagos-ai/FlagGems,775232941,https://github.com/FlagOpen/FlagGems,https://github.com/FlagOpen/FlagGems
+119,Glow,目录已归档,Optimizations,Compilers & Runtimes,,,,,,pytorch/glow,105281531,https://github.com/pytorch/glow,https://github.com/pytorch/glow
+120,intel-extension-for-pytorch,生态目录,Optimizations,Compilers & Runtimes,,优化,编译器与运行时,,,intel/intel-extension-for-pytorch,256061008,https://intel.github.io/intel-extension-for-pytorch/,https://github.com/intel/intel-extension-for-pytorch
+121,OctoML Profiler,目录已归档,Optimizations,Compilers & Runtimes,,,,,,octoml/octoml-profile,601425509,https://github.com/octoml/octoml-profile,https://github.com/octoml/octoml-profile
+122,ONNX runtime,生态目录,Optimizations,Compilers & Runtimes,,优化,编译器与运行时,,推理运行时,microsoft/onnxruntime,156939672,https://onnxruntime.ai/,https://github.com/microsoft/onnxruntime
+123,PopTorch,目录已归档,Optimizations,Compilers & Runtimes,,,,,,graphcore/poptorch,,https://docs.graphcore.ai/projects/poptorch-user-guide/en/latest/,https://github.com/graphcore/poptorch
+124,Speedster,目录已归档,Optimizations,Compilers & Runtimes,,,,,,nebuly-ai/optimate,458588993,https://www.nebuly.com/,https://github.com/nebuly-ai/optimate/tree/main/optimization/speedster
+125,Torch-TensorRT,生态目录,Optimizations,Compilers & Runtimes,,优化,编译器与运行时,,,pytorch/TensorRT,246634306,https://pytorch.org/TensorRT/,https://github.com/pytorch/TensorRT
+126,PyTorchXLA,生态目录,Optimizations,Compilers & Runtimes,,优化,编译器与运行时,,,pytorch/xla,156293205,https://pytorch.org/xla/release/2.1/index.html,https://github.com/pytorch/xla
+127,accelerate,生态目录,Optimizations,MLOps,,优化,机器学习工程,,,huggingface/accelerate,308638334,https://huggingface.co/docs/accelerate/index,https://github.com/huggingface/accelerate
+128,Clear ML,生态目录,Optimizations,MLOps,,优化,机器学习工程,,,clearml/clearml,191126383,https://clear.ml/,https://github.com/allegroai/clearml
+129,Determined,目录已归档,Optimizations,MLOps,,,,,,determined-ai/determined,253846879,https://determined.ai/,https://github.com/determined-ai/determined
+130,Feast,生态目录,Optimizations,MLOps,,优化,机器学习工程,,,feast-dev/feast,161133770,https://feast.dev/,https://github.com/feast-dev/feast
+131,forte,目录已归档,Optimizations,MLOps,,,,,,asyml/forte,201518876,https://github.com/asyml/forte,https://github.com/asyml/forte
+132,Hydra,生态目录,Optimizations,MLOps,,优化,机器学习工程,,,hydra-ecosystem/hydra,191632914,https://hydra.cc/,https://github.com/facebookresearch/hydra
+133,Kubetorch,生态目录,Optimizations,MLOps,,优化,机器学习工程,,,run-house/kubetorch,490725794,https://github.com/run-house/kubetorch,https://github.com/run-house/kubetorch
+134,padl,目录已归档,Optimizations,MLOps,,,,,,lf1-io/padl,391161592,https://lf1-io.github.io/padl/latest/,https://github.com/lf1-io/padl
+135,Polyaxon,目录已归档,Optimizations,MLOps,,,,,,polyaxon/polyaxon,77383688,https://polyaxon.com/,https://github.com/polyaxon/polyaxon
+136,FairScale,生态目录,Optimizations,Distributed,,优化,分布式,,,facebookresearch/fairscale,277899703,https://github.com/facebookresearch/fairscale,https://github.com/facebookresearch/fairscale
+137,Horovod,目录已归档,Optimizations,Distributed,,,,,,horovod/horovod,99846383,http://horovod.ai/,https://github.com/horovod/horovod
+138,PyTorch,基金会托管,PyTorch Projects,Foundation,Training / General,训练,通用,2022-09-07,张量与自动微分,pytorch/pytorch,65600975,https://pytorch.org/,https://github.com/pytorch/pytorch
+139,DeepSpeed,基金会托管,PyTorch Projects,Foundation,Optimizations / Distributed,优化,分布式,2025-04-08,大规模训练,deepspeedai/DeepSpeed,235860204,https://www.deepspeed.ai/,https://github.com/deepspeedai/DeepSpeed
+140,Ray,基金会托管,PyTorch Projects,Foundation,Optimizations / Distributed,优化,分布式,2025-09-01,任务调度,ray-project/ray,71932349,https://github.com/ray-project/ray,https://github.com/ray-project/ray
+141,vLLM,基金会托管,PyTorch Projects,Foundation,Optimizations / General,优化,通用,2025-04-08,模型推理,vllm-project/vllm,599547518,https://github.com/vllm-project/vllm,https://github.com/vllm-project/vllm
+142,Helion,基金会托管,PyTorch Projects,Foundation,Optimizations / Compilers & Runtimes,优化,编译器与运行时,2026-04-07,算子编写,pytorch/helion,970899748,https://helionlang.com/,https://github.com/pytorch/helion
+143,Safetensors,基金会托管,PyTorch Projects,Foundation,Optimizations / MLOps,优化,机器学习工程,2026-04-08,权重存取,safetensors/safetensors,540033828,https://huggingface.co/docs/safetensors,https://github.com/huggingface/safetensors
+144,Advanced Micro Devices (AMD) (member),会员,PyTorch Members,Platinum,,,,,,,,https://amd.com/,
+145,Alibaba Cloud (Singapore) Private LTD (Alibaba Cloud) (member),会员,PyTorch Members,Platinum,,,,,,,,https://www.alibabacloud.com/,
+146,"Amazon Web Services, Inc. (member)",会员,PyTorch Members,Platinum,,,,,,,,https://amazon.com/,
+147,Arm Limited (member),会员,PyTorch Members,Platinum,,,,,,,,https://arm.com/,
+148,Google LLC (member),会员,PyTorch Members,Platinum,,,,,,,,https://google.com/,
+149,"Huawei Technologies Co., Ltd (member)",会员,PyTorch Members,Platinum,,,,,,,,https://huawei.com/,
+150,Shopify (member),会员,PyTorch Members,Platinum,,,,,,,,https://www.shopify.com/,
+151,Intel Corporation (member),会员,PyTorch Members,Platinum,,,,,,,,https://intel.com/,
+152,International Business Machines Corporation (member),会员,PyTorch Members,Platinum,,,,,,,,https://ibm.com/,
+153,Lightning AI (member),会员,PyTorch Members,Platinum,,,,,,,,https://lightning.ai/,
+154,"Meta Platforms, Inc. (member)",会员,PyTorch Members,Platinum,,,,,,,,https://meta.com/,
+155,NVIDIA Corporation (member),会员,PyTorch Members,Platinum,,,,,,,,https://nvidia.com/,
+156,Snowflake Inc. (member),会员,PyTorch Members,Platinum,,,,,,,,https://snowflake.com/,
+157,Dell Technologies (member),会员,PyTorch Members,Gold,,,,,,,,https://delltechnologies.com/,
+158,Hugging Face Inc (member),会员,PyTorch Members,Gold,,,,,,,,https://huggingface.co/,
+159,Microsoft Corporation (member),会员,PyTorch Members,Gold,,,,,,,,https://microsoft.com/,
+160,"Qualcomm, Inc. (member)",会员,PyTorch Members,Gold,,,,,,,,https://qualcomm.com/,
+161,Clockwork.io (member),会员,PyTorch Members,Silver,,,,,,,,https://clockwork.io/,
+162,Emmi AI (member),会员,PyTorch Members,Silver,,,,,,,,https://emmi.ai/,
+163,Graphcore (member),会员,PyTorch Members,Silver,,,,,,,,https://graphcore.ai/,
+164,LightSeek Foundation (member),会员,PyTorch Members,Silver,,,,,,,,https://lightseek.org/,
+165,NIPA (member),会员,PyTorch Members,Silver,,,,,,,,https://nipa.kr/,
+166,Nota Inc. (member),会员,PyTorch Members,Silver,,,,,,,,https://nota.ai/,
+167,Rebellions (member),会员,PyTorch Members,Silver,,,,,,,,https://rebellions.ai/,
+168,Yasp.ai (member),会员,PyTorch Members,Silver,,,,,,,,https://yasp.ai/,
+169,Beijing Academy of Artificial Intelligence aka Zhiyuan Institute (member),会员,PyTorch Members,Associate,,,,,,,,https://baai.ac.cn/,
+170,Carnegie Mellon University (member),会员,PyTorch Members,Associate,,,,,,,,https://cmu.edu/,
+171,Columbia University (member),会员,PyTorch Members,Associate,,,,,,,,https://columbia.edu/,
+172,CommonAI C.I.C. (member),会员,PyTorch Members,Associate,,,,,,,,https://commonai.org/,
+173,Common Crawl Foundation (member),会员,PyTorch Members,Associate,,,,,,,,https://commoncrawl.org/,
+174,Imam Abdulrahman Bin Faisal University (member),会员,PyTorch Members,Associate,,,,,,,,https://iau.edu.sa/,
+175,Instituto Tecnológico de La Piedad (member),会员,PyTorch Members,Associate,,,,,,,,https://piedad.tecnm.mx/,
+176,Messiah University (member),会员,PyTorch Members,Associate,,,,,,,,https://messiah.edu/,
+177,Monash University (member),会员,PyTorch Members,Associate,,,,,,,,https://monash.edu/,
+178,One Fact Foundation (member),会员,PyTorch Members,Associate,,,,,,,,https://onefact.org/,
+179,"PROM, IIT Rajasthan (member)",会员,PyTorch Members,Associate,,,,,,,,https://iitj.ac.in/,
+180,Rensselaer Polytechnic Institute (member),会员,PyTorch Members,Associate,,,,,,,,https://rpi.edu/,
+181,Siksha 'O' Anusandhan (member),会员,PyTorch Members,Associate,,,,,,,,https://soa.ac.in/,
+182,SKOPOS INDIA FOUNDATION (member),会员,PyTorch Members,Associate,,,,,,,,https://incoban.org/,
+183,Texas A&M University (member),会员,PyTorch Members,Associate,,,,,,,,https://tamu.edu/,
+184,The Iheme Isaac Foundation (member),会员,PyTorch Members,Associate,,,,,,,,https://isaacihemefoundation.org/,
+185,"University of California, Irvine (member)",会员,PyTorch Members,Associate,,,,,,,,https://uci.edu/,
+186,University of Leicester (member),会员,PyTorch Members,Associate,,,,,,,,https://le.ac.uk/,
+187,William Carey University (member),会员,PyTorch Members,Associate,,,,,,,,https://wmcarey.edu/,
+188,World Ethical Data Foundation (member),会员,PyTorch Members,Associate,,,,,,,,https://worldethicaldata.org/,

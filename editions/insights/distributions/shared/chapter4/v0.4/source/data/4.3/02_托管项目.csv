@@ -1,0 +1,226 @@
+﻿全景页,位置,技术板块,技术子类,显示名,CNCF 原名,期末阶段,接纳日期,代表仓,仓库数字 ID,主期月数,满期 OpenRank,满期榜名次,发起沿革,发起方,主仓链接,项目主页,CNCF 统计入口
+1,C01,应用开发,应用定义与镜像构建,Artifact Hub,Artifact Hub,孵化,2020-06-25,artifacthub/hub,233809604,12,31.72,132,未核实为中国发起,,https://github.com/artifacthub/hub,https://artifacthub.io,https://artifacthub.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Backstage,Backstage,孵化,2020-09-08,backstage/backstage,236095576,12,1084.34,8,未核实为中国发起,,https://github.com/backstage/backstage,https://backstage.io/,https://backstage.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Buildpacks,Buildpacks,孵化,2018-10-03,buildpacks/pack,138544269,12,40.37,128,未核实为中国发起,,https://github.com/buildpacks/pack,https://buildpacks.io/,https://buildpacks.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Carvel,Carvel,沙箱,2022-09-14,carvel-dev/ytt,173207060,6,,,未核实为中国发起,,https://github.com/carvel-dev/ytt,https://carvel.dev,https://carvel.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Dalec,Dalec,沙箱,2025-10-08,project-dalec/dalec,651275904,11,,,未核实为中国发起,,https://github.com/project-dalec/dalec,https://project-dalec.github.io/dalec/,https://dalec.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Dapr,Dapr,毕业,2021-11-09,dapr/dapr,192632000,12,201.34,59,未核实为中国发起,,https://github.com/dapr/dapr,https://dapr.io,https://dapr.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Devfile,Devfile,沙箱,2022-01-11,devfile/api,226084465,6,,,未核实为中国发起,,https://github.com/devfile/api,https://devfile.io,https://devfile.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,DevSpace,DevSpace,沙箱,2022-12-13,devspace-sh/devspace,145153231,12,58.09,120,未核实为中国发起,,https://github.com/devspace-sh/devspace,https://devspace.sh,https://devspace.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Helm,Helm,毕业,2018-06-01,helm/helm,43723161,12,393.98,24,未核实为中国发起,,https://github.com/helm/helm,https://helm.sh/,https://helm.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,ko,ko,沙箱,2022-12-14,ko-build/ko,177010499,10,,,未核实为中国发起,,https://github.com/ko-build/ko,https://ko.build/,https://ko.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Konveyor,Konveyor,沙箱,2022-07-26,konveyor/operator,460579961,9,,,未核实为中国发起,,https://github.com/konveyor/operator,https://www.konveyor.io/,https://konveyor.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,KubeVela,KubeVela,孵化,2021-06-22,kubevela/kubevela,276822250,12,109.58,96,中国发起,阿里巴巴发起,https://github.com/kubevela/kubevela,https://kubevela.io,https://kubevela.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,KubeVirt,KubeVirt,孵化,2019-09-06,kubevirt/kubevirt,76686583,12,823.7,11,未核实为中国发起,,https://github.com/kubevirt/kubevirt,https://kubevirt.io/,https://kubevirt.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,KUDO,KUDO,沙箱,2020-06-25,kudobuilder/kudo,158545617,2,,,未核实为中国发起,,https://github.com/kudobuilder/kudo,https://kudo.dev/,https://kudo.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Microcks,Microcks,孵化,2023-06-22,microcks/microcks,31214867,12,73.05,111,未核实为中国发起,,https://github.com/microcks/microcks,https://microcks.io,https://microcks.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,ModelPack,ModelPack,沙箱,2025-05-13,modelpack/model-spec,848790267,10,,,未核实为中国发起,,https://github.com/modelpack/model-spec,https://github.com/modelpack/model-spec,https://modelpack.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Operator Framework,Operator Framework,孵化,2020-07-09,operator-framework/operator-sdk,120650407,10,,,未核实为中国发起,,https://github.com/operator-framework/operator-sdk,https://operatorframework.io/,https://operatorframework.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,ORAS,ORAS,沙箱,2021-07-13,oras-project/oras,162945532,12,77.87,105,未核实为中国发起,,https://github.com/oras-project/oras,https://oras.land/,https://oras.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Podman Desktop,Podman Desktop,沙箱,2025-01-21,podman-desktop/podman-desktop,465844859,12,473.02,18,未核实为中国发起,,https://github.com/podman-desktop/podman-desktop,https://podman-desktop.io/,https://podmandesktop.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Porter,Porter,沙箱,2020-09-08,getporter/porter,155893691,12,38.0,130,未核实为中国发起,,https://github.com/getporter/porter,https://porter.sh/,https://porter.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Radius,Radius,沙箱,2024-04-16,radius-project/radius,340522752,12,270.99,42,未核实为中国发起,,https://github.com/radius-project/radius,https://radapp.io/,https://radius.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Score,Score,沙箱,2024-07-08,score-spec/spec,560046427,6,,,未核实为中国发起,,https://github.com/score-spec/spec,https://score.dev/,https://score.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Serverless Workflow,Serverless Workflow,沙箱,2020-07-14,serverlessworkflow/specification,264246502,9,,,未核实为中国发起,,https://github.com/serverlessworkflow/specification,https://serverlessworkflow.io,https://serverlessworkflow.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Shipwright,Shipwright,沙箱,2024-08-19,shipwright-io/build,238597776,12,30.17,133,未核实为中国发起,,https://github.com/shipwright-io/build,https://shipwright.io,https://shipwrightcncf.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Stacker,Stacker,沙箱,2024-06-19,project-stacker/stacker,112634512,9,,,未核实为中国发起,,https://github.com/project-stacker/stacker,https://stackerbuild.io,https://stacker.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,Telepresence,Telepresence,沙箱,2018-05-15,telepresenceio/telepresence,82933315,12,121.28,88,未核实为中国发起,,https://github.com/telepresenceio/telepresence,https://www.telepresence.io/,https://telepresence.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,VS Code Kubernetes Tools,Visual Studio Code Kubernetes Tools,沙箱,2021-11-09,vscode-kubernetes-tools/vscode-kubernetes-tools,98263285,10,,,未核实为中国发起,,https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools,https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools,https://vscodek8stools.devstats.cncf.io/
+1,C01,应用开发,应用定义与镜像构建,xRegistry,xRegistry,沙箱,2025-06-05,xregistry/server,950972501,0,,,未核实为中国发起,,https://github.com/xregistry/server,https://xregistry.io,https://xregistry.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,Argo,Argo,毕业,2020-03-26,argoproj/argo-cd,120896210,12,1131.25,7,未核实为中国发起,,https://github.com/argoproj/argo-cd,https://argoproj.github.io/,https://argo.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,Flux,Flux,毕业,2019-07-15,fluxcd/flux2,258469100,12,71.55,112,未核实为中国发起,,https://github.com/fluxcd/flux2,https://fluxcd.io/,https://flux.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,Kube-burner,Kube-burner,沙箱,2023-12-18,kube-burner/kube-burner,292393392,11,,,未核实为中国发起,,https://github.com/kube-burner/kube-burner,https://kube-burner.github.io/kube-burner/,https://kubeburner.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,OpenChoreo,OpenChoreo,沙箱,2026-01-06,openchoreo/openchoreo,940640976,12,284.42,39,未核实为中国发起,,https://github.com/openchoreo/openchoreo,https://openchoreo.dev,https://openchoreo.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,OpenGitOps,OpenGitOps,沙箱,2021-01-26,open-gitops/project,384241097,5,,,未核实为中国发起,,https://github.com/open-gitops/project,https://opengitops.dev/,https://gitopswg.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,OpenKruise,OpenKruise,孵化,2020-11-10,openkruise/kruise,189490177,11,,,中国发起,阿里巴巴,https://github.com/openkruise/kruise,https://openkruise.io/,https://openkruise.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,PipeCD,PipeCD,沙箱,2023-05-17,pipe-cd/pipecd,271714774,12,187.08,62,未核实为中国发起,,https://github.com/pipe-cd/pipecd,https://pipecd.dev/,https://pipecd.devstats.cncf.io/
+1,C02,应用开发,持续集成与交付,werf,werf,沙箱,2022-12-13,werf/werf,50365232,12,120.44,89,未核实为中国发起,,https://github.com/werf/werf,https://werf.io/,https://werf.devstats.cncf.io/
+1,C03,应用开发,数据库,CloudNativePG,CloudNativePG,沙箱,2025-01-21,cloudnative-pg/cloudnative-pg,468311851,12,525.97,17,未核实为中国发起,,https://github.com/cloudnative-pg/cloudnative-pg,https://www.cloudnative-pg.io/,https://cloudnativepg.devstats.cncf.io/
+1,C03,应用开发,数据库,OpenEverest,OpenEverest,沙箱,2026-03-15,openeverest/openeverest,739103371,12,125.28,85,未核实为中国发起,,https://github.com/openeverest/openeverest,https://openeverest.io/,
+1,C03,应用开发,数据库,openGemini,openGemini,沙箱,2024-07-09,openGemini/openGemini,507829396,9,,,中国发起,华为云,https://github.com/openGemini/openGemini,https://www.opengemini.org,https://opengemini.devstats.cncf.io/
+1,C03,应用开发,数据库,SchemaHero,SchemaHero,沙箱,2020-11-10,schemahero/schemahero,183834521,11,,,未核实为中国发起,,https://github.com/schemahero/schemahero,https://schemahero.io,https://schemahero.devstats.cncf.io/
+1,C03,应用开发,数据库,TiKV,TiKV,毕业,2018-08-28,tikv/tikv,48833910,12,244.32,48,中国发起,PingCAP,https://github.com/tikv/tikv,https://tikv.org,https://tikv.devstats.cncf.io/
+1,C03,应用开发,数据库,Vitess,Vitess,毕业,2018-02-05,vitessio/vitess,11008207,12,394.7,23,未核实为中国发起,,https://github.com/vitessio/vitess,https://vitess.io/,https://vitess.devstats.cncf.io/
+1,C04,应用开发,流与消息,Apicurio Registry,Apicurio Registry,沙箱,2026-03-12,Apicurio/apicurio-registry,197192301,12,142.72,73,未核实为中国发起,,https://github.com/Apicurio/apicurio-registry,https://www.apicur.io,
+1,C04,应用开发,流与消息,CloudEvents,CloudEvents,毕业,2018-05-15,cloudevents/spec,113701924,12,25.26,136,未核实为中国发起,,https://github.com/cloudevents/spec,https://cloudevents.io/,https://cloudevents.devstats.cncf.io/
+1,C04,应用开发,流与消息,Drasi,Drasi,沙箱,2025-01-21,drasi-project/drasi-platform,806791498,11,,,未核实为中国发起,,https://github.com/drasi-project/drasi-platform,https://drasi.io,https://drasi.devstats.cncf.io/
+1,C04,应用开发,流与消息,NATS,NATS,孵化,2018-03-15,nats-io/nats-server,6443435,12,373.0,26,未核实为中国发起,,https://github.com/nats-io/nats-server,https://nats.io/,https://nats.devstats.cncf.io/
+1,C04,应用开发,流与消息,Strimzi,Strimzi,孵化,2019-08-28,strimzi/strimzi-kafka-operator,58194180,12,263.92,44,未核实为中国发起,,https://github.com/strimzi/strimzi-kafka-operator,https://strimzi.io/,https://strimzi.devstats.cncf.io/
+1,C04,应用开发,流与消息,Tremor,Tremor,沙箱,2020-09-08,tremor-rs/tremor-runtime,211798430,3,,,未核实为中国发起,,https://github.com/tremor-rs/tremor-runtime,https://www.tremor.rs/,https://tremor.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Agones,Agones,沙箱,2025-12-21,agones-dev/agones,113473682,12,178.61,66,未核实为中国发起,,https://github.com/agones-dev/agones,https://agones.dev/site/,https://agones.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Armada,Armada,沙箱,2022-07-25,armadaproject/armada,192768713,12,117.27,91,未核实为中国发起,,https://github.com/armadaproject/armada,https://armadaproject.io/,https://armada.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Capsule,Capsule,沙箱,2022-12-13,projectcapsule/capsule,275918955,12,50.6,124,未核实为中国发起,,https://github.com/projectcapsule/capsule,https://capsule.clastix.io,https://capsule.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Clusternet,Clusternet,沙箱,2023-03-07,clusternet/clusternet,374587785,6,,,中国发起,腾讯、多点生活、腾讯音乐、富途、微众银行等,https://github.com/clusternet/clusternet,https://clusternet.io,https://clusternet.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Clusterpedia,Clusterpedia,沙箱,2022-06-17,clusterpedia-io/clusterpedia,414827833,9,,,中国发起,DaoCloud 道客,https://github.com/clusterpedia-io/clusterpedia,https://clusterpedia.io,https://clusterpedia.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,CoHDI,CoHDI,沙箱,2025-12-19,CoHDI/composable-dra-driver,1012930447,0,,,未核实为中国发起,,https://github.com/CoHDI/composable-dra-driver,https://github.com/CoHDI,https://cohdi.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Cozystack,Cozystack,沙箱,2025-03-04,cozystack/cozystack,721858229,12,187.27,61,未核实为中国发起,,https://github.com/cozystack/cozystack,https://cozystack.io,https://cozystack.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Crossplane,Crossplane,毕业,2020-06-25,crossplane/crossplane,147886080,12,281.86,40,未核实为中国发起,,https://github.com/crossplane/crossplane,https://crossplane.io/,https://crossplane.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Eraser,Eraser,沙箱,2023-06-30,eraser-dev/eraser,371786808,5,,,未核实为中国发起,,https://github.com/eraser-dev/eraser,https://eraser-dev.github.io/eraser/,https://eraser.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Fluid,Fluid,孵化,2021-04-28,fluid-cloudnative/fluid,278954673,12,130.35,81,共同发起,南京大学、阿里云、Alluxio 社区,https://github.com/fluid-cloudnative/fluid,https://fluid-cloudnative.github.io/,https://fluid.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,HAMi,hami,沙箱,2024-08-21,Project-HAMi/HAMi,406346103,12,211.71,57,中国发起,第四范式,https://github.com/Project-HAMi/HAMi,https://project-hami.github.io/HAMi/,https://hami.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,k0s,k0s,沙箱,2025-01-19,k0sproject/k0s,271250363,12,193.07,60,未核实为中国发起,,https://github.com/k0sproject/k0s,https://k0sproject.io/,https://k0s.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,KAI Scheduler,KAI Scheduler,沙箱,2025-12-21,kai-scheduler/KAI-Scheduler,939618155,12,239.87,49,未核实为中国发起,,https://github.com/kai-scheduler/KAI-Scheduler,https://github.com/kai-scheduler/KAI-Scheduler,https://kaischeduler.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Karmada,Karmada,孵化,2021-09-14,karmada-io/karmada,311639195,12,334.95,29,中国发起,华为云、一汽、工行等,https://github.com/karmada-io/karmada,https://karmada.io/,https://karmada.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,kcp,kcp,沙箱,2023-09-19,kcp-dev/kcp,353364259,12,149.06,71,未核实为中国发起,,https://github.com/kcp-dev/kcp,https://kcp.io,https://kcp.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,KEDA,KEDA,毕业,2020-03-12,kedacore/keda,170411418,12,268.21,43,未核实为中国发起,,https://github.com/kedacore/keda,https://keda.sh/,https://keda.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Knative,Knative,毕业,2022-03-02,knative/serving,118828329,11,,,未核实为中国发起,,https://github.com/knative/serving,https://knative.dev,https://knative.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Koordinator,Koordinator,沙箱,2024-04-16,koordinator-sh/koordinator,470472185,12,151.63,70,中国发起,阿里巴巴,https://github.com/koordinator-sh/koordinator,https://koordinator.sh,https://koordinator.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,kube-rs,kube-rs,沙箱,2021-11-16,kube-rs/kube,157133149,12,75.38,106,未核实为中国发起,,https://github.com/kube-rs/kube,https://kube.rs,https://kubers.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,KubeFleet,KubeFleet,沙箱,2025-01-21,kubefleet-dev/kubefleet,940073303,12,136.43,78,未核实为中国发起,,https://github.com/kubefleet-dev/kubefleet,https://kubefleet.dev/,https://kubefleet.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Kubeflow,Kubeflow,孵化,2023-07-25,kubeflow/kubeflow,112647343,8,,,未核实为中国发起,,https://github.com/kubeflow/kubeflow,https://kubeflow.org,https://kubeflow.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Kubernetes,Kubernetes,毕业,2016-03-10,kubernetes/kubernetes,20580498,12,3509.08,1,未核实为中国发起,,https://github.com/kubernetes/kubernetes,https://kubernetes.io/,https://k8s.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,KubeSlice,KubeSlice,沙箱,2024-04-16,kubeslice/kubeslice,516271574,3,,,未核实为中国发起,,https://github.com/kubeslice/kubeslice,https://kubeslice.io,https://kubeslice.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,KubeStellar,KubeStellar,沙箱,2023-12-19,kubestellar/kubestellar,561356395,12,118.35,90,未核实为中国发起,,https://github.com/kubestellar/kubestellar,https://kubestellar.io,https://kubestellar.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Kured,Kured,沙箱,2022-09-14,kubereboot/kured,88608345,9,,,未核实为中国发起,,https://github.com/kubereboot/kured,https://kured.dev,https://kured.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Open Cluster Management,Open Cluster Management,沙箱,2021-11-09,open-cluster-management-io/ocm,412113556,12,69.71,114,未核实为中国发起,,https://github.com/open-cluster-management-io/ocm,https://open-cluster-management.io/,https://openclustermanagement.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,OpenFunction,OpenFunction,沙箱,2022-04-26,OpenFunction/OpenFunction,322168077,1,,,中国发起,KubeSphere 团队,https://github.com/OpenFunction/OpenFunction,https://openfunction.dev,https://openfunction.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Serverless Devs,Serverless Devs,沙箱,2022-09-14,serverless-devs/serverless-devs,306060886,4,,,中国发起,阿里云,https://github.com/serverless-devs/serverless-devs,https://www.serverless-devs.com/,https://serverlessdevs.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,Volcano,Volcano,孵化,2020-04-09,volcano-sh/volcano,175592968,12,304.9,34,中国发起,华为,https://github.com/volcano-sh/volcano,https://volcano.sh/,https://volcano.devstats.cncf.io/
+1,C05,编排与管理,调度与编排,wasmCloud,wasmCloud,孵化,2021-07-13,wasmCloud/wasmCloud,304403692,12,129.61,82,未核实为中国发起,,https://github.com/wasmCloud/wasmCloud,https://wasmcloud.com,https://wasmcloud.devstats.cncf.io/
+1,C06,编排与管理,协调与服务发现,CoreDNS,CoreDNS,毕业,2017-02-27,coredns/coredns,54230994,12,166.02,69,未核实为中国发起,,https://github.com/coredns/coredns,https://coredns.io/,https://coredns.devstats.cncf.io/
+1,C06,编排与管理,协调与服务发现,etcd,etcd,毕业,2018-12-11,etcd-io/etcd,11225014,12,616.37,12,未核实为中国发起,,https://github.com/etcd-io/etcd,https://etcd.io/,https://etcd.devstats.cncf.io/
+1,C06,编排与管理,协调与服务发现,k8gb,k8gb,沙箱,2021-03-30,k8gb-io/k8gb,224421982,12,83.57,101,未核实为中国发起,,https://github.com/k8gb-io/k8gb,https://www.k8gb.io,https://k8gb.devstats.cncf.io/
+1,C06,编排与管理,协调与服务发现,Oxia,Oxia,沙箱,2025-10-06,oxia-db/oxia,454981666,12,47.14,125,未核实为中国发起,,https://github.com/oxia-db/oxia,https://oxia-db.github.io,https://oxia.devstats.cncf.io/
+1,C07,编排与管理,API 网关,Easegress,Easegress,沙箱,2023-12-19,easegress-io/easegress,371564104,5,,,未核实为中国发起,,https://github.com/easegress-io/easegress,https://megaease.com/easegress,https://easegress.devstats.cncf.io/
+1,C07,编排与管理,API 网关,Emissary-Ingress,Emissary-Ingress,孵化,2021-04-13,emissary-ingress/emissary,86740149,10,,,未核实为中国发起,,https://github.com/emissary-ingress/emissary,https://emissary-ingress.dev/,https://emissaryingress.devstats.cncf.io/
+1,C07,编排与管理,API 网关,Higress,Higress,沙箱,2026-03-15,higress-group/higress,558188628,12,578.66,15,中国发起,阿里巴巴,https://github.com/higress-group/higress,https://higress.io,
+1,C07,编排与管理,API 网关,Kgateway,Kgateway,沙箱,2025-03-04,kgateway-dev/kgateway,118510171,12,553.85,16,未核实为中国发起,,https://github.com/kgateway-dev/kgateway,https://kgateway.dev/,https://kgateway.devstats.cncf.io/
+1,C07,编排与管理,API 网关,Kuadrant,Kuadrant,沙箱,2024-06-19,kuadrant/kuadrant-operator,435440409,12,105.16,98,未核实为中国发起,,https://github.com/kuadrant/kuadrant-operator,https://kuadrant.io,https://kuadrant.devstats.cncf.io/
+1,C08,编排与管理,服务代理,BFE,BFE,沙箱,2020-06-25,bfenetworks/bfe,199763479,6,,,中国发起,百度,https://github.com/bfenetworks/bfe,https://www.bfe-networks.net,https://bfe.devstats.cncf.io/
+1,C08,编排与管理,服务代理,Contour,Contour,孵化,2020-07-07,projectcontour/contour,108462822,12,59.47,119,未核实为中国发起,,https://github.com/projectcontour/contour,https://projectcontour.io,https://contour.devstats.cncf.io/
+1,C08,编排与管理,服务代理,Envoy,Envoy,毕业,2017-09-13,envoyproxy/envoy,65214191,12,1276.78,5,未核实为中国发起,,https://github.com/envoyproxy/envoy,https://www.envoyproxy.io,https://envoy.devstats.cncf.io/
+1,C08,编排与管理,服务代理,LoxiLB,LoxiLB,沙箱,2024-08-30,loxilb-io/loxilb,507759939,12,25.4,134,未核实为中国发起,,https://github.com/loxilb-io/loxilb,https://loxilb.io,https://loxilb.devstats.cncf.io/
+1,C08,编排与管理,服务代理,MetalLB,MetalLB,沙箱,2021-09-14,metallb/metallb,110027931,12,63.44,116,未核实为中国发起,,https://github.com/metallb/metallb,https://metallb.universe.tf,https://metallb.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Aeraki Mesh,Aeraki Mesh,沙箱,2022-06-17,aeraki-mesh/aeraki,310173647,0,,,中国发起,腾讯云、百度、灵雀云、腾讯音乐、滴滴等,https://github.com/aeraki-mesh/aeraki,https://www.aeraki.net/,https://aerakimesh.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Istio,Istio,毕业,2022-09-30,istio/istio,74175805,12,593.94,14,未核实为中国发起,,https://github.com/istio/istio,https://istio.io/,https://istio.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Kmesh,Kmesh,沙箱,2024-10-17,kmesh-net/kmesh,665383420,12,78.03,104,中国发起,华为,https://github.com/kmesh-net/kmesh,https://kmesh.net,https://kmesh.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Kuma,Kuma,沙箱,2020-06-25,kumahq/kuma,175425051,12,220.52,54,未核实为中国发起,,https://github.com/kumahq/kuma,https://kuma.io,https://kuma.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Linkerd,Linkerd,毕业,2017-01-23,linkerd/linkerd2,113106184,12,186.12,63,未核实为中国发起,,https://github.com/linkerd/linkerd2,https://linkerd.io/,https://linkerd.devstats.cncf.io/
+1,C09,编排与管理,服务网格,Sermant,Sermant,沙箱,2024-10-09,sermant-io/Sermant,403802153,6,,,中国发起,华为云,https://github.com/sermant-io/Sermant,https://sermant.io/,https://sermant.devstats.cncf.io/
+1,C10,编排与管理,远程调用,Connect RPC,Connect RPC,沙箱,2024-04-13,connectrpc/connect-go,391811592,10,,,未核实为中国发起,,https://github.com/connectrpc/connect-go,https://connectrpc.com/,https://connect.devstats.cncf.io
+1,C10,编排与管理,远程调用,gRPC,gRPC,孵化,2017-02-16,grpc/grpc,27729880,12,1178.74,6,未核实为中国发起,,https://github.com/grpc/grpc,https://grpc.io,https://grpc.devstats.cncf.io/
+1,C28,无服务器,无服务器框架,KubeElasti,KubeElasti,沙箱,2026-01-03,truefoundry/KubeElasti,791841347,7,,,未核实为中国发起,,https://github.com/truefoundry/KubeElasti,https://kubeelasti.dev,https://kubeelasti.devstats.cncf.io/
+1,C30,无服务器,无服务器可安装平台,SlimFaaS,SlimFaaS,沙箱,2025-01-21,SlimPlanet/SlimFaas,610307777,10,,,未核实为中国发起,,https://github.com/SlimPlanet/SlimFaas,https://github.com/SlimPlanet/SlimFaas,https://slimfaas.devstats.cncf.io/
+1,C32,WebAssembly,Wasm 应用框架,Spin,Spin,沙箱,2025-01-21,spinframework/spin,423679664,12,115.0,93,未核实为中国发起,,https://github.com/spinframework/spin,https://spinframework.dev,https://spin.devstats.cncf.io/
+1,C33,WebAssembly,Wasm 编排与管理,container2wasm,container2wasm,沙箱,2025-01-21,container2wasm/container2wasm,601918925,9,,,未核实为中国发起,,https://github.com/container2wasm/container2wasm,https://github.com/container2wasm/container2wasm,https://container2wasm.devstats.cncf.io/
+1,C33,WebAssembly,Wasm 编排与管理,SpinKube,SpinKube,沙箱,2025-01-21,spinframework/spin-operator,751438064,8,,,未核实为中国发起,,https://github.com/spinframework/spin-operator,https://www.spinkube.dev/,https://spinkube.devstats.cncf.io/
+1,C34,推理,推理框架,KAITO,KAITO,沙箱,2024-10-17,kaito-project/kaito,689172674,12,148.68,72,未核实为中国发起,,https://github.com/kaito-project/kaito,https://kaito-project.netlify.app/,https://kaito.devstats.cncf.io/
+1,C34,推理,推理框架,KServe,KServe,孵化,2025-09-29,kserve/kserve,178075572,0,,,未核实为中国发起,,https://github.com/kserve/kserve,https://kserve.github.io/website/,https://kserve.devstats.cncf.io/
+1,C34,推理,推理框架,llm-d,llm-d,沙箱,2026-03-12,llm-d/llm-d,975070903,12,305.87,33,未核实为中国发起,,https://github.com/llm-d/llm-d,https://llm-d.ai/,
+2,C11,运行时,容器运行时,bootc,bootc,沙箱,2025-01-21,bootc-dev/bootc,572685958,12,181.78,65,未核实为中国发起,,https://github.com/bootc-dev/bootc,https://bootc-dev.github.io,https://bootc.devstats.cncf.io
+2,C11,运行时,容器运行时,composefs,composefs,沙箱,2025-01-21,containers/composefs,414642631,6,,,未核实为中国发起,,https://github.com/containers/composefs,https://github.com/containers/composefs,https://composefs.devstats.cncf.io/
+2,C11,运行时,容器运行时,containerd,containerd,毕业,2017-03-29,containerd/containerd,46089560,12,600.38,13,未核实为中国发起,,https://github.com/containerd/containerd,https://containerd.io/,https://containerd.devstats.cncf.io/
+2,C11,运行时,容器运行时,CRI-O,CRI-O,毕业,2019-04-08,cri-o/cri-o,67828134,12,123.7,87,未核实为中国发起,,https://github.com/cri-o/cri-o,https://cri-o.io/,https://crio.devstats.cncf.io/
+2,C11,运行时,容器运行时,Hyperlight,Hyperlight,沙箱,2025-03-04,hyperlight-dev/hyperlight,883829350,12,139.47,75,未核实为中国发起,,https://github.com/hyperlight-dev/hyperlight,https://github.com/hyperlight-dev/hyperlight,https://hyperlight.devstats.cncf.io/
+2,C11,运行时,容器运行时,Inclavare Containers,Inclavare Containers,沙箱,2021-09-14,inclavare-containers/inclavare-containers,263214582,0,,,中国发起,阿里云、蚂蚁集团,https://github.com/inclavare-containers/inclavare-containers,https://github.com/inclavare-containers/,https://inclavarecontainers.devstats.cncf.io/
+2,C11,运行时,容器运行时,Interlink,Interlink,沙箱,2025-03-04,interlink-hq/interLink,662594235,8,,,未核实为中国发起,,https://github.com/interlink-hq/interLink,https://interlink-project.dev,https://interlink.devstats.cncf.io/
+2,C11,运行时,容器运行时,Kuasar,Kuasar,沙箱,2023-12-19,kuasar-io/kuasar,520314738,8,,,共同发起,华为云、中国农业银行、openEuler、WasmEdge 等,https://github.com/kuasar-io/kuasar,https://kuasar.io/,https://kuasar.devstats.cncf.io/
+2,C11,运行时,容器运行时,Lima,Lima,孵化,2022-09-14,lima-vm/lima,367284699,12,383.51,25,未核实为中国发起,,https://github.com/lima-vm/lima,https://github.com/lima-vm/lima,https://lima.devstats.cncf.io/
+2,C11,运行时,容器运行时,Podman,Podman Container Tools,沙箱,2025-01-21,containers/podman,109145553,12,1281.59,4,未核实为中国发起,,https://github.com/containers/podman,https://podman.io/,https://podmancontainertools.devstats.cncf.io/
+2,C11,运行时,容器运行时,urunc,urunc,沙箱,2025-05-22,urunc-dev/urunc,691671214,12,81.71,103,未核实为中国发起,,https://github.com/urunc-dev/urunc,https://urunc.io/,https://urunc.devstats.cncf.io/
+2,C11,运行时,容器运行时,Virtual Kubelet,Virtual Kubelet,沙箱,2018-12-04,virtual-kubelet/virtual-kubelet,113086028,7,,,未核实为中国发起,,https://github.com/virtual-kubelet/virtual-kubelet,https://virtual-kubelet.io/,https://virtualkubelet.devstats.cncf.io/
+2,C11,运行时,容器运行时,WasmEdge,WasmEdge Runtime,沙箱,2021-04-28,WasmEdge/WasmEdge,224908244,12,215.23,56,未核实为中国发起,,https://github.com/WasmEdge/WasmEdge,https://wasmedge.org/,https://wasmedge.devstats.cncf.io/
+2,C11,运行时,容器运行时,youki,youki,沙箱,2024-10-17,youki-dev/youki,352051262,12,124.08,86,未核实为中国发起,,https://github.com/youki-dev/youki,https://youki-dev.github.io/youki/,https://youki.devstats.cncf.io/
+2,C12,运行时,云原生网络,Antrea,Antrea,沙箱,2021-04-28,antrea-io/antrea,217420145,12,280.63,41,未核实为中国发起,,https://github.com/antrea-io/antrea,https://antrea.io/,https://antrea.devstats.cncf.io/
+2,C12,运行时,云原生网络,Cilium,Cilium,毕业,2021-10-13,cilium/cilium,48109239,12,2027.67,2,未核实为中国发起,,https://github.com/cilium/cilium,https://cilium.io/,https://cilium.devstats.cncf.io/
+2,C12,运行时,云原生网络,CNI,Container Network Interface (CNI),孵化,2017-05-23,containernetworking/cni,33429211,8,,,未核实为中国发起,,https://github.com/containernetworking/cni,https://www.cni.dev/,https://cni.devstats.cncf.io/
+2,C12,运行时,云原生网络,Kube-OVN,Kube-OVN,沙箱,2021-01-26,kubeovn/kube-ovn,177068961,12,245.79,47,中国发起,灵雀云,https://github.com/kubeovn/kube-ovn,https://kube-ovn.io,https://kubeovn.devstats.cncf.io/
+2,C12,运行时,云原生网络,kube-vip,kube-vip,沙箱,2021-06-26,kube-vip/kube-vip,237778673,12,74.82,108,未核实为中国发起,,https://github.com/kube-vip/kube-vip,https://kube-vip.io,https://kubevip.devstats.cncf.io/
+2,C12,运行时,云原生网络,Network Service Mesh,Network Service Mesh,沙箱,2019-04-11,networkservicemesh/api,236017020,0,,,未核实为中国发起,,https://github.com/networkservicemesh/api,https://networkservicemesh.io/,https://networkservicemesh.devstats.cncf.io/
+2,C12,运行时,云原生网络,OVN-Kubernetes,OVN-Kubernetes,沙箱,2024-10-17,ovn-kubernetes/ovn-kubernetes,65489927,12,435.64,19,未核实为中国发起,,https://github.com/ovn-kubernetes/ovn-kubernetes,https://ovn-kubernetes.io/,https://ovnkubernetes.devstats.cncf.io/
+2,C12,运行时,云原生网络,Spiderpool,Spiderpool,沙箱,2023-12-19,spidernet-io/spiderpool,466932812,12,59.73,118,中国发起,DaoCloud 道客,https://github.com/spidernet-io/spiderpool,https://spidernet-io.github.io/spiderpool/,https://spiderpool.devstats.cncf.io/
+2,C12,运行时,云原生网络,Submariner,Submariner,沙箱,2021-04-28,submariner-io/submariner,175095528,11,,,未核实为中国发起,,https://github.com/submariner-io/submariner,https://submariner.io,https://submariner.devstats.cncf.io/
+2,C13,运行时,云原生存储,Carina,Carina,沙箱,2022-12-14,carina-io/carina,397563881,3,,,中国发起,博云（江苏博云科技）,https://github.com/carina-io/carina,https://carina-io.github.io/,https://carina.devstats.cncf.io/
+2,C13,运行时,云原生存储,CubeFS,CubeFS,毕业,2019-12-16,cubeFS/cubefs,171396748,12,99.91,99,中国发起,京东,https://github.com/cubeFS/cubefs,https://cubefs.io/,https://chubaofs.devstats.cncf.io/
+2,C13,运行时,云原生存储,HwameiStor,HwameiStor,沙箱,2023-06-22,hwameistor/hwameistor,466948543,8,,,中国发起,DaoCloud 道客,https://github.com/hwameistor/hwameistor,https://hwameistor.io/,https://hwameistor.devstats.cncf.io/
+2,C13,运行时,云原生存储,K8up,K8up,沙箱,2021-11-16,k8up-io/k8up,166203864,10,,,未核实为中国发起,,https://github.com/k8up-io/k8up,https://www.k8up.io/,https://k8up.devstats.cncf.io/
+2,C13,运行时,云原生存储,Kanister,Kanister,沙箱,2023-09-20,kanisterio/kanister,111599187,11,,,未核实为中国发起,,https://github.com/kanisterio/kanister,https://kanister.io,https://kanister.devstats.cncf.io/
+2,C13,运行时,云原生存储,Longhorn,Longhorn,孵化,2019-10-11,longhorn/longhorn,88298561,12,316.43,30,未核实为中国发起,,https://github.com/longhorn/longhorn,https://longhorn.io/,https://longhorn.devstats.cncf.io/
+2,C13,运行时,云原生存储,OpenEBS,OpenEBS,沙箱,2024-10-10,openebs/openebs,64654523,11,,,未核实为中国发起,,https://github.com/openebs/openebs,https://www.openebs.io/,https://openebs.devstats.cncf.io/
+2,C13,运行时,云原生存储,Piraeus Datastore,Piraeus Datastore,沙箱,2021-01-26,piraeusdatastore/piraeus-operator,198912722,12,43.95,127,共同发起,DaoCloud、LINBIT,https://github.com/piraeusdatastore/piraeus-operator,https://piraeus.io/,https://piraeus.devstats.cncf.io/
+2,C13,运行时,云原生存储,Rook,Rook,毕业,2018-01-29,rook/rook,62921553,12,337.77,28,未核实为中国发起,,https://github.com/rook/rook,https://rook.io/,https://rook.devstats.cncf.io/
+2,C13,运行时,云原生存储,Velero,Velero,沙箱,2026-03-11,velero-io/velero,99143276,12,292.45,37,未核实为中国发起,,https://github.com/velero-io/velero,https://velero.io,https://velero.devstats.cncf.io/
+2,C13,运行时,云原生存储,Vineyard,Vineyard,沙箱,2021-04-28,v6d-io/v6d,306631211,4,,,中国发起,阿里巴巴达摩院图计算团队,https://github.com/v6d-io/v6d,https://v6d.io,https://vineyard.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Akri,Akri,沙箱,2021-09-14,project-akri/akri,302703576,6,,,未核实为中国发起,,https://github.com/project-akri/akri,https://docs.akri.sh,https://akri.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Atlantis,Atlantis,沙箱,2024-06-18,runatlantis/atlantis,120519269,12,137.99,76,未核实为中国发起,,https://github.com/runatlantis/atlantis,https://www.runatlantis.io/,https://atlantis.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Cadence,Cadence Workflow,沙箱,2025-05-22,cadence-workflow/cadence,82700090,12,309.25,32,未核实为中国发起,,https://github.com/cadence-workflow/cadence,https://cadenceworkflow.io/,https://cadence.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,CDK for Kubernetes,CDK for Kubernetes (CDK8s),沙箱,2020-11-10,cdk8s-team/cdk8s,105809298,10,,,未核实为中国发起,,https://github.com/cdk8s-team/cdk8s,https://cdk8s.io/,https://cdk8s.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Cloud Custodian,Cloud Custodian,孵化,2020-06-25,cloud-custodian/cloud-custodian,52837350,12,206.75,58,未核实为中国发起,,https://github.com/cloud-custodian/cloud-custodian,https://cloudcustodian.io/,https://cloudcustodian.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,kagent,kagent,沙箱,2025-05-22,kagent-dev/kagent,920159501,12,299.68,35,未核实为中国发起,,https://github.com/kagent-dev/kagent,https://kagent.dev/,https://kagent.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Kairos,Kairos,沙箱,2024-04-13,kairos-io/kairos,391127422,12,61.73,117,未核实为中国发起,,https://github.com/kairos-io/kairos,https://kairos.io,https://kairos.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,KCL,KCL,沙箱,2023-09-20,kcl-lang/kcl,488865524,11,,,中国发起,蚂蚁集团早期语言团队,https://github.com/kcl-lang/kcl,https://kcl-lang.io/,https://kcl.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,KitOps,KitOps,沙箱,2025-03-04,kitops-ml/kitops,751983018,11,,,未核实为中国发起,,https://github.com/kitops-ml/kitops,https://kitops.org/,https://kitops.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,kpt,kpt,沙箱,2023-06-30,kptdev/kpt,208908993,12,64.04,115,未核实为中国发起,,https://github.com/kptdev/kpt,https://kpt.dev,https://kpt.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Kubean,Kubean,沙箱,2024-04-16,kubean-io/kubean,510636979,11,,,中国发起,DaoCloud 道客,https://github.com/kubean-io/kubean,https://kubean-io.github.io/kubean/,https://kubean.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,KubeEdge,KubeEdge,毕业,2019-03-18,kubeedge/kubeedge,150713223,12,109.69,95,中国发起,华为,https://github.com/kubeedge/kubeedge,https://kubeedge.io/en/,https://kubeedge.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,KusionStack,KusionStack,沙箱,2024-09-12,KusionStack/kusion,488866928,5,,,中国发起,蚂蚁集团,https://github.com/KusionStack/kusion,https://kusionstack.io/,https://kusionstack.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Meshery,Meshery,沙箱,2021-06-22,meshery/meshery,157554479,12,829.44,10,未核实为中国发起,,https://github.com/meshery/meshery,https://meshery.io,https://meshery.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,metal3-io,metal3-io,孵化,2020-09-08,metal3-io/baremetal-operator,167096776,12,106.19,97,未核实为中国发起,,https://github.com/metal3-io/baremetal-operator,https://metal3.io/,https://metal3.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,NMstate,NMstate,沙箱,2026-03-12,nmstate/nmstate,132556280,11,,,未核实为中国发起,,https://github.com/nmstate/nmstate,https://nmstate.io/,https://nmstate.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,OpenTofu,OpenTofu,沙箱,2025-04-23,opentofu/opentofu,679421146,12,396.48,22,未核实为中国发起,,https://github.com/opentofu/opentofu,https://opentofu.org/,https://opentofu.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,OpenYurt,OpenYurt,孵化,2020-09-08,openyurtio/openyurt,265800635,12,25.39,135,中国发起,阿里巴巴,https://github.com/openyurtio/openyurt,https://openyurt.io/,https://openyurt.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Runme Notebooks,Runme Notebooks,沙箱,2025-01-21,runmedev/runme,515087779,12,33.23,131,未核实为中国发起,,https://github.com/runmedev/runme,https://runme.dev/,https://runmenotebooks.devstats.cncf.io/
+2,C14,资源供应,自动化与配置,Tinkerbell,Tinkerbell,沙箱,2020-11-10,tinkerbell/tinkerbell,923682882,12,45.26,126,未核实为中国发起,,https://github.com/tinkerbell/tinkerbell,https://tinkerbell.org/,https://tinkerbell.devstats.cncf.io/
+2,C15,资源供应,密钥管理,Athenz,Athenz,沙箱,2021-01-26,AthenZ/athenz,73948366,12,126.14,83,未核实为中国发起,,https://github.com/AthenZ/athenz,https://www.athenz.io,https://athenz.devstats.cncf.io/
+2,C15,资源供应,密钥管理,SPIFFE,SPIFFE,毕业,2018-03-29,spiffe/spiffe,99618772,11,,,未核实为中国发起,,https://github.com/spiffe/spiffe,https://spiffe.io/,https://spiffe.devstats.cncf.io/
+2,C15,资源供应,密钥管理,SPIRE,SPIRE,毕业,2018-03-29,spiffe/spire,100061496,12,183.45,64,未核实为中国发起,,https://github.com/spiffe/spire,https://spiffe.io/spire/,https://spire.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Bank-Vaults,Bank-Vaults,沙箱,2024-06-18,bank-vaults/bank-vaults,124260244,10,,,未核实为中国发起,,https://github.com/bank-vaults/bank-vaults,https://bank-vaults.dev/,https://bankvaults.devstats.cncf.io/
+2,C16,资源供应,安全与合规,bpfman,bpfman,沙箱,2024-06-19,bpfman/bpfman,434304858,7,,,未核实为中国发起,,https://github.com/bpfman/bpfman,https://bpfman.io/,https://bpfman.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Cartography,Cartography,沙箱,2024-08-23,cartography-cncf/cartography,172811550,12,218.95,55,未核实为中国发起,,https://github.com/cartography-cncf/cartography,https://cartography.dev,https://cartography.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Cedar,Cedar,沙箱,2025-10-08,cedar-policy/cedar,632518057,12,137.95,77,未核实为中国发起,,https://github.com/cedar-policy/cedar,https://cedarpolicy.com,
+2,C16,资源供应,安全与合规,cert-manager,cert-manager,毕业,2020-11-10,cert-manager/cert-manager,92313258,12,234.1,50,未核实为中国发起,,https://github.com/cert-manager/cert-manager,https://cert-manager.io/,https://certmanager.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Confidential Containers,Confidential Containers,沙箱,2022-03-08,confidential-containers/confidential-containers,427741627,11,,,未核实为中国发起,,https://github.com/confidential-containers/confidential-containers,https://confidentialcontainers.org/,https://confidentialcontainers.devstats.cncf.io/
+2,C16,资源供应,安全与合规,ContainerSSH,ContainerSSH,沙箱,2022-09-14,containerssh/containerssh,269202949,10,,,未核实为中国发起,,https://github.com/containerssh/containerssh,https://containerssh.io,https://containerssh.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Copa,Copa,沙箱,2023-09-19,project-copacetic/copacetic,587859813,12,74.14,109,未核实为中国发起,,https://github.com/project-copacetic/copacetic,https://project-copacetic.github.io/copacetic/,https://copacetic.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Dex,Dex,沙箱,2020-06-25,dexidp/dex,40916314,12,116.67,92,未核实为中国发起,,https://github.com/dexidp/dex,https://dexidp.io/,https://dex.devstats.cncf.io/
+2,C16,资源供应,安全与合规,external-secrets,external-secrets,沙箱,2022-07-26,external-secrets/external-secrets,313628863,12,364.31,27,未核实为中国发起,,https://github.com/external-secrets/external-secrets,https://external-secrets.io/,https://externalsecretsoperator.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Falco,Falco,毕业,2018-10-10,falcosecurity/falco,49986046,11,,,未核实为中国发起,,https://github.com/falcosecurity/falco,https://falco.org/,https://falco.devstats.cncf.io/
+2,C16,资源供应,安全与合规,in-toto,in-toto,毕业,2019-08-14,in-toto/in-toto,59531400,7,,,未核实为中国发起,,https://github.com/in-toto/in-toto,https://in-toto.io,https://intoto.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Keycloak,Keycloak,孵化,2023-04-10,keycloak/keycloak,11125589,12,1568.31,3,未核实为中国发起,,https://github.com/keycloak/keycloak,https://www.keycloak.org/,https://keycloak.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Keylime,Keylime,沙箱,2020-09-22,keylime/keylime,71359873,12,38.43,129,未核实为中国发起,,https://github.com/keylime/keylime,https://keylime.dev/,https://keylime.devstats.cncf.io/
+2,C16,资源供应,安全与合规,KubeArmor,KubeArmor,沙箱,2021-11-16,kubearmor/kubearmor,316098156,12,125.95,84,未核实为中国发起,,https://github.com/kubearmor/kubearmor,https://kubearmor.io/,https://kubearmor.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Kubescape,Kubescape,孵化,2022-12-13,kubescape/kubescape,395283401,12,52.71,123,未核实为中国发起,,https://github.com/kubescape/kubescape,https://kubescape.io/,https://kubescape.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Kubewarden,Kubewarden,沙箱,2022-06-17,kubewarden/kubewarden-controller,318490971,9,,,未核实为中国发起,,https://github.com/kubewarden/kubewarden-controller,https://www.kubewarden.io,https://kubewarden.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Kyverno,Kyverno,毕业,2020-11-10,kyverno/kyverno,169108858,12,407.14,21,未核实为中国发起,,https://github.com/kyverno/kyverno,https://kyverno.io/,https://kyverno.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Notary Project,Notary Project,孵化,2017-10-24,notaryproject/notation,257347648,8,,,未核实为中国发起,,https://github.com/notaryproject/notation,https://notaryproject.dev/,https://notary.devstats.cncf.io/
+2,C16,资源供应,安全与合规,OAuth2 Proxy,OAuth2 Proxy,沙箱,2025-10-02,oauth2-proxy/oauth2-proxy,105262714,11,,,未核实为中国发起,,https://github.com/oauth2-proxy/oauth2-proxy,https://oauth2-proxy.github.io/oauth2-proxy/,https://oauth2proxy.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Open Policy Agent,Open Policy Agent (OPA),毕业,2018-03-29,open-policy-agent/opa,48714685,12,224.83,52,未核实为中国发起,,https://github.com/open-policy-agent/opa,https://www.openpolicyagent.org/,https://opa.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Open Policy Containers,Open Policy Containers,沙箱,2022-12-13,opcr-io/policy,411456245,4,,,未核实为中国发起,,https://github.com/opcr-io/policy,https://openpolicycontainers.com,https://opcr.devstats.cncf.io/
+2,C16,资源供应,安全与合规,OpenFGA,OpenFGA,孵化,2022-09-14,openfga/openfga,501372599,12,294.03,36,未核实为中国发起,,https://github.com/openfga/openfga,https://openfga.dev,https://openfga.devstats.cncf.io/
+2,C16,资源供应,安全与合规,OSCAL-COMPASS,OSCAL-COMPASS,沙箱,2024-06-21,oscal-compass/compliance-trestle,291571443,11,,,未核实为中国发起,,https://github.com/oscal-compass/compliance-trestle,https://github.com/oscal-compass/community,https://trestlegrc.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Paralus,Paralus,沙箱,2022-12-14,paralus/paralus,501966672,6,,,未核实为中国发起,,https://github.com/paralus/paralus,https://www.paralus.io/,https://paralus.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Parsec,Parsec,沙箱,2020-06-25,parallaxsecond/parsec,183445613,3,,,未核实为中国发起,,https://github.com/parallaxsecond/parsec,https://parsec.community/,https://parsec.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Ratify,Ratify,沙箱,2024-08-30,ratify-project/ratify,395717930,9,,,未核实为中国发起,,https://github.com/ratify-project/ratify,https://ratify.dev/,https://ratify.devstats.cncf.io/
+2,C16,资源供应,安全与合规,SlimToolkit,SlimToolkit,沙箱,2023-05-17,slimtoolkit/slim,42194129,9,,,未核实为中国发起,,https://github.com/slimtoolkit/slim,https://slimtoolkit.org/,https://slimtoolkit.devstats.cncf.io/
+2,C16,资源供应,安全与合规,SOPS,SOPS,沙箱,2023-05-17,getsops/sops,40684033,12,83.05,102,未核实为中国发起,,https://github.com/getsops/sops,https://github.com/getsops,https://sops.devstats.cncf.io/
+2,C16,资源供应,安全与合规,The Update Framework (TUF),The Update Framework (TUF),毕业,2017-10-24,theupdateframework/python-tuf,7942805,11,,,未核实为中国发起,,https://github.com/theupdateframework/python-tuf,https://theupdateframework.github.io/,https://tuf.devstats.cncf.io/
+2,C16,资源供应,安全与合规,Tokenetes,Tokenetes,沙箱,2025-01-21,tokenetes/tokenetes,775583251,0,,,未核实为中国发起,,https://github.com/tokenetes/tokenetes,https://tokenetes.io/,https://tratteria.devstats.cncf.io/
+2,C17,资源供应,容器镜像仓库,Distribution,Distribution,沙箱,2021-01-26,distribution/distribution,28366058,12,262.48,45,未核实为中国发起,,https://github.com/distribution/distribution,https://github.com/distribution/distribution,https://distribution.devstats.cncf.io/
+2,C17,资源供应,容器镜像仓库,Dragonfly,Dragonfly,毕业,2018-11-13,dragonflyoss/dragonfly,309874357,12,75.37,107,中国发起,阿里巴巴,https://github.com/dragonflyoss/dragonfly,https://d7y.io/,https://dragonfly.devstats.cncf.io/
+2,C17,资源供应,容器镜像仓库,Harbor,Harbor,毕业,2018-07-31,goharbor/harbor,50613991,12,289.63,38,中国发起,VMware 中国团队,https://github.com/goharbor/harbor,https://goharbor.io/,https://harbor.devstats.cncf.io/
+2,C17,资源供应,容器镜像仓库,zot,zot,沙箱,2022-12-13,project-zot/zot,193163140,12,131.75,80,未核实为中国发起,,https://github.com/project-zot/zot,https://zotregistry.dev/,https://zot.devstats.cncf.io/
+2,C18,平台,Kubernetes 安装器,KubeClipper,KubeClipper,沙箱,2023-06-30,kubeclipper/kubeclipper,504365279,8,,,中国发起,九州未来（99Cloud）,https://github.com/kubeclipper/kubeclipper,https://www.kubeclipper.io/,https://kubeclipper.devstats.cncf.io/
+2,C19,平台,Kubernetes 发行版,Flatcar,Flatcar Container Linux,孵化,2024-08-02,flatcar/Flatcar,123948145,12,54.56,121,未核实为中国发起,,https://github.com/flatcar/Flatcar,https://www.flatcar.org/,https://flatcar.devstats.cncf.io/
+2,C19,平台,Kubernetes 发行版,K3s,k3s,沙箱,2020-08-19,k3s-io/k3s,135516270,12,252.02,46,未核实为中国发起,,https://github.com/k3s-io/k3s,https://k3s.io,https://k3s.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Cortex,Cortex,孵化,2018-09-20,cortexproject/cortex,67793333,12,223.05,53,未核实为中国发起,,https://github.com/cortexproject/cortex,https://cortexmetrics.io/,https://cortex.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Fluentd,Fluentd,毕业,2016-11-08,fluent/fluentd,1918677,12,53.62,122,未核实为中国发起,,https://github.com/fluent/fluentd,https://www.fluentd.org/,https://fluentd.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Headlamp,Headlamp,沙箱,2023-05-17,kubernetes-sigs/headlamp,220546758,12,423.79,20,未核实为中国发起,,https://github.com/kubernetes-sigs/headlamp,https://headlamp.dev,https://headlamp.devstats.cncf.io/
+2,C21,观测与分析,可观测性,HolmesGPT,HolmesGPT,沙箱,2025-10-08,HolmesGPT/holmesgpt,808146034,12,310.42,31,未核实为中国发起,,https://github.com/HolmesGPT/holmesgpt,https://holmesgpt.dev,https://holmesgpt.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Inspektor Gadget,Inspektor Gadget,沙箱,2023-03-07,inspektor-gadget/inspektor-gadget,181724380,11,,,未核实为中国发起,,https://github.com/inspektor-gadget/inspektor-gadget,https://inspektor-gadget.io/,https://inspektorgadget.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Jaeger,Jaeger,毕业,2017-09-13,jaegertracing/jaeger,56342508,12,232.31,51,未核实为中国发起,,https://github.com/jaegertracing/jaeger,https://www.jaegertracing.io/,https://jaeger.devstats.cncf.io/
+2,C21,观测与分析,可观测性,K8sGPT,K8sGPT,沙箱,2023-12-19,k8sgpt-ai/k8sgpt,617152691,9,,,未核实为中国发起,,https://github.com/k8sgpt-ai/k8sgpt,https://www.k8sgpt.ai,https://k8sgpt.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Kepler,Kepler,沙箱,2023-05-17,sustainable-computing-io/kepler,454528656,12,86.43,100,未核实为中国发起,,https://github.com/sustainable-computing-io/kepler,https://sustainable-computing.io/,https://kepler.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Kuberhealthy,Kuberhealthy,沙箱,2021-03-30,kuberhealthy/kuberhealthy,137922416,7,,,未核实为中国发起,,https://github.com/kuberhealthy/kuberhealthy,https://github.com/kuberhealthy/kuberhealthy,https://kuberhealthy.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Logging Operator,Logging Operator (Kube Logging),沙箱,2023-09-19,kube-logging/logging-operator,138716355,11,,,未核实为中国发起,,https://github.com/kube-logging/logging-operator,https://kube-logging.dev/,https://loggingoperator.devstats.cncf.io/
+2,C21,观测与分析,可观测性,OpenTelemetry,OpenTelemetry,毕业,2019-05-07,open-telemetry/community,184620732,12,135.85,79,未核实为中国发起,,https://github.com/open-telemetry/community,https://opentelemetry.io/,https://opentelemetry.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Perses,Perses,沙箱,2024-08-29,perses/perses,333211722,12,167.2,68,未核实为中国发起,,https://github.com/perses/perses,https://perses.dev,https://perses.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Pixie,Pixie,沙箱,2021-06-22,pixie-io/pixie,243394576,9,,,未核实为中国发起,,https://github.com/pixie-io/pixie,https://px.dev/,https://pixie.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Prometheus,Prometheus,毕业,2016-05-09,prometheus/prometheus,6838921,12,1070.76,9,未核实为中国发起,,https://github.com/prometheus/prometheus,https://prometheus.io/,https://prometheus.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Thanos,Thanos,孵化,2019-07-14,thanos-io/thanos,109162639,12,142.2,74,未核实为中国发起,,https://github.com/thanos-io/thanos,https://thanos.io/,https://thanos.devstats.cncf.io/
+2,C21,观测与分析,可观测性,Trickster,Trickster,沙箱,2021-03-30,trickstercache/trickster,127344362,11,,,未核实为中国发起,,https://github.com/trickstercache/trickster,https://trickstercache.org,https://trickster.devstats.cncf.io/
+2,C22,观测与分析,功能开关,OpenFeature,OpenFeature,孵化,2022-06-17,open-feature/spec,458191677,10,,,未核实为中国发起,,https://github.com/open-feature/spec,https://openfeature.dev/,https://openfeature.devstats.cncf.io/
+2,C23,观测与分析,持续优化,OpenCost,OpenCost,孵化,2022-06-17,opencost/opencost,178079595,12,174.11,67,未核实为中国发起,,https://github.com/opencost/opencost,https://www.opencost.io/,https://opencost.devstats.cncf.io/
+2,C24,观测与分析,混沌工程,Chaos Mesh,Chaos Mesh,孵化,2020-07-14,chaos-mesh/chaos-mesh,206213815,12,71.44,113,中国发起,PingCAP,https://github.com/chaos-mesh/chaos-mesh,https://chaos-mesh.org/,https://chaosmesh.devstats.cncf.io/
+2,C24,观测与分析,混沌工程,ChaosBlade,Chaosblade,沙箱,2021-04-28,chaosblade-io/chaosblade,175192867,12,22.92,137,中国发起,阿里巴巴,https://github.com/chaosblade-io/chaosblade,https://chaosblade.io/,https://chaosblade.devstats.cncf.io/
+2,C24,观测与分析,混沌工程,Krkn,Krkn,沙箱,2023-12-19,krkn-chaos/krkn,257085677,12,73.84,110,未核实为中国发起,,https://github.com/krkn-chaos/krkn,https://krkn-chaos.github.io/krkn,https://krknchaos.devstats.cncf.io
+2,C24,观测与分析,混沌工程,Litmus,Litmus,孵化,2020-06-25,litmuschaos/litmus,85039965,12,110.77,94,未核实为中国发起,,https://github.com/litmuschaos/litmus,https://litmuschaos.io/,https://litmuschaos.devstats.cncf.io/

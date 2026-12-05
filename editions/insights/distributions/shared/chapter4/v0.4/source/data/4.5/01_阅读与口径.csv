@@ -1,0 +1,21 @@
+﻿问题,数字或口径,如何解释,主要来源
+目录发布方与建站工具,RISC-V International · CNCF Landscape2,协会的 riscv-admin/riscv-landscape 维护条目和标识，CNCF Landscape2 生成网站。,https://github.com/riscv-admin/riscv-landscape
+专家参考,官方生态全景,官网采用 Landscape2 并区分 Projects and products 与 Members，定位为生态资源。,https://riscv.landscape2.io/
+本期官方目录,188 个非会员栏主路径条目,9 个首页技术栏目有 173 个位置，另有 Boot 8、Runtimes 7；16 个位置含 27 条额外路径，不重复计入主数。,https://github.com/riscv-admin/riscv-landscape/blob/4c0077134c2b91d6b40efc8326aa0caebfb89618/landscape.yml
+首页组合,9 个技术栏目 + 1 个会员栏目,Build Automation、Design Tools + Compilers 两个另外的空类保留在元数据里。,https://github.com/cncf/landscape2-sites/blob/12a5541f78608518c825e05f79bdce862c5f0fa9/riscv/settings.yml
+会员目录,292 条,这是该时点的组织会员记录；同一机构可能以另一身份出现在技术目录，同名记录保留原主路径。,https://github.com/riscv-admin/riscv-landscape/blob/4c0077134c2b91d6b40efc8326aa0caebfb89618/landscape.yml
+官方项目字段,主期 0 条有值,480 条期末源数据中两条显式空、478 条未设置。治理分类改查官方组织职责、工作组与上游维护文档。,https://github.com/riscv-admin/riscv-landscape/blob/4c0077134c2b91d6b40efc8326aa0caebfb89618/landscape.yml
+导出复核（期后）,2026-11-30 实查,官网此日项目导出 projects.csv 只有表头。期后导出仅复核页面机制，统计一律按 6 月期末。,https://riscv.landscape2.io/docs/projects.csv
+本节技术观察对象,156 项,沿用 v0.3 的 65 个底稿直接入图条目、91 个补充对象；与官网位置单位不同，数字不可相加。,报告技术底稿156 / 原始78处理
+官方技术归属,40 项 + 2 个协作仓,23 个规范或规范工作仓、1 个采纳模型、10 个官方维护软件、6 个官方组织工具与资料。另有 2 个上游协作仓。,https://github.com/riscv/.github/blob/879a7be1bcb0d4ceb70211a93fa15cfe243440cc/profile/README.md
+生态技术对象,114 项,含独立硬件设计、发行版及通用上游的 RISC-V 架构模块。含在官网已有同名技术对象。,报告技术底稿156
+治理强度,规范、模型、软件、官方组织仓、上游协作、外部治理,逐个陈述可证实的治理关系。规范工作的批准状态需按具体版本查验。,https://riscv.atlassian.net/wiki/spaces/HOME/pages/16154706
+官方目录归属证据,13 个外部上游示例逐项对证,在“官方技术目录188”筛选“外部上游已核实”，可查对应的上游文件、组织职责与发布记录。,https://github.com/riscv-admin/riscv-landscape/blob/4c0077134c2b91d6b40efc8326aa0caebfb89618/landscape.yml
+软件治理,RVI 软件组织公开说明,机构明确声明维护组织内的软件，并列举 Spike、RISCOF 和 OpenSBI。,https://github.com/riscv-software-src/.github/blob/7b1fb7ea8068c1119aa99fcf971f07f561d67f57/profile/README.md
+专用仓影响力,15 / 87,专用 GitHub 仓中 15 个全年完整、59 个缺月、13 个无数列。全年得分取 12 个月之和，记录完整者入榜。,专用仓月分
+通用仓架构开发,4 个架构目录,GitHub 提交历史按路径及报告期查询；统计指定目录触及的提交记录，独立于整仓 OpenRank。,通用仓目录
+官网位置与报告样本,49 个位置关联 80 项，另补充 76 项,在 156 个对象中筛选有对应目录 ID 的 80 行，去重可得 49 个官网位置。76 项另由报告核验。,跨图对象对照
+仓库取样起点,38 + 1 + 51 = 90 项专用对象,回到 156 项，按对象形态取专用，再按平台取 GitHub。另有 2 项在 GitLab，1 项以规范文库为证。,跨图对象对照
+中国实践,20 个技术对象,从 114 项独立生态的具名主体中选择交付实例。10 项进入专用仓核查，2 项全年月分齐全。由图 6 案例分组筛选全部实例。,跨图对象对照
+标识来源,官网原标优先，补充核验 2026-11-30,图标可能代表项目、上游、团队或维护机构。保留原文件和 SHA-256；图标是识别辅助，统计时点见数据表。,全部标识来源
+发布版本,v1.0,156 项技术对象可通过唯一编号对应官网条目、治理组、年度仓库记录和图 6 案例。,https://github.com/riscv-admin/riscv-landscape/blob/4c0077134c2b91d6b40efc8326aa0caebfb89618/landscape.yml

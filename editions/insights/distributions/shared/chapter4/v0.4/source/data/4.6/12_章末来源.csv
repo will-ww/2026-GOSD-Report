@@ -1,0 +1,7 @@
+﻿小节,主题,观察单位,本节的问题,来源一,来源二,图中答案,来源一链接,来源二链接
+4.1,智能体,156 个项目的主要仓库,智能体项目各做哪一层工作？,蚂蚁开源 / inclusionAI,AtomGit 项目资料,从社区全景的 145 项补入 11 项，按平台、框架和应用等技术分工归类。,https://github.com/antgroup/agentic-ai-landscape,https://gitcode.com/openJiuwen/
+4.2,开源模型,94 个代表性模型仓库,哪些模型能按任务和大小比较？,Hugging Face 模型卡,6 月模型影响力榜（ModelRank）,94 个模型可按任务比较，其中 84 个还能查到参数规模。,https://huggingface.co/docs/hub/model-cards,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/docs/model-publication-20261021.md
+4.3,云原生,225 个 CNCF 托管项目,哪些项目已获基金会正式托管？,云原生计算基金会（CNCF）全景,CNCF 托管项目名录,基金会将 225 项分为毕业 36 项、孵化 36 项和沙箱 153 项。,https://landscape.cncf.io/,https://www.cncf.io/projects/
+4.4,数据库,93 个数据库项目仓库,行业热度与开发协作能否对照？,OpenDigger 数据库标签,DB-Engines 产品排名,93 个仓库覆盖 11 个主类，其中 61 项同时有行业热度和协作影响力数据。,https://github.com/X-lab2017/open-digger/tree/ead4515179ae93a3bcbb151707a90fe7e1750f49/labeled_data/technology/database,https://db-engines.com/en/ranking
+4.5,RISC-V,156 项标准、工具与实现,哪些工作由协会或社区维护？,RISC-V International 全景,协会与项目的维护记录,40 项由协会开展，2 项为上游协作仓库，另有 114 项由独立社区或项目团队维护。,https://github.com/riscv-admin/riscv-landscape,https://github.com/riscv
+4.6,PyTorch,75 个项目，21 个子类,怎样找到项目，又看懂谁在参与？,PyTorch 基金会项目全景,OpenDigger 与公开提案记录,先按开发任务找工具，再看 6 个托管项目，用协作得分和提案比较项目与地区。,https://github.com/pytorch-fdn/landscape/blob/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank

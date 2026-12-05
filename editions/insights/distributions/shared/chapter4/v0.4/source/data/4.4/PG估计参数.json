@@ -1,0 +1,10 @@
+{
+  "name": "PostgreSQL",
+  "db_engines_average": 669.49575,
+  "openrank_high_estimate": 139.42147533458228,
+  "official_master_commits": 2990,
+  "commitfest_first_registrations": 1081,
+  "calibration_projects": 57,
+  "upper_reference_level": 0.95,
+  "eligible_in_measured_quadrant_statistics": false
+}

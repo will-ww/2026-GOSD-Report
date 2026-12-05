@@ -1,0 +1,55 @@
+{
+ "period": [
+  "2025-07",
+  "2026-06"
+ ],
+ "review_date": "2026-11-29",
+ "fixed_report_sample": {
+  "file": "source_database.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/source_database.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/source_database.json",
+  "sha256": "66d0de1662d5428fa6d4e4443ae630aaa27001c693b8e22a9bd1373ede6bb63c",
+  "git_blob": "545a3c8c858693cb4674d9fb2e296024f4675f40"
+ },
+ "frozen_github_openrank": {
+  "file": "all-monthly.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json",
+  "sha256": "9ffb528bc13d69e9d18fd4796541dc2ad1f15c931ff3d2afcfd7749374f2e7f0"
+ },
+ "db_engines": {
+  "provider": "DB-Engines / Redgate Software",
+  "publication": "https://db-engines.com/en/ranking",
+  "history": "https://db-engines.com/en/ranking_trend",
+  "method": "https://db-engines.com/en/ranking_definition",
+  "archive": "https://pg.center/ecosystem/db-engines/",
+  "download_csv_url": "https://pg.center/ecosystem/db-engines/data.csv",
+  "download_csv_sha256": "bc6992b8c646404c7b910e94a078e437284f59ca09f9df930d2b9018787fe8c9",
+  "download_json_url": "https://pg.center/ecosystem/db-engines/data.json",
+  "download_json_sha256": "9e958b6ab072d488ad2c1a0e344ce785fc13367311d1e196baef45fec6e34931",
+  "source_snapshot_csv_sha256": "8687dc15c2e8314fcd18610f9d17558f8878ee6ac564aebc48086c570feb6929",
+  "archive_end": "2026-10",
+  "cross_checks": [
+   "https://db-engines.com/en/ranking/time%2Bseries%2Bdbms/all",
+   "https://opencourse.inf.ed.ac.uk/archives/25-26/sites/default/files/https/opencourse.inf.ed.ac.uk/adbs/2026/lecture27-nosql.pdf",
+   "https://jishuzhan.net/article/2064863605509681154"
+  ]
+ },
+ "metric": "https://open-digger.cn/docs/user_docs/metrics/global_openrank",
+ "dbdb": [
+  "https://dbdb.io/stats",
+  "https://dbdb.io/db/clickhouse",
+  "https://dbdb.io/db/doris",
+  "https://dbdb.io/db/starrocks"
+ ],
+ "other": {
+  "Spark SQL": "https://spark.apache.org/sql/",
+  "Ignite": "https://ignite.apache.org/docs/",
+  "PostgreSQL": "https://www.postgresql.org/about/policies/contributors/"
+ },
+ "included_files": {
+  "report_sample_93.json": "55b48c611efefe42a9580ca3acedcc8f9b1626a016dae8ae6cd611fc08cad736",
+  "db_engines_scope.csv": "d6803e8d3018392bba44de1fcdff79accd5c592ef9ce5c296e381948ae1019a4"
+ }
+}

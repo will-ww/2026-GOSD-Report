@@ -1,0 +1,65 @@
+[
+ {
+  "requested": "open-compass/opencompass",
+  "repo": "open-compass/opencompass",
+  "sha": "31a62213dabdbadec28bac143420412642a7a04b",
+  "date": "2026-06-30T08:35:01Z",
+  "commit_url": "https://github.com/open-compass/opencompass/commit/31a62213dabdbadec28bac143420412642a7a04b"
+ },
+ {
+  "requested": "verl-project/verl",
+  "repo": "verl-project/verl",
+  "sha": "1e3b6ffcd1815dab5dc46e0cea275657a1823441",
+  "date": "2026-06-30T21:51:26Z",
+  "commit_url": "https://github.com/verl-project/verl/commit/1e3b6ffcd1815dab5dc46e0cea275657a1823441"
+ },
+ {
+  "requested": "Ascend/pytorch",
+  "repo": "Ascend/pytorch",
+  "sha": "f12fa5bf964f379e3ccde593d1d4add5b416e31a",
+  "date": "2026-06-30T15:23:07Z",
+  "commit_url": "https://github.com/Ascend/pytorch/commit/f12fa5bf964f379e3ccde593d1d4add5b416e31a"
+ },
+ {
+  "requested": "vllm-project/vllm-ascend",
+  "repo": "vllm-project/vllm-ascend",
+  "sha": "031799f465ebf2c9307e5a21e8f884d857e5544f",
+  "date": "2026-06-30T13:40:16Z",
+  "commit_url": "https://github.com/vllm-project/vllm-ascend/commit/031799f465ebf2c9307e5a21e8f884d857e5544f"
+ },
+ {
+  "requested": "pytorch/pytorch",
+  "repo": "pytorch/pytorch",
+  "sha": "d6739a414b0513efca93ad769de9ff871b58e3fc",
+  "date": "2026-06-30T23:14:48Z",
+  "commit_url": "https://github.com/pytorch/pytorch/commit/d6739a414b0513efca93ad769de9ff871b58e3fc"
+ },
+ {
+  "requested": "pytorch/torchtitan",
+  "repo": "pytorch/torchtitan",
+  "sha": "d9ebce1bdf150b58b70fea1a060d84828fbff8e4",
+  "date": "2026-06-30T17:53:42Z",
+  "commit_url": "https://github.com/pytorch/torchtitan/commit/d9ebce1bdf150b58b70fea1a060d84828fbff8e4"
+ },
+ {
+  "requested": "pytorch/ao",
+  "repo": "pytorch/ao",
+  "sha": "d1e0e2d8ee59cb2ccee19d303b20931e58820d8c",
+  "date": "2026-06-30T23:25:14Z",
+  "commit_url": "https://github.com/pytorch/ao/commit/d1e0e2d8ee59cb2ccee19d303b20931e58820d8c"
+ },
+ {
+  "requested": "pytorch/executorch",
+  "repo": "pytorch/executorch",
+  "sha": "d54a0c0a5031a2cca2ff997c9a74516bdcd25329",
+  "date": "2026-06-30T21:52:33Z",
+  "commit_url": "https://github.com/pytorch/executorch/commit/d54a0c0a5031a2cca2ff997c9a74516bdcd25329"
+ },
+ {
+  "requested": "PytorchForge/client",
+  "repo": "PytorchForge/client",
+  "sha": "7842d3938472c447859387c61d9a1b752f43806b",
+  "date": "2025-08-22T15:05:01Z",
+  "commit_url": "https://github.com/PytorchForge/client/commit/7842d3938472c447859387c61d9a1b752f43806b"
+ }
+]

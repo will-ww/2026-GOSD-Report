@@ -1,0 +1,165 @@
+{
+ "S01": {
+  "n": 35,
+  "downloads": 361717048,
+  "median": 950256,
+  "leaders": [
+   "sentence-transformers/all-MiniLM-L6-v2",
+   "BAAI/bge-m3",
+   "intfloat/multilingual-e5-large",
+   "intfloat/multilingual-e5-small",
+   "Qwen/Qwen3-Embedding-0.6B",
+   "distilbert/distilbert-base-uncased",
+   "openai/whisper-large-v3-turbo",
+   "intfloat/multilingual-e5-base",
+   "openai/whisper-base",
+   "google/vit-base-patch16-224",
+   "openai/whisper-small",
+   "cross-encoder/ms-marco-MiniLM-L12-v2",
+   "facebook/nllb-200-distilled-600M",
+   "openai/whisper-tiny",
+   "google/embeddinggemma-300m",
+   "intfloat/multilingual-e5-large-instruct",
+   "google/vit-base-patch16-224-in21k",
+   "Qwen/Qwen3-0.6B-Base",
+   "indobenchmark/indobert-base-p1",
+   "MIT/ast-finetuned-audioset-10-10-0.4593",
+   "perplexity-ai/pplx-embed-v1-0.6b",
+   "openai/whisper-medium",
+   "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+   "MCG-NJU/videomae-base",
+   "naver-clova-ix/donut-base",
+   "nvidia/nemotron-3.5-asr-streaming-0.6b",
+   "nvidia/parakeet-tdt-0.6b-v3",
+   "ibm-granite/granite-embedding-107m-multilingual",
+   "microsoft/MiniLM-L12-H384-uncased",
+   "lerobot/smolvla_base",
+   "monologg/kobert",
+   "ibm-granite/granite-embedding-278m-multilingual",
+   "nreimers/MiniLM-L6-H384-uncased",
+   "lerobot/xvla-base",
+   "lerobot/smolvla_robotwin"
+  ],
+  "median_no_retrieval": 532106,
+  "downloads_by_domain": {
+   "image": 7268086,
+   "robotics": 51505,
+   "audio": 19439844,
+   "multimodal": 162310,
+   "retrieval": 323459192,
+   "text": 11336111
+  }
+ },
+ "S02": {
+  "n": 21,
+  "downloads": 27505815,
+  "median": 76786,
+  "leaders": [
+   "Qwen/Qwen2.5-1.5B-Instruct",
+   "openai/whisper-large-v3",
+   "Qwen/Qwen2.5-VL-3B-Instruct",
+   "Qwen/Qwen3-ASR-1.7B",
+   "stabilityai/stable-diffusion-xl-base-1.0",
+   "Qwen/Qwen2.5-1.5B",
+   "Qwen/Qwen2.5-3B",
+   "openai/privacy-filter",
+   "openai/whisper-large-v2",
+   "facebook/metaclip-2-worldwide-giant-378",
+   "OnomaAIResearch/Illustrious-xl-early-release-v0",
+   "nvidia/GR00T-N1.7-3B",
+   "canopylabs/orpheus-3b-0.1-ft",
+   "lerobot/pi05_base",
+   "nvidia/GR00T-N1.6-3B",
+   "lerobot/pi0_base",
+   "kyutai/hibiki-zero-3b-pytorch-bf16",
+   "canopylabs/orpheus-3b-0.1-pretrained",
+   "nvidia/GR00T-N1.5-3B",
+   "facebook/metaclip-2-worldwide-huge-378",
+   "KBlueLeaf/kohaku-xl-beta5"
+  ],
+  "median_no_retrieval": 76786,
+  "downloads_by_domain": {
+   "image": 1504182,
+   "robotics": 87501,
+   "audio": 7314408,
+   "multimodal": 5430102,
+   "text": 13169622
+  }
+ },
+ "S03": {
+  "n": 19,
+  "downloads": 70947824,
+  "median": 544225,
+  "leaders": [
+   "Qwen/Qwen3-8B",
+   "Qwen/Qwen2.5-7B-Instruct",
+   "meta-llama/Llama-3.1-8B-Instruct",
+   "Qwen/Qwen3.5-9B",
+   "Qwen/Qwen3.5-4B",
+   "Qwen/Qwen3-4B-Instruct-2507",
+   "google/gemma-4-E4B-it",
+   "google/gemma-3-4b-it",
+   "meta-llama/Llama-3.1-8B",
+   "Qwen/Qwen2.5-7B",
+   "google/gemma-4-E4B",
+   "Qwen/Qwen3-8B-Base",
+   "Qwen/Qwen3.5-4B-Base",
+   "Qwen/Qwen3.5-9B-Base",
+   "unsloth/Qwen2.5-7B-Instruct",
+   "google/gemma-3-4b-pt",
+   "allenai/MolmoAct2-SO100_101",
+   "allenai/MolmoAct2",
+   "allenai/MolmoBot-Img-DROID"
+  ],
+  "median_no_retrieval": 544225,
+  "downloads_by_domain": {
+   "text": 46142790,
+   "robotics": 7895,
+   "multimodal": 24797139
+  }
+ },
+ "S04": {
+  "n": 4,
+  "downloads": 12246732,
+  "median": 3454298.5,
+  "leaders": [
+   "Qwen/Qwen3.6-27B",
+   "Qwen/Qwen3-14B",
+   "google/gemma-4-12B-it",
+   "google/gemma-4-12B"
+  ],
+  "median_no_retrieval": 3454298.5,
+  "downloads_by_domain": {
+   "text": 3918144,
+   "multimodal": 8328588
+  }
+ },
+ "S05": {
+  "n": 4,
+  "downloads": 17687131,
+  "median": 3204501.5,
+  "leaders": [
+   "google/gemma-4-31B-it",
+   "Qwen/Qwen3.6-35B-A3B",
+   "google/gemma-4-31B",
+   "Qwen/Qwen2.5-32B"
+  ],
+  "median_no_retrieval": 3204501.5,
+  "downloads_by_domain": {
+   "text": 29881,
+   "multimodal": 17657250
+  }
+ },
+ "S06": {
+  "n": 1,
+  "downloads": 62034,
+  "median": 62034,
+  "leaders": [
+   "meta-llama/Llama-3.1-70B"
+  ],
+  "median_no_retrieval": 62034,
+  "downloads_by_domain": {
+   "text": 62034
+  }
+ }
+}

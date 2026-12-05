@@ -1,0 +1,66 @@
+{
+  "version": "1.4",
+  "pdf_sha256": "3ddc102243347c239089a0ae8e5bed13cd82a62c3439b377439cb61a2f70afa4",
+  "pdf_pages": [
+    {
+      "page": 1,
+      "native_text_labels": 191,
+      "pdf_links": 115
+    },
+    {
+      "page": 2,
+      "native_text_labels": 213,
+      "pdf_links": 39
+    },
+    {
+      "page": 3,
+      "native_text_labels": 407,
+      "pdf_links": 133
+    },
+    {
+      "page": 4,
+      "native_text_labels": 182,
+      "pdf_links": 30
+    }
+  ],
+  "embedded_unicode_fonts": 17,
+  "project_cells": 93,
+  "pdf_links": 317,
+  "workbook_sheets": 14,
+  "workbook_formula_cells": 359,
+  "main_period_complete_repos": 86,
+  "measured_quadrant_points": 61,
+  "additional_estimated_point": "PostgreSQL",
+  "post_period_region_labels": 62,
+  "eligible_for_within_project_shares": 58,
+  "postgres_known_geographic_credits": 5371,
+  "postgres_unknown_geographic_credits": 1034,
+  "figure_03": {
+    "alphabetical_entries_verified": 61,
+    "monthly_observations": 732,
+    "zoom_links_verified": 61,
+    "return_links_verified": 61,
+    "quadrants": {
+      "both_high": 21,
+      "collaboration_only_high": 10,
+      "both_low": 20,
+      "attention_only_high": 10
+    },
+    "sample_medians": [
+      2.16475,
+      40.705588166666665
+    ],
+    "spearman_rho": 0.34341618191433104,
+    "comparison_ranks_attention_collaboration": {
+      "YDB": [
+        56,
+        3
+      ],
+      "Redis": [
+        1,
+        42
+      ]
+    },
+    "postgresql_estimate_in_sample_statistics": false
+  }
+}

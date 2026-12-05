@@ -1,0 +1,5 @@
+﻿项目,仓库,架构目录,提交记录数,期末提交,查询与筛选
+LLVM,llvm/llvm-project,llvm/lib/Target/RISCV,1493,869c45984893870267deae65cdc2429888a7c1a4,https://api.github.com/repos/llvm/llvm-project/commits?path=llvm%2Flib%2FTarget%2FRISCV&until=2026-06-30T23%3A59%3A59Z&since=2025-07-01T00%3A00%3A00Z&per_page=1
+Linux,torvalds/linux,arch/riscv,884,a037fe3c58ed489ca8ad8531bd7e16b90a84badc,https://api.github.com/repos/torvalds/linux/commits?path=arch%2Friscv&until=2026-06-30T23%3A59%3A59Z&since=2025-07-01T00%3A00%3A00Z&per_page=1
+GCC,gcc-mirror/gcc,gcc/config/riscv,356,d082f8f075aae207884370f96f27222e85d50c32,https://api.github.com/repos/gcc-mirror/gcc/commits?path=gcc%2Fconfig%2Friscv&until=2026-06-30T23%3A59%3A59Z&since=2025-07-01T00%3A00%3A00Z&per_page=1
+QEMU,qemu/qemu,target/riscv,266,2368ea9744c463902c85305c1ffc5bb5e265f0ca,https://api.github.com/repos/qemu/qemu/commits?path=target%2Friscv&until=2026-06-30T23%3A59%3A59Z&since=2025-07-01T00%3A00%3A00Z&per_page=1

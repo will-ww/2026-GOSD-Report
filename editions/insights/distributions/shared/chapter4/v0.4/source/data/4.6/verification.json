@@ -1,0 +1,39 @@
+{
+  "directory_records": 188,
+  "projects": 75,
+  "hosted": 6,
+  "technical_subclasses": 21,
+  "ranked_main_repos": 36,
+  "ranked_subclasses": 16,
+  "public_pr_total": 32104,
+  "located_pr": 10522,
+  "eligible": 21,
+  "strict": 14,
+  "ranked_geo_subclasses": 13,
+  "primary_pr_sources": 75,
+  "private_intermediate_crosschecks": 75,
+  "pages": 7,
+  "poster_pixels": [
+    2400,
+    3400
+  ],
+  "pdf_external_links": 212,
+  "pdf_internal_links": 42,
+  "section_pdf_pages": 6,
+  "standalone_transition_pages": 1,
+  "hosted_commits_windows": [
+    7912,
+    9846,
+    9510,
+    14005
+  ],
+  "hosted_commits_52_weeks": 41273,
+  "regional_denominators": {
+    "总体": 7906,
+    "建模": 1479,
+    "训练": 2425,
+    "优化": 4002
+  },
+  "workbook_sheets": 12,
+  "workbook_external_links": 634
+}

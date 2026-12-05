@@ -1,0 +1,118 @@
+{
+  "21": {
+    "name": "GOSD_2026_Series17_01_ZH_v0.4.svg",
+    "sha256": "dd9e3a9eeee7821a4e6e2658aab58a58df05cdb7e335b11842703e78069df24c"
+  },
+  "22": {
+    "name": "GOSD_2026_Series17_02_ZH_v0.4.svg",
+    "sha256": "7fc15e02706fad52fb5991e83d3e816c3b2f3b84555e3e76477d3946234015b8"
+  },
+  "23": {
+    "name": "GOSD_2026_Series17_03_ZH_v0.4.svg",
+    "sha256": "9603f41772fc4769fe05a492343b9c56e6f13a2f1bb5fb6374a4a3c6eaa2e957"
+  },
+  "24": {
+    "name": "GOSD_2026_Series17_04_ZH_v0.4.svg",
+    "sha256": "7a841159d3601bda085820324800c69b63081023404af27e658b9807923cc0f8"
+  },
+  "25": {
+    "name": "GOSD_2026_Series17_05_ZH_v0.4.svg",
+    "sha256": "25790758f69fdde1a1f78ed07e02c47815069232c252d9447373a9d51c09a9cf"
+  },
+  "26": {
+    "name": "GOSD_2026_Series17_06_ZH_v0.4.svg",
+    "sha256": "35a13c60e5a90c226e5a101779cc152cc20e670a204404b294ab347870f6d3a5"
+  },
+  "31": {
+    "name": "GOSD_2026_Series18_01_ZH_v1.0.svg",
+    "sha256": "4e209a8ebe19fc60daed0058e15855b48a826938237c255ee2fe7c4114c0542f"
+  },
+  "32": {
+    "name": "GOSD_2026_Series18_02_ZH_v1.0.svg",
+    "sha256": "959a175e9651256f6bf30ce321d3f92d5d11e4fe230245ce56ddfb4677dcbb23"
+  },
+  "33": {
+    "name": "GOSD_2026_Series18_03_ZH_v1.0.svg",
+    "sha256": "2014797c93c21c5677a81f409e03a9ae03f1627afd2b47a29e5d1e4971f12459"
+  },
+  "34": {
+    "name": "GOSD_2026_Series18_04_ZH_v1.0.svg",
+    "sha256": "d3797b08125d5e1a329ea7723c2b3ae9956a6724866b4ad2f813216091cbfe0a"
+  },
+  "35": {
+    "name": "GOSD_2026_Series18_05_ZH_v1.0.svg",
+    "sha256": "2955cb8bbe0771f35f5dec5302913b9a52654508125cb36c3d17df5dad4d9c61"
+  },
+  "36": {
+    "name": "GOSD_2026_Series18_06_ZH_v1.0.svg",
+    "sha256": "eaabe30b54540219afbc8d7cdd2b11d9b5c01ba64f69d87629efdf85a33cc9f5"
+  },
+  "41": {
+    "name": "GOSD_2026_Series19_01_ZH_v1.4.svg",
+    "sha256": "0ec7c52789496fde8e958194063ad12e085fa655d0353588b6fbb31e0c04fcec"
+  },
+  "42": {
+    "name": "GOSD_2026_Series19_02_ZH_v1.4.svg",
+    "sha256": "1f29f05579d76138ace09f1170faf8bcec6b3fb26620794efef27f2a3c25640b"
+  },
+  "43": {
+    "name": "GOSD_2026_Series19_03_ZH_v1.4.svg",
+    "sha256": "f155c25fc06c2a0678c4f175cc5d8564648703248206420ad56706cae4f77105"
+  },
+  "43p": {
+    "name": "GOSD_2026_Series19_03_ZH_v1.4.svg",
+    "sha256": "f155c25fc06c2a0678c4f175cc5d8564648703248206420ad56706cae4f77105"
+  },
+  "44": {
+    "name": "GOSD_2026_Series19_04_ZH_v1.4.svg",
+    "sha256": "4d34c438e1556c136505c762d7baefdc40879bae83ffd503aca553580dabaf40"
+  },
+  "51": {
+    "name": "GOSD_2026_Series20_01_ZH_v1.0.svg",
+    "sha256": "bb7d311917f5445f378de5307f7d678ab55218420fd7d5fb8e5ae0fd25b4bd2d"
+  },
+  "52": {
+    "name": "GOSD_2026_Series20_02_ZH_v1.0.svg",
+    "sha256": "12224342b22818aee366b548975845fd2c1cc53ad3ae66db5fe0f8668fd36070"
+  },
+  "53": {
+    "name": "GOSD_2026_Series20_03_ZH_v1.0.svg",
+    "sha256": "87916cfd5083337066e2b26bf2002a1b09a23e4f3aace9ac4b18f66aed0a4a2f"
+  },
+  "54": {
+    "name": "GOSD_2026_Series20_04_ZH_v1.0.svg",
+    "sha256": "7932f22e57b9fd352acfcc1c17af5f67f796f2d3d2a7dfdf82dab4e1b529e11a"
+  },
+  "55": {
+    "name": "GOSD_2026_Series20_05_ZH_v1.0.svg",
+    "sha256": "d1ece7154f03ecc2b81221a270b9491b819178de5389c5684d1566c7804d2128"
+  },
+  "56": {
+    "name": "GOSD_2026_Series20_06_ZH_v1.0.svg",
+    "sha256": "9615196353b599622059f00bdb81e111941872bf0e85fec9331cadcab8a14e4e"
+  },
+  "61": {
+    "name": "GOSD_2026_Series21_01_ZH_v1.0.svg",
+    "sha256": "489f657789c52db9023b0182074871cf1acf69f6dab4a02daec3c68a27feb20d"
+  },
+  "62": {
+    "name": "GOSD_2026_Series21_02_ZH_v1.0.svg",
+    "sha256": "8cd183300c283f05be90472e6a7454aa7b7e743501416b0d5bfa9ed5ba2adcba"
+  },
+  "63": {
+    "name": "GOSD_2026_Series21_03_ZH_v1.0.svg",
+    "sha256": "da493bb6ac87106184224107339155a1dc5e7b909cb86bb15566fb4f11c37db1"
+  },
+  "64": {
+    "name": "GOSD_2026_Series21_04_ZH_v1.0.svg",
+    "sha256": "9c43ef04ea59d7673b7d4c32de8e696ebd938af3c9292a107b0fc7c8055cc3eb"
+  },
+  "65": {
+    "name": "GOSD_2026_Series21_05_ZH_v1.0.svg",
+    "sha256": "cd14c12439a3f776a57d4ce7325205dfedf4dde5262cac3e3e2a25c202f88c92"
+  },
+  "66": {
+    "name": "GOSD_2026_Series21_06_ZH_v1.0.svg",
+    "sha256": "07acd0ef0f56ee81e7c0cf207cf397a71027140e14552b3384ff89badf992c8c"
+  }
+}

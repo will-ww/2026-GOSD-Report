@@ -1,0 +1,1974 @@
+﻿目录序号,项目,主仓,年月,地区,数值
+1,NeuralOperator,neuraloperator/neuraloperator,2025-07,Unlocated,4
+1,NeuralOperator,neuraloperator/neuraloperator,2025-08,Unlocated,6
+1,NeuralOperator,neuraloperator/neuraloperator,2025-09,Unlocated,6
+1,NeuralOperator,neuraloperator/neuraloperator,2025-10,Unlocated,9
+1,NeuralOperator,neuraloperator/neuraloperator,2025-11,Unlocated,2
+1,NeuralOperator,neuraloperator/neuraloperator,2026-02,Unlocated,1
+1,NeuralOperator,neuraloperator/neuraloperator,2026-05,Unlocated,1
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-07,United States,8
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-07,Unlocated,14
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-08,United States,11
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-08,Unlocated,15
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-09,United States,8
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-09,Unlocated,7
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-10,United States,9
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-10,Unlocated,7
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-11,United States,7
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-11,Unlocated,8
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-12,United States,10
+2,PhysicsNeMo,NVIDIA/physicsnemo,2025-12,Unlocated,3
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-01,United States,11
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-01,Unlocated,8
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-02,United States,18
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-02,Unlocated,8
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-03,United States,9
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-03,Unlocated,4
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-04,United States,2
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-04,Unlocated,2
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-05,United States,5
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-05,Unlocated,2
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-06,United States,1
+2,PhysicsNeMo,NVIDIA/physicsnemo,2026-06,Unlocated,2
+3,PINA,mathLab/PINA,2025-07,Italy,3
+3,PINA,mathLab/PINA,2025-07,Unlocated,1
+3,PINA,mathLab/PINA,2025-09,Italy,9
+3,PINA,mathLab/PINA,2025-09,Unlocated,1
+3,PINA,mathLab/PINA,2025-10,Italy,4
+3,PINA,mathLab/PINA,2025-11,Italy,2
+3,PINA,mathLab/PINA,2025-12,Italy,3
+3,PINA,mathLab/PINA,2025-12,Unlocated,1
+3,PINA,mathLab/PINA,2026-02,Italy,1
+3,PINA,mathLab/PINA,2026-04,Italy,1
+5,Anomalib,open-edge-platform/anomalib,2025-07,Ireland,2
+5,Anomalib,open-edge-platform/anomalib,2025-07,United Kingdom,5
+5,Anomalib,open-edge-platform/anomalib,2025-07,Unlocated,2
+5,Anomalib,open-edge-platform/anomalib,2025-08,Ireland,1
+5,Anomalib,open-edge-platform/anomalib,2025-08,Netherlands,1
+5,Anomalib,open-edge-platform/anomalib,2025-08,Unlocated,7
+5,Anomalib,open-edge-platform/anomalib,2025-09,Netherlands,1
+5,Anomalib,open-edge-platform/anomalib,2025-09,United Kingdom,4
+5,Anomalib,open-edge-platform/anomalib,2025-09,Unlocated,10
+5,Anomalib,open-edge-platform/anomalib,2025-10,Netherlands,5
+5,Anomalib,open-edge-platform/anomalib,2025-10,Unlocated,17
+5,Anomalib,open-edge-platform/anomalib,2025-11,Germany,3
+5,Anomalib,open-edge-platform/anomalib,2025-11,Ireland,1
+5,Anomalib,open-edge-platform/anomalib,2025-11,Netherlands,2
+5,Anomalib,open-edge-platform/anomalib,2025-11,Unlocated,11
+5,Anomalib,open-edge-platform/anomalib,2025-12,Germany,1
+5,Anomalib,open-edge-platform/anomalib,2025-12,Ireland,2
+5,Anomalib,open-edge-platform/anomalib,2025-12,Netherlands,3
+5,Anomalib,open-edge-platform/anomalib,2025-12,Unlocated,5
+5,Anomalib,open-edge-platform/anomalib,2026-01,Germany,1
+5,Anomalib,open-edge-platform/anomalib,2026-01,Netherlands,3
+5,Anomalib,open-edge-platform/anomalib,2026-01,Unlocated,6
+5,Anomalib,open-edge-platform/anomalib,2026-02,Ireland,2
+5,Anomalib,open-edge-platform/anomalib,2026-02,Netherlands,3
+5,Anomalib,open-edge-platform/anomalib,2026-02,Unlocated,4
+5,Anomalib,open-edge-platform/anomalib,2026-03,Unlocated,1
+5,Anomalib,open-edge-platform/anomalib,2026-04,Ireland,2
+5,Anomalib,open-edge-platform/anomalib,2026-04,Netherlands,4
+5,Anomalib,open-edge-platform/anomalib,2026-04,Unlocated,3
+5,Anomalib,open-edge-platform/anomalib,2026-05,Unlocated,1
+5,Anomalib,open-edge-platform/anomalib,2026-06,Unlocated,1
+6,DeepInverse,deepinv/deepinv,2025-07,France,16
+6,DeepInverse,deepinv/deepinv,2025-07,Unlocated,2
+6,DeepInverse,deepinv/deepinv,2025-08,France,9
+6,DeepInverse,deepinv/deepinv,2025-08,Unlocated,1
+6,DeepInverse,deepinv/deepinv,2025-09,France,16
+6,DeepInverse,deepinv/deepinv,2025-09,Unlocated,10
+6,DeepInverse,deepinv/deepinv,2025-10,France,9
+6,DeepInverse,deepinv/deepinv,2025-10,Unlocated,8
+6,DeepInverse,deepinv/deepinv,2025-11,France,14
+6,DeepInverse,deepinv/deepinv,2025-11,Unlocated,3
+6,DeepInverse,deepinv/deepinv,2025-12,France,12
+6,DeepInverse,deepinv/deepinv,2025-12,Unlocated,5
+6,DeepInverse,deepinv/deepinv,2026-01,France,2
+6,DeepInverse,deepinv/deepinv,2026-01,Unlocated,2
+6,DeepInverse,deepinv/deepinv,2026-02,France,4
+6,DeepInverse,deepinv/deepinv,2026-02,Unlocated,3
+6,DeepInverse,deepinv/deepinv,2026-03,Unlocated,2
+6,DeepInverse,deepinv/deepinv,2026-04,France,3
+6,DeepInverse,deepinv/deepinv,2026-04,Unlocated,1
+6,DeepInverse,deepinv/deepinv,2026-05,France,2
+9,Kornia,kornia/kornia,2025-07,Saudi Arabia,1
+9,Kornia,kornia/kornia,2025-07,Spain,1
+9,Kornia,kornia/kornia,2025-07,Unlocated,13
+9,Kornia,kornia/kornia,2025-08,Unlocated,41
+9,Kornia,kornia/kornia,2025-09,Unlocated,11
+9,Kornia,kornia/kornia,2025-10,Czechia,1
+9,Kornia,kornia/kornia,2025-10,Unlocated,8
+9,Kornia,kornia/kornia,2025-11,Czechia,1
+9,Kornia,kornia/kornia,2025-11,Unlocated,5
+9,Kornia,kornia/kornia,2025-12,Spain,7
+9,Kornia,kornia/kornia,2025-12,Unlocated,16
+9,Kornia,kornia/kornia,2026-01,Czechia,3
+9,Kornia,kornia/kornia,2026-01,Spain,5
+9,Kornia,kornia/kornia,2026-01,Unlocated,21
+9,Kornia,kornia/kornia,2026-02,Unlocated,4
+9,Kornia,kornia/kornia,2026-03,Czechia,1
+9,Kornia,kornia/kornia,2026-03,Unlocated,4
+9,Kornia,kornia/kornia,2026-04,Unlocated,2
+9,Kornia,kornia/kornia,2026-05,Unlocated,1
+10,Lightly,lightly-ai/lightly,2025-07,Switzerland,2
+10,Lightly,lightly-ai/lightly,2025-07,United States,1
+10,Lightly,lightly-ai/lightly,2025-07,Unlocated,2
+10,Lightly,lightly-ai/lightly,2025-09,Ukraine,1
+10,Lightly,lightly-ai/lightly,2025-09,Unlocated,1
+10,Lightly,lightly-ai/lightly,2025-12,Unlocated,1
+10,Lightly,lightly-ai/lightly,2026-02,Switzerland,1
+10,Lightly,lightly-ai/lightly,2026-02,Unlocated,1
+10,Lightly,lightly-ai/lightly,2026-03,Unlocated,1
+10,Lightly,lightly-ai/lightly,2026-04,Unlocated,1
+10,Lightly,lightly-ai/lightly,2026-05,Unlocated,2
+15,torchvision,pytorch/vision,2025-07,United States,2
+15,torchvision,pytorch/vision,2025-07,Unlocated,7
+15,torchvision,pytorch/vision,2025-08,Sweden,1
+15,torchvision,pytorch/vision,2025-08,United States,2
+15,torchvision,pytorch/vision,2025-08,Unlocated,6
+15,torchvision,pytorch/vision,2025-09,Canada,1
+15,torchvision,pytorch/vision,2025-09,United Kingdom,1
+15,torchvision,pytorch/vision,2025-09,United States,5
+15,torchvision,pytorch/vision,2025-09,Unlocated,4
+15,torchvision,pytorch/vision,2025-10,United States,1
+15,torchvision,pytorch/vision,2025-10,Unlocated,2
+15,torchvision,pytorch/vision,2025-11,Canada,2
+15,torchvision,pytorch/vision,2025-11,United States,3
+15,torchvision,pytorch/vision,2025-11,Unlocated,2
+15,torchvision,pytorch/vision,2025-12,United States,4
+15,torchvision,pytorch/vision,2025-12,Unlocated,2
+15,torchvision,pytorch/vision,2026-01,Kyrgyzstan,6
+15,torchvision,pytorch/vision,2026-01,United States,1
+15,torchvision,pytorch/vision,2026-01,Unlocated,9
+15,torchvision,pytorch/vision,2026-02,Unlocated,9
+15,torchvision,pytorch/vision,2026-03,South Korea,1
+15,torchvision,pytorch/vision,2026-03,Spain,1
+15,torchvision,pytorch/vision,2026-03,Unlocated,6
+15,torchvision,pytorch/vision,2026-04,Unlocated,4
+15,torchvision,pytorch/vision,2026-05,Unlocated,1
+20,LitGPT,Lightning-AI/litgpt,2025-07,Czechia,2
+20,LitGPT,Lightning-AI/litgpt,2025-07,Germany,1
+20,LitGPT,Lightning-AI/litgpt,2025-07,Unlocated,3
+20,LitGPT,Lightning-AI/litgpt,2025-08,Czechia,2
+20,LitGPT,Lightning-AI/litgpt,2025-08,Germany,1
+20,LitGPT,Lightning-AI/litgpt,2025-08,Unlocated,3
+20,LitGPT,Lightning-AI/litgpt,2025-09,Czechia,2
+20,LitGPT,Lightning-AI/litgpt,2025-09,Germany,1
+20,LitGPT,Lightning-AI/litgpt,2025-09,Unlocated,4
+20,LitGPT,Lightning-AI/litgpt,2025-10,Nepal,2
+20,LitGPT,Lightning-AI/litgpt,2025-11,Nepal,3
+20,LitGPT,Lightning-AI/litgpt,2025-11,Unlocated,2
+20,LitGPT,Lightning-AI/litgpt,2025-12,Nepal,1
+20,LitGPT,Lightning-AI/litgpt,2025-12,Unlocated,2
+20,LitGPT,Lightning-AI/litgpt,2026-01,Unlocated,2
+20,LitGPT,Lightning-AI/litgpt,2026-02,Unlocated,1
+20,LitGPT,Lightning-AI/litgpt,2026-03,Nepal,1
+20,LitGPT,Lightning-AI/litgpt,2026-03,Unlocated,2
+20,LitGPT,Lightning-AI/litgpt,2026-04,Unlocated,2
+20,LitGPT,Lightning-AI/litgpt,2026-06,Nepal,1
+21,OpenCompass,open-compass/opencompass,2025-07,Unlocated,23
+21,OpenCompass,open-compass/opencompass,2025-08,Unlocated,8
+21,OpenCompass,open-compass/opencompass,2025-09,China,1
+21,OpenCompass,open-compass/opencompass,2025-09,Unlocated,7
+21,OpenCompass,open-compass/opencompass,2025-10,Unlocated,4
+21,OpenCompass,open-compass/opencompass,2025-11,Unlocated,7
+21,OpenCompass,open-compass/opencompass,2025-12,Unlocated,8
+21,OpenCompass,open-compass/opencompass,2026-01,Unlocated,2
+21,OpenCompass,open-compass/opencompass,2026-02,Unlocated,4
+21,OpenCompass,open-compass/opencompass,2026-03,Unlocated,3
+21,OpenCompass,open-compass/opencompass,2026-04,Unlocated,2
+27,Transformers,huggingface/transformers,2025-07,Brazil,1
+27,Transformers,huggingface/transformers,2025-07,Canada,2
+27,Transformers,huggingface/transformers,2025-07,China,6
+27,Transformers,huggingface/transformers,2025-07,Czechia,2
+27,Transformers,huggingface/transformers,2025-07,France,12
+27,Transformers,huggingface/transformers,2025-07,Germany,23
+27,Transformers,huggingface/transformers,2025-07,India,2
+27,Transformers,huggingface/transformers,2025-07,Ireland,2
+27,Transformers,huggingface/transformers,2025-07,Netherlands,1
+27,Transformers,huggingface/transformers,2025-07,Portugal,11
+27,Transformers,huggingface/transformers,2025-07,Singapore,5
+27,Transformers,huggingface/transformers,2025-07,Spain,1
+27,Transformers,huggingface/transformers,2025-07,Switzerland,21
+27,Transformers,huggingface/transformers,2025-07,United Kingdom,2
+27,Transformers,huggingface/transformers,2025-07,United States,10
+27,Transformers,huggingface/transformers,2025-07,Unlocated,177
+27,Transformers,huggingface/transformers,2025-08,Canada,7
+27,Transformers,huggingface/transformers,2025-08,China,9
+27,Transformers,huggingface/transformers,2025-08,France,10
+27,Transformers,huggingface/transformers,2025-08,Germany,20
+27,Transformers,huggingface/transformers,2025-08,India,1
+27,Transformers,huggingface/transformers,2025-08,Ireland,1
+27,Transformers,huggingface/transformers,2025-08,Japan,1
+27,Transformers,huggingface/transformers,2025-08,Netherlands,1
+27,Transformers,huggingface/transformers,2025-08,Nicaragua,1
+27,Transformers,huggingface/transformers,2025-08,Norway,1
+27,Transformers,huggingface/transformers,2025-08,Portugal,9
+27,Transformers,huggingface/transformers,2025-08,Singapore,10
+27,Transformers,huggingface/transformers,2025-08,Spain,1
+27,Transformers,huggingface/transformers,2025-08,Switzerland,16
+27,Transformers,huggingface/transformers,2025-08,United States,12
+27,Transformers,huggingface/transformers,2025-08,Unlocated,204
+27,Transformers,huggingface/transformers,2025-08,Vietnam,1
+27,Transformers,huggingface/transformers,2025-09,Canada,5
+27,Transformers,huggingface/transformers,2025-09,China,7
+27,Transformers,huggingface/transformers,2025-09,France,13
+27,Transformers,huggingface/transformers,2025-09,Germany,20
+27,Transformers,huggingface/transformers,2025-09,India,1
+27,Transformers,huggingface/transformers,2025-09,Ireland,3
+27,Transformers,huggingface/transformers,2025-09,Portugal,16
+27,Transformers,huggingface/transformers,2025-09,Russia,1
+27,Transformers,huggingface/transformers,2025-09,Singapore,36
+27,Transformers,huggingface/transformers,2025-09,South Korea,2
+27,Transformers,huggingface/transformers,2025-09,Switzerland,8
+27,Transformers,huggingface/transformers,2025-09,United Kingdom,1
+27,Transformers,huggingface/transformers,2025-09,United States,7
+27,Transformers,huggingface/transformers,2025-09,Unlocated,137
+27,Transformers,huggingface/transformers,2025-09,Vietnam,1
+27,Transformers,huggingface/transformers,2025-10,Belgium,1
+27,Transformers,huggingface/transformers,2025-10,Canada,1
+27,Transformers,huggingface/transformers,2025-10,China,14
+27,Transformers,huggingface/transformers,2025-10,France,6
+27,Transformers,huggingface/transformers,2025-10,Germany,12
+27,Transformers,huggingface/transformers,2025-10,India,3
+27,Transformers,huggingface/transformers,2025-10,Ireland,3
+27,Transformers,huggingface/transformers,2025-10,Portugal,4
+27,Transformers,huggingface/transformers,2025-10,Singapore,15
+27,Transformers,huggingface/transformers,2025-10,Switzerland,10
+27,Transformers,huggingface/transformers,2025-10,United Kingdom,1
+27,Transformers,huggingface/transformers,2025-10,United States,3
+27,Transformers,huggingface/transformers,2025-10,Unlocated,127
+27,Transformers,huggingface/transformers,2025-11,Canada,1
+27,Transformers,huggingface/transformers,2025-11,China,2
+27,Transformers,huggingface/transformers,2025-11,Denmark,1
+27,Transformers,huggingface/transformers,2025-11,France,8
+27,Transformers,huggingface/transformers,2025-11,Germany,10
+27,Transformers,huggingface/transformers,2025-11,India,2
+27,Transformers,huggingface/transformers,2025-11,Ireland,3
+27,Transformers,huggingface/transformers,2025-11,Singapore,1
+27,Transformers,huggingface/transformers,2025-11,Switzerland,8
+27,Transformers,huggingface/transformers,2025-11,United Kingdom,1
+27,Transformers,huggingface/transformers,2025-11,United States,6
+27,Transformers,huggingface/transformers,2025-11,Unlocated,85
+27,Transformers,huggingface/transformers,2025-12,China,3
+27,Transformers,huggingface/transformers,2025-12,France,11
+27,Transformers,huggingface/transformers,2025-12,Germany,8
+27,Transformers,huggingface/transformers,2025-12,India,2
+27,Transformers,huggingface/transformers,2025-12,Ireland,1
+27,Transformers,huggingface/transformers,2025-12,Kyrgyzstan,2
+27,Transformers,huggingface/transformers,2025-12,Singapore,1
+27,Transformers,huggingface/transformers,2025-12,Switzerland,10
+27,Transformers,huggingface/transformers,2025-12,United Kingdom,2
+27,Transformers,huggingface/transformers,2025-12,United States,10
+27,Transformers,huggingface/transformers,2025-12,Unlocated,100
+27,Transformers,huggingface/transformers,2026-01,Canada,1
+27,Transformers,huggingface/transformers,2026-01,China,4
+27,Transformers,huggingface/transformers,2026-01,France,6
+27,Transformers,huggingface/transformers,2026-01,Germany,12
+27,Transformers,huggingface/transformers,2026-01,India,4
+27,Transformers,huggingface/transformers,2026-01,Ireland,3
+27,Transformers,huggingface/transformers,2026-01,Israel,1
+27,Transformers,huggingface/transformers,2026-01,Kyrgyzstan,4
+27,Transformers,huggingface/transformers,2026-01,Portugal,1
+27,Transformers,huggingface/transformers,2026-01,Singapore,1
+27,Transformers,huggingface/transformers,2026-01,South Africa,3
+27,Transformers,huggingface/transformers,2026-01,Switzerland,7
+27,Transformers,huggingface/transformers,2026-01,Turkey,1
+27,Transformers,huggingface/transformers,2026-01,United Kingdom,1
+27,Transformers,huggingface/transformers,2026-01,United States,1
+27,Transformers,huggingface/transformers,2026-01,Unlocated,83
+27,Transformers,huggingface/transformers,2026-02,Canada,3
+27,Transformers,huggingface/transformers,2026-02,China,6
+27,Transformers,huggingface/transformers,2026-02,Denmark,1
+27,Transformers,huggingface/transformers,2026-02,France,16
+27,Transformers,huggingface/transformers,2026-02,Germany,6
+27,Transformers,huggingface/transformers,2026-02,India,8
+27,Transformers,huggingface/transformers,2026-02,Ireland,4
+27,Transformers,huggingface/transformers,2026-02,Singapore,7
+27,Transformers,huggingface/transformers,2026-02,Spain,1
+27,Transformers,huggingface/transformers,2026-02,Switzerland,8
+27,Transformers,huggingface/transformers,2026-02,United Kingdom,2
+27,Transformers,huggingface/transformers,2026-02,United States,4
+27,Transformers,huggingface/transformers,2026-02,Unlocated,78
+27,Transformers,huggingface/transformers,2026-03,Canada,2
+27,Transformers,huggingface/transformers,2026-03,China,10
+27,Transformers,huggingface/transformers,2026-03,France,9
+27,Transformers,huggingface/transformers,2026-03,Germany,5
+27,Transformers,huggingface/transformers,2026-03,Spain,1
+27,Transformers,huggingface/transformers,2026-03,Switzerland,3
+27,Transformers,huggingface/transformers,2026-03,United States,2
+27,Transformers,huggingface/transformers,2026-03,Unlocated,64
+27,Transformers,huggingface/transformers,2026-04,Canada,1
+27,Transformers,huggingface/transformers,2026-04,France,3
+27,Transformers,huggingface/transformers,2026-04,Germany,1
+27,Transformers,huggingface/transformers,2026-04,India,1
+27,Transformers,huggingface/transformers,2026-04,Singapore,2
+27,Transformers,huggingface/transformers,2026-04,Switzerland,5
+27,Transformers,huggingface/transformers,2026-04,Unlocated,42
+27,Transformers,huggingface/transformers,2026-05,France,4
+27,Transformers,huggingface/transformers,2026-05,Germany,2
+27,Transformers,huggingface/transformers,2026-05,Ireland,1
+27,Transformers,huggingface/transformers,2026-05,Switzerland,4
+27,Transformers,huggingface/transformers,2026-05,United States,1
+27,Transformers,huggingface/transformers,2026-05,Unlocated,12
+27,Transformers,huggingface/transformers,2026-06,France,1
+27,Transformers,huggingface/transformers,2026-06,Germany,1
+27,Transformers,huggingface/transformers,2026-06,Switzerland,1
+27,Transformers,huggingface/transformers,2026-06,Unlocated,7
+29,Diffusers,huggingface/diffusers,2025-07,Chile,2
+29,Diffusers,huggingface/diffusers,2025-07,China,4
+29,Diffusers,huggingface/diffusers,2025-07,India,16
+29,Diffusers,huggingface/diffusers,2025-07,United States,7
+29,Diffusers,huggingface/diffusers,2025-07,Unlocated,38
+29,Diffusers,huggingface/diffusers,2025-08,Chile,1
+29,Diffusers,huggingface/diffusers,2025-08,China,13
+29,Diffusers,huggingface/diffusers,2025-08,India,23
+29,Diffusers,huggingface/diffusers,2025-08,Israel,1
+29,Diffusers,huggingface/diffusers,2025-08,United States,4
+29,Diffusers,huggingface/diffusers,2025-08,Unlocated,47
+29,Diffusers,huggingface/diffusers,2025-09,China,6
+29,Diffusers,huggingface/diffusers,2025-09,India,12
+29,Diffusers,huggingface/diffusers,2025-09,United States,3
+29,Diffusers,huggingface/diffusers,2025-09,Unlocated,37
+29,Diffusers,huggingface/diffusers,2025-10,Chile,1
+29,Diffusers,huggingface/diffusers,2025-10,China,4
+29,Diffusers,huggingface/diffusers,2025-10,India,10
+29,Diffusers,huggingface/diffusers,2025-10,Israel,1
+29,Diffusers,huggingface/diffusers,2025-10,Unlocated,21
+29,Diffusers,huggingface/diffusers,2025-11,Canada,1
+29,Diffusers,huggingface/diffusers,2025-11,Germany,1
+29,Diffusers,huggingface/diffusers,2025-11,India,6
+29,Diffusers,huggingface/diffusers,2025-11,Israel,1
+29,Diffusers,huggingface/diffusers,2025-11,United States,5
+29,Diffusers,huggingface/diffusers,2025-11,Unlocated,35
+29,Diffusers,huggingface/diffusers,2025-12,Brazil,1
+29,Diffusers,huggingface/diffusers,2025-12,China,4
+29,Diffusers,huggingface/diffusers,2025-12,France,1
+29,Diffusers,huggingface/diffusers,2025-12,India,8
+29,Diffusers,huggingface/diffusers,2025-12,United Kingdom,2
+29,Diffusers,huggingface/diffusers,2025-12,United States,3
+29,Diffusers,huggingface/diffusers,2025-12,Unlocated,22
+29,Diffusers,huggingface/diffusers,2026-01,China,1
+29,Diffusers,huggingface/diffusers,2026-01,Germany,3
+29,Diffusers,huggingface/diffusers,2026-01,India,6
+29,Diffusers,huggingface/diffusers,2026-01,United Kingdom,1
+29,Diffusers,huggingface/diffusers,2026-01,United States,3
+29,Diffusers,huggingface/diffusers,2026-01,Unlocated,16
+29,Diffusers,huggingface/diffusers,2026-02,Chile,2
+29,Diffusers,huggingface/diffusers,2026-02,India,5
+29,Diffusers,huggingface/diffusers,2026-02,United States,5
+29,Diffusers,huggingface/diffusers,2026-02,Unlocated,16
+29,Diffusers,huggingface/diffusers,2026-03,China,2
+29,Diffusers,huggingface/diffusers,2026-03,India,6
+29,Diffusers,huggingface/diffusers,2026-03,South Africa,1
+29,Diffusers,huggingface/diffusers,2026-03,United States,2
+29,Diffusers,huggingface/diffusers,2026-03,Unlocated,7
+29,Diffusers,huggingface/diffusers,2026-04,India,2
+29,Diffusers,huggingface/diffusers,2026-04,United States,2
+29,Diffusers,huggingface/diffusers,2026-04,Unlocated,23
+29,Diffusers,huggingface/diffusers,2026-05,Chile,1
+29,Diffusers,huggingface/diffusers,2026-05,China,1
+29,Diffusers,huggingface/diffusers,2026-05,India,5
+29,Diffusers,huggingface/diffusers,2026-05,United States,1
+29,Diffusers,huggingface/diffusers,2026-05,Unlocated,13
+29,Diffusers,huggingface/diffusers,2026-06,China,1
+29,Diffusers,huggingface/diffusers,2026-06,United States,1
+29,Diffusers,huggingface/diffusers,2026-06,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2025-07,Unlocated,3
+32,PyPOTS,WenjieDu/PyPOTS,2025-08,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2025-09,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2025-12,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2026-01,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2026-03,Unlocated,1
+32,PyPOTS,WenjieDu/PyPOTS,2026-04,Unlocated,1
+35,torchaudio,pytorch/audio,2025-07,United States,20
+35,torchaudio,pytorch/audio,2025-07,Unlocated,10
+35,torchaudio,pytorch/audio,2025-08,Estonia,1
+35,torchaudio,pytorch/audio,2025-08,Sweden,1
+35,torchaudio,pytorch/audio,2025-08,United States,20
+35,torchaudio,pytorch/audio,2025-08,Unlocated,5
+35,torchaudio,pytorch/audio,2025-09,Estonia,4
+35,torchaudio,pytorch/audio,2025-09,United States,8
+35,torchaudio,pytorch/audio,2025-09,Unlocated,4
+35,torchaudio,pytorch/audio,2025-10,Unlocated,1
+35,torchaudio,pytorch/audio,2025-11,Estonia,2
+35,torchaudio,pytorch/audio,2025-12,Canada,1
+35,torchaudio,pytorch/audio,2025-12,Estonia,5
+35,torchaudio,pytorch/audio,2025-12,United Kingdom,1
+35,torchaudio,pytorch/audio,2025-12,Unlocated,1
+35,torchaudio,pytorch/audio,2026-01,Canada,1
+35,torchaudio,pytorch/audio,2026-01,Unlocated,2
+35,torchaudio,pytorch/audio,2026-02,Unlocated,1
+35,torchaudio,pytorch/audio,2026-05,United States,1
+36,torchrec,meta-pytorch/torchrec,2025-07,United States,1
+36,torchrec,meta-pytorch/torchrec,2025-07,Unlocated,52
+36,torchrec,meta-pytorch/torchrec,2025-08,United States,1
+36,torchrec,meta-pytorch/torchrec,2025-08,Unlocated,43
+36,torchrec,meta-pytorch/torchrec,2025-09,United States,10
+36,torchrec,meta-pytorch/torchrec,2025-09,Unlocated,25
+36,torchrec,meta-pytorch/torchrec,2025-10,United States,11
+36,torchrec,meta-pytorch/torchrec,2025-10,Unlocated,25
+36,torchrec,meta-pytorch/torchrec,2025-11,United States,5
+36,torchrec,meta-pytorch/torchrec,2025-11,Unlocated,25
+36,torchrec,meta-pytorch/torchrec,2025-12,United States,6
+36,torchrec,meta-pytorch/torchrec,2025-12,Unlocated,13
+36,torchrec,meta-pytorch/torchrec,2026-01,United States,5
+36,torchrec,meta-pytorch/torchrec,2026-01,Unlocated,18
+36,torchrec,meta-pytorch/torchrec,2026-02,United States,13
+36,torchrec,meta-pytorch/torchrec,2026-02,Unlocated,20
+36,torchrec,meta-pytorch/torchrec,2026-03,United States,4
+36,torchrec,meta-pytorch/torchrec,2026-03,Unlocated,13
+36,torchrec,meta-pytorch/torchrec,2026-04,United States,8
+36,torchrec,meta-pytorch/torchrec,2026-04,Unlocated,27
+36,torchrec,meta-pytorch/torchrec,2026-05,Unlocated,5
+36,torchrec,meta-pytorch/torchrec,2026-06,United States,2
+36,torchrec,meta-pytorch/torchrec,2026-06,Unlocated,2
+37,torchgeo,torchgeo/torchgeo,2025-08,United States,4
+37,torchgeo,torchgeo/torchgeo,2025-08,Unlocated,2
+37,torchgeo,torchgeo/torchgeo,2025-09,United Kingdom,1
+37,torchgeo,torchgeo/torchgeo,2025-09,United States,5
+37,torchgeo,torchgeo/torchgeo,2025-09,Unlocated,5
+37,torchgeo,torchgeo/torchgeo,2025-10,United States,5
+37,torchgeo,torchgeo/torchgeo,2025-10,Unlocated,1
+37,torchgeo,torchgeo/torchgeo,2025-11,United States,11
+37,torchgeo,torchgeo/torchgeo,2025-11,Unlocated,6
+37,torchgeo,torchgeo/torchgeo,2025-12,United States,6
+37,torchgeo,torchgeo/torchgeo,2025-12,Unlocated,4
+37,torchgeo,torchgeo/torchgeo,2026-01,United Kingdom,1
+37,torchgeo,torchgeo/torchgeo,2026-01,United States,16
+37,torchgeo,torchgeo/torchgeo,2026-01,Unlocated,10
+37,torchgeo,torchgeo/torchgeo,2026-02,United States,12
+37,torchgeo,torchgeo/torchgeo,2026-02,Unlocated,11
+37,torchgeo,torchgeo/torchgeo,2026-03,United Kingdom,2
+37,torchgeo,torchgeo/torchgeo,2026-03,United States,2
+37,torchgeo,torchgeo/torchgeo,2026-03,Unlocated,1
+37,torchgeo,torchgeo/torchgeo,2026-04,Unlocated,2
+37,torchgeo,torchgeo/torchgeo,2026-05,United Kingdom,1
+37,torchgeo,torchgeo/torchgeo,2026-05,United States,1
+37,torchgeo,torchgeo/torchgeo,2026-05,Unlocated,2
+37,torchgeo,torchgeo/torchgeo,2026-06,Unlocated,3
+41,MONAI,Project-MONAI/MONAI,2025-07,Unlocated,3
+41,MONAI,Project-MONAI/MONAI,2025-08,United Kingdom,2
+41,MONAI,Project-MONAI/MONAI,2025-08,Unlocated,5
+41,MONAI,Project-MONAI/MONAI,2025-09,United Kingdom,4
+41,MONAI,Project-MONAI/MONAI,2025-09,Unlocated,8
+41,MONAI,Project-MONAI/MONAI,2025-10,Czechia,1
+41,MONAI,Project-MONAI/MONAI,2025-10,Unlocated,1
+41,MONAI,Project-MONAI/MONAI,2025-11,Unlocated,3
+41,MONAI,Project-MONAI/MONAI,2025-12,Unlocated,5
+41,MONAI,Project-MONAI/MONAI,2026-01,Czechia,2
+41,MONAI,Project-MONAI/MONAI,2026-01,United Kingdom,1
+41,MONAI,Project-MONAI/MONAI,2026-01,Unlocated,3
+41,MONAI,Project-MONAI/MONAI,2026-02,China,1
+41,MONAI,Project-MONAI/MONAI,2026-02,United Kingdom,1
+41,MONAI,Project-MONAI/MONAI,2026-02,Unlocated,5
+41,MONAI,Project-MONAI/MONAI,2026-03,Unlocated,4
+41,MONAI,Project-MONAI/MONAI,2026-04,Unlocated,5
+41,MONAI,Project-MONAI/MONAI,2026-05,Israel,1
+41,MONAI,Project-MONAI/MONAI,2026-05,Unlocated,1
+41,MONAI,Project-MONAI/MONAI,2026-06,Unlocated,2
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2025-08,Unlocated,2
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2025-09,Unlocated,2
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2025-10,Unlocated,4
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2025-11,Unlocated,1
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2025-12,Unlocated,1
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2026-01,Unlocated,1
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2026-02,Unlocated,1
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2026-03,United States,1
+42,TIAToolbox,TissueImageAnalytics/tiatoolbox,2026-03,Unlocated,4
+44,TorchIO,TorchIO-project/torchio,2025-07,United Kingdom,11
+44,TorchIO,TorchIO-project/torchio,2025-08,United Kingdom,6
+44,TorchIO,TorchIO-project/torchio,2025-08,Unlocated,1
+44,TorchIO,TorchIO-project/torchio,2025-09,United Kingdom,1
+44,TorchIO,TorchIO-project/torchio,2025-11,Germany,1
+44,TorchIO,TorchIO-project/torchio,2026-03,United Kingdom,5
+44,TorchIO,TorchIO-project/torchio,2026-04,United Kingdom,3
+46,Captum,meta-pytorch/captum,2025-07,Unlocated,4
+46,Captum,meta-pytorch/captum,2025-08,Unlocated,4
+46,Captum,meta-pytorch/captum,2025-09,Unlocated,5
+46,Captum,meta-pytorch/captum,2025-10,Unlocated,3
+46,Captum,meta-pytorch/captum,2025-11,Unlocated,3
+46,Captum,meta-pytorch/captum,2025-12,Unlocated,35
+46,Captum,meta-pytorch/captum,2026-01,Unlocated,12
+46,Captum,meta-pytorch/captum,2026-03,Unlocated,1
+46,Captum,meta-pytorch/captum,2026-04,Unlocated,3
+46,Captum,meta-pytorch/captum,2026-05,Unlocated,8
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,Armenia,1
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,Canada,5
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,Germany,22
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,Ukraine,7
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,United States,11
+51,NeMo,NVIDIA-NeMo/Speech,2025-07,Unlocated,112
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Armenia,1
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Canada,1
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Germany,2
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Netherlands,1
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Poland,1
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,United States,17
+51,NeMo,NVIDIA-NeMo/Speech,2025-08,Unlocated,71
+56,PennyLane,PennyLaneAI/pennylane,2025-07,Canada,51
+56,PennyLane,PennyLaneAI/pennylane,2025-07,Germany,4
+56,PennyLane,PennyLaneAI/pennylane,2025-07,Italy,7
+56,PennyLane,PennyLaneAI/pennylane,2025-07,United States,2
+56,PennyLane,PennyLaneAI/pennylane,2025-07,Unlocated,42
+56,PennyLane,PennyLaneAI/pennylane,2025-08,Canada,46
+56,PennyLane,PennyLaneAI/pennylane,2025-08,Germany,5
+56,PennyLane,PennyLaneAI/pennylane,2025-08,Italy,1
+56,PennyLane,PennyLaneAI/pennylane,2025-08,United States,1
+56,PennyLane,PennyLaneAI/pennylane,2025-08,Unlocated,30
+56,PennyLane,PennyLaneAI/pennylane,2025-09,Canada,42
+56,PennyLane,PennyLaneAI/pennylane,2025-09,Germany,4
+56,PennyLane,PennyLaneAI/pennylane,2025-09,India,1
+56,PennyLane,PennyLaneAI/pennylane,2025-09,United States,3
+56,PennyLane,PennyLaneAI/pennylane,2025-09,Unlocated,33
+56,PennyLane,PennyLaneAI/pennylane,2025-10,Canada,36
+56,PennyLane,PennyLaneAI/pennylane,2025-10,Unlocated,19
+56,PennyLane,PennyLaneAI/pennylane,2025-11,Canada,27
+56,PennyLane,PennyLaneAI/pennylane,2025-11,Unlocated,7
+56,PennyLane,PennyLaneAI/pennylane,2025-12,Canada,29
+56,PennyLane,PennyLaneAI/pennylane,2025-12,Unlocated,11
+56,PennyLane,PennyLaneAI/pennylane,2026-01,Canada,27
+56,PennyLane,PennyLaneAI/pennylane,2026-01,Unlocated,17
+56,PennyLane,PennyLaneAI/pennylane,2026-02,Canada,6
+56,PennyLane,PennyLaneAI/pennylane,2026-02,Unlocated,10
+56,PennyLane,PennyLaneAI/pennylane,2026-03,Canada,6
+56,PennyLane,PennyLaneAI/pennylane,2026-03,Unlocated,3
+56,PennyLane,PennyLaneAI/pennylane,2026-04,Canada,4
+56,PennyLane,PennyLaneAI/pennylane,2026-04,Unlocated,4
+56,PennyLane,PennyLaneAI/pennylane,2026-05,Canada,2
+56,PennyLane,PennyLaneAI/pennylane,2026-05,Unlocated,3
+56,PennyLane,PennyLaneAI/pennylane,2026-06,Unlocated,2
+57,torchrl,pytorch/rl,2025-07,United States,3
+57,torchrl,pytorch/rl,2025-07,Unlocated,36
+57,torchrl,pytorch/rl,2025-08,China,1
+57,torchrl,pytorch/rl,2025-08,Unlocated,9
+57,torchrl,pytorch/rl,2025-09,Unlocated,9
+57,torchrl,pytorch/rl,2025-10,Unlocated,11
+57,torchrl,pytorch/rl,2025-11,Unlocated,2
+57,torchrl,pytorch/rl,2025-12,Unlocated,14
+57,torchrl,pytorch/rl,2026-01,Unlocated,36
+57,torchrl,pytorch/rl,2026-02,Unlocated,26
+57,torchrl,pytorch/rl,2026-03,Unlocated,4
+57,torchrl,pytorch/rl,2026-04,Unlocated,17
+57,torchrl,pytorch/rl,2026-05,Unlocated,2
+60,ColossalAI,hpcaitech/ColossalAI,2025-07,Unlocated,2
+60,ColossalAI,hpcaitech/ColossalAI,2025-08,Unlocated,1
+60,ColossalAI,hpcaitech/ColossalAI,2025-09,Unlocated,2
+60,ColossalAI,hpcaitech/ColossalAI,2025-11,United States,1
+60,ColossalAI,hpcaitech/ColossalAI,2026-02,Unlocated,2
+60,ColossalAI,hpcaitech/ColossalAI,2026-04,Unlocated,1
+62,fastai,fastai/fastai,2025-07,Unlocated,4
+62,fastai,fastai/fastai,2025-08,Unlocated,1
+62,fastai,fastai/fastai,2025-11,India,1
+62,fastai,fastai/fastai,2025-12,Unlocated,1
+64,Ignite,pytorch/ignite,2025-07,Unlocated,2
+64,Ignite,pytorch/ignite,2025-09,Colombia,4
+64,Ignite,pytorch/ignite,2025-09,Unlocated,3
+64,Ignite,pytorch/ignite,2025-10,Unlocated,3
+64,Ignite,pytorch/ignite,2025-12,Unlocated,2
+64,Ignite,pytorch/ignite,2026-01,Bangladesh,1
+64,Ignite,pytorch/ignite,2026-01,United States,4
+64,Ignite,pytorch/ignite,2026-01,Unlocated,3
+64,Ignite,pytorch/ignite,2026-02,India,3
+64,Ignite,pytorch/ignite,2026-02,Unlocated,14
+64,Ignite,pytorch/ignite,2026-03,United States,1
+64,Ignite,pytorch/ignite,2026-03,Unlocated,14
+64,Ignite,pytorch/ignite,2026-04,United States,2
+64,Ignite,pytorch/ignite,2026-04,Unlocated,3
+64,Ignite,pytorch/ignite,2026-05,Unlocated,4
+64,Ignite,pytorch/ignite,2026-06,Unlocated,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-07,Czechia,3
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-07,Denmark,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-07,Nepal,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-07,United States,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-07,Unlocated,12
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-08,Czechia,7
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-08,Denmark,9
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-08,Germany,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-08,Unlocated,10
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-09,Czechia,13
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-09,Denmark,12
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-09,Germany,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-09,Nepal,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-09,Unlocated,17
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-10,Denmark,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-10,United States,2
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-10,Unlocated,8
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-11,Germany,3
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-11,Nepal,3
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-11,Unlocated,11
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-12,Denmark,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2025-12,Unlocated,9
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-01,United States,2
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-01,Unlocated,7
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-02,United States,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-02,Unlocated,5
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-03,Germany,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-03,Nepal,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-03,Unlocated,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-04,Nepal,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-04,Unlocated,3
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-05,Nepal,1
+67,PyTorch Lightning,Lightning-AI/pytorch-lightning,2026-05,Unlocated,2
+68,skorch,skorch-dev/skorch,2025-07,India,1
+68,skorch,skorch-dev/skorch,2025-08,Unlocated,2
+68,skorch,skorch-dev/skorch,2025-10,Germany,1
+68,skorch,skorch-dev/skorch,2026-02,Germany,3
+71,torchdata,meta-pytorch/data,2025-07,United States,1
+71,torchdata,meta-pytorch/data,2025-07,Unlocated,1
+71,torchdata,meta-pytorch/data,2025-08,Unlocated,1
+71,torchdata,meta-pytorch/data,2026-01,Unlocated,2
+71,torchdata,meta-pytorch/data,2026-02,Unlocated,1
+71,torchdata,meta-pytorch/data,2026-04,United States,1
+72,TorchJD,SimplexLab/TorchJD,2026-02,Unlocated,1
+72,TorchJD,SimplexLab/TorchJD,2026-03,Unlocated,3
+72,TorchJD,SimplexLab/TorchJD,2026-04,Unlocated,1
+72,TorchJD,SimplexLab/TorchJD,2026-05,Unlocated,6
+72,TorchJD,SimplexLab/TorchJD,2026-06,Unlocated,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-07,Czechia,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-07,Denmark,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-07,Unlocated,7
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-08,Czechia,6
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-08,Denmark,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-08,Unlocated,3
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-09,Czechia,2
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-09,Unlocated,4
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-10,Czechia,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-10,Germany,2
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-10,Greece,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-10,Unlocated,2
+73,TorchMetrics,Lightning-AI/torchmetrics,2025-11,Nepal,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2026-01,Nepal,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2026-01,Unlocated,2
+73,TorchMetrics,Lightning-AI/torchmetrics,2026-02,Nepal,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2026-04,Unlocated,1
+73,TorchMetrics,Lightning-AI/torchmetrics,2026-05,Unlocated,3
+74,Unsloth,unslothai/unsloth,2025-07,India,6
+74,Unsloth,unslothai/unsloth,2025-07,Unlocated,21
+74,Unsloth,unslothai/unsloth,2025-08,China,1
+74,Unsloth,unslothai/unsloth,2025-08,India,2
+74,Unsloth,unslothai/unsloth,2025-08,United States,1
+74,Unsloth,unslothai/unsloth,2025-08,Unlocated,23
+74,Unsloth,unslothai/unsloth,2025-09,India,1
+74,Unsloth,unslothai/unsloth,2025-09,United States,1
+74,Unsloth,unslothai/unsloth,2025-09,Unlocated,17
+74,Unsloth,unslothai/unsloth,2025-10,India,1
+74,Unsloth,unslothai/unsloth,2025-10,Unlocated,7
+74,Unsloth,unslothai/unsloth,2025-11,India,1
+74,Unsloth,unslothai/unsloth,2025-11,United States,2
+74,Unsloth,unslothai/unsloth,2025-11,Unlocated,16
+74,Unsloth,unslothai/unsloth,2025-12,Germany,1
+74,Unsloth,unslothai/unsloth,2025-12,India,2
+74,Unsloth,unslothai/unsloth,2025-12,Unlocated,24
+74,Unsloth,unslothai/unsloth,2026-01,India,3
+74,Unsloth,unslothai/unsloth,2026-01,Netherlands,1
+74,Unsloth,unslothai/unsloth,2026-01,Unlocated,18
+74,Unsloth,unslothai/unsloth,2026-02,India,4
+74,Unsloth,unslothai/unsloth,2026-02,Unlocated,23
+74,Unsloth,unslothai/unsloth,2026-03,China,2
+74,Unsloth,unslothai/unsloth,2026-03,India,3
+74,Unsloth,unslothai/unsloth,2026-03,United States,1
+74,Unsloth,unslothai/unsloth,2026-03,Unlocated,44
+74,Unsloth,unslothai/unsloth,2026-04,India,3
+74,Unsloth,unslothai/unsloth,2026-04,United States,1
+74,Unsloth,unslothai/unsloth,2026-04,Unlocated,26
+74,Unsloth,unslothai/unsloth,2026-05,India,1
+74,Unsloth,unslothai/unsloth,2026-05,Unlocated,33
+74,Unsloth,unslothai/unsloth,2026-06,Unlocated,17
+76,BoTorch,meta-pytorch/botorch,2025-07,Germany,3
+76,BoTorch,meta-pytorch/botorch,2025-07,United States,9
+76,BoTorch,meta-pytorch/botorch,2025-07,Unlocated,6
+76,BoTorch,meta-pytorch/botorch,2025-08,United States,11
+76,BoTorch,meta-pytorch/botorch,2025-08,Unlocated,14
+76,BoTorch,meta-pytorch/botorch,2025-09,Germany,1
+76,BoTorch,meta-pytorch/botorch,2025-09,United States,2
+76,BoTorch,meta-pytorch/botorch,2025-09,Unlocated,5
+76,BoTorch,meta-pytorch/botorch,2025-10,United States,8
+76,BoTorch,meta-pytorch/botorch,2025-10,Unlocated,6
+76,BoTorch,meta-pytorch/botorch,2025-11,United States,2
+76,BoTorch,meta-pytorch/botorch,2025-11,Unlocated,3
+76,BoTorch,meta-pytorch/botorch,2025-12,United States,1
+76,BoTorch,meta-pytorch/botorch,2025-12,Unlocated,8
+76,BoTorch,meta-pytorch/botorch,2026-01,United States,5
+76,BoTorch,meta-pytorch/botorch,2026-01,Unlocated,3
+76,BoTorch,meta-pytorch/botorch,2026-02,United States,4
+76,BoTorch,meta-pytorch/botorch,2026-02,Unlocated,1
+76,BoTorch,meta-pytorch/botorch,2026-03,United States,3
+76,BoTorch,meta-pytorch/botorch,2026-03,Unlocated,3
+76,BoTorch,meta-pytorch/botorch,2026-04,United States,1
+76,BoTorch,meta-pytorch/botorch,2026-04,Unlocated,1
+77,GPyTorch,cornellius-gp/gpytorch,2025-07,United States,1
+77,GPyTorch,cornellius-gp/gpytorch,2025-09,United States,1
+77,GPyTorch,cornellius-gp/gpytorch,2025-11,Unlocated,3
+77,GPyTorch,cornellius-gp/gpytorch,2025-12,Unlocated,2
+77,GPyTorch,cornellius-gp/gpytorch,2026-01,Germany,1
+77,GPyTorch,cornellius-gp/gpytorch,2026-01,United States,2
+77,GPyTorch,cornellius-gp/gpytorch,2026-01,Unlocated,1
+77,GPyTorch,cornellius-gp/gpytorch,2026-02,Germany,2
+77,GPyTorch,cornellius-gp/gpytorch,2026-02,United States,2
+77,GPyTorch,cornellius-gp/gpytorch,2026-03,Germany,3
+77,GPyTorch,cornellius-gp/gpytorch,2026-03,United States,1
+77,GPyTorch,cornellius-gp/gpytorch,2026-04,United States,1
+77,GPyTorch,cornellius-gp/gpytorch,2026-04,Unlocated,2
+78,Optuna,optuna/optuna,2025-07,Japan,6
+78,Optuna,optuna/optuna,2025-07,Unlocated,9
+78,Optuna,optuna/optuna,2025-08,Japan,6
+78,Optuna,optuna/optuna,2025-08,Unlocated,5
+78,Optuna,optuna/optuna,2025-09,Japan,2
+78,Optuna,optuna/optuna,2025-09,Unlocated,8
+78,Optuna,optuna/optuna,2025-10,India,1
+78,Optuna,optuna/optuna,2025-10,Japan,4
+78,Optuna,optuna/optuna,2025-10,Unlocated,5
+78,Optuna,optuna/optuna,2025-11,Japan,1
+78,Optuna,optuna/optuna,2025-11,Unlocated,12
+78,Optuna,optuna/optuna,2025-12,Japan,2
+78,Optuna,optuna/optuna,2025-12,Unlocated,11
+78,Optuna,optuna/optuna,2026-01,India,2
+78,Optuna,optuna/optuna,2026-01,Japan,2
+78,Optuna,optuna/optuna,2026-01,Unlocated,1
+78,Optuna,optuna/optuna,2026-02,Japan,1
+78,Optuna,optuna/optuna,2026-02,United States,1
+78,Optuna,optuna/optuna,2026-02,Unlocated,7
+78,Optuna,optuna/optuna,2026-03,Japan,1
+78,Optuna,optuna/optuna,2026-03,United States,3
+78,Optuna,optuna/optuna,2026-03,Unlocated,12
+78,Optuna,optuna/optuna,2026-04,Japan,3
+78,Optuna,optuna/optuna,2026-04,Unlocated,1
+78,Optuna,optuna/optuna,2026-05,Japan,4
+78,Optuna,optuna/optuna,2026-05,Unlocated,2
+82,Opacus,meta-pytorch/opacus,2025-07,Unlocated,1
+82,Opacus,meta-pytorch/opacus,2025-08,Unlocated,2
+82,Opacus,meta-pytorch/opacus,2025-09,Unlocated,3
+82,Opacus,meta-pytorch/opacus,2025-10,Unlocated,1
+82,Opacus,meta-pytorch/opacus,2025-11,United States,1
+82,Opacus,meta-pytorch/opacus,2026-01,Unlocated,2
+82,Opacus,meta-pytorch/opacus,2026-02,Unlocated,1
+86,Flower,flwrlabs/flower,2025-07,Germany,2
+86,Flower,flwrlabs/flower,2025-07,Switzerland,9
+86,Flower,flwrlabs/flower,2025-07,Unlocated,39
+86,Flower,flwrlabs/flower,2025-08,Germany,2
+86,Flower,flwrlabs/flower,2025-08,Switzerland,1
+86,Flower,flwrlabs/flower,2025-08,Unlocated,54
+86,Flower,flwrlabs/flower,2025-09,Germany,1
+86,Flower,flwrlabs/flower,2025-09,Iran,1
+86,Flower,flwrlabs/flower,2025-09,Switzerland,7
+86,Flower,flwrlabs/flower,2025-09,United States,4
+86,Flower,flwrlabs/flower,2025-09,Unlocated,72
+86,Flower,flwrlabs/flower,2025-10,Germany,3
+86,Flower,flwrlabs/flower,2025-10,Switzerland,2
+86,Flower,flwrlabs/flower,2025-10,United States,1
+86,Flower,flwrlabs/flower,2025-10,Unlocated,19
+86,Flower,flwrlabs/flower,2025-11,Germany,1
+86,Flower,flwrlabs/flower,2025-11,Switzerland,2
+86,Flower,flwrlabs/flower,2025-11,United States,1
+86,Flower,flwrlabs/flower,2025-11,Unlocated,34
+86,Flower,flwrlabs/flower,2025-12,Unlocated,19
+86,Flower,flwrlabs/flower,2026-01,Switzerland,2
+86,Flower,flwrlabs/flower,2026-01,Unlocated,34
+86,Flower,flwrlabs/flower,2026-02,Switzerland,3
+86,Flower,flwrlabs/flower,2026-02,Unlocated,31
+86,Flower,flwrlabs/flower,2026-03,Unlocated,28
+86,Flower,flwrlabs/flower,2026-04,Unlocated,14
+86,Flower,flwrlabs/flower,2026-05,Germany,1
+86,Flower,flwrlabs/flower,2026-05,Unlocated,12
+86,Flower,flwrlabs/flower,2026-06,Unlocated,4
+89,RLinf,RLinf/RLinf,2025-08,China,3
+89,RLinf,RLinf/RLinf,2025-08,Unlocated,5
+89,RLinf,RLinf/RLinf,2025-09,China,11
+89,RLinf,RLinf/RLinf,2025-09,Unlocated,21
+89,RLinf,RLinf/RLinf,2025-10,China,10
+89,RLinf,RLinf/RLinf,2025-10,Unlocated,17
+89,RLinf,RLinf/RLinf,2025-11,China,3
+89,RLinf,RLinf/RLinf,2025-11,Unlocated,30
+89,RLinf,RLinf/RLinf,2025-12,China,10
+89,RLinf,RLinf/RLinf,2025-12,Unlocated,33
+89,RLinf,RLinf/RLinf,2026-01,China,5
+89,RLinf,RLinf/RLinf,2026-01,Unlocated,13
+89,RLinf,RLinf/RLinf,2026-02,China,10
+89,RLinf,RLinf/RLinf,2026-02,Unlocated,19
+89,RLinf,RLinf/RLinf,2026-03,China,5
+89,RLinf,RLinf/RLinf,2026-03,Unlocated,20
+89,RLinf,RLinf/RLinf,2026-04,Unlocated,10
+89,RLinf,RLinf/RLinf,2026-05,China,1
+89,RLinf,RLinf/RLinf,2026-05,Unlocated,6
+89,RLinf,RLinf/RLinf,2026-06,Unlocated,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-07,Unlocated,3
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-08,Germany,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-08,Unlocated,4
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-09,Unlocated,2
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-10,Unlocated,2
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-11,Unlocated,2
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-12,Germany,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2025-12,Unlocated,2
+90,Stable Baselines3,DLR-RM/stable-baselines3,2026-01,Unlocated,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2026-02,Germany,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2026-02,Unlocated,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2026-03,Germany,1
+90,Stable Baselines3,DLR-RM/stable-baselines3,2026-04,Unlocated,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-07,India,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-07,Israel,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-07,United States,6
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-07,Unlocated,15
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-08,France,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-08,United States,5
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-08,Unlocated,4
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-09,Germany,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-09,India,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-09,United States,8
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-09,Unlocated,10
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-10,United States,7
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-10,Unlocated,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-11,United States,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-11,Unlocated,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-12,United States,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2025-12,Unlocated,4
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-01,Unlocated,4
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-02,United States,9
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-02,Unlocated,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-03,United States,3
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-03,Unlocated,2
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-04,United States,1
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-04,Unlocated,2
+91,PyTorch Geometric,pyg-team/pytorch_geometric,2026-05,Unlocated,1
+93,PyKale,pykale/pykale,2025-07,Unlocated,3
+93,PyKale,pykale/pykale,2025-08,Unlocated,4
+93,PyKale,pykale/pykale,2025-09,Unlocated,2
+93,PyKale,pykale/pykale,2025-10,Unlocated,1
+93,PyKale,pykale/pykale,2025-12,United Kingdom,1
+95,AReaL,areal-project/AReaL,2025-07,China,17
+95,AReaL,areal-project/AReaL,2025-07,Unlocated,12
+95,AReaL,areal-project/AReaL,2025-08,China,22
+95,AReaL,areal-project/AReaL,2025-08,Unlocated,11
+95,AReaL,areal-project/AReaL,2025-09,China,20
+95,AReaL,areal-project/AReaL,2025-09,Unlocated,27
+95,AReaL,areal-project/AReaL,2025-10,China,7
+95,AReaL,areal-project/AReaL,2025-10,Unlocated,10
+95,AReaL,areal-project/AReaL,2025-11,China,24
+95,AReaL,areal-project/AReaL,2025-11,Unlocated,13
+95,AReaL,areal-project/AReaL,2025-12,China,17
+95,AReaL,areal-project/AReaL,2025-12,Unlocated,12
+95,AReaL,areal-project/AReaL,2026-01,China,22
+95,AReaL,areal-project/AReaL,2026-01,Unlocated,11
+95,AReaL,areal-project/AReaL,2026-02,China,12
+95,AReaL,areal-project/AReaL,2026-02,Unlocated,9
+95,AReaL,areal-project/AReaL,2026-03,China,8
+95,AReaL,areal-project/AReaL,2026-03,United Kingdom,2
+95,AReaL,areal-project/AReaL,2026-03,Unlocated,24
+95,AReaL,areal-project/AReaL,2026-04,China,6
+95,AReaL,areal-project/AReaL,2026-04,Unlocated,13
+95,AReaL,areal-project/AReaL,2026-05,China,1
+95,AReaL,areal-project/AReaL,2026-05,United Kingdom,1
+95,AReaL,areal-project/AReaL,2026-05,Unlocated,2
+95,AReaL,areal-project/AReaL,2026-06,Unlocated,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,China,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,France,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,India,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,Philippines,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,Turkey,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,United Kingdom,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,United States,8
+96,Kubeflow Trainer,kubeflow/trainer,2025-07,Unlocated,6
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,China,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,France,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,India,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,Ireland,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,Japan,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,United States,5
+96,Kubeflow Trainer,kubeflow/trainer,2025-08,Unlocated,2
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,China,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,France,4
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,India,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,Netherlands,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,United States,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-09,Unlocated,4
+96,Kubeflow Trainer,kubeflow/trainer,2025-10,China,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-10,France,4
+96,Kubeflow Trainer,kubeflow/trainer,2025-10,United States,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-10,Unlocated,5
+96,Kubeflow Trainer,kubeflow/trainer,2025-11,France,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-11,United States,2
+96,Kubeflow Trainer,kubeflow/trainer,2025-11,Unlocated,3
+96,Kubeflow Trainer,kubeflow/trainer,2025-12,India,1
+96,Kubeflow Trainer,kubeflow/trainer,2025-12,Unlocated,4
+96,Kubeflow Trainer,kubeflow/trainer,2026-01,India,2
+96,Kubeflow Trainer,kubeflow/trainer,2026-01,United Kingdom,1
+96,Kubeflow Trainer,kubeflow/trainer,2026-01,United States,1
+96,Kubeflow Trainer,kubeflow/trainer,2026-01,Unlocated,8
+96,Kubeflow Trainer,kubeflow/trainer,2026-02,India,3
+96,Kubeflow Trainer,kubeflow/trainer,2026-02,United States,2
+96,Kubeflow Trainer,kubeflow/trainer,2026-02,Unlocated,9
+96,Kubeflow Trainer,kubeflow/trainer,2026-03,United Kingdom,1
+96,Kubeflow Trainer,kubeflow/trainer,2026-03,United States,3
+96,Kubeflow Trainer,kubeflow/trainer,2026-03,Unlocated,8
+96,Kubeflow Trainer,kubeflow/trainer,2026-04,Unlocated,2
+96,Kubeflow Trainer,kubeflow/trainer,2026-05,China,1
+96,Kubeflow Trainer,kubeflow/trainer,2026-05,United States,1
+96,Kubeflow Trainer,kubeflow/trainer,2026-06,United States,1
+97,verl,verl-project/verl,2025-07,China,26
+97,verl,verl-project/verl,2025-07,United States,11
+97,verl,verl-project/verl,2025-07,Unlocated,106
+97,verl,verl-project/verl,2025-08,China,24
+97,verl,verl-project/verl,2025-08,Germany,1
+97,verl,verl-project/verl,2025-08,Netherlands,1
+97,verl,verl-project/verl,2025-08,United States,8
+97,verl,verl-project/verl,2025-08,Unlocated,89
+97,verl,verl-project/verl,2025-09,China,23
+97,verl,verl-project/verl,2025-09,United States,1
+97,verl,verl-project/verl,2025-09,Unlocated,62
+97,verl,verl-project/verl,2025-10,China,11
+97,verl,verl-project/verl,2025-10,United States,3
+97,verl,verl-project/verl,2025-10,Unlocated,35
+97,verl,verl-project/verl,2025-11,Canada,1
+97,verl,verl-project/verl,2025-11,China,19
+97,verl,verl-project/verl,2025-11,Switzerland,1
+97,verl,verl-project/verl,2025-11,United States,2
+97,verl,verl-project/verl,2025-11,Unlocated,57
+97,verl,verl-project/verl,2025-12,China,29
+97,verl,verl-project/verl,2025-12,United States,3
+97,verl,verl-project/verl,2025-12,Unlocated,76
+97,verl,verl-project/verl,2026-01,China,20
+97,verl,verl-project/verl,2026-01,Germany,4
+97,verl,verl-project/verl,2026-01,United States,6
+97,verl,verl-project/verl,2026-01,Unlocated,60
+97,verl,verl-project/verl,2026-02,China,12
+97,verl,verl-project/verl,2026-02,United States,1
+97,verl,verl-project/verl,2026-02,Unlocated,47
+97,verl,verl-project/verl,2026-03,China,15
+97,verl,verl-project/verl,2026-03,United States,5
+97,verl,verl-project/verl,2026-03,Unlocated,33
+97,verl,verl-project/verl,2026-04,China,2
+97,verl,verl-project/verl,2026-04,United States,3
+97,verl,verl-project/verl,2026-04,Unlocated,27
+97,verl,verl-project/verl,2026-05,China,2
+97,verl,verl-project/verl,2026-05,Unlocated,15
+97,verl,verl-project/verl,2026-06,China,2
+97,verl,verl-project/verl,2026-06,Unlocated,5
+99,einops,arogozhnikov/einops,2025-11,United States,1
+99,einops,arogozhnikov/einops,2026-01,United States,1
+99,einops,arogozhnikov/einops,2026-01,Unlocated,1
+99,einops,arogozhnikov/einops,2026-02,United States,2
+99,einops,arogozhnikov/einops,2026-04,United States,1
+99,einops,arogozhnikov/einops,2026-05,United States,1
+101,ivy,djl11/ivy,2025-07,United Kingdom,6
+101,ivy,djl11/ivy,2025-07,Unlocated,4
+101,ivy,djl11/ivy,2025-08,United Kingdom,1
+101,ivy,djl11/ivy,2025-08,Unlocated,1
+101,ivy,djl11/ivy,2025-10,United Kingdom,1
+102,KTransformers,kvcache-ai/ktransformers,2025-07,China,1
+102,KTransformers,kvcache-ai/ktransformers,2025-07,United States,1
+102,KTransformers,kvcache-ai/ktransformers,2025-07,Unlocated,9
+102,KTransformers,kvcache-ai/ktransformers,2025-09,China,2
+102,KTransformers,kvcache-ai/ktransformers,2025-09,Unlocated,1
+102,KTransformers,kvcache-ai/ktransformers,2025-11,Unlocated,27
+102,KTransformers,kvcache-ai/ktransformers,2025-12,Unlocated,22
+102,KTransformers,kvcache-ai/ktransformers,2026-01,Unlocated,8
+102,KTransformers,kvcache-ai/ktransformers,2026-02,Unlocated,6
+102,KTransformers,kvcache-ai/ktransformers,2026-02,Vietnam,1
+102,KTransformers,kvcache-ai/ktransformers,2026-04,Unlocated,4
+102,KTransformers,kvcache-ai/ktransformers,2026-05,Unlocated,3
+102,KTransformers,kvcache-ai/ktransformers,2026-06,Unlocated,2
+103,LitServe,Lightning-AI/LitServe,2025-07,China,1
+103,LitServe,Lightning-AI/LitServe,2025-07,Czechia,1
+103,LitServe,Lightning-AI/LitServe,2025-07,Nepal,1
+103,LitServe,Lightning-AI/LitServe,2025-07,United Kingdom,2
+103,LitServe,Lightning-AI/LitServe,2025-07,United States,1
+103,LitServe,Lightning-AI/LitServe,2025-07,Unlocated,2
+103,LitServe,Lightning-AI/LitServe,2025-09,Unlocated,3
+103,LitServe,Lightning-AI/LitServe,2025-10,Nepal,1
+103,LitServe,Lightning-AI/LitServe,2025-10,Unlocated,3
+103,LitServe,Lightning-AI/LitServe,2025-11,United Kingdom,1
+103,LitServe,Lightning-AI/LitServe,2025-11,Unlocated,1
+103,LitServe,Lightning-AI/LitServe,2026-01,Nepal,1
+103,LitServe,Lightning-AI/LitServe,2026-02,Unlocated,3
+103,LitServe,Lightning-AI/LitServe,2026-06,Czechia,1
+104,LMCache,LMCache/LMCache,2025-07,China,10
+104,LMCache,LMCache/LMCache,2025-07,Russia,3
+104,LMCache,LMCache/LMCache,2025-07,Singapore,1
+104,LMCache,LMCache/LMCache,2025-07,United States,1
+104,LMCache,LMCache/LMCache,2025-07,Unlocated,76
+104,LMCache,LMCache/LMCache,2025-08,China,22
+104,LMCache,LMCache/LMCache,2025-08,South Korea,1
+104,LMCache,LMCache/LMCache,2025-08,United States,1
+104,LMCache,LMCache/LMCache,2025-08,Unlocated,80
+104,LMCache,LMCache/LMCache,2025-09,China,15
+104,LMCache,LMCache/LMCache,2025-09,South Korea,2
+104,LMCache,LMCache/LMCache,2025-09,United States,2
+104,LMCache,LMCache/LMCache,2025-09,Unlocated,71
+104,LMCache,LMCache/LMCache,2025-10,China,3
+104,LMCache,LMCache/LMCache,2025-10,United States,1
+104,LMCache,LMCache/LMCache,2025-10,Unlocated,26
+104,LMCache,LMCache/LMCache,2025-11,China,7
+104,LMCache,LMCache/LMCache,2025-11,Unlocated,36
+104,LMCache,LMCache/LMCache,2025-12,China,9
+104,LMCache,LMCache/LMCache,2025-12,India,1
+104,LMCache,LMCache/LMCache,2025-12,South Korea,3
+104,LMCache,LMCache/LMCache,2025-12,Unlocated,34
+104,LMCache,LMCache/LMCache,2026-01,China,9
+104,LMCache,LMCache/LMCache,2026-01,South Korea,4
+104,LMCache,LMCache/LMCache,2026-01,United States,2
+104,LMCache,LMCache/LMCache,2026-01,Unlocated,29
+104,LMCache,LMCache/LMCache,2026-02,China,7
+104,LMCache,LMCache/LMCache,2026-02,South Korea,2
+104,LMCache,LMCache/LMCache,2026-02,Unlocated,24
+104,LMCache,LMCache/LMCache,2026-03,China,3
+104,LMCache,LMCache/LMCache,2026-03,United States,1
+104,LMCache,LMCache/LMCache,2026-03,Unlocated,26
+104,LMCache,LMCache/LMCache,2026-04,China,4
+104,LMCache,LMCache/LMCache,2026-04,Switzerland,1
+104,LMCache,LMCache/LMCache,2026-04,United States,3
+104,LMCache,LMCache/LMCache,2026-04,Unlocated,38
+104,LMCache,LMCache/LMCache,2026-05,Bangladesh,1
+104,LMCache,LMCache/LMCache,2026-05,China,3
+104,LMCache,LMCache/LMCache,2026-05,South Korea,3
+104,LMCache,LMCache/LMCache,2026-05,Unlocated,14
+104,LMCache,LMCache/LMCache,2026-06,China,1
+104,LMCache,LMCache/LMCache,2026-06,Unlocated,9
+105,Mooncake,kvcache-ai/Mooncake,2025-07,China,16
+105,Mooncake,kvcache-ai/Mooncake,2025-07,United States,1
+105,Mooncake,kvcache-ai/Mooncake,2025-07,Unlocated,45
+105,Mooncake,kvcache-ai/Mooncake,2025-08,China,7
+105,Mooncake,kvcache-ai/Mooncake,2025-08,Russia,1
+105,Mooncake,kvcache-ai/Mooncake,2025-08,United States,1
+105,Mooncake,kvcache-ai/Mooncake,2025-08,Unlocated,19
+105,Mooncake,kvcache-ai/Mooncake,2025-09,China,15
+105,Mooncake,kvcache-ai/Mooncake,2025-09,Unlocated,22
+105,Mooncake,kvcache-ai/Mooncake,2025-10,Unlocated,13
+105,Mooncake,kvcache-ai/Mooncake,2025-11,China,4
+105,Mooncake,kvcache-ai/Mooncake,2025-11,Nicaragua,1
+105,Mooncake,kvcache-ai/Mooncake,2025-11,Unlocated,17
+105,Mooncake,kvcache-ai/Mooncake,2025-12,China,4
+105,Mooncake,kvcache-ai/Mooncake,2025-12,Unlocated,46
+105,Mooncake,kvcache-ai/Mooncake,2026-01,China,5
+105,Mooncake,kvcache-ai/Mooncake,2026-01,Unlocated,44
+105,Mooncake,kvcache-ai/Mooncake,2026-02,China,2
+105,Mooncake,kvcache-ai/Mooncake,2026-02,Unlocated,26
+105,Mooncake,kvcache-ai/Mooncake,2026-03,China,4
+105,Mooncake,kvcache-ai/Mooncake,2026-03,Unlocated,30
+105,Mooncake,kvcache-ai/Mooncake,2026-04,China,3
+105,Mooncake,kvcache-ai/Mooncake,2026-04,Unlocated,19
+105,Mooncake,kvcache-ai/Mooncake,2026-05,China,1
+105,Mooncake,kvcache-ai/Mooncake,2026-05,United States,1
+105,Mooncake,kvcache-ai/Mooncake,2026-05,Unlocated,9
+105,Mooncake,kvcache-ai/Mooncake,2026-06,Unlocated,4
+106,neural-compressor,intel/neural-compressor,2025-07,China,2
+106,neural-compressor,intel/neural-compressor,2025-07,Unlocated,14
+106,neural-compressor,intel/neural-compressor,2025-08,Unlocated,2
+106,neural-compressor,intel/neural-compressor,2025-09,China,5
+106,neural-compressor,intel/neural-compressor,2025-09,Unlocated,8
+106,neural-compressor,intel/neural-compressor,2025-10,China,1
+106,neural-compressor,intel/neural-compressor,2025-10,Unlocated,3
+106,neural-compressor,intel/neural-compressor,2025-11,China,3
+106,neural-compressor,intel/neural-compressor,2025-11,Unlocated,4
+106,neural-compressor,intel/neural-compressor,2025-12,China,2
+106,neural-compressor,intel/neural-compressor,2025-12,Unlocated,6
+106,neural-compressor,intel/neural-compressor,2026-01,China,2
+106,neural-compressor,intel/neural-compressor,2026-01,Unlocated,6
+106,neural-compressor,intel/neural-compressor,2026-02,Unlocated,6
+106,neural-compressor,intel/neural-compressor,2026-03,Unlocated,8
+106,neural-compressor,intel/neural-compressor,2026-04,Unlocated,2
+106,neural-compressor,intel/neural-compressor,2026-05,Unlocated,1
+107,ONNX,onnx/onnx,2025-07,Germany,11
+107,ONNX,onnx/onnx,2025-07,Japan,1
+107,ONNX,onnx/onnx,2025-07,Singapore,1
+107,ONNX,onnx/onnx,2025-07,United States,1
+107,ONNX,onnx/onnx,2025-07,Unlocated,22
+107,ONNX,onnx/onnx,2025-08,China,1
+107,ONNX,onnx/onnx,2025-08,Denmark,1
+107,ONNX,onnx/onnx,2025-08,Germany,13
+107,ONNX,onnx/onnx,2025-08,Singapore,4
+107,ONNX,onnx/onnx,2025-08,United States,1
+107,ONNX,onnx/onnx,2025-08,Unlocated,16
+107,ONNX,onnx/onnx,2025-09,Germany,8
+107,ONNX,onnx/onnx,2025-09,Singapore,7
+107,ONNX,onnx/onnx,2025-09,United States,3
+107,ONNX,onnx/onnx,2025-09,Unlocated,13
+107,ONNX,onnx/onnx,2025-10,Germany,9
+107,ONNX,onnx/onnx,2025-10,Singapore,10
+107,ONNX,onnx/onnx,2025-10,United Kingdom,1
+107,ONNX,onnx/onnx,2025-10,United States,4
+107,ONNX,onnx/onnx,2025-10,Unlocated,3
+107,ONNX,onnx/onnx,2025-11,Germany,7
+107,ONNX,onnx/onnx,2025-11,Singapore,1
+107,ONNX,onnx/onnx,2025-11,United States,1
+107,ONNX,onnx/onnx,2025-11,Unlocated,1
+107,ONNX,onnx/onnx,2025-12,Germany,1
+107,ONNX,onnx/onnx,2025-12,Japan,1
+107,ONNX,onnx/onnx,2025-12,Singapore,2
+107,ONNX,onnx/onnx,2025-12,United States,1
+107,ONNX,onnx/onnx,2025-12,Unlocated,3
+107,ONNX,onnx/onnx,2026-01,Germany,10
+107,ONNX,onnx/onnx,2026-01,Japan,2
+107,ONNX,onnx/onnx,2026-01,Singapore,1
+107,ONNX,onnx/onnx,2026-01,United States,2
+107,ONNX,onnx/onnx,2026-01,Unlocated,9
+107,ONNX,onnx/onnx,2026-02,Australia,1
+107,ONNX,onnx/onnx,2026-02,Germany,4
+107,ONNX,onnx/onnx,2026-02,Singapore,1
+107,ONNX,onnx/onnx,2026-02,Sweden,1
+107,ONNX,onnx/onnx,2026-02,Unlocated,11
+107,ONNX,onnx/onnx,2026-03,Germany,2
+107,ONNX,onnx/onnx,2026-03,Nicaragua,1
+107,ONNX,onnx/onnx,2026-03,United States,2
+107,ONNX,onnx/onnx,2026-03,Unlocated,3
+107,ONNX,onnx/onnx,2026-04,Germany,1
+107,ONNX,onnx/onnx,2026-04,Singapore,1
+107,ONNX,onnx/onnx,2026-04,Unlocated,4
+107,ONNX,onnx/onnx,2026-05,Germany,6
+107,ONNX,onnx/onnx,2026-05,Singapore,2
+107,ONNX,onnx/onnx,2026-05,Unlocated,2
+107,ONNX,onnx/onnx,2026-06,Germany,1
+107,ONNX,onnx/onnx,2026-06,Unlocated,1
+108,Perforated,PerforatedAI/PerforatedAI,2025-07,Switzerland,1
+108,Perforated,PerforatedAI/PerforatedAI,2025-08,Unlocated,4
+108,Perforated,PerforatedAI/PerforatedAI,2025-09,Unlocated,2
+108,Perforated,PerforatedAI/PerforatedAI,2025-10,Unlocated,3
+108,Perforated,PerforatedAI/PerforatedAI,2025-11,Unlocated,1
+108,Perforated,PerforatedAI/PerforatedAI,2025-12,Unlocated,3
+108,Perforated,PerforatedAI/PerforatedAI,2026-01,Unlocated,25
+108,Perforated,PerforatedAI/PerforatedAI,2026-02,Unlocated,1
+108,Perforated,PerforatedAI/PerforatedAI,2026-03,Unlocated,1
+108,Perforated,PerforatedAI/PerforatedAI,2026-04,Unlocated,1
+109,tensordict,pytorch/tensordict,2025-07,Unlocated,15
+109,tensordict,pytorch/tensordict,2025-08,China,1
+109,tensordict,pytorch/tensordict,2025-08,Unlocated,8
+109,tensordict,pytorch/tensordict,2025-09,Unlocated,9
+109,tensordict,pytorch/tensordict,2025-10,Unlocated,9
+109,tensordict,pytorch/tensordict,2025-11,United States,1
+109,tensordict,pytorch/tensordict,2025-12,Unlocated,2
+109,tensordict,pytorch/tensordict,2026-01,Unlocated,9
+109,tensordict,pytorch/tensordict,2026-02,Unlocated,18
+109,tensordict,pytorch/tensordict,2026-03,Unlocated,5
+109,tensordict,pytorch/tensordict,2026-05,Unlocated,1
+110,TensorLy,tensorly/tensorly,2026-04,Unlocated,1
+111,torchao,pytorch/ao,2025-07,China,2
+111,torchao,pytorch/ao,2025-07,Singapore,1
+111,torchao,pytorch/ao,2025-07,South Korea,4
+111,torchao,pytorch/ao,2025-07,Spain,1
+111,torchao,pytorch/ao,2025-07,United States,12
+111,torchao,pytorch/ao,2025-07,Unlocated,76
+111,torchao,pytorch/ao,2025-08,India,1
+111,torchao,pytorch/ao,2025-08,South Korea,3
+111,torchao,pytorch/ao,2025-08,United States,25
+111,torchao,pytorch/ao,2025-08,Unlocated,89
+111,torchao,pytorch/ao,2025-09,Canada,1
+111,torchao,pytorch/ao,2025-09,China,5
+111,torchao,pytorch/ao,2025-09,South Korea,1
+111,torchao,pytorch/ao,2025-09,United States,8
+111,torchao,pytorch/ao,2025-09,Unlocated,59
+111,torchao,pytorch/ao,2025-10,China,2
+111,torchao,pytorch/ao,2025-10,South Korea,2
+111,torchao,pytorch/ao,2025-10,United States,5
+111,torchao,pytorch/ao,2025-10,Unlocated,37
+111,torchao,pytorch/ao,2025-11,Canada,1
+111,torchao,pytorch/ao,2025-11,South Korea,3
+111,torchao,pytorch/ao,2025-11,United States,2
+111,torchao,pytorch/ao,2025-11,Unlocated,38
+111,torchao,pytorch/ao,2025-12,China,2
+111,torchao,pytorch/ao,2025-12,South Korea,2
+111,torchao,pytorch/ao,2025-12,United States,5
+111,torchao,pytorch/ao,2025-12,Unlocated,46
+111,torchao,pytorch/ao,2026-01,China,1
+111,torchao,pytorch/ao,2026-01,Czechia,1
+111,torchao,pytorch/ao,2026-01,South Korea,2
+111,torchao,pytorch/ao,2026-01,United States,10
+111,torchao,pytorch/ao,2026-01,Unlocated,40
+111,torchao,pytorch/ao,2026-02,China,4
+111,torchao,pytorch/ao,2026-02,South Korea,1
+111,torchao,pytorch/ao,2026-02,United States,9
+111,torchao,pytorch/ao,2026-02,Unlocated,36
+111,torchao,pytorch/ao,2026-03,China,2
+111,torchao,pytorch/ao,2026-03,United States,9
+111,torchao,pytorch/ao,2026-03,Unlocated,24
+111,torchao,pytorch/ao,2026-04,Spain,1
+111,torchao,pytorch/ao,2026-04,United States,5
+111,torchao,pytorch/ao,2026-04,Unlocated,16
+111,torchao,pytorch/ao,2026-05,China,1
+111,torchao,pytorch/ao,2026-05,Unlocated,9
+115,SGLang,sgl-project/sglang,2025-07,China,32
+115,SGLang,sgl-project/sglang,2025-07,France,2
+115,SGLang,sgl-project/sglang,2025-07,India,1
+115,SGLang,sgl-project/sglang,2025-07,Portugal,1
+115,SGLang,sgl-project/sglang,2025-07,South Korea,2
+115,SGLang,sgl-project/sglang,2025-07,Spain,1
+115,SGLang,sgl-project/sglang,2025-07,United Kingdom,1
+115,SGLang,sgl-project/sglang,2025-07,United States,40
+115,SGLang,sgl-project/sglang,2025-07,Unlocated,344
+115,SGLang,sgl-project/sglang,2025-08,China,29
+115,SGLang,sgl-project/sglang,2025-08,Czechia,1
+115,SGLang,sgl-project/sglang,2025-08,India,1
+115,SGLang,sgl-project/sglang,2025-08,Singapore,1
+115,SGLang,sgl-project/sglang,2025-08,United Kingdom,1
+115,SGLang,sgl-project/sglang,2025-08,United States,65
+115,SGLang,sgl-project/sglang,2025-08,Unlocated,419
+115,SGLang,sgl-project/sglang,2025-09,China,46
+115,SGLang,sgl-project/sglang,2025-09,India,4
+115,SGLang,sgl-project/sglang,2025-09,Ireland,2
+115,SGLang,sgl-project/sglang,2025-09,Nicaragua,2
+115,SGLang,sgl-project/sglang,2025-09,Spain,6
+115,SGLang,sgl-project/sglang,2025-09,United Kingdom,2
+115,SGLang,sgl-project/sglang,2025-09,United States,74
+115,SGLang,sgl-project/sglang,2025-09,Unlocated,395
+115,SGLang,sgl-project/sglang,2025-10,China,34
+115,SGLang,sgl-project/sglang,2025-10,Japan,1
+115,SGLang,sgl-project/sglang,2025-10,Nicaragua,2
+115,SGLang,sgl-project/sglang,2025-10,Norway,1
+115,SGLang,sgl-project/sglang,2025-10,Poland,1
+115,SGLang,sgl-project/sglang,2025-10,Spain,2
+115,SGLang,sgl-project/sglang,2025-10,United Kingdom,1
+115,SGLang,sgl-project/sglang,2025-10,United States,47
+115,SGLang,sgl-project/sglang,2025-10,Unlocated,255
+115,SGLang,sgl-project/sglang,2025-11,China,53
+115,SGLang,sgl-project/sglang,2025-11,Czechia,1
+115,SGLang,sgl-project/sglang,2025-11,Germany,1
+115,SGLang,sgl-project/sglang,2025-11,India,2
+115,SGLang,sgl-project/sglang,2025-11,Nicaragua,3
+115,SGLang,sgl-project/sglang,2025-11,Singapore,1
+115,SGLang,sgl-project/sglang,2025-11,South Korea,2
+115,SGLang,sgl-project/sglang,2025-11,United Kingdom,1
+115,SGLang,sgl-project/sglang,2025-11,United States,55
+115,SGLang,sgl-project/sglang,2025-11,Unlocated,381
+115,SGLang,sgl-project/sglang,2025-12,China,67
+115,SGLang,sgl-project/sglang,2025-12,Germany,1
+115,SGLang,sgl-project/sglang,2025-12,Nicaragua,5
+115,SGLang,sgl-project/sglang,2025-12,Russia,1
+115,SGLang,sgl-project/sglang,2025-12,Singapore,3
+115,SGLang,sgl-project/sglang,2025-12,South Africa,1
+115,SGLang,sgl-project/sglang,2025-12,United Kingdom,1
+115,SGLang,sgl-project/sglang,2025-12,United States,53
+115,SGLang,sgl-project/sglang,2025-12,Unlocated,540
+115,SGLang,sgl-project/sglang,2026-01,Canada,1
+115,SGLang,sgl-project/sglang,2026-01,China,56
+115,SGLang,sgl-project/sglang,2026-01,India,1
+115,SGLang,sgl-project/sglang,2026-01,Nicaragua,3
+115,SGLang,sgl-project/sglang,2026-01,Poland,1
+115,SGLang,sgl-project/sglang,2026-01,Singapore,2
+115,SGLang,sgl-project/sglang,2026-01,United States,37
+115,SGLang,sgl-project/sglang,2026-01,Unlocated,460
+115,SGLang,sgl-project/sglang,2026-02,Canada,1
+115,SGLang,sgl-project/sglang,2026-02,China,33
+115,SGLang,sgl-project/sglang,2026-02,India,1
+115,SGLang,sgl-project/sglang,2026-02,Russia,2
+115,SGLang,sgl-project/sglang,2026-02,South Korea,1
+115,SGLang,sgl-project/sglang,2026-02,United States,32
+115,SGLang,sgl-project/sglang,2026-02,Unlocated,288
+115,SGLang,sgl-project/sglang,2026-02,Vietnam,1
+115,SGLang,sgl-project/sglang,2026-03,China,43
+115,SGLang,sgl-project/sglang,2026-03,Colombia,1
+115,SGLang,sgl-project/sglang,2026-03,Czechia,2
+115,SGLang,sgl-project/sglang,2026-03,France,1
+115,SGLang,sgl-project/sglang,2026-03,India,3
+115,SGLang,sgl-project/sglang,2026-03,United States,44
+115,SGLang,sgl-project/sglang,2026-03,Unlocated,243
+115,SGLang,sgl-project/sglang,2026-04,Brazil,1
+115,SGLang,sgl-project/sglang,2026-04,China,38
+115,SGLang,sgl-project/sglang,2026-04,United States,44
+115,SGLang,sgl-project/sglang,2026-04,Unlocated,233
+115,SGLang,sgl-project/sglang,2026-05,China,16
+115,SGLang,sgl-project/sglang,2026-05,Turkey,1
+115,SGLang,sgl-project/sglang,2026-05,United States,40
+115,SGLang,sgl-project/sglang,2026-05,Unlocated,179
+115,SGLang,sgl-project/sglang,2026-06,Cayman Islands,1
+115,SGLang,sgl-project/sglang,2026-06,China,17
+115,SGLang,sgl-project/sglang,2026-06,United Kingdom,1
+115,SGLang,sgl-project/sglang,2026-06,United States,17
+115,SGLang,sgl-project/sglang,2026-06,Unlocated,64
+116,Zeus,ml-energy/zeus,2025-07,Switzerland,1
+116,Zeus,ml-energy/zeus,2025-07,United States,6
+116,Zeus,ml-energy/zeus,2025-08,United States,1
+116,Zeus,ml-energy/zeus,2025-09,United States,3
+116,Zeus,ml-energy/zeus,2025-10,United States,3
+116,Zeus,ml-energy/zeus,2025-11,United States,2
+116,Zeus,ml-energy/zeus,2026-01,United States,1
+116,Zeus,ml-energy/zeus,2026-02,United States,4
+116,Zeus,ml-energy/zeus,2026-03,United States,1
+116,Zeus,ml-energy/zeus,2026-04,United States,2
+116,Zeus,ml-energy/zeus,2026-05,United States,1
+116,Zeus,ml-energy/zeus,2026-06,United States,1
+118,FlagGems,flagos-ai/FlagGems,2025-07,Unlocated,61
+118,FlagGems,flagos-ai/FlagGems,2025-08,Unlocated,36
+118,FlagGems,flagos-ai/FlagGems,2025-09,Unlocated,30
+118,FlagGems,flagos-ai/FlagGems,2025-10,Unlocated,14
+118,FlagGems,flagos-ai/FlagGems,2025-11,Unlocated,27
+118,FlagGems,flagos-ai/FlagGems,2025-12,China,9
+118,FlagGems,flagos-ai/FlagGems,2025-12,Unlocated,56
+118,FlagGems,flagos-ai/FlagGems,2026-01,China,4
+118,FlagGems,flagos-ai/FlagGems,2026-01,Unlocated,67
+118,FlagGems,flagos-ai/FlagGems,2026-02,China,13
+118,FlagGems,flagos-ai/FlagGems,2026-02,Unlocated,68
+118,FlagGems,flagos-ai/FlagGems,2026-03,China,26
+118,FlagGems,flagos-ai/FlagGems,2026-03,Unlocated,53
+118,FlagGems,flagos-ai/FlagGems,2026-04,China,37
+118,FlagGems,flagos-ai/FlagGems,2026-04,Unlocated,39
+118,FlagGems,flagos-ai/FlagGems,2026-05,China,19
+118,FlagGems,flagos-ai/FlagGems,2026-05,Unlocated,38
+118,FlagGems,flagos-ai/FlagGems,2026-06,China,8
+118,FlagGems,flagos-ai/FlagGems,2026-06,Unlocated,14
+120,intel-extension-for-pytorch,intel/intel-extension-for-pytorch,2025-12,Unlocated,1
+120,intel-extension-for-pytorch,intel/intel-extension-for-pytorch,2026-01,Unlocated,1
+122,ONNX runtime,microsoft/onnxruntime,2025-07,Australia,9
+122,ONNX runtime,microsoft/onnxruntime,2025-07,Canada,1
+122,ONNX runtime,microsoft/onnxruntime,2025-07,China,7
+122,ONNX runtime,microsoft/onnxruntime,2025-07,India,7
+122,ONNX runtime,microsoft/onnxruntime,2025-07,Poland,1
+122,ONNX runtime,microsoft/onnxruntime,2025-07,United States,10
+122,ONNX runtime,microsoft/onnxruntime,2025-07,Unlocated,132
+122,ONNX runtime,microsoft/onnxruntime,2025-08,Australia,1
+122,ONNX runtime,microsoft/onnxruntime,2025-08,China,7
+122,ONNX runtime,microsoft/onnxruntime,2025-08,Germany,1
+122,ONNX runtime,microsoft/onnxruntime,2025-08,India,1
+122,ONNX runtime,microsoft/onnxruntime,2025-08,Poland,1
+122,ONNX runtime,microsoft/onnxruntime,2025-08,United States,3
+122,ONNX runtime,microsoft/onnxruntime,2025-08,Unlocated,109
+122,ONNX runtime,microsoft/onnxruntime,2025-09,Australia,1
+122,ONNX runtime,microsoft/onnxruntime,2025-09,Canada,2
+122,ONNX runtime,microsoft/onnxruntime,2025-09,China,9
+122,ONNX runtime,microsoft/onnxruntime,2025-09,India,1
+122,ONNX runtime,microsoft/onnxruntime,2025-09,United States,2
+122,ONNX runtime,microsoft/onnxruntime,2025-09,Unlocated,90
+122,ONNX runtime,microsoft/onnxruntime,2025-10,Canada,1
+122,ONNX runtime,microsoft/onnxruntime,2025-10,China,1
+122,ONNX runtime,microsoft/onnxruntime,2025-10,United States,4
+122,ONNX runtime,microsoft/onnxruntime,2025-10,Unlocated,49
+122,ONNX runtime,microsoft/onnxruntime,2025-11,China,1
+122,ONNX runtime,microsoft/onnxruntime,2025-11,Germany,2
+122,ONNX runtime,microsoft/onnxruntime,2025-11,United States,2
+122,ONNX runtime,microsoft/onnxruntime,2025-11,Unlocated,54
+122,ONNX runtime,microsoft/onnxruntime,2025-12,China,1
+122,ONNX runtime,microsoft/onnxruntime,2025-12,United States,2
+122,ONNX runtime,microsoft/onnxruntime,2025-12,Unlocated,44
+122,ONNX runtime,microsoft/onnxruntime,2026-01,Australia,2
+122,ONNX runtime,microsoft/onnxruntime,2026-01,China,3
+122,ONNX runtime,microsoft/onnxruntime,2026-01,United States,5
+122,ONNX runtime,microsoft/onnxruntime,2026-01,Unlocated,61
+122,ONNX runtime,microsoft/onnxruntime,2026-02,China,3
+122,ONNX runtime,microsoft/onnxruntime,2026-02,United States,8
+122,ONNX runtime,microsoft/onnxruntime,2026-02,Unlocated,43
+122,ONNX runtime,microsoft/onnxruntime,2026-03,Australia,1
+122,ONNX runtime,microsoft/onnxruntime,2026-03,China,1
+122,ONNX runtime,microsoft/onnxruntime,2026-03,United States,6
+122,ONNX runtime,microsoft/onnxruntime,2026-03,Unlocated,43
+122,ONNX runtime,microsoft/onnxruntime,2026-04,Australia,1
+122,ONNX runtime,microsoft/onnxruntime,2026-04,Canada,1
+122,ONNX runtime,microsoft/onnxruntime,2026-04,Netherlands,1
+122,ONNX runtime,microsoft/onnxruntime,2026-04,South Korea,1
+122,ONNX runtime,microsoft/onnxruntime,2026-04,United States,6
+122,ONNX runtime,microsoft/onnxruntime,2026-04,Unlocated,29
+122,ONNX runtime,microsoft/onnxruntime,2026-05,China,1
+122,ONNX runtime,microsoft/onnxruntime,2026-05,United States,1
+122,ONNX runtime,microsoft/onnxruntime,2026-05,Unlocated,19
+122,ONNX runtime,microsoft/onnxruntime,2026-06,United States,2
+122,ONNX runtime,microsoft/onnxruntime,2026-06,Unlocated,9
+125,Torch-TensorRT,pytorch/TensorRT,2025-07,United States,21
+125,Torch-TensorRT,pytorch/TensorRT,2025-07,Unlocated,12
+125,Torch-TensorRT,pytorch/TensorRT,2025-08,United States,16
+125,Torch-TensorRT,pytorch/TensorRT,2025-08,Unlocated,7
+125,Torch-TensorRT,pytorch/TensorRT,2025-09,United States,12
+125,Torch-TensorRT,pytorch/TensorRT,2025-09,Unlocated,3
+125,Torch-TensorRT,pytorch/TensorRT,2025-10,United States,4
+125,Torch-TensorRT,pytorch/TensorRT,2025-10,Unlocated,4
+125,Torch-TensorRT,pytorch/TensorRT,2025-11,United States,12
+125,Torch-TensorRT,pytorch/TensorRT,2025-11,Unlocated,3
+125,Torch-TensorRT,pytorch/TensorRT,2025-12,United Kingdom,2
+125,Torch-TensorRT,pytorch/TensorRT,2025-12,United States,3
+125,Torch-TensorRT,pytorch/TensorRT,2026-01,United States,11
+125,Torch-TensorRT,pytorch/TensorRT,2026-01,Unlocated,8
+125,Torch-TensorRT,pytorch/TensorRT,2026-02,United States,3
+125,Torch-TensorRT,pytorch/TensorRT,2026-02,Unlocated,3
+125,Torch-TensorRT,pytorch/TensorRT,2026-03,United States,5
+125,Torch-TensorRT,pytorch/TensorRT,2026-03,Unlocated,3
+125,Torch-TensorRT,pytorch/TensorRT,2026-04,United States,4
+125,Torch-TensorRT,pytorch/TensorRT,2026-04,Unlocated,5
+125,Torch-TensorRT,pytorch/TensorRT,2026-05,United States,1
+125,Torch-TensorRT,pytorch/TensorRT,2026-05,Unlocated,4
+125,Torch-TensorRT,pytorch/TensorRT,2026-06,Unlocated,2
+126,PyTorchXLA,pytorch/xla,2025-07,Germany,1
+126,PyTorchXLA,pytorch/xla,2025-07,United States,18
+126,PyTorchXLA,pytorch/xla,2025-07,Unlocated,24
+126,PyTorchXLA,pytorch/xla,2025-08,United States,14
+126,PyTorchXLA,pytorch/xla,2025-08,Unlocated,25
+126,PyTorchXLA,pytorch/xla,2025-09,United States,1
+126,PyTorchXLA,pytorch/xla,2025-09,Unlocated,18
+126,PyTorchXLA,pytorch/xla,2025-10,Unlocated,10
+126,PyTorchXLA,pytorch/xla,2025-11,United States,1
+126,PyTorchXLA,pytorch/xla,2025-11,Unlocated,8
+126,PyTorchXLA,pytorch/xla,2025-12,Unlocated,2
+126,PyTorchXLA,pytorch/xla,2026-03,Unlocated,1
+127,accelerate,huggingface/accelerate,2025-07,Czechia,2
+127,accelerate,huggingface/accelerate,2025-07,Germany,1
+127,accelerate,huggingface/accelerate,2025-07,United States,1
+127,accelerate,huggingface/accelerate,2025-07,Unlocated,4
+127,accelerate,huggingface/accelerate,2025-08,Canada,1
+127,accelerate,huggingface/accelerate,2025-08,Czechia,3
+127,accelerate,huggingface/accelerate,2025-08,Germany,1
+127,accelerate,huggingface/accelerate,2025-08,India,1
+127,accelerate,huggingface/accelerate,2025-08,United States,1
+127,accelerate,huggingface/accelerate,2025-08,Unlocated,10
+127,accelerate,huggingface/accelerate,2025-09,Canada,2
+127,accelerate,huggingface/accelerate,2025-09,China,5
+127,accelerate,huggingface/accelerate,2025-09,Czechia,1
+127,accelerate,huggingface/accelerate,2025-09,France,1
+127,accelerate,huggingface/accelerate,2025-09,Singapore,3
+127,accelerate,huggingface/accelerate,2025-09,Unlocated,6
+127,accelerate,huggingface/accelerate,2025-10,Canada,1
+127,accelerate,huggingface/accelerate,2025-10,Unlocated,2
+127,accelerate,huggingface/accelerate,2025-11,Germany,1
+127,accelerate,huggingface/accelerate,2025-11,India,1
+127,accelerate,huggingface/accelerate,2025-11,Unlocated,5
+127,accelerate,huggingface/accelerate,2025-12,Germany,1
+127,accelerate,huggingface/accelerate,2025-12,United Kingdom,1
+127,accelerate,huggingface/accelerate,2025-12,Unlocated,4
+127,accelerate,huggingface/accelerate,2026-01,China,3
+127,accelerate,huggingface/accelerate,2026-01,Unlocated,2
+127,accelerate,huggingface/accelerate,2026-02,Unlocated,4
+127,accelerate,huggingface/accelerate,2026-03,Singapore,1
+127,accelerate,huggingface/accelerate,2026-03,Unlocated,1
+127,accelerate,huggingface/accelerate,2026-04,Switzerland,1
+127,accelerate,huggingface/accelerate,2026-04,Unlocated,2
+127,accelerate,huggingface/accelerate,2026-05,France,1
+127,accelerate,huggingface/accelerate,2026-05,Unlocated,1
+128,Clear ML,clearml/clearml,2025-10,Unlocated,1
+128,Clear ML,clearml/clearml,2025-12,Unlocated,4
+128,Clear ML,clearml/clearml,2026-02,Canada,1
+128,Clear ML,clearml/clearml,2026-02,Unlocated,6
+128,Clear ML,clearml/clearml,2026-03,Unlocated,3
+128,Clear ML,clearml/clearml,2026-04,Unlocated,3
+128,Clear ML,clearml/clearml,2026-05,Unlocated,1
+128,Clear ML,clearml/clearml,2026-06,Unlocated,1
+130,Feast,feast-dev/feast,2025-07,Brazil,1
+130,Feast,feast-dev/feast,2025-07,India,17
+130,Feast,feast-dev/feast,2025-07,United States,3
+130,Feast,feast-dev/feast,2025-07,Unlocated,7
+130,Feast,feast-dev/feast,2025-08,India,4
+130,Feast,feast-dev/feast,2025-08,United States,1
+130,Feast,feast-dev/feast,2025-08,Unlocated,3
+130,Feast,feast-dev/feast,2025-09,India,6
+130,Feast,feast-dev/feast,2025-09,United States,1
+130,Feast,feast-dev/feast,2025-09,Unlocated,6
+130,Feast,feast-dev/feast,2025-10,Belgium,1
+130,Feast,feast-dev/feast,2025-10,India,1
+130,Feast,feast-dev/feast,2025-10,United States,3
+130,Feast,feast-dev/feast,2025-10,Unlocated,5
+130,Feast,feast-dev/feast,2025-11,Belgium,3
+130,Feast,feast-dev/feast,2025-11,India,1
+130,Feast,feast-dev/feast,2025-11,Unlocated,8
+130,Feast,feast-dev/feast,2025-12,India,2
+130,Feast,feast-dev/feast,2025-12,South Korea,2
+130,Feast,feast-dev/feast,2025-12,United States,1
+130,Feast,feast-dev/feast,2025-12,Unlocated,7
+130,Feast,feast-dev/feast,2026-01,Belgium,1
+130,Feast,feast-dev/feast,2026-01,India,4
+130,Feast,feast-dev/feast,2026-01,United States,3
+130,Feast,feast-dev/feast,2026-01,Unlocated,14
+130,Feast,feast-dev/feast,2026-02,India,6
+130,Feast,feast-dev/feast,2026-02,United States,1
+130,Feast,feast-dev/feast,2026-02,Unlocated,5
+130,Feast,feast-dev/feast,2026-03,India,7
+130,Feast,feast-dev/feast,2026-03,Nicaragua,1
+130,Feast,feast-dev/feast,2026-03,Unlocated,9
+130,Feast,feast-dev/feast,2026-04,India,1
+130,Feast,feast-dev/feast,2026-04,United States,2
+130,Feast,feast-dev/feast,2026-04,Unlocated,2
+130,Feast,feast-dev/feast,2026-05,India,3
+130,Feast,feast-dev/feast,2026-05,Unlocated,4
+130,Feast,feast-dev/feast,2026-06,United States,1
+130,Feast,feast-dev/feast,2026-06,Unlocated,2
+132,Hydra,hydra-ecosystem/hydra,2025-07,Unlocated,1
+132,Hydra,hydra-ecosystem/hydra,2025-08,Unlocated,1
+132,Hydra,hydra-ecosystem/hydra,2025-09,Ukraine,1
+132,Hydra,hydra-ecosystem/hydra,2025-10,Unlocated,1
+132,Hydra,hydra-ecosystem/hydra,2025-11,Unlocated,1
+132,Hydra,hydra-ecosystem/hydra,2025-12,Switzerland,1
+132,Hydra,hydra-ecosystem/hydra,2025-12,Unlocated,2
+132,Hydra,hydra-ecosystem/hydra,2026-01,Unlocated,2
+132,Hydra,hydra-ecosystem/hydra,2026-03,United Kingdom,1
+132,Hydra,hydra-ecosystem/hydra,2026-04,Unlocated,1
+132,Hydra,hydra-ecosystem/hydra,2026-05,Unlocated,2
+133,Kubetorch,run-house/kubetorch,2025-10,Israel,4
+133,Kubetorch,run-house/kubetorch,2025-10,Unlocated,1
+133,Kubetorch,run-house/kubetorch,2025-11,Israel,25
+133,Kubetorch,run-house/kubetorch,2025-11,United States,2
+133,Kubetorch,run-house/kubetorch,2025-11,Unlocated,7
+133,Kubetorch,run-house/kubetorch,2025-12,Israel,29
+133,Kubetorch,run-house/kubetorch,2025-12,United States,9
+133,Kubetorch,run-house/kubetorch,2025-12,Unlocated,7
+133,Kubetorch,run-house/kubetorch,2026-01,Israel,26
+133,Kubetorch,run-house/kubetorch,2026-01,United States,10
+133,Kubetorch,run-house/kubetorch,2026-01,Unlocated,13
+133,Kubetorch,run-house/kubetorch,2026-02,Unlocated,7
+136,FairScale,facebookresearch/fairscale,2025-12,Unlocated,1
+138,PyTorch,pytorch/pytorch,2025-07,Canada,21
+138,PyTorch,pytorch/pytorch,2025-07,China,61
+138,PyTorch,pytorch/pytorch,2025-07,Germany,6
+138,PyTorch,pytorch/pytorch,2025-07,India,3
+138,PyTorch,pytorch/pytorch,2025-07,Luxembourg,1
+138,PyTorch,pytorch/pytorch,2025-07,Netherlands,4
+138,PyTorch,pytorch/pytorch,2025-07,Norway,1
+138,PyTorch,pytorch/pytorch,2025-07,Singapore,8
+138,PyTorch,pytorch/pytorch,2025-07,South Korea,2
+138,PyTorch,pytorch/pytorch,2025-07,Spain,1
+138,PyTorch,pytorch/pytorch,2025-07,Sweden,4
+138,PyTorch,pytorch/pytorch,2025-07,Switzerland,2
+138,PyTorch,pytorch/pytorch,2025-07,United States,172
+138,PyTorch,pytorch/pytorch,2025-07,Unlocated,616
+138,PyTorch,pytorch/pytorch,2025-08,Canada,23
+138,PyTorch,pytorch/pytorch,2025-08,China,51
+138,PyTorch,pytorch/pytorch,2025-08,France,1
+138,PyTorch,pytorch/pytorch,2025-08,Germany,8
+138,PyTorch,pytorch/pytorch,2025-08,India,3
+138,PyTorch,pytorch/pytorch,2025-08,Japan,1
+138,PyTorch,pytorch/pytorch,2025-08,Netherlands,2
+138,PyTorch,pytorch/pytorch,2025-08,Singapore,6
+138,PyTorch,pytorch/pytorch,2025-08,Spain,4
+138,PyTorch,pytorch/pytorch,2025-08,Sweden,1
+138,PyTorch,pytorch/pytorch,2025-08,United States,161
+138,PyTorch,pytorch/pytorch,2025-08,Unlocated,658
+138,PyTorch,pytorch/pytorch,2025-09,Canada,24
+138,PyTorch,pytorch/pytorch,2025-09,China,26
+138,PyTorch,pytorch/pytorch,2025-09,Croatia,1
+138,PyTorch,pytorch/pytorch,2025-09,Estonia,3
+138,PyTorch,pytorch/pytorch,2025-09,Germany,10
+138,PyTorch,pytorch/pytorch,2025-09,India,3
+138,PyTorch,pytorch/pytorch,2025-09,Japan,1
+138,PyTorch,pytorch/pytorch,2025-09,Netherlands,3
+138,PyTorch,pytorch/pytorch,2025-09,Singapore,23
+138,PyTorch,pytorch/pytorch,2025-09,Spain,1
+138,PyTorch,pytorch/pytorch,2025-09,Switzerland,1
+138,PyTorch,pytorch/pytorch,2025-09,United States,176
+138,PyTorch,pytorch/pytorch,2025-09,Unlocated,620
+138,PyTorch,pytorch/pytorch,2025-10,Canada,16
+138,PyTorch,pytorch/pytorch,2025-10,China,5
+138,PyTorch,pytorch/pytorch,2025-10,Estonia,14
+138,PyTorch,pytorch/pytorch,2025-10,Germany,3
+138,PyTorch,pytorch/pytorch,2025-10,India,6
+138,PyTorch,pytorch/pytorch,2025-10,Japan,1
+138,PyTorch,pytorch/pytorch,2025-10,Singapore,47
+138,PyTorch,pytorch/pytorch,2025-10,United States,117
+138,PyTorch,pytorch/pytorch,2025-10,Unlocated,424
+138,PyTorch,pytorch/pytorch,2025-11,Canada,15
+138,PyTorch,pytorch/pytorch,2025-11,China,7
+138,PyTorch,pytorch/pytorch,2025-11,Estonia,2
+138,PyTorch,pytorch/pytorch,2025-11,Germany,10
+138,PyTorch,pytorch/pytorch,2025-11,India,6
+138,PyTorch,pytorch/pytorch,2025-11,Japan,1
+138,PyTorch,pytorch/pytorch,2025-11,Netherlands,2
+138,PyTorch,pytorch/pytorch,2025-11,Pakistan,2
+138,PyTorch,pytorch/pytorch,2025-11,Singapore,33
+138,PyTorch,pytorch/pytorch,2025-11,South Korea,1
+138,PyTorch,pytorch/pytorch,2025-11,Spain,4
+138,PyTorch,pytorch/pytorch,2025-11,United Kingdom,1
+138,PyTorch,pytorch/pytorch,2025-11,United States,95
+138,PyTorch,pytorch/pytorch,2025-11,Unlocated,398
+138,PyTorch,pytorch/pytorch,2025-12,Canada,9
+138,PyTorch,pytorch/pytorch,2025-12,China,5
+138,PyTorch,pytorch/pytorch,2025-12,Germany,2
+138,PyTorch,pytorch/pytorch,2025-12,India,10
+138,PyTorch,pytorch/pytorch,2025-12,Japan,1
+138,PyTorch,pytorch/pytorch,2025-12,Netherlands,2
+138,PyTorch,pytorch/pytorch,2025-12,Singapore,17
+138,PyTorch,pytorch/pytorch,2025-12,United Kingdom,1
+138,PyTorch,pytorch/pytorch,2025-12,United States,161
+138,PyTorch,pytorch/pytorch,2025-12,Unlocated,426
+138,PyTorch,pytorch/pytorch,2026-01,Canada,6
+138,PyTorch,pytorch/pytorch,2026-01,China,3
+138,PyTorch,pytorch/pytorch,2026-01,Croatia,1
+138,PyTorch,pytorch/pytorch,2026-01,Estonia,1
+138,PyTorch,pytorch/pytorch,2026-01,Germany,11
+138,PyTorch,pytorch/pytorch,2026-01,India,8
+138,PyTorch,pytorch/pytorch,2026-01,Japan,3
+138,PyTorch,pytorch/pytorch,2026-01,Singapore,1
+138,PyTorch,pytorch/pytorch,2026-01,Spain,3
+138,PyTorch,pytorch/pytorch,2026-01,Sweden,1
+138,PyTorch,pytorch/pytorch,2026-01,United States,112
+138,PyTorch,pytorch/pytorch,2026-01,Unlocated,443
+138,PyTorch,pytorch/pytorch,2026-02,Canada,3
+138,PyTorch,pytorch/pytorch,2026-02,China,2
+138,PyTorch,pytorch/pytorch,2026-02,Croatia,2
+138,PyTorch,pytorch/pytorch,2026-02,Estonia,1
+138,PyTorch,pytorch/pytorch,2026-02,Germany,7
+138,PyTorch,pytorch/pytorch,2026-02,India,6
+138,PyTorch,pytorch/pytorch,2026-02,Japan,2
+138,PyTorch,pytorch/pytorch,2026-02,Latvia,1
+138,PyTorch,pytorch/pytorch,2026-02,Norway,2
+138,PyTorch,pytorch/pytorch,2026-02,Spain,1
+138,PyTorch,pytorch/pytorch,2026-02,Sweden,1
+138,PyTorch,pytorch/pytorch,2026-02,Switzerland,1
+138,PyTorch,pytorch/pytorch,2026-02,United States,101
+138,PyTorch,pytorch/pytorch,2026-02,Unlocated,341
+138,PyTorch,pytorch/pytorch,2026-03,Canada,1
+138,PyTorch,pytorch/pytorch,2026-03,China,7
+138,PyTorch,pytorch/pytorch,2026-03,Estonia,1
+138,PyTorch,pytorch/pytorch,2026-03,Germany,3
+138,PyTorch,pytorch/pytorch,2026-03,India,1
+138,PyTorch,pytorch/pytorch,2026-03,Japan,2
+138,PyTorch,pytorch/pytorch,2026-03,Netherlands,1
+138,PyTorch,pytorch/pytorch,2026-03,Norway,1
+138,PyTorch,pytorch/pytorch,2026-03,Singapore,2
+138,PyTorch,pytorch/pytorch,2026-03,United Kingdom,1
+138,PyTorch,pytorch/pytorch,2026-03,United States,55
+138,PyTorch,pytorch/pytorch,2026-03,Unlocated,308
+138,PyTorch,pytorch/pytorch,2026-04,Canada,3
+138,PyTorch,pytorch/pytorch,2026-04,China,5
+138,PyTorch,pytorch/pytorch,2026-04,Germany,4
+138,PyTorch,pytorch/pytorch,2026-04,Japan,2
+138,PyTorch,pytorch/pytorch,2026-04,Netherlands,2
+138,PyTorch,pytorch/pytorch,2026-04,Singapore,8
+138,PyTorch,pytorch/pytorch,2026-04,Sweden,1
+138,PyTorch,pytorch/pytorch,2026-04,United States,55
+138,PyTorch,pytorch/pytorch,2026-04,Unlocated,243
+138,PyTorch,pytorch/pytorch,2026-05,Canada,2
+138,PyTorch,pytorch/pytorch,2026-05,China,2
+138,PyTorch,pytorch/pytorch,2026-05,India,4
+138,PyTorch,pytorch/pytorch,2026-05,Italy,1
+138,PyTorch,pytorch/pytorch,2026-05,Singapore,10
+138,PyTorch,pytorch/pytorch,2026-05,Sweden,3
+138,PyTorch,pytorch/pytorch,2026-05,United States,125
+138,PyTorch,pytorch/pytorch,2026-05,Unlocated,107
+138,PyTorch,pytorch/pytorch,2026-06,China,1
+138,PyTorch,pytorch/pytorch,2026-06,India,1
+138,PyTorch,pytorch/pytorch,2026-06,Japan,3
+138,PyTorch,pytorch/pytorch,2026-06,Netherlands,1
+138,PyTorch,pytorch/pytorch,2026-06,Singapore,3
+138,PyTorch,pytorch/pytorch,2026-06,United States,21
+138,PyTorch,pytorch/pytorch,2026-06,Unlocated,43
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-07,Canada,7
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-07,Singapore,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-07,United States,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-07,Unlocated,6
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-08,Australia,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-08,Canada,5
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-08,China,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-08,Greece,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-08,Unlocated,8
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-09,Canada,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-09,China,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-09,United States,6
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-09,Unlocated,13
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-10,Canada,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-10,China,4
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-10,United States,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-10,Unlocated,4
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-11,Canada,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-11,China,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-11,United States,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-11,Unlocated,4
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-12,India,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-12,United States,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2025-12,Unlocated,5
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-01,Japan,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-01,United States,12
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-01,Unlocated,7
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-02,China,2
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-02,India,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-02,United States,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-02,Unlocated,6
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-03,United States,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-03,Unlocated,3
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-04,Unlocated,4
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-05,United States,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-05,Unlocated,1
+139,DeepSpeed,deepspeedai/DeepSpeed,2026-06,Unlocated,2
+140,Ray,ray-project/ray,2025-07,Australia,2
+140,Ray,ray-project/ray,2025-07,Canada,1
+140,Ray,ray-project/ray,2025-07,China,19
+140,Ray,ray-project/ray,2025-07,Germany,1
+140,Ray,ray-project/ray,2025-07,India,5
+140,Ray,ray-project/ray,2025-07,Italy,4
+140,Ray,ray-project/ray,2025-07,Netherlands,3
+140,Ray,ray-project/ray,2025-07,Nicaragua,1
+140,Ray,ray-project/ray,2025-07,Portugal,3
+140,Ray,ray-project/ray,2025-07,United States,88
+140,Ray,ray-project/ray,2025-07,Unlocated,234
+140,Ray,ray-project/ray,2025-08,Australia,3
+140,Ray,ray-project/ray,2025-08,China,10
+140,Ray,ray-project/ray,2025-08,Germany,4
+140,Ray,ray-project/ray,2025-08,India,19
+140,Ray,ray-project/ray,2025-08,Italy,3
+140,Ray,ray-project/ray,2025-08,Netherlands,8
+140,Ray,ray-project/ray,2025-08,Portugal,6
+140,Ray,ray-project/ray,2025-08,Singapore,2
+140,Ray,ray-project/ray,2025-08,South Korea,2
+140,Ray,ray-project/ray,2025-08,United Kingdom,1
+140,Ray,ray-project/ray,2025-08,United States,130
+140,Ray,ray-project/ray,2025-08,Unlocated,240
+140,Ray,ray-project/ray,2025-09,Australia,1
+140,Ray,ray-project/ray,2025-09,Austria,2
+140,Ray,ray-project/ray,2025-09,Bolivia,1
+140,Ray,ray-project/ray,2025-09,Canada,1
+140,Ray,ray-project/ray,2025-09,China,17
+140,Ray,ray-project/ray,2025-09,India,11
+140,Ray,ray-project/ray,2025-09,Italy,3
+140,Ray,ray-project/ray,2025-09,Netherlands,9
+140,Ray,ray-project/ray,2025-09,Portugal,1
+140,Ray,ray-project/ray,2025-09,South Korea,1
+140,Ray,ray-project/ray,2025-09,United Kingdom,2
+140,Ray,ray-project/ray,2025-09,United States,109
+140,Ray,ray-project/ray,2025-09,Unlocated,188
+140,Ray,ray-project/ray,2025-10,Australia,2
+140,Ray,ray-project/ray,2025-10,China,11
+140,Ray,ray-project/ray,2025-10,France,1
+140,Ray,ray-project/ray,2025-10,India,9
+140,Ray,ray-project/ray,2025-10,Italy,2
+140,Ray,ray-project/ray,2025-10,Jamaica,2
+140,Ray,ray-project/ray,2025-10,Netherlands,9
+140,Ray,ray-project/ray,2025-10,Nicaragua,1
+140,Ray,ray-project/ray,2025-10,South Korea,1
+140,Ray,ray-project/ray,2025-10,United Kingdom,2
+140,Ray,ray-project/ray,2025-10,United States,102
+140,Ray,ray-project/ray,2025-10,Unlocated,163
+140,Ray,ray-project/ray,2025-11,Australia,2
+140,Ray,ray-project/ray,2025-11,Canada,2
+140,Ray,ray-project/ray,2025-11,China,14
+140,Ray,ray-project/ray,2025-11,India,8
+140,Ray,ray-project/ray,2025-11,Italy,2
+140,Ray,ray-project/ray,2025-11,South Korea,1
+140,Ray,ray-project/ray,2025-11,United Kingdom,4
+140,Ray,ray-project/ray,2025-11,United States,56
+140,Ray,ray-project/ray,2025-11,Unlocated,131
+140,Ray,ray-project/ray,2025-12,Australia,1
+140,Ray,ray-project/ray,2025-12,China,9
+140,Ray,ray-project/ray,2025-12,Germany,1
+140,Ray,ray-project/ray,2025-12,India,4
+140,Ray,ray-project/ray,2025-12,Italy,1
+140,Ray,ray-project/ray,2025-12,Japan,1
+140,Ray,ray-project/ray,2025-12,Netherlands,1
+140,Ray,ray-project/ray,2025-12,New Zealand,2
+140,Ray,ray-project/ray,2025-12,Singapore,7
+140,Ray,ray-project/ray,2025-12,United Kingdom,5
+140,Ray,ray-project/ray,2025-12,United States,67
+140,Ray,ray-project/ray,2025-12,Unlocated,128
+140,Ray,ray-project/ray,2026-01,Australia,1
+140,Ray,ray-project/ray,2026-01,Canada,2
+140,Ray,ray-project/ray,2026-01,China,15
+140,Ray,ray-project/ray,2026-01,India,14
+140,Ray,ray-project/ray,2026-01,Italy,2
+140,Ray,ray-project/ray,2026-01,Japan,1
+140,Ray,ray-project/ray,2026-01,Netherlands,6
+140,Ray,ray-project/ray,2026-01,Portugal,2
+140,Ray,ray-project/ray,2026-01,Singapore,6
+140,Ray,ray-project/ray,2026-01,South Korea,2
+140,Ray,ray-project/ray,2026-01,United Kingdom,4
+140,Ray,ray-project/ray,2026-01,United States,54
+140,Ray,ray-project/ray,2026-01,Unlocated,113
+140,Ray,ray-project/ray,2026-02,China,11
+140,Ray,ray-project/ray,2026-02,India,13
+140,Ray,ray-project/ray,2026-02,Italy,1
+140,Ray,ray-project/ray,2026-02,Netherlands,4
+140,Ray,ray-project/ray,2026-02,Serbia and Montenegro,1
+140,Ray,ray-project/ray,2026-02,Singapore,1
+140,Ray,ray-project/ray,2026-02,South Korea,1
+140,Ray,ray-project/ray,2026-02,United Kingdom,3
+140,Ray,ray-project/ray,2026-02,United States,59
+140,Ray,ray-project/ray,2026-02,Unlocated,78
+140,Ray,ray-project/ray,2026-03,Canada,3
+140,Ray,ray-project/ray,2026-03,China,18
+140,Ray,ray-project/ray,2026-03,India,6
+140,Ray,ray-project/ray,2026-03,Italy,1
+140,Ray,ray-project/ray,2026-03,Singapore,2
+140,Ray,ray-project/ray,2026-03,South Korea,1
+140,Ray,ray-project/ray,2026-03,United Kingdom,2
+140,Ray,ray-project/ray,2026-03,United States,46
+140,Ray,ray-project/ray,2026-03,Unlocated,54
+140,Ray,ray-project/ray,2026-04,Canada,1
+140,Ray,ray-project/ray,2026-04,China,13
+140,Ray,ray-project/ray,2026-04,Italy,1
+140,Ray,ray-project/ray,2026-04,United Kingdom,1
+140,Ray,ray-project/ray,2026-04,United States,30
+140,Ray,ray-project/ray,2026-04,Unlocated,39
+140,Ray,ray-project/ray,2026-04,Vietnam,2
+140,Ray,ray-project/ray,2026-05,China,6
+140,Ray,ray-project/ray,2026-05,Singapore,1
+140,Ray,ray-project/ray,2026-05,South Korea,1
+140,Ray,ray-project/ray,2026-05,United States,19
+140,Ray,ray-project/ray,2026-05,Unlocated,23
+140,Ray,ray-project/ray,2026-06,India,1
+140,Ray,ray-project/ray,2026-06,United Kingdom,1
+140,Ray,ray-project/ray,2026-06,United States,4
+140,Ray,ray-project/ray,2026-06,Unlocated,3
+141,vLLM,vllm-project/vllm,2025-07,Canada,3
+141,vLLM,vllm-project/vllm,2025-07,China,83
+141,vLLM,vllm-project/vllm,2025-07,France,2
+141,vLLM,vllm-project/vllm,2025-07,Germany,1
+141,vLLM,vllm-project/vllm,2025-07,India,12
+141,vLLM,vllm-project/vllm,2025-07,Ireland,1
+141,vLLM,vllm-project/vllm,2025-07,Poland,1
+141,vLLM,vllm-project/vllm,2025-07,Singapore,7
+141,vLLM,vllm-project/vllm,2025-07,Spain,2
+141,vLLM,vllm-project/vllm,2025-07,Switzerland,9
+141,vLLM,vllm-project/vllm,2025-07,United Kingdom,4
+141,vLLM,vllm-project/vllm,2025-07,United States,141
+141,vLLM,vllm-project/vllm,2025-07,Unlocated,395
+141,vLLM,vllm-project/vllm,2025-08,Canada,5
+141,vLLM,vllm-project/vllm,2025-08,China,114
+141,vLLM,vllm-project/vllm,2025-08,Germany,3
+141,vLLM,vllm-project/vllm,2025-08,India,1
+141,vLLM,vllm-project/vllm,2025-08,Ireland,1
+141,vLLM,vllm-project/vllm,2025-08,Israel,1
+141,vLLM,vllm-project/vllm,2025-08,Japan,1
+141,vLLM,vllm-project/vllm,2025-08,Liechtenstein,1
+141,vLLM,vllm-project/vllm,2025-08,Netherlands,1
+141,vLLM,vllm-project/vllm,2025-08,Singapore,21
+141,vLLM,vllm-project/vllm,2025-08,Spain,2
+141,vLLM,vllm-project/vllm,2025-08,Switzerland,12
+141,vLLM,vllm-project/vllm,2025-08,Ukraine,1
+141,vLLM,vllm-project/vllm,2025-08,United Kingdom,3
+141,vLLM,vllm-project/vllm,2025-08,United States,152
+141,vLLM,vllm-project/vllm,2025-08,Unlocated,459
+141,vLLM,vllm-project/vllm,2025-09,Australia,1
+141,vLLM,vllm-project/vllm,2025-09,Austria,1
+141,vLLM,vllm-project/vllm,2025-09,Canada,7
+141,vLLM,vllm-project/vllm,2025-09,Chile,7
+141,vLLM,vllm-project/vllm,2025-09,China,100
+141,vLLM,vllm-project/vllm,2025-09,Germany,1
+141,vLLM,vllm-project/vllm,2025-09,India,4
+141,vLLM,vllm-project/vllm,2025-09,Israel,1
+141,vLLM,vllm-project/vllm,2025-09,Singapore,10
+141,vLLM,vllm-project/vllm,2025-09,South Korea,2
+141,vLLM,vllm-project/vllm,2025-09,Spain,3
+141,vLLM,vllm-project/vllm,2025-09,Switzerland,5
+141,vLLM,vllm-project/vllm,2025-09,United Kingdom,7
+141,vLLM,vllm-project/vllm,2025-09,United States,122
+141,vLLM,vllm-project/vllm,2025-09,Unlocated,446
+141,vLLM,vllm-project/vllm,2025-10,Australia,1
+141,vLLM,vllm-project/vllm,2025-10,Canada,4
+141,vLLM,vllm-project/vllm,2025-10,Chile,3
+141,vLLM,vllm-project/vllm,2025-10,China,55
+141,vLLM,vllm-project/vllm,2025-10,France,1
+141,vLLM,vllm-project/vllm,2025-10,India,5
+141,vLLM,vllm-project/vllm,2025-10,Japan,1
+141,vLLM,vllm-project/vllm,2025-10,Singapore,10
+141,vLLM,vllm-project/vllm,2025-10,Spain,3
+141,vLLM,vllm-project/vllm,2025-10,Switzerland,8
+141,vLLM,vllm-project/vllm,2025-10,Ukraine,3
+141,vLLM,vllm-project/vllm,2025-10,United Kingdom,3
+141,vLLM,vllm-project/vllm,2025-10,United States,57
+141,vLLM,vllm-project/vllm,2025-10,Unlocated,266
+141,vLLM,vllm-project/vllm,2025-11,Canada,8
+141,vLLM,vllm-project/vllm,2025-11,Chile,5
+141,vLLM,vllm-project/vllm,2025-11,China,76
+141,vLLM,vllm-project/vllm,2025-11,France,3
+141,vLLM,vllm-project/vllm,2025-11,India,4
+141,vLLM,vllm-project/vllm,2025-11,Jamaica,1
+141,vLLM,vllm-project/vllm,2025-11,Netherlands,1
+141,vLLM,vllm-project/vllm,2025-11,Nigeria,2
+141,vLLM,vllm-project/vllm,2025-11,Singapore,10
+141,vLLM,vllm-project/vllm,2025-11,Spain,2
+141,vLLM,vllm-project/vllm,2025-11,Switzerland,2
+141,vLLM,vllm-project/vllm,2025-11,United Kingdom,1
+141,vLLM,vllm-project/vllm,2025-11,United States,80
+141,vLLM,vllm-project/vllm,2025-11,Unlocated,287
+141,vLLM,vllm-project/vllm,2025-12,Canada,8
+141,vLLM,vllm-project/vllm,2025-12,Chile,1
+141,vLLM,vllm-project/vllm,2025-12,China,47
+141,vLLM,vllm-project/vllm,2025-12,France,1
+141,vLLM,vllm-project/vllm,2025-12,India,1
+141,vLLM,vllm-project/vllm,2025-12,Nigeria,1
+141,vLLM,vllm-project/vllm,2025-12,Singapore,2
+141,vLLM,vllm-project/vllm,2025-12,Spain,2
+141,vLLM,vllm-project/vllm,2025-12,Switzerland,1
+141,vLLM,vllm-project/vllm,2025-12,United Kingdom,2
+141,vLLM,vllm-project/vllm,2025-12,United States,80
+141,vLLM,vllm-project/vllm,2025-12,Unlocated,379
+141,vLLM,vllm-project/vllm,2026-01,Canada,2
+141,vLLM,vllm-project/vllm,2026-01,Chile,5
+141,vLLM,vllm-project/vllm,2026-01,China,56
+141,vLLM,vllm-project/vllm,2026-01,France,2
+141,vLLM,vllm-project/vllm,2026-01,India,10
+141,vLLM,vllm-project/vllm,2026-01,Singapore,3
+141,vLLM,vllm-project/vllm,2026-01,South Africa,1
+141,vLLM,vllm-project/vllm,2026-01,Spain,2
+141,vLLM,vllm-project/vllm,2026-01,United Kingdom,2
+141,vLLM,vllm-project/vllm,2026-01,United States,96
+141,vLLM,vllm-project/vllm,2026-01,Unlocated,280
+141,vLLM,vllm-project/vllm,2026-02,Canada,3
+141,vLLM,vllm-project/vllm,2026-02,Chile,1
+141,vLLM,vllm-project/vllm,2026-02,China,47
+141,vLLM,vllm-project/vllm,2026-02,Czechia,3
+141,vLLM,vllm-project/vllm,2026-02,Germany,1
+141,vLLM,vllm-project/vllm,2026-02,India,5
+141,vLLM,vllm-project/vllm,2026-02,Netherlands,1
+141,vLLM,vllm-project/vllm,2026-02,Portugal,1
+141,vLLM,vllm-project/vllm,2026-02,Russia,1
+141,vLLM,vllm-project/vllm,2026-02,Singapore,14
+141,vLLM,vllm-project/vllm,2026-02,Spain,1
+141,vLLM,vllm-project/vllm,2026-02,United Kingdom,1
+141,vLLM,vllm-project/vllm,2026-02,United States,80
+141,vLLM,vllm-project/vllm,2026-02,Unlocated,289
+141,vLLM,vllm-project/vllm,2026-03,Austria,3
+141,vLLM,vllm-project/vllm,2026-03,Canada,13
+141,vLLM,vllm-project/vllm,2026-03,Chile,1
+141,vLLM,vllm-project/vllm,2026-03,China,30
+141,vLLM,vllm-project/vllm,2026-03,Czechia,3
+141,vLLM,vllm-project/vllm,2026-03,France,1
+141,vLLM,vllm-project/vllm,2026-03,Germany,1
+141,vLLM,vllm-project/vllm,2026-03,India,5
+141,vLLM,vllm-project/vllm,2026-03,Singapore,11
+141,vLLM,vllm-project/vllm,2026-03,South Korea,1
+141,vLLM,vllm-project/vllm,2026-03,Spain,1
+141,vLLM,vllm-project/vllm,2026-03,Switzerland,1
+141,vLLM,vllm-project/vllm,2026-03,United Kingdom,2
+141,vLLM,vllm-project/vllm,2026-03,United States,69
+141,vLLM,vllm-project/vllm,2026-03,Unlocated,283
+141,vLLM,vllm-project/vllm,2026-04,Canada,2
+141,vLLM,vllm-project/vllm,2026-04,China,15
+141,vLLM,vllm-project/vllm,2026-04,Czechia,4
+141,vLLM,vllm-project/vllm,2026-04,Singapore,2
+141,vLLM,vllm-project/vllm,2026-04,South Korea,4
+141,vLLM,vllm-project/vllm,2026-04,Spain,2
+141,vLLM,vllm-project/vllm,2026-04,United States,33
+141,vLLM,vllm-project/vllm,2026-04,Unlocated,225
+141,vLLM,vllm-project/vllm,2026-05,Canada,1
+141,vLLM,vllm-project/vllm,2026-05,China,10
+141,vLLM,vllm-project/vllm,2026-05,Germany,1
+141,vLLM,vllm-project/vllm,2026-05,India,2
+141,vLLM,vllm-project/vllm,2026-05,Singapore,5
+141,vLLM,vllm-project/vllm,2026-05,South Korea,4
+141,vLLM,vllm-project/vllm,2026-05,United States,23
+141,vLLM,vllm-project/vllm,2026-05,Unlocated,112
+141,vLLM,vllm-project/vllm,2026-06,Bangladesh,2
+141,vLLM,vllm-project/vllm,2026-06,China,14
+141,vLLM,vllm-project/vllm,2026-06,India,2
+141,vLLM,vllm-project/vllm,2026-06,Singapore,2
+141,vLLM,vllm-project/vllm,2026-06,South Korea,1
+141,vLLM,vllm-project/vllm,2026-06,Spain,1
+141,vLLM,vllm-project/vllm,2026-06,United States,8
+141,vLLM,vllm-project/vllm,2026-06,Unlocated,59
+142,Helion,pytorch/helion,2025-08,Switzerland,1
+142,Helion,pytorch/helion,2025-08,United States,34
+142,Helion,pytorch/helion,2025-08,Unlocated,5
+142,Helion,pytorch/helion,2025-09,United States,82
+142,Helion,pytorch/helion,2025-09,Unlocated,19
+142,Helion,pytorch/helion,2025-10,China,6
+142,Helion,pytorch/helion,2025-10,Switzerland,1
+142,Helion,pytorch/helion,2025-10,United States,72
+142,Helion,pytorch/helion,2025-10,Unlocated,20
+142,Helion,pytorch/helion,2025-11,United States,33
+142,Helion,pytorch/helion,2025-11,Unlocated,10
+142,Helion,pytorch/helion,2025-12,United States,35
+142,Helion,pytorch/helion,2025-12,Unlocated,15
+142,Helion,pytorch/helion,2026-01,China,1
+142,Helion,pytorch/helion,2026-01,United States,11
+142,Helion,pytorch/helion,2026-01,Unlocated,4
+142,Helion,pytorch/helion,2026-02,United States,47
+142,Helion,pytorch/helion,2026-02,Unlocated,7
+142,Helion,pytorch/helion,2026-03,United States,33
+142,Helion,pytorch/helion,2026-03,Unlocated,32
+142,Helion,pytorch/helion,2026-04,United States,5
+142,Helion,pytorch/helion,2026-04,Unlocated,39
+142,Helion,pytorch/helion,2026-05,United States,30
+142,Helion,pytorch/helion,2026-05,Unlocated,20
+142,Helion,pytorch/helion,2026-06,United States,2
+142,Helion,pytorch/helion,2026-06,Unlocated,9
+143,Safetensors,safetensors/safetensors,2025-07,Unlocated,2
+143,Safetensors,safetensors/safetensors,2025-08,United States,1
+143,Safetensors,safetensors/safetensors,2025-08,Unlocated,8
+143,Safetensors,safetensors/safetensors,2025-09,Netherlands,1
+143,Safetensors,safetensors/safetensors,2025-10,Netherlands,2
+143,Safetensors,safetensors/safetensors,2025-10,United Kingdom,1
+143,Safetensors,safetensors/safetensors,2025-10,United States,1
+143,Safetensors,safetensors/safetensors,2025-12,France,1
+143,Safetensors,safetensors/safetensors,2026-01,United States,1
+143,Safetensors,safetensors/safetensors,2026-02,Unlocated,1
+143,Safetensors,safetensors/safetensors,2026-03,France,1
+143,Safetensors,safetensors/safetensors,2026-04,France,2
+143,Safetensors,safetensors/safetensors,2026-04,Spain,1
+143,Safetensors,safetensors/safetensors,2026-04,Unlocated,1

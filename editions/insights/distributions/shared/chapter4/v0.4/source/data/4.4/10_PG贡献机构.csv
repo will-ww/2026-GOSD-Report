@@ -1,0 +1,50 @@
+﻿名次,机构,开发人次,评审人次,合计人次,开发名次,评审名次
+1,EDB,571,470,1041,1,1
+2,Microsoft,409,460,869,3,2
+3,Amazon,440,405,845,2,3
+4,Highgo Software,152,378,530,6,4
+5,Snowflake,203,233,436,4,6
+6,Fujitsu,149,279,428,7,5
+7,Databricks,169,95,264,5,8
+8,NTT DATA,116,139,255,8,7
+9,Yandex,22,95,117,19,8
+10,OpenPie,61,20,81,9,19
+11,Percona,20,58,78,20,10
+12,Supabase,28,43,71,16,11
+13,Apple,33,34,67,14,12
+14,Cybertec,36,29,65,11,14
+15,Tiger Data (Timescale),40,19,59,10,20
+16,MotherDuck,36,21,57,11,17
+17,SRA OSS,35,16,51,13,22
+18,pganalyze,23,27,50,17,15
+19,Google,16,32,48,22,13
+20,DCX - Multi Axis Games,17,24,41,21,16
+21,Postgres Professional,29,10,39,15,26
+22,Illuminated Computing,23,12,35,17,25
+23,Tencent,15,19,34,23,20
+24,Ant Group,5,21,26,29,17
+25,HaloDB,11,9,20,24,27
+26,pgEdge,5,14,19,29,23
+26,University of Munster,6,13,19,28,24
+28,NetApp,7,5,12,26,30
+28,Tantor Labs,9,3,12,25,33
+30,Aiven,3,8,11,32,28
+30,Datadog,7,4,11,26,31
+32,Crunchy Data,1,8,9,40,28
+33,Glue Finance AB,5,3,8,29,33
+34,ClickHouse,2,3,5,35,33
+34,Dalibo,3,2,5,32,37
+34,PlanetScale,1,4,5,40,31
+37,HPE,3,1,4,32,40
+37,Postgres.ai,1,3,4,40,33
+39,Adyen,1,2,3,40,37
+39,Alibaba,2,1,3,35,40
+39,C-DAC,2,1,3,35,40
+39,Red Hat,1,2,3,40,37
+43,Data Egret,2,0,2,35,43
+43,Zoho,2,0,2,35,43
+45,IBM,1,0,1,40,43
+45,Intel,1,0,1,40,43
+45,Linaro,1,0,1,40,43
+45,ServiceNow,1,0,1,40,43
+45,Starling Bank,1,0,1,40,43

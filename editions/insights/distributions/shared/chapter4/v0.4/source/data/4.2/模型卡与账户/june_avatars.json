@@ -1,0 +1,247 @@
+[
+ {
+  "publisher": "BAAI",
+  "source": "https://huggingface.co/BAAI",
+  "asset": "assets/june_accounts/BAAI.png",
+  "sha256": "80ba2cfb91b7282b856becce29456f79f9d3e95c76296beae42b91eb5bd7503b",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "ByteDance",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6535c9e88bde2fae19b6fb25/0clr54wj5Ly-RkYU9OXPp.png",
+  "asset": "assets/june_accounts/ByteDance.png",
+  "sha256": "2df24628a90554acbce32173c3b3a27d2d2844467c3d19213016df1e0c3aad63",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "HKUSTAudio",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/5fd6f670053c8345eddc1b68/cuTsu2krRYHC6zYGD2dpQ.jpeg",
+  "asset": "assets/june_accounts/HKUSTAudio.png",
+  "sha256": "3b6954ec205b0567f845b93fe676c9b2f889070cb2fc61aee2d3f15e50297d8a",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "KBlueLeaf",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/630593e2fca1d8d92b81d2a1/PBNjstYFGAoyx59n3eYOf.png",
+  "asset": "assets/june_accounts/KBlueLeaf.png",
+  "sha256": "c27759d45c6dd170796a2a29956c4520620da81f792bf0e175d0200878333947",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "Lightricks",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/669524bcbcd81f395e8f60f6/0ynfqKEWMh_dn3h4ff1K5.png",
+  "asset": "assets/june_accounts/Lightricks.png",
+  "sha256": "19474300095a6bb041b1851516854937c28fde4d2af95774600a30dae551a0b1",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "MCG-NJU",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/OIFtHl-mDBM_5SqyR9T8f.png",
+  "asset": "assets/june_accounts/MCG-NJU.png",
+  "sha256": "8fa511a3ce773fe2c1e75195d5674c0a661329e0e03d29ed78235fe4269322ae",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "MIT",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/S90qoeEJeEYaYf-c7Zs8g.png",
+  "asset": "assets/june_accounts/MIT.png",
+  "sha256": "9a607d3e5e008eef790bc8b1543fdf376586d59281982549c849da510f61cae6",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "OnomaAIResearch",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/65eea2d62cc24ebc6dbe16c0/SkukAZia2lK1KCenIjbtf.png",
+  "asset": "assets/june_accounts/OnomaAIResearch.png",
+  "sha256": "63c22ca7a21e247950751f1b49a1143b6c1e14c4a27bcf694dc79b7b01994010",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "Qwen",
+  "source": "https://huggingface.co/Qwen",
+  "asset": "assets/june_accounts/Qwen.png",
+  "sha256": "b238bcb6a269fb22730cae3810bdcc23f8bd00230f7111fa70202e249c64cb61",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "Ultralytics",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/60ad037a306d6873ec42d537/iusy6Ia8JeCK-ui4z-kjE.png",
+  "asset": "assets/june_accounts/Ultralytics.png",
+  "sha256": "68732e5daa30bb0ed84b65f111aada42d62d78da2ff6e55cdd2eee2aa6c97cc0",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "Wan-AI",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/67b610677ea7952def8b29c6/N6jQbbeaa_FcUY-wI1dgG.png",
+  "asset": "assets/june_accounts/Wan-AI.png",
+  "sha256": "01e64d9a54a5617892d24a977dfcda0ad729f0ff7a7ea3af9782f80daecc5171",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "allenai",
+  "source": "https://huggingface.co/allenai",
+  "asset": "assets/june_accounts/allenai.png",
+  "sha256": "eba431321a6a0bc54e54cff3389fc3f8e2e10b68a4e0214a2ff393e8be8b100d",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "black-forest-labs",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/633f7a8f4be90e06da248e0f/m5YoF33abJ09vcwFxt1Mj.png",
+  "asset": "assets/june_accounts/black-forest-labs.png",
+  "sha256": "da33def9009df2b060a62cbcd8f361bb65649e6337acb41f8af37acb55f84b12",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "canopylabs",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/61840329647c869d57b0c5b3/OAOpnZvDFkcaAmc2P2EkZ.png",
+  "asset": "assets/june_accounts/canopylabs.png",
+  "sha256": "eb897826065b429a50545e949374a277adb06899eea2793b8efe90a29daa5939",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "cross-encoder",
+  "source": "https://huggingface.co/cross-encoder",
+  "asset": "assets/june_accounts/cross-encoder.png",
+  "sha256": "2760aff37937eb1767baf8d54675aefe9f1c7b1ede0e6c87876a51b555b0b286",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "distilbert",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/XniwDjCjqOX6V4X4s5bIE.png",
+  "asset": "assets/june_accounts/distilbert.png",
+  "sha256": "71cca993cc2f819e2e7dbcb7d72b94b94d7534e9f68ab024484daf896b39831b",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "facebook",
+  "source": "https://huggingface.co/facebook",
+  "asset": "assets/june_accounts/facebook.png",
+  "sha256": "b92e7dd48303a96ae7d23ad7ab268bbb398559902db6cf1420bc74e6338efa42",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "google",
+  "source": "https://huggingface.co/google",
+  "asset": "assets/june_accounts/google.png",
+  "sha256": "6d7f007ad608503d5f7e6df5af437bcc2e8542222090a18ad39090f3a2882493",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "ibm-granite",
+  "source": "https://huggingface.co/ibm-granite",
+  "asset": "assets/june_accounts/ibm-granite.png",
+  "sha256": "607f088516ff4ad6e27346507281a28331750b390b5e722a119f11045401ff8a",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "indobenchmark",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/1600078348211-5f5c4b20e56d546cd6233098.png",
+  "asset": "assets/june_accounts/indobenchmark.png",
+  "sha256": "ee459a22d63881bd2e6f70009a14da625be7cdd1591a160baf5dcad0eaebd61e",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "intfloat",
+  "source": "https://huggingface.co/intfloat",
+  "asset": "assets/june_accounts/intfloat.png",
+  "sha256": "6dbad2f619cda5ddcffe0b09a72a979fa74f37e7d32c748ab99b7f9f850a72b4",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "krea",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/62e280af003eac16191c81bd/rCXJv_NvmrFRIE06Smz2q.png",
+  "asset": "assets/june_accounts/krea.png",
+  "sha256": "84118e6be27ab3025c2162b27fa76a0d411f4f92505099a6dcd719085610cede",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "kyutai",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6355a3c1805be5a8f30fea49/8xGdIOlfkopZfhbMitw_k.jpeg",
+  "asset": "assets/june_accounts/kyutai.png",
+  "sha256": "a4d5cb2bc86519cf07eeed2e86907ba254dd9395d60f5ec214ddcb92e0414d07",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "lerobot",
+  "source": "https://huggingface.co/lerobot",
+  "asset": "assets/june_accounts/lerobot.png",
+  "sha256": "82446aa351487cabf60dda440c5588e73f01c84c56ecf7d918cd4f14b625f2c3",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "meta-llama",
+  "source": "https://huggingface.co/meta-llama",
+  "asset": "assets/june_accounts/meta-llama.png",
+  "sha256": "bc73bc4039d423873b7c2df5d0c4b0823032c07a1ff9a9283f2685bdd2869f4e",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "microsoft",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/1583646260758-5e64858c87403103f9f1055d.png",
+  "asset": "assets/june_accounts/microsoft.png",
+  "sha256": "6debe9e4238cfe5c001a61cc4e25af1cd581b6d23aa05e263d160f4c84b983bc",
+  "method": "3.6既有头像"
+ },
+ {
+  "publisher": "monologg",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/5df8226ada6d0311fd3d5400/h283Vyj_9FzbztQebB_2e.jpeg",
+  "asset": "assets/june_accounts/monologg.png",
+  "sha256": "46075e540aaad3c22397fa0cd4c5f28eb4eb817497b2e50053b7e29fc1f95f26",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "naver-clova-ix",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6725d4f44cf786ce4459a1fe/3_9U0G1vhDVVE16jK_5Jr.jpeg",
+  "asset": "assets/june_accounts/naver-clova-ix.png",
+  "sha256": "ca5cb73abed6d4f438eed6facad77ccbf19f52dd16caa5044bf799f5b34df401",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "nreimers",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/1596792577829-5eff4688ff69163f6f59e66c.jpeg",
+  "asset": "assets/june_accounts/nreimers.png",
+  "sha256": "b010de44de7e6e9169486552f6d1744c1af07558ec04fa94ac8073392c995b68",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "nvidia",
+  "source": "https://huggingface.co/nvidia",
+  "asset": "assets/june_accounts/nvidia.png",
+  "sha256": "7ebbbd32f4b5f6ba7831616fa49c4c43c3ac3f510ff2c79cf0e1c3d68ff43eee",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "openai",
+  "source": "https://huggingface.co/openai",
+  "asset": "assets/june_accounts/openai.png",
+  "sha256": "6ed687c41ef0b3649f05a1d82ba576e23739b8ae38606035e4ba4fba9cb162d2",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "perplexity-ai",
+  "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/64b89bf66b5ee8c38859cbd6/l_27fD52uFMZUXdFdY9fR.png",
+  "asset": "assets/june_accounts/perplexity-ai.png",
+  "sha256": "7124753f180e285f4a3e3c19732c8569f9670775b8685d9fc084656558c6ece1",
+  "method": "HF 公开头像"
+ },
+ {
+  "publisher": "sentence-transformers",
+  "source": "https://huggingface.co/sentence-transformers",
+  "asset": "assets/june_accounts/sentence-transformers.png",
+  "sha256": "2760aff37937eb1767baf8d54675aefe9f1c7b1ede0e6c87876a51b555b0b286",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "stabilityai",
+  "source": "https://huggingface.co/stabilityai",
+  "asset": "assets/june_accounts/stabilityai.png",
+  "sha256": "f8ac73e95e196c356a1bf76edf4e91993ff33f04f62719f1db7b5a74853eb035",
+  "method": "4.2既有头像"
+ },
+ {
+  "publisher": "unsloth",
+  "source": "https://huggingface.co/unsloth",
+  "asset": "assets/june_accounts/unsloth.png",
+  "sha256": "fff5412b663de257d24db10bf7ad82f6255b942c002910021074e21b7d0b4869",
+  "method": "4.2既有头像"
+ }
+]

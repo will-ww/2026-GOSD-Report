@@ -1,0 +1,50 @@
+[
+  {
+    "role": "COSSI 中文底稿",
+    "name": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "pages": "物理83—98，书页59—74；章扉上端沿用原件。"
+  },
+  {
+    "role": "4.1 完整小节样张",
+    "name": "GOSD_2026_3.4与4.1_完整小节评审稿_v0.3.pdf",
+    "sha256": "b027a62d0d9601ad6414017cd0a7583b59b04536ffec667a9a13e81bb2b42d80",
+    "pages": "物理5—9，书页61、62、63、63A、64。"
+  },
+  {
+    "role": "4.1 系列16",
+    "name": "GOSD_2026_Series16_A-Landscape_完整发布包_v1.2.zip",
+    "sha256": "28474f0dcdede3d8e870573d4a103bdfa560a8bc9368ba85122318710b8eb556",
+    "status": "海报发布资产"
+  },
+  {
+    "role": "4.2 系列17",
+    "name": "GOSD_2026_Series17_M-Landscape_完整评审包_v0.4.zip",
+    "sha256": "6f769bc10b516344bba4c3ce7f92862b6ad408b0884058b8d752e871b9555f4f",
+    "status": "沿用系列17 v0.4评审底表"
+  },
+  {
+    "role": "4.3 系列18",
+    "name": "GOSD_2026_Series18_C-Landscape_完整发布包_v1.0.zip",
+    "sha256": "b6577b2ac88875b2086e336d16d61a90cad089363303eb8c7d2bd5f5e4a827db",
+    "status": "海报发布资产"
+  },
+  {
+    "role": "4.4 系列19",
+    "name": "GOSD_2026_Series19_D-Landscape_完整发布包_v1.4.zip",
+    "sha256": "cb4ff853803b58809008c7c5c688dab472412ef3cf4dbc5fcb3a8a06dcb1f80b",
+    "status": "海报发布资产"
+  },
+  {
+    "role": "4.5 系列20",
+    "name": "4.5_RISC-V技术全景_完整发布包_v1.0.zip",
+    "sha256": "470e0547d2d339afd0c25487902e55058841ff35b141c886e46212f4b5a8f80a",
+    "status": "海报发布资产"
+  },
+  {
+    "role": "4.6 系列21",
+    "name": "4.6_PyTorch生态全景_完整发布包_v1.1.zip",
+    "sha256": "f6ffdb0f54ad766659078adfb62c242ec0f36b48e513a039b1b06436c1e91b42",
+    "status": "海报发布资产"
+  }
+]

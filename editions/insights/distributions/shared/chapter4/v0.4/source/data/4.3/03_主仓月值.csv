@@ -1,0 +1,226 @@
+﻿项目,代表仓,GitHub ID,技术编号,有值月数,满期 OpenRank,2025-07,2025-08,2025-09,2025-10,2025-11,2025-12,2026-01,2026-02,2026-03,2026-04,2026-05,2026-06,月值证据
+Aeraki Mesh,aeraki-mesh/aeraki,310173647,C09,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/aeraki-mesh/aeraki/openrank.json
+Agones,agones-dev/agones,113473682,C05,12,178.61,17.33,18.59,19.95,18.51,16.38,16.37,16.95,12.57,11.7,11.53,11.11,7.62,https://oss.open-digger.cn/github/agones-dev/agones/openrank.json
+Akri,project-akri/akri,302703576,C14,6,,,1.86,,,1.42,1.4,,,,1.22,2.07,2.64,https://oss.open-digger.cn/github/project-akri/akri/openrank.json
+Antrea,antrea-io/antrea,217420145,C12,12,280.63,31.79,29.08,32.17,28.73,25.45,24.21,26.51,22.55,21.17,14.53,12.98,11.46,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Apicurio Registry,Apicurio/apicurio-registry,197192301,C04,12,142.72,11.57,11.69,12.93,13.77,12.37,11.92,10.48,11.82,11.32,13.65,12.69,8.51,https://oss.open-digger.cn/github/Apicurio/apicurio-registry/openrank.json
+Argo,argoproj/argo-cd,120896210,C02,12,1131.25,142.87,130.85,127.3,108.57,102.67,98.55,97.16,95.76,73.76,64.49,54.74,34.53,https://oss.open-digger.cn/github/argoproj/argo-cd/openrank.json
+Armada,armadaproject/armada,192768713,C05,12,117.27,13.79,10.97,12.8,9.08,6.81,7.86,12.09,12.97,10.47,7.68,6.07,6.68,https://oss.open-digger.cn/github/armadaproject/armada/openrank.json
+Artifact Hub,artifacthub/hub,233809604,C01,12,31.72,3.4,3.25,3.57,4.43,3.25,2.68,2.49,1.59,1.98,2.31,0.71,2.06,https://oss.open-digger.cn/github/artifacthub/hub/openrank.json
+Athenz,AthenZ/athenz,73948366,C15,12,126.14,14.11,17.48,12.41,12.96,10.25,10.3,9.07,8.41,8.5,8.8,8.05,5.8,https://oss.open-digger.cn/github/AthenZ/athenz/openrank.json
+Atlantis,runatlantis/atlantis,120519269,C14,12,137.99,18.66,17.42,16.86,12.19,9.77,10.14,10.63,12.86,10.33,7.26,6.13,5.74,https://oss.open-digger.cn/github/runatlantis/atlantis/openrank.json
+Backstage,backstage/backstage,236095576,C01,12,1084.34,139.89,128.95,127.84,102.29,96.11,84.87,81.92,80.74,80.4,68.78,56.91,35.64,https://oss.open-digger.cn/github/backstage/backstage/openrank.json
+Bank-Vaults,bank-vaults/bank-vaults,124260244,C16,10,,1.6,2.32,2.63,3.02,2.94,2.3,2.39,1.03,1.72,0.58,,,https://oss.open-digger.cn/github/bank-vaults/bank-vaults/openrank.json
+BFE,bfenetworks/bfe,199763479,C08,6,,0.8,0.76,0.68,,0.62,0.51,,1.03,,,,,https://oss.open-digger.cn/github/bfenetworks/bfe/openrank.json
+bootc,bootc-dev/bootc,572685958,C11,12,181.78,18.03,20.12,22.0,18.76,19.72,19.64,16.61,12.82,11.59,8.69,6.98,6.82,https://oss.open-digger.cn/github/bootc-dev/bootc/openrank.json
+bpfman,bpfman/bpfman,434304858,C16,7,,1.81,1.36,1.59,1.08,,0.6,,,0.5,,0.35,,https://oss.open-digger.cn/github/bpfman/bpfman/openrank.json
+Buildpacks,buildpacks/pack,138544269,C01,12,40.37,6.33,5.08,3.6,1.58,4.79,4.4,4.69,1.78,2.82,1.94,2.54,0.82,https://oss.open-digger.cn/github/buildpacks/pack/openrank.json
+Cadence,cadence-workflow/cadence,82700090,C14,12,309.25,36.71,35.32,30.77,25.2,25.3,25.28,26.01,25.03,23.42,21.56,20.28,14.37,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Capsule,projectcapsule/capsule,275918955,C05,12,50.6,4.99,4.77,5.32,3.91,6.53,7.08,5.21,3.86,1.15,1.43,2.01,4.34,https://oss.open-digger.cn/github/projectcapsule/capsule/openrank.json
+Carina,carina-io/carina,397563881,C13,3,,0.54,0.94,,,,,,,0.2,,,,https://oss.open-digger.cn/github/carina-io/carina/openrank.json
+Cartography,cartography-cncf/cartography,172811550,C16,12,218.95,18.46,24.5,21.58,18.82,18.84,19.98,22.48,17.18,18.04,15.8,12.91,10.36,https://oss.open-digger.cn/github/cartography-cncf/cartography/openrank.json
+Carvel,carvel-dev/ytt,173207060,C01,6,,1.24,,1.25,,0.48,1.97,0.65,0.74,,,,,https://oss.open-digger.cn/github/carvel-dev/ytt/openrank.json
+CDK for Kubernetes,cdk8s-team/cdk8s,105809298,C14,10,,0.81,2.38,2.34,1.04,1.85,1.05,1.29,,0.4,0.44,1.12,,https://oss.open-digger.cn/github/cdk8s-team/cdk8s/openrank.json
+Cedar,cedar-policy/cedar,632518057,C16,12,137.95,14.78,18.82,17.29,12.51,12.56,9.05,11.45,11.76,10.27,8.59,6.03,4.84,https://oss.open-digger.cn/github/cedar-policy/cedar/openrank.json
+cert-manager,cert-manager/cert-manager,92313258,C16,12,234.1,27.67,20.38,21.02,21.83,24.14,22.63,18.24,19.91,19.82,14.9,13.73,9.83,https://oss.open-digger.cn/github/cert-manager/cert-manager/openrank.json
+Chaos Mesh,chaos-mesh/chaos-mesh,206213815,C24,12,71.44,9.71,7.6,8.88,4.33,4.58,4.3,3.39,3.84,3.52,3.95,10.51,6.83,https://oss.open-digger.cn/github/chaos-mesh/chaos-mesh/openrank.json
+ChaosBlade,chaosblade-io/chaosblade,175192867,C24,12,22.92,0.89,2.0,5.19,4.32,3.98,3.18,1.49,0.56,0.34,0.28,0.34,0.35,https://oss.open-digger.cn/github/chaosblade-io/chaosblade/openrank.json
+Cilium,cilium/cilium,48109239,C12,12,2027.67,221.26,215.46,229.78,224.35,194.62,187.75,174.31,150.89,137.69,129.36,96.16,66.04,https://oss.open-digger.cn/github/cilium/cilium/openrank.json
+Cloud Custodian,cloud-custodian/cloud-custodian,52837350,C14,12,206.75,23.64,17.85,20.94,18.93,19.11,18.53,18.07,19.18,16.28,17.2,9.05,7.97,https://oss.open-digger.cn/github/cloud-custodian/cloud-custodian/openrank.json
+CloudEvents,cloudevents/spec,113701924,C04,12,25.26,3.24,4.68,3.25,3.9,1.44,1.49,0.54,2.73,1.64,0.95,0.8,0.6,https://oss.open-digger.cn/github/cloudevents/spec/openrank.json
+CloudNativePG,cloudnative-pg/cloudnative-pg,468311851,C03,12,525.97,63.27,55.09,45.43,50.39,52.24,50.5,47.18,46.76,35.14,30.12,28.28,21.57,https://oss.open-digger.cn/github/cloudnative-pg/cloudnative-pg/openrank.json
+Clusternet,clusternet/clusternet,374587785,C05,6,,2.72,4.15,1.5,0.7,1.42,,,,0.33,,,,https://oss.open-digger.cn/github/clusternet/clusternet/openrank.json
+Clusterpedia,clusterpedia-io/clusterpedia,414827833,C05,9,,2.8,2.89,2.5,2.07,,1.2,,0.61,,2.06,1.37,1.13,https://oss.open-digger.cn/github/clusterpedia-io/clusterpedia/openrank.json
+CNI,containernetworking/cni,33429211,C12,8,,,2.91,4.45,3.16,3.22,2.99,3.62,,,2.35,,2.85,https://oss.open-digger.cn/github/containernetworking/cni/openrank.json
+CoHDI,CoHDI/composable-dra-driver,1012930447,C05,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/CoHDI/composable-dra-driver/openrank.json
+composefs,containers/composefs,414642631,C11,6,,0.42,0.22,,0.9,0.91,0.42,0.31,,,,,,https://oss.open-digger.cn/github/containers/composefs/openrank.json
+Confidential Containers,confidential-containers/confidential-containers,427741627,C16,11,,1.43,0.92,3.2,4.4,2.88,2.23,1.7,1.52,0.95,0.8,0.41,,https://oss.open-digger.cn/github/confidential-containers/confidential-containers/openrank.json
+Connect RPC,connectrpc/connect-go,391811592,C10,10,,3.28,3.88,6.23,6.89,2.22,2.55,4.33,2.6,1.5,,4.3,,https://oss.open-digger.cn/github/connectrpc/connect-go/openrank.json
+container2wasm,container2wasm/container2wasm,601918925,C33,9,,3.33,2.76,2.12,4.13,1.79,0.66,0.66,,3.83,2.06,,,https://oss.open-digger.cn/github/container2wasm/container2wasm/openrank.json
+containerd,containerd/containerd,46089560,C11,12,600.38,65.14,53.03,51.9,50.52,56.41,59.15,56.11,51.98,44.77,45.38,34.14,31.85,https://oss.open-digger.cn/github/containerd/containerd/openrank.json
+ContainerSSH,containerssh/containerssh,269202949,C16,10,,0.94,0.81,0.45,0.72,1.96,1.74,1.39,2.21,2.21,,1.12,,https://oss.open-digger.cn/github/containerssh/containerssh/openrank.json
+Contour,projectcontour/contour,108462822,C08,12,59.47,5.71,6.42,4.17,4.97,4.98,6.34,4.44,5.04,5.89,4.75,2.84,3.92,https://oss.open-digger.cn/github/projectcontour/contour/openrank.json
+Copa,project-copacetic/copacetic,587859813,C16,12,74.14,13.07,8.71,9.85,8.4,6.71,6.23,5.6,4.69,4.48,3.59,1.26,1.55,https://oss.open-digger.cn/github/project-copacetic/copacetic/openrank.json
+CoreDNS,coredns/coredns,54230994,C06,12,166.02,16.82,15.19,15.57,13.23,16.93,14.46,10.53,10.27,12.52,18.76,12.04,9.7,https://oss.open-digger.cn/github/coredns/coredns/openrank.json
+Cortex,cortexproject/cortex,67793333,C21,12,223.05,27.04,28.12,24.98,17.79,19.31,19.65,19.59,17.19,16.35,14.58,12.38,6.07,https://oss.open-digger.cn/github/cortexproject/cortex/openrank.json
+Cozystack,cozystack/cozystack,721858229,C05,12,187.27,18.62,16.26,17.73,16.68,15.94,14.91,17.15,18.17,18.17,13.86,10.81,8.97,https://oss.open-digger.cn/github/cozystack/cozystack/openrank.json
+CRI-O,cri-o/cri-o,67828134,C11,12,123.7,19.85,16.87,12.46,12.72,12.67,12.51,8.64,6.05,6.19,5.08,5.24,5.42,https://oss.open-digger.cn/github/cri-o/cri-o/openrank.json
+Crossplane,crossplane/crossplane,147886080,C05,12,281.86,61.69,37.69,28.75,25.27,23.29,18.32,20.55,17.28,16.79,15.44,9.84,6.95,https://oss.open-digger.cn/github/crossplane/crossplane/openrank.json
+CubeFS,cubeFS/cubefs,171396748,C13,12,99.91,14.59,14.18,16.51,10.65,9.09,10.24,6.33,6.67,4.58,4.09,1.89,1.09,https://oss.open-digger.cn/github/cubeFS/cubefs/openrank.json
+Dalec,project-dalec/dalec,651275904,C01,11,,14.05,9.83,8.93,12.2,11.96,11.78,9.48,8.91,8.77,5.83,4.98,,https://oss.open-digger.cn/github/project-dalec/dalec/openrank.json
+Dapr,dapr/dapr,192632000,C01,12,201.34,28.13,22.51,21.4,18.56,15.94,15.0,17.3,15.72,13.17,12.8,12.21,8.6,https://oss.open-digger.cn/github/dapr/dapr/openrank.json
+Devfile,devfile/api,226084465,C01,6,,2.04,1.68,1.27,0.53,0.48,,,,,0.36,,,https://oss.open-digger.cn/github/devfile/api/openrank.json
+DevSpace,devspace-sh/devspace,145153231,C01,12,58.09,3.35,4.26,3.45,2.41,3.13,4.22,3.64,5.65,7.09,8.5,8.46,3.93,https://oss.open-digger.cn/github/devspace-sh/devspace/openrank.json
+Dex,dexidp/dex,40916314,C16,12,116.67,12.38,23.34,14.46,13.59,8.25,7.6,7.78,9.69,8.54,6.29,3.19,1.56,https://oss.open-digger.cn/github/dexidp/dex/openrank.json
+Distribution,distribution/distribution,28366058,C17,12,262.48,23.6,22.37,22.13,21.45,19.85,19.64,19.58,21.65,24.25,22.16,23.7,22.1,https://oss.open-digger.cn/github/distribution/distribution/openrank.json
+Dragonfly,dragonflyoss/dragonfly,309874357,C17,12,75.37,9.41,8.69,7.24,8.43,7.84,5.51,5.89,5.48,6.06,4.04,3.1,3.68,https://oss.open-digger.cn/github/dragonflyoss/dragonfly/openrank.json
+Drasi,drasi-project/drasi-platform,806791498,C04,11,,3.58,3.65,5.13,6.1,5.6,3.74,3.13,1.99,2.71,2.24,1.17,,https://oss.open-digger.cn/github/drasi-project/drasi-platform/openrank.json
+Easegress,easegress-io/easegress,371564104,C07,5,,5.14,5.78,6.3,,,,,,2.23,0.67,,,https://oss.open-digger.cn/github/easegress-io/easegress/openrank.json
+Emissary-Ingress,emissary-ingress/emissary,86740149,C07,10,,2.8,5.75,5.99,1.88,5.38,1.54,0.92,0.56,2.04,2.33,,,https://oss.open-digger.cn/github/emissary-ingress/emissary/openrank.json
+Envoy,envoyproxy/envoy,65214191,C08,12,1276.78,127.3,142.65,140.53,124.63,120.46,105.92,97.67,110.07,100.77,89.79,68.61,48.38,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Eraser,eraser-dev/eraser,371786808,C05,5,,0.4,1.5,,1.41,2.17,1.62,,,,,,,https://oss.open-digger.cn/github/eraser-dev/eraser/openrank.json
+etcd,etcd-io/etcd,11225014,C06,12,616.37,69.7,66.15,71.94,57.9,52.35,45.54,49.73,46.86,35.61,41.28,42.36,36.95,https://oss.open-digger.cn/github/etcd-io/etcd/openrank.json
+external-secrets,external-secrets/external-secrets,313628863,C16,12,364.31,40.23,46.56,50.27,39.1,36.66,30.5,27.9,22.17,23.24,21.19,13.87,12.62,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Falco,falcosecurity/falco,49986046,C16,11,,13.2,8.65,6.26,9.84,6.24,5.97,6.57,3.99,5.22,7.18,3.64,,https://oss.open-digger.cn/github/falcosecurity/falco/openrank.json
+Flatcar,flatcar/Flatcar,123948145,C19,12,54.56,5.95,8.39,5.99,4.23,4.6,4.47,3.15,2.4,3.75,3.11,2.86,5.66,https://oss.open-digger.cn/github/flatcar/Flatcar/openrank.json
+Fluentd,fluent/fluentd,1918677,C21,12,53.62,6.73,3.96,7.97,3.86,8.26,5.61,4.3,3.56,2.3,1.84,2.68,2.55,https://oss.open-digger.cn/github/fluent/fluentd/openrank.json
+Fluid,fluid-cloudnative/fluid,278954673,C05,12,130.35,20.93,13.58,13.21,9.47,8.99,9.55,13.25,9.77,8.84,6.88,8.04,7.84,https://oss.open-digger.cn/github/fluid-cloudnative/fluid/openrank.json
+Flux,fluxcd/flux2,258469100,C02,12,71.55,10.94,8.13,8.05,9.6,7.5,4.63,4.81,5.39,3.26,4.66,2.69,1.89,https://oss.open-digger.cn/github/fluxcd/flux2/openrank.json
+gRPC,grpc/grpc,27729880,C10,12,1178.74,134.81,125.46,121.49,103.37,93.28,99.84,92.14,95.42,94.84,92.12,65.5,60.47,https://oss.open-digger.cn/github/grpc/grpc/openrank.json
+HAMi,Project-HAMi/HAMi,406346103,C05,12,211.71,30.43,27.35,23.54,25.09,19.53,16.1,20.21,13.79,9.31,9.61,9.22,7.53,https://oss.open-digger.cn/github/Project-HAMi/HAMi/openrank.json
+Harbor,goharbor/harbor,50613991,C17,12,289.63,34.65,32.31,30.1,31.11,24.1,24.7,27.8,20.65,19.39,17.43,14.13,13.26,https://oss.open-digger.cn/github/goharbor/harbor/openrank.json
+Headlamp,kubernetes-sigs/headlamp,220546758,C21,12,423.79,51.21,42.18,38.14,28.92,25.92,25.38,31.73,51.12,27.96,31.0,44.23,26.0,https://oss.open-digger.cn/github/kubernetes-sigs/headlamp/openrank.json
+Helm,helm/helm,43723161,C01,12,393.98,50.01,49.16,51.61,35.18,33.78,33.36,35.31,30.9,20.14,27.2,16.31,11.02,https://oss.open-digger.cn/github/helm/helm/openrank.json
+Higress,higress-group/higress,558188628,C07,12,578.66,64.91,68.37,59.5,62.56,54.5,48.33,51.58,41.48,42.87,39.81,27.17,17.58,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+HolmesGPT,HolmesGPT/holmesgpt,808146034,C21,12,310.42,32.42,34.56,34.92,29.56,28.37,28.97,24.58,24.95,22.46,20.06,19.41,10.16,https://oss.open-digger.cn/github/HolmesGPT/holmesgpt/openrank.json
+HwameiStor,hwameistor/hwameistor,466948543,C13,8,,3.95,5.48,6.03,2.78,3.0,4.47,3.94,,,2.08,,,https://oss.open-digger.cn/github/hwameistor/hwameistor/openrank.json
+Hyperlight,hyperlight-dev/hyperlight,883829350,C11,12,139.47,15.56,14.85,15.65,14.32,13.76,16.33,13.61,9.01,7.89,7.49,4.13,6.87,https://oss.open-digger.cn/github/hyperlight-dev/hyperlight/openrank.json
+in-toto,in-toto/in-toto,59531400,C16,7,,,,0.87,1.48,1.92,1.12,0.72,0.94,,1.34,,,https://oss.open-digger.cn/github/in-toto/in-toto/openrank.json
+Inclavare Containers,inclavare-containers/inclavare-containers,263214582,C11,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/inclavare-containers/inclavare-containers/openrank.json
+Inspektor Gadget,inspektor-gadget/inspektor-gadget,181724380,C21,11,,25.65,22.49,20.29,20.54,18.18,15.21,17.15,13.94,10.81,11.76,8.72,,https://oss.open-digger.cn/github/inspektor-gadget/inspektor-gadget/openrank.json
+Interlink,interlink-hq/interLink,662594235,C11,8,,2.35,2.27,2.3,4.26,,2.94,2.96,,2.76,1.65,,,https://oss.open-digger.cn/github/interlink-hq/interLink/openrank.json
+Istio,istio/istio,74175805,C09,12,593.94,81.55,72.34,67.7,57.81,55.5,47.59,47.85,46.68,42.06,35.35,21.32,18.19,https://oss.open-digger.cn/github/istio/istio/openrank.json
+Jaeger,jaegertracing/jaeger,56342508,C21,12,232.31,28.63,22.0,17.67,19.74,13.83,14.77,20.14,26.34,17.94,18.98,16.31,15.96,https://oss.open-digger.cn/github/jaegertracing/jaeger/openrank.json
+k0s,k0sproject/k0s,271250363,C05,12,193.07,12.71,16.49,14.47,15.56,18.41,17.46,20.58,19.1,17.38,12.6,15.06,13.25,https://oss.open-digger.cn/github/k0sproject/k0s/openrank.json
+K3s,k3s-io/k3s,135516270,C19,12,252.02,26.92,30.42,29.71,22.92,22.87,22.11,23.2,23.92,16.4,13.28,8.94,11.33,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+k8gb,k8gb-io/k8gb,224421982,C06,12,83.57,10.25,9.24,6.41,6.2,6.97,6.87,6.35,7.87,6.04,7.24,5.34,4.79,https://oss.open-digger.cn/github/k8gb-io/k8gb/openrank.json
+K8sGPT,k8sgpt-ai/k8sgpt,617152691,C21,9,,5.98,6.76,5.38,,1.36,0.8,1.53,1.08,,0.85,,0.47,https://oss.open-digger.cn/github/k8sgpt-ai/k8sgpt/openrank.json
+K8up,k8up-io/k8up,166203864,C13,10,,1.84,1.53,2.01,2.08,2.08,1.4,1.47,1.78,5.89,2.8,,,https://oss.open-digger.cn/github/k8up-io/k8up/openrank.json
+kagent,kagent-dev/kagent,920159501,C14,12,299.68,25.67,33.58,35.45,32.51,26.9,22.92,20.04,21.62,20.87,21.15,21.52,17.45,https://oss.open-digger.cn/github/kagent-dev/kagent/openrank.json
+KAI Scheduler,kai-scheduler/KAI-Scheduler,939618155,C05,12,239.87,19.03,19.84,22.07,21.36,19.14,20.6,20.35,21.99,21.27,23.24,21.42,9.56,https://oss.open-digger.cn/github/kai-scheduler/KAI-Scheduler/openrank.json
+Kairos,kairos-io/kairos,391127422,C14,12,61.73,7.93,8.33,6.19,6.87,6.77,4.81,5.41,4.91,3.39,2.49,1.69,2.94,https://oss.open-digger.cn/github/kairos-io/kairos/openrank.json
+KAITO,kaito-project/kaito,689172674,C34,12,148.68,18.51,19.86,17.41,18.8,9.67,9.41,9.8,8.05,9.7,10.88,8.45,8.14,https://oss.open-digger.cn/github/kaito-project/kaito/openrank.json
+Kanister,kanisterio/kanister,111599187,C13,11,,10.99,10.07,8.59,5.74,9.4,12.26,8.36,5.53,6.38,3.38,3.32,,https://oss.open-digger.cn/github/kanisterio/kanister/openrank.json
+Karmada,karmada-io/karmada,311639195,C05,12,334.95,39.51,38.45,34.74,33.32,32.94,26.18,28.16,26.75,21.79,23.06,18.27,11.78,https://oss.open-digger.cn/github/karmada-io/karmada/openrank.json
+KCL,kcl-lang/kcl,488865524,C14,11,,1.78,3.23,1.35,1.63,1.77,1.73,3.81,2.13,1.22,1.32,0.79,,https://oss.open-digger.cn/github/kcl-lang/kcl/openrank.json
+kcp,kcp-dev/kcp,353364259,C05,12,149.06,13.82,15.43,15.85,16.24,14.16,11.61,11.49,9.36,11.13,12.42,11.15,6.4,https://oss.open-digger.cn/github/kcp-dev/kcp/openrank.json
+KEDA,kedacore/keda,170411418,C05,12,268.21,25.91,35.03,31.92,26.41,25.06,22.01,22.42,18.2,15.63,17.04,16.23,12.35,https://oss.open-digger.cn/github/kedacore/keda/openrank.json
+Kepler,sustainable-computing-io/kepler,454528656,C21,12,86.43,8.11,10.79,9.81,5.75,6.69,9.91,7.65,8.88,7.31,5.7,3.35,2.48,https://oss.open-digger.cn/github/sustainable-computing-io/kepler/openrank.json
+Keycloak,keycloak/keycloak,11125589,C16,12,1568.31,190.47,181.78,175.08,158.26,149.71,124.91,129.46,114.82,114.4,89.5,75.3,64.62,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Keylime,keylime/keylime,71359873,C16,12,38.43,4.75,4.06,4.34,5.35,2.66,3.11,1.26,3.05,2.26,2.67,2.58,2.34,https://oss.open-digger.cn/github/keylime/keylime/openrank.json
+Kgateway,kgateway-dev/kgateway,118510171,C07,12,553.85,68.56,66.08,65.43,61.18,57.34,47.63,54.41,38.92,29.56,24.62,24.16,15.96,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+KitOps,kitops-ml/kitops,751983018,C14,11,,8.41,5.8,6.0,7.67,8.13,7.65,6.94,6.61,6.78,5.81,5.14,,https://oss.open-digger.cn/github/kitops-ml/kitops/openrank.json
+Kmesh,kmesh-net/kmesh,665383420,C09,12,78.03,9.69,11.79,8.27,6.01,5.28,6.28,4.17,4.58,6.71,5.07,6.91,3.27,https://oss.open-digger.cn/github/kmesh-net/kmesh/openrank.json
+Knative,knative/serving,118828329,C05,11,,9.23,9.49,7.96,9.51,8.57,10.53,8.31,8.48,7.32,4.96,3.95,,https://oss.open-digger.cn/github/knative/serving/openrank.json
+ko,ko-build/ko,177010499,C01,10,,0.83,0.97,1.82,1.95,1.27,4.46,,1.12,0.66,1.58,1.05,,https://oss.open-digger.cn/github/ko-build/ko/openrank.json
+Konveyor,konveyor/operator,460579961,C01,9,,2.15,2.08,1.36,,4.21,2.45,2.4,2.55,1.2,,1.93,,https://oss.open-digger.cn/github/konveyor/operator/openrank.json
+Koordinator,koordinator-sh/koordinator,470472185,C05,12,151.63,22.55,20.15,19.39,11.23,12.29,14.27,13.26,8.94,8.49,5.54,8.07,7.45,https://oss.open-digger.cn/github/koordinator-sh/koordinator/openrank.json
+kpt,kptdev/kpt,208908993,C14,12,64.04,4.04,4.14,3.69,6.44,4.68,5.29,4.51,6.03,6.46,6.52,6.37,5.87,https://oss.open-digger.cn/github/kptdev/kpt/openrank.json
+Krkn,krkn-chaos/krkn,257085677,C24,12,73.84,4.89,4.85,2.14,3.06,7.84,8.05,13.64,7.22,7.74,3.36,7.19,3.86,https://oss.open-digger.cn/github/krkn-chaos/krkn/openrank.json
+KServe,kserve/kserve,178075572,C34,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/kubeflow/kfserving/openrank.json
+Kuadrant,kuadrant/kuadrant-operator,435440409,C07,12,105.16,16.57,13.64,11.04,8.02,7.43,3.38,4.14,7.4,8.06,9.74,6.54,9.2,https://oss.open-digger.cn/github/kuadrant/kuadrant-operator/openrank.json
+Kuasar,kuasar-io/kuasar,520314738,C11,8,,2.57,,1.97,1.33,0.9,1.33,,,2.19,1.5,1.1,,https://oss.open-digger.cn/github/kuasar-io/kuasar/openrank.json
+Kube-burner,kube-burner/kube-burner,292393392,C02,11,,9.03,9.78,4.8,5.82,4.59,7.48,7.54,6.27,6.94,4.5,3.75,,https://oss.open-digger.cn/github/kube-burner/kube-burner/openrank.json
+Kube-OVN,kubeovn/kube-ovn,177068961,C12,12,245.79,23.4,25.75,24.49,18.03,22.69,25.44,24.99,23.08,19.84,14.77,14.26,9.05,https://oss.open-digger.cn/github/kubeovn/kube-ovn/openrank.json
+kube-rs,kube-rs/kube,157133149,C05,12,75.38,6.12,6.32,3.88,5.36,5.88,8.75,11.23,8.67,6.47,3.08,4.2,5.42,https://oss.open-digger.cn/github/kube-rs/kube/openrank.json
+kube-vip,kube-vip/kube-vip,237778673,C12,12,74.82,7.95,8.78,10.96,7.03,5.06,4.37,5.57,5.82,9.17,6.13,2.78,1.2,https://oss.open-digger.cn/github/kube-vip/kube-vip/openrank.json
+Kubean,kubean-io/kubean,510636979,C14,11,,4.31,4.76,5.71,5.16,2.28,2.33,3.67,2.96,2.72,0.8,3.0,,https://oss.open-digger.cn/github/kubean-io/kubean/openrank.json
+KubeArmor,kubearmor/kubearmor,316098156,C16,12,125.95,13.38,14.43,14.54,13.2,9.03,11.36,10.91,11.31,7.81,7.69,6.69,5.6,https://oss.open-digger.cn/github/kubearmor/kubearmor/openrank.json
+KubeClipper,kubeclipper/kubeclipper,504365279,C18,8,,2.72,2.64,,1.42,1.85,2.02,1.67,0.76,,,1.47,,https://oss.open-digger.cn/github/kubeclipper/kubeclipper/openrank.json
+KubeEdge,kubeedge/kubeedge,150713223,C14,12,109.69,17.44,10.86,10.22,9.46,9.32,10.86,7.13,5.93,7.65,7.47,9.32,4.03,https://oss.open-digger.cn/github/kubeedge/kubeedge/openrank.json
+KubeElasti,truefoundry/KubeElasti,791841347,C28,7,,4.93,6.35,7.12,7.05,,4.23,6.76,3.11,,,,,https://oss.open-digger.cn/github/truefoundry/KubeElasti/openrank.json
+KubeFleet,kubefleet-dev/kubefleet,940073303,C05,12,136.43,12.74,14.13,11.88,12.11,10.44,13.8,12.41,11.55,13.45,10.29,8.25,5.38,https://oss.open-digger.cn/github/kubefleet-dev/kubefleet/openrank.json
+Kubeflow,kubeflow/kubeflow,112647343,C05,8,,1.96,1.76,1.11,0.62,,0.3,0.19,0.18,,,0.2,,https://oss.open-digger.cn/github/kubeflow/kubeflow/openrank.json
+Kuberhealthy,kuberhealthy/kuberhealthy,137922416,C21,7,,,3.43,2.96,3.86,,,2.8,,0.88,3.06,,2.38,https://oss.open-digger.cn/github/kuberhealthy/kuberhealthy/openrank.json
+Kubernetes,kubernetes/kubernetes,20580498,C05,12,3509.08,438.99,375.77,358.87,374.44,383.25,310.84,293.22,270.12,276.55,180.5,155.17,91.36,https://oss.open-digger.cn/github/kubernetes/kubernetes/openrank.json
+Kubescape,kubescape/kubescape,395283401,C16,12,52.71,2.91,4.26,2.93,2.1,2.37,3.39,3.09,2.09,0.77,2.43,14.19,12.18,https://oss.open-digger.cn/github/kubescape/kubescape/openrank.json
+KubeSlice,kubeslice/kubeslice,516271574,C05,3,,0.73,2.44,,,2.14,,,,,,,,https://oss.open-digger.cn/github/kubeslice/kubeslice/openrank.json
+KubeStellar,kubestellar/kubestellar,561356395,C05,12,118.35,21.94,23.03,16.09,11.9,13.9,10.63,8.8,5.82,2.25,1.11,1.98,0.9,https://oss.open-digger.cn/github/kubestellar/kubestellar/openrank.json
+KubeVela,kubevela/kubevela,276822250,C01,12,109.58,5.58,10.15,15.1,14.91,13.3,10.77,8.54,6.71,7.14,4.4,6.49,6.49,https://oss.open-digger.cn/github/kubevela/kubevela/openrank.json
+KubeVirt,kubevirt/kubevirt,76686583,C01,12,823.7,83.45,82.94,79.69,78.36,73.9,66.75,72.53,78.31,71.64,55.41,49.1,31.62,https://oss.open-digger.cn/github/kubevirt/kubevirt/openrank.json
+Kubewarden,kubewarden/kubewarden-controller,318490971,C16,9,,1.21,0.91,1.97,1.16,0.92,0.67,2.83,6.94,8.22,,,,https://oss.open-digger.cn/github/kubewarden/kubewarden-controller/openrank.json
+KUDO,kudobuilder/kudo,158545617,C01,2,,,0.15,,,,,,,0.12,,,,https://oss.open-digger.cn/github/kudobuilder/kudo/openrank.json
+Kuma,kumahq/kuma,175425051,C09,12,220.52,30.48,40.78,29.75,21.29,18.12,10.07,13.85,10.31,15.15,11.74,11.77,7.21,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Kured,kubereboot/kured,88608345,C05,9,,2.85,2.82,2.78,3.3,1.42,2.23,1.23,,2.05,2.08,,,https://oss.open-digger.cn/github/kubereboot/kured/openrank.json
+KusionStack,KusionStack/kusion,488866928,C14,5,,3.89,,,,,0.91,2.07,,0.56,,,0.24,https://oss.open-digger.cn/github/KusionStack/kusion/openrank.json
+Kyverno,kyverno/kyverno,169108858,C16,12,407.14,48.07,44.33,41.92,32.58,24.91,32.87,44.16,47.84,38.22,26.92,17.27,8.05,https://oss.open-digger.cn/github/kyverno/kyverno/openrank.json
+Lima,lima-vm/lima,367284699,C11,12,383.51,54.14,53.06,52.41,48.22,37.67,28.36,23.3,18.57,18.76,17.38,20.05,11.59,https://oss.open-digger.cn/github/lima-vm/lima/openrank.json
+Linkerd,linkerd/linkerd2,113106184,C09,12,186.12,24.08,22.94,19.99,18.78,18.46,14.83,13.27,11.37,11.83,10.96,11.49,8.12,https://oss.open-digger.cn/github/linkerd/linkerd2/openrank.json
+Litmus,litmuschaos/litmus,85039965,C24,12,110.77,2.79,3.51,8.41,12.09,15.66,14.37,16.25,12.15,7.57,6.28,6.47,5.22,https://oss.open-digger.cn/github/litmuschaos/litmus/openrank.json
+llm-d,llm-d/llm-d,975070903,C34,12,305.87,8.4,6.28,20.85,32.68,32.16,25.91,35.42,32.05,24.14,30.84,30.63,26.51,https://oss.open-digger.cn/github/llm-d/llm-d/openrank.json
+Logging Operator,kube-logging/logging-operator,138716355,C21,11,,5.51,2.27,2.88,3.35,4.0,3.77,2.33,4.11,2.35,1.93,,0.68,https://oss.open-digger.cn/github/kube-logging/logging-operator/openrank.json
+Longhorn,longhorn/longhorn,88298561,C13,12,316.43,38.24,33.42,35.82,35.03,34.96,31.75,20.74,28.33,20.62,15.38,13.51,8.63,https://oss.open-digger.cn/github/longhorn/longhorn/openrank.json
+LoxiLB,loxilb-io/loxilb,507759939,C08,12,25.4,2.1,3.86,3.44,1.4,1.09,1.82,1.5,0.78,2.52,3.27,1.36,2.26,https://oss.open-digger.cn/github/loxilb-io/loxilb/openrank.json
+Meshery,meshery/meshery,157554479,C14,12,829.44,71.31,68.84,77.15,73.75,53.45,49.81,60.9,82.96,72.7,74.35,76.87,67.35,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+metal3-io,metal3-io/baremetal-operator,167096776,C14,12,106.19,9.09,7.07,11.06,9.2,8.35,5.79,8.6,9.8,9.27,11.54,9.16,7.26,https://oss.open-digger.cn/github/metal3-io/baremetal-operator/openrank.json
+MetalLB,metallb/metallb,110027931,C08,12,63.44,4.17,3.57,5.54,4.8,4.54,5.1,4.99,4.65,5.6,7.02,8.56,4.9,https://oss.open-digger.cn/github/metallb/metallb/openrank.json
+Microcks,microcks/microcks,31214867,C01,12,73.05,8.13,8.53,7.94,7.87,4.27,7.13,7.28,7.25,4.13,3.03,5.45,2.04,https://oss.open-digger.cn/github/microcks/microcks/openrank.json
+ModelPack,modelpack/model-spec,848790267,C01,10,,8.59,4.23,2.88,1.37,1.88,3.28,,2.15,2.79,1.44,,0.83,https://oss.open-digger.cn/github/modelpack/model-spec/openrank.json
+NATS,nats-io/nats-server,6443435,C04,12,373.0,43.24,42.83,41.31,41.43,33.76,31.13,27.3,30.78,27.61,20.84,17.99,14.78,https://oss.open-digger.cn/github/nats-io/nats-server/openrank.json
+Network Service Mesh,networkservicemesh/api,236017020,C12,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/networkservicemesh/api/openrank.json
+NMstate,nmstate/nmstate,132556280,C14,11,,10.73,6.47,6.1,5.19,5.85,4.29,3.23,5.15,3.07,3.97,1.94,,https://oss.open-digger.cn/github/nmstate/nmstate/openrank.json
+Notary Project,notaryproject/notation,257347648,C16,8,,1.12,1.27,,0.75,0.53,1.12,1.77,1.81,0.58,,,,https://oss.open-digger.cn/github/notaryproject/notation/openrank.json
+OAuth2 Proxy,oauth2-proxy/oauth2-proxy,105262714,C16,11,,12.72,24.13,15.76,13.96,13.75,11.22,10.64,9.89,8.18,3.32,2.06,,https://oss.open-digger.cn/github/oauth2-proxy/oauth2-proxy/openrank.json
+Open Cluster Management,open-cluster-management-io/ocm,412113556,C05,12,69.71,9.06,7.8,9.19,5.25,4.24,4.63,9.11,5.87,3.79,4.75,3.4,2.62,https://oss.open-digger.cn/github/open-cluster-management-io/ocm/openrank.json
+Open Policy Agent,open-policy-agent/opa,48714685,C16,12,224.83,26.0,20.76,17.67,17.32,16.01,18.53,24.82,25.13,17.65,16.91,14.5,9.53,https://oss.open-digger.cn/github/open-policy-agent/opa/openrank.json
+Open Policy Containers,opcr-io/policy,411456245,C16,4,,,1.21,,2.49,,,,,,0.42,2.36,,https://oss.open-digger.cn/github/opcr-io/policy/openrank.json
+OpenChoreo,openchoreo/openchoreo,940640976,C02,12,284.42,8.83,8.29,14.08,23.89,28.45,29.07,31.95,30.25,26.58,30.89,30.64,21.5,https://oss.open-digger.cn/github/openchoreo/openchoreo/openrank.json
+OpenCost,opencost/opencost,178079595,C23,12,174.11,17.6,18.36,16.36,15.52,14.9,18.64,16.77,13.66,16.06,11.73,9.89,4.62,https://oss.open-digger.cn/github/opencost/opencost/openrank.json
+OpenEBS,openebs/openebs,64654523,C13,11,,14.08,14.51,10.43,8.97,8.25,6.53,5.19,5.6,3.27,4.14,5.86,,https://oss.open-digger.cn/github/openebs/openebs/openrank.json
+OpenEverest,openeverest/openeverest,739103371,C03,12,125.28,13.7,14.42,14.6,11.67,5.35,4.74,8.07,8.08,7.54,10.83,17.16,9.12,https://oss.open-digger.cn/github/openeverest/openeverest/openrank.json
+OpenFeature,open-feature/spec,458191677,C22,10,,2.04,1.86,1.38,2.24,1.3,1.12,0.91,0.58,0.26,0.56,,,https://oss.open-digger.cn/github/open-feature/spec/openrank.json
+OpenFGA,openfga/openfga,501372599,C16,12,294.03,34.17,30.12,33.31,32.89,27.86,27.22,28.29,18.71,17.62,17.75,18.46,7.63,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+OpenFunction,OpenFunction/OpenFunction,322168077,C05,1,,,,0.2,,,,,,,,,,https://oss.open-digger.cn/github/OpenFunction/OpenFunction/openrank.json
+openGemini,openGemini/openGemini,507829396,C03,9,,4.17,3.57,1.88,1.87,1.63,1.34,1.48,1.52,1.49,,,,https://oss.open-digger.cn/github/openGemini/openGemini/openrank.json
+OpenGitOps,open-gitops/project,384241097,C02,5,,0.68,0.73,0.38,,0.62,0.42,,,,,,,https://oss.open-digger.cn/github/open-gitops/project/openrank.json
+OpenKruise,openkruise/kruise,189490177,C02,11,,12.73,13.33,10.0,7.91,7.69,5.28,8.03,5.22,2.75,3.4,4.16,,https://oss.open-digger.cn/github/openkruise/kruise/openrank.json
+OpenTelemetry,open-telemetry/community,184620732,C21,12,135.85,16.47,12.01,17.89,17.76,15.55,10.28,8.64,9.21,7.77,6.7,8.17,5.4,https://oss.open-digger.cn/github/open-telemetry/community/openrank.json
+OpenTofu,opentofu/opentofu,679421146,C14,12,396.48,45.43,46.71,41.08,34.75,30.12,32.0,36.24,34.95,31.97,26.67,19.35,17.21,https://oss.open-digger.cn/github/opentofu/opentofu/openrank.json
+OpenYurt,openyurtio/openyurt,265800635,C14,12,25.39,1.43,0.59,4.06,3.14,2.23,3.51,4.25,2.37,1.47,0.63,0.95,0.76,https://oss.open-digger.cn/github/openyurtio/openyurt/openrank.json
+Operator Framework,operator-framework/operator-sdk,120650407,C01,10,,3.95,3.41,2.99,2.14,2.86,2.18,1.22,0.93,2.81,1.91,,,https://oss.open-digger.cn/github/operator-framework/operator-sdk/openrank.json
+ORAS,oras-project/oras,162945532,C01,12,77.87,12.44,11.94,7.16,3.98,4.48,7.26,6.27,5.15,4.63,6.11,3.94,4.51,https://oss.open-digger.cn/github/oras-project/oras/openrank.json
+OSCAL-COMPASS,oscal-compass/compliance-trestle,291571443,C16,11,,1.89,2.26,2.16,2.31,3.97,4.63,6.47,5.78,5.81,5.24,1.59,,https://oss.open-digger.cn/github/oscal-compass/compliance-trestle/openrank.json
+OVN-Kubernetes,ovn-kubernetes/ovn-kubernetes,65489927,C12,12,435.64,42.77,47.27,49.65,39.39,34.19,37.09,37.43,37.73,36.18,31.08,25.53,17.33,https://oss.open-digger.cn/github/ovn-kubernetes/ovn-kubernetes/openrank.json
+Oxia,oxia-db/oxia,454981666,C06,12,47.14,6.27,4.63,1.88,5.02,5.37,2.93,3.45,3.58,2.36,3.82,2.59,5.24,https://oss.open-digger.cn/github/oxia-db/oxia/openrank.json
+Paralus,paralus/paralus,501966672,C16,6,,0.91,1.27,,,0.36,,0.42,0.63,0.53,,,,https://oss.open-digger.cn/github/paralus/paralus/openrank.json
+Parsec,parallaxsecond/parsec,183445613,C16,3,,0.23,,,,,,,0.89,0.33,,,,https://oss.open-digger.cn/github/parallaxsecond/parsec/openrank.json
+Perses,perses/perses,333211722,C21,12,167.2,18.54,17.69,16.68,17.4,21.03,18.19,12.8,11.96,10.43,8.11,8.15,6.22,https://oss.open-digger.cn/github/perses/perses/openrank.json
+PipeCD,pipe-cd/pipecd,271714774,C02,12,187.08,23.27,22.42,18.74,14.45,11.16,9.47,15.03,17.32,16.25,13.84,13.73,11.4,https://oss.open-digger.cn/github/pipe-cd/pipecd/openrank.json
+Piraeus Datastore,piraeusdatastore/piraeus-operator,198912722,C13,12,43.95,6.42,3.94,3.74,3.18,4.84,4.97,4.42,3.58,1.71,1.64,2.14,3.37,https://oss.open-digger.cn/github/piraeusdatastore/piraeus-operator/openrank.json
+Pixie,pixie-io/pixie,243394576,C21,9,,6.62,4.89,4.68,,1.63,2.39,6.06,1.66,,1.24,2.29,,https://oss.open-digger.cn/github/pixie-io/pixie/openrank.json
+Podman,containers/podman,109145553,C11,12,1281.59,115.45,97.77,118.89,120.38,103.0,98.88,87.89,92.82,103.49,103.33,107.39,132.3,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Podman Desktop,podman-desktop/podman-desktop,465844859,C01,12,473.02,50.06,47.24,42.66,49.05,46.6,43.94,47.76,43.81,35.68,28.74,22.26,15.22,https://oss.open-digger.cn/github/podman-desktop/podman-desktop/openrank.json
+Porter,getporter/porter,155893691,C01,12,38.0,5.29,4.2,3.54,3.3,2.43,3.71,2.7,2.51,3.65,4.06,1.66,0.95,https://oss.open-digger.cn/github/getporter/porter/openrank.json
+Prometheus,prometheus/prometheus,6838921,C21,12,1070.76,93.78,94.63,80.74,94.06,108.37,93.84,124.15,102.11,68.82,78.17,65.29,66.8,https://oss.open-digger.cn/github/prometheus/prometheus/openrank.json
+Radius,radius-project/radius,340522752,C01,12,270.99,27.8,23.69,23.2,24.3,22.85,19.21,24.02,24.62,21.19,22.65,19.31,18.15,https://oss.open-digger.cn/github/radius-project/radius/openrank.json
+Ratify,ratify-project/ratify,395717930,C16,9,,6.09,3.5,4.86,3.75,2.37,2.18,,,0.6,,0.54,2.09,https://oss.open-digger.cn/github/ratify-project/ratify/openrank.json
+Rook,rook/rook,62921553,C13,12,337.77,44.08,42.68,38.28,27.27,28.54,23.76,24.77,23.43,21.3,24.57,24.27,14.82,https://oss.open-digger.cn/github/rook/rook/openrank.json
+Runme Notebooks,runmedev/runme,515087779,C14,12,33.23,6.26,4.94,4.62,2.26,3.23,1.18,0.53,0.81,2.65,2.56,1.76,2.43,https://oss.open-digger.cn/github/runmedev/runme/openrank.json
+SchemaHero,schemahero/schemahero,183834521,C03,11,,2.26,3.3,3.22,,2.65,1.63,2.9,2.5,1.35,1.62,0.55,1.72,https://oss.open-digger.cn/github/schemahero/schemahero/openrank.json
+Score,score-spec/spec,560046427,C01,6,,,,0.34,,0.41,0.41,,,,0.35,0.78,1.25,https://oss.open-digger.cn/github/score-spec/spec/openrank.json
+Sermant,sermant-io/Sermant,403802153,C09,6,,6.29,,4.06,1.85,2.06,1.14,,1.08,,,,,https://oss.open-digger.cn/github/sermant-io/Sermant/openrank.json
+Serverless Devs,serverless-devs/serverless-devs,306060886,C05,4,,,1.08,,0.4,,,1.29,1.64,,,,,https://oss.open-digger.cn/github/serverless-devs/serverless-devs/openrank.json
+Serverless Workflow,serverlessworkflow/specification,264246502,C01,9,,0.86,1.83,2.17,1.9,1.27,0.81,0.84,1.03,0.57,,,,https://oss.open-digger.cn/github/serverlessworkflow/specification/openrank.json
+Shipwright,shipwright-io/build,238597776,C01,12,30.17,4.21,4.9,2.93,3.31,2.58,2.44,1.43,1.67,1.57,1.6,2.48,1.05,https://oss.open-digger.cn/github/shipwright-io/build/openrank.json
+SlimFaaS,SlimPlanet/SlimFaas,610307777,C30,10,,3.97,3.59,3.79,3.84,3.35,3.92,3.46,4.17,2.22,1.92,,,https://oss.open-digger.cn/github/SlimPlanet/SlimFaas/openrank.json
+SlimToolkit,slimtoolkit/slim,42194129,C16,9,,1.74,1.71,3.33,2.29,2.09,1.15,1.73,0.84,0.89,,,,https://oss.open-digger.cn/github/slimtoolkit/slim/openrank.json
+SOPS,getsops/sops,40684033,C16,12,83.05,5.6,7.21,11.73,6.89,3.81,6.65,6.65,12.81,5.53,5.58,5.31,5.28,https://oss.open-digger.cn/github/getsops/sops/openrank.json
+Spiderpool,spidernet-io/spiderpool,466932812,C12,12,59.73,4.61,6.07,7.99,7.17,6.36,4.28,5.17,5.34,2.88,4.67,3.64,1.55,https://oss.open-digger.cn/github/spidernet-io/spiderpool/openrank.json
+SPIFFE,spiffe/spiffe,99618772,C15,11,,0.64,1.47,2.33,1.63,4.1,5.07,5.16,1.81,0.78,1.01,,2.8,https://oss.open-digger.cn/github/spiffe/spiffe/openrank.json
+Spin,spinframework/spin,423679664,C32,12,115.0,12.32,13.38,15.35,13.36,10.11,7.63,4.51,6.21,6.56,6.8,10.52,8.25,https://oss.open-digger.cn/github/spinframework/spin/openrank.json
+SpinKube,spinframework/spin-operator,751438064,C33,8,,1.6,2.36,,1.27,1.31,1.13,0.92,0.55,,1.26,,,https://oss.open-digger.cn/github/spinframework/spin-operator/openrank.json
+SPIRE,spiffe/spire,100061496,C15,12,183.45,23.79,23.75,23.38,23.72,18.23,15.24,12.74,8.56,9.65,11.36,6.86,6.17,https://oss.open-digger.cn/github/spiffe/spire/openrank.json
+Stacker,project-stacker/stacker,112634512,C01,9,,1.95,1.99,1.32,3.41,1.07,2.69,1.69,,1.17,,0.52,,https://oss.open-digger.cn/github/project-stacker/stacker/openrank.json
+Strimzi,strimzi/strimzi-kafka-operator,58194180,C04,12,263.92,32.09,27.23,29.74,29.45,22.09,24.56,22.16,19.86,15.11,11.65,12.89,17.09,https://oss.open-digger.cn/github/strimzi/strimzi-kafka-operator/openrank.json
+Submariner,submariner-io/submariner,175095528,C12,11,,7.72,7.68,8.62,6.96,4.83,5.82,4.35,3.62,6.8,4.98,3.14,,https://oss.open-digger.cn/github/submariner-io/submariner/openrank.json
+Telepresence,telepresenceio/telepresence,82933315,C01,12,121.28,10.94,12.06,10.39,12.07,12.59,8.71,9.23,8.98,9.3,9.65,8.44,8.92,https://oss.open-digger.cn/github/telepresenceio/telepresence/openrank.json
+Thanos,thanos-io/thanos,109162639,C21,12,142.2,20.13,18.06,17.22,11.73,7.91,9.9,10.18,12.09,10.33,12.62,8.57,3.46,https://oss.open-digger.cn/github/thanos-io/thanos/openrank.json
+The Update Framework (TUF),theupdateframework/python-tuf,7942805,C16,11,,0.44,3.64,2.08,1.25,1.12,1.02,1.03,1.47,0.87,2.13,1.37,,https://oss.open-digger.cn/github/theupdateframework/python-tuf/openrank.json
+TiKV,tikv/tikv,48833910,C03,12,244.32,27.37,32.22,31.44,25.06,20.08,24.76,23.23,18.58,15.22,11.31,9.04,6.01,https://oss.open-digger.cn/github/tikv/tikv/openrank.json
+Tinkerbell,tinkerbell/tinkerbell,923682882,C14,12,45.26,4.04,3.64,3.87,6.52,4.8,4.74,5.61,4.51,2.09,2.73,1.66,1.05,https://oss.open-digger.cn/github/tinkerbell/tinkerbell/openrank.json
+Tokenetes,tokenetes/tokenetes,775583251,C16,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/tokenetes/tokenetes/openrank.json
+Tremor,tremor-rs/tremor-runtime,211798430,C04,3,,,0.45,,0.24,,0.49,,,,,,,https://oss.open-digger.cn/github/tremor-rs/tremor-runtime/openrank.json
+Trickster,trickstercache/trickster,127344362,C21,11,,5.39,3.95,3.47,2.29,2.64,4.47,,5.27,6.67,6.19,3.85,2.64,https://oss.open-digger.cn/github/trickstercache/trickster/openrank.json
+urunc,urunc-dev/urunc,691671214,C11,12,81.71,6.41,8.56,10.02,5.33,5.05,4.37,6.63,11.63,4.39,6.14,9.23,3.95,https://oss.open-digger.cn/github/urunc-dev/urunc/openrank.json
+Velero,velero-io/velero,99143276,C13,12,292.45,31.85,31.55,29.8,29.22,20.36,17.92,16.23,16.58,19.34,26.45,29.58,23.57,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+Vineyard,v6d-io/v6d,306631211,C13,4,,2.52,1.89,,,1.72,,0.61,,,,,,https://oss.open-digger.cn/github/v6d-io/v6d/openrank.json
+Virtual Kubelet,virtual-kubelet/virtual-kubelet,113086028,C11,7,,,,2.38,3.24,2.56,1.46,2.29,1.82,3.65,,,,https://oss.open-digger.cn/github/virtual-kubelet/virtual-kubelet/openrank.json
+Vitess,vitessio/vitess,11008207,C03,12,394.7,54.99,41.67,36.85,36.33,29.08,29.67,28.77,29.08,31.8,29.55,25.76,21.15,https://oss.open-digger.cn/github/vitessio/vitess/openrank.json
+Volcano,volcano-sh/volcano,175592968,C05,12,304.9,38.12,36.71,35.04,25.85,18.66,28.12,29.18,22.7,22.7,21.46,13.32,13.04,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/research/raw/all-monthly.json
+VS Code Kubernetes Tools,vscode-kubernetes-tools/vscode-kubernetes-tools,98263285,C01,10,,3.98,2.98,1.88,2.84,5.49,3.94,3.35,1.94,1.25,,2.09,,https://oss.open-digger.cn/github/vscode-kubernetes-tools/vscode-kubernetes-tools/openrank.json
+wasmCloud,wasmCloud/wasmCloud,304403692,C05,12,129.61,12.59,7.79,5.26,5.58,5.3,2.33,4.83,2.15,13.64,21.43,22.33,26.38,https://oss.open-digger.cn/github/wasmCloud/wasmCloud/openrank.json
+WasmEdge,WasmEdge/WasmEdge,224908244,C11,12,215.23,26.06,27.98,23.35,18.66,10.9,13.3,18.27,20.58,16.38,15.42,12.8,11.53,https://oss.open-digger.cn/github/WasmEdge/WasmEdge/openrank.json
+werf,werf/werf,50365232,C02,12,120.44,11.37,10.48,10.0,9.96,10.76,11.35,10.58,9.95,10.93,10.2,9.91,4.95,https://oss.open-digger.cn/github/werf/werf/openrank.json
+xRegistry,xregistry/server,950972501,C01,0,,,,,,,,,,,,,,https://oss.open-digger.cn/github/xregistry/server/openrank.json
+youki,youki-dev/youki,352051262,C11,12,124.08,7.29,10.45,12.1,11.48,10.31,10.33,12.1,13.09,8.09,9.77,11.73,7.34,https://oss.open-digger.cn/github/youki-dev/youki/openrank.json
+zot,project-zot/zot,193163140,C17,12,131.75,16.1,13.52,11.59,11.59,12.86,11.56,12.71,8.1,7.09,10.45,8.03,8.15,https://oss.open-digger.cn/github/project-zot/zot/openrank.json

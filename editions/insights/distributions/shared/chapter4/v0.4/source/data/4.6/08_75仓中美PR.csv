@@ -1,0 +1,76 @@
+﻿项目,主仓,技术子类,观测 PR,可定位 PR,地区未知,地区已知率,中国 PR,美国 PR,其他地区 PR,中国仓内份额,美国仓内份额,入 30% 门槛,中国份额名次,美国份额名次,全样本中国量名次,全样本美国量名次,入 50% 门槛,严格中国份额名次,严格美国份额名次,有观测 PR 月数,仓库 ID,公开仓库 PR
+PyTorch,pytorch/pytorch,训练 / 通用,6654,2027,4627,0.3046287947099489,175,1351,501,0.0863344844597928,0.6665022200296004,1,8,8,4,1,0,,,12,65600975,https://github.com/pytorch/pytorch/pulls
+vLLM,vllm-project/vllm,优化 / 通用,5449,1969,3480,0.36135070655166085,647,941,381,0.3285931945149822,0.4779075672930422,1,2,10,1,2,0,,,12,599547518,https://github.com/vllm-project/vllm/pulls
+Ray,ray-project/ray,优化 / 分布式,2560,1166,1394,0.45546875,143,764,259,0.12264150943396226,0.6552315608919382,1,5,9,6,3,0,,,12,71932349,https://github.com/ray-project/ray/pulls
+Transformers,huggingface/transformers,建模 / 语言,1781,665,1116,0.373385738349242,61,56,548,0.09172932330827067,0.08421052631578947,1,7,18,9,11,0,,,12,155220641,https://github.com/huggingface/transformers/pulls
+Helion,pytorch/helion,优化 / 编译器与运行时,573,393,180,0.6858638743455497,7,384,2,0.017811704834605598,0.9770992366412213,1,9,3,18,5,1,4,3,11,970899748,https://github.com/pytorch/helion/pulls
+PennyLane,PennyLaneAI/pennylane,建模 / 量子计算,485,304,181,0.6268041237113402,0,6,298,0.0,0.019736842105263157,1,,19,,30,1,,12,12,129936360,https://github.com/PennyLaneAI/pennylane/pulls
+Diffusers,huggingface/diffusers,建模 / 专门领域,468,192,276,0.41025641025641024,36,36,120,0.1875,0.1875,1,3,15,12,17,0,,,12,498011141,https://github.com/huggingface/diffusers/pulls
+AReaL,areal-project/AReaL,训练 / 分布式,304,159,145,0.5230263157894737,156,0,3,0.9811320754716981,0.0,1,1,,5,,1,1,,12,937952934,https://github.com/areal-project/AReaL/pulls
+ONNX,onnx/onnx,优化 / 通用,216,128,88,0.5925925925925926,1,15,112,0.0078125,0.1171875,1,10,16,22,26,1,5,11,12,102692863,https://github.com/onnx/onnx/pulls
+Kubetorch,run-house/kubetorch,优化 / 机器学习工程,140,105,35,0.75,0,21,84,0.0,0.2,1,,14,,23,1,,10,5,490725794,https://github.com/run-house/kubetorch/pulls
+PhysicsNeMo,NVIDIA/physicsnemo,建模 / 科学与工程计算,179,99,80,0.553072625698324,0,99,0,0.0,1.0,1,,1,,6,1,,1,12,593782352,https://github.com/NVIDIA/physicsnemo/pulls
+Torch-TensorRT,pytorch/TensorRT,优化 / 编译器与运行时,148,94,54,0.6351351351351351,0,92,2,0.0,0.9787234042553191,1,,2,,7,1,,2,12,246634306,https://github.com/pytorch/TensorRT/pulls
+DeepInverse,deepinv/deepinv,建模 / 计算机视觉,124,87,37,0.7016129032258065,0,0,87,0.0,0.0,1,,,,,1,,,11,599950865,https://github.com/deepinv/deepinv/pulls
+Feast,feast-dev/feast,优化 / 机器学习工程,149,77,72,0.5167785234899329,0,16,61,0.0,0.2077922077922078,1,,13,,25,1,,9,12,161133770,https://github.com/feast-dev/feast/pulls
+Kubeflow Trainer,kubeflow/trainer,训练 / 分布式,123,72,51,0.5853658536585366,7,27,38,0.09722222222222222,0.375,1,6,12,18,21,1,3,8,12,95700338,https://github.com/kubeflow/trainer/pulls
+DeepSpeed,deepspeedai/DeepSpeed,优化 / 分布式,133,70,63,0.5263157894736842,11,31,28,0.15714285714285714,0.44285714285714284,1,4,11,16,19,1,2,7,12,235860204,https://github.com/deepspeedai/DeepSpeed/pulls
+PyTorch Lightning,Lightning-AI/pytorch-lightning,训练 / 通用,152,67,85,0.4407894736842105,0,6,61,0.0,0.08955223880597014,1,,17,,30,0,,,11,178626720,https://github.com/Lightning-AI/pytorch-lightning/pulls
+torchgeo,torchgeo/torchgeo,建模 / 专门领域,114,67,47,0.5877192982456141,0,62,5,0.0,0.9253731343283582,1,,4,,10,1,,4,11,369428935,https://github.com/torchgeo/torchgeo/pulls
+torchaudio,pytorch/audio,建模 / 专门领域,89,65,24,0.7303370786516854,0,49,16,0.0,0.7538461538461538,1,,7,,13,1,,6,9,90321822,https://github.com/pytorch/audio/pulls
+BoTorch,meta-pytorch/botorch,训练 / 概率建模与优化,100,50,50,0.5,0,46,4,0.0,0.92,1,,5,,14,1,,5,10,142940093,https://github.com/meta-pytorch/botorch/pulls
+PyTorch Geometric,pyg-team/pytorch_geometric,训练 / 图学习,101,50,51,0.49504950495049505,0,43,7,0.0,0.86,1,,6,,15,0,,,11,106024057,https://github.com/pyg-team/pytorch_geometric/pulls
+SGLang,sgl-project/sglang,优化 / 通用,4897,1096,3801,0.22381049622217683,464,548,84,0.4233576642335766,0.5,0,,,2,4,0,,,12,740303686,https://github.com/sgl-project/sglang/pulls
+verl,verl-project/verl,训练 / 分布式,848,236,612,0.2783018867924528,185,43,8,0.7838983050847458,0.18220338983050846,0,,,3,15,0,,,12,881221486,https://github.com/verl-project/verl/pulls
+torchao,pytorch/ao,优化 / 通用,604,134,470,0.22185430463576158,19,90,25,0.1417910447761194,0.6716417910447762,0,,,14,8,0,,,11,714073518,https://github.com/pytorch/ao/pulls
+LMCache,LMCache/LMCache,优化 / 通用,589,126,463,0.21392190152801357,93,11,22,0.7380952380952381,0.0873015873015873,0,,,8,27,0,,,12,807305060,https://github.com/LMCache/LMCache/pulls
+ONNX runtime,microsoft/onnxruntime,优化 / 编译器与运行时,803,121,682,0.1506849315068493,34,51,36,0.2809917355371901,0.4214876033057851,0,,,13,12,0,,,12,156939672,https://github.com/microsoft/onnxruntime/pulls
+FlagGems,flagos-ai/FlagGems,优化 / 编译器与运行时,619,116,503,0.18739903069466882,116,0,0,1.0,0.0,0,,,7,,0,,,12,775232941,https://github.com/flagos-ai/FlagGems/pulls
+NeMo,NVIDIA-NeMo/Speech,建模 / 多模态,252,69,183,0.27380952380952384,0,28,41,0.0,0.4057971014492754,0,,,,20,0,,,2,200722670,https://github.com/NVIDIA-NeMo/Speech/pulls
+Mooncake,kvcache-ai/Mooncake,优化 / 通用,360,66,294,0.18333333333333332,61,3,2,0.9242424242424242,0.045454545454545456,0,,,9,36,0,,,12,819733173,https://github.com/kvcache-ai/Mooncake/pulls
+torchrec,meta-pytorch/torchrec,建模 / 专门领域,334,66,268,0.19760479041916168,0,66,0,0.0,1.0,0,,,,9,0,,,12,385408663,https://github.com/meta-pytorch/torchrec/pulls
+RLinf,RLinf/RLinf,训练 / 强化学习,233,58,175,0.24892703862660945,58,0,0,1.0,0.0,0,,,11,,0,,,11,1037741738,https://github.com/RLinf/RLinf/pulls
+Anomalib,open-edge-platform/anomalib,建模 / 计算机视觉,114,46,68,0.40350877192982454,0,0,46,0.0,0.0,0,,,,,0,,,12,423775360,https://github.com/open-edge-platform/anomalib/pulls
+Flower,flwrlabs/flower,训练 / 联邦学习,403,43,360,0.10669975186104218,0,6,37,0.0,0.13953488372093023,0,,,,30,0,,,12,241095326,https://github.com/flwrlabs/flower/pulls
+Optuna,optuna/optuna,训练 / 概率建模与优化,112,39,73,0.3482142857142857,0,4,35,0.0,0.10256410256410256,0,,,,35,0,,,11,122299416,https://github.com/optuna/optuna/pulls
+Unsloth,unslothai/unsloth,训练 / 通用,307,38,269,0.1237785016286645,3,6,29,0.07894736842105263,0.15789473684210525,0,,,20,30,0,,,12,725205304,https://github.com/unslothai/unsloth/pulls
+PyTorchXLA,pytorch/xla,优化 / 编译器与运行时,123,35,88,0.2845528455284553,0,34,1,0.0,0.9714285714285714,0,,,,18,0,,,7,156293205,https://github.com/pytorch/xla/pulls
+accelerate,huggingface/accelerate,优化 / 机器学习工程,75,34,41,0.4533333333333333,8,2,24,0.23529411764705882,0.058823529411764705,0,,,17,39,0,,,11,308638334,https://github.com/huggingface/accelerate/pulls
+torchvision,pytorch/vision,建模 / 计算机视觉,83,31,52,0.37349397590361444,0,18,13,0.0,0.5806451612903226,0,,,,24,0,,,11,73328905,https://github.com/pytorch/vision/pulls
+TorchIO,TorchIO-project/torchio,建模 / 医学与生命科学,28,27,1,0.9642857142857143,0,0,27,0.0,0.0,0,,,,,0,,,6,224148738,https://github.com/TorchIO-project/torchio/pulls
+Zeus,ml-energy/zeus,优化 / 通用,26,26,0,1.0,0,25,1,0.0,0.9615384615384616,0,,,,22,0,,,11,524510459,https://github.com/ml-energy/zeus/pulls
+PINA,mathLab/PINA,建模 / 科学与工程计算,26,23,3,0.8846153846153846,0,0,23,0.0,0.0,0,,,,,0,,,7,1310859847,https://github.com/mathLab/PINA/pulls
+Kornia,kornia/kornia,建模 / 计算机视觉,146,20,126,0.136986301369863,0,0,20,0.0,0.0,0,,,,,0,,,11,145693916,https://github.com/kornia/kornia/pulls
+TorchMetrics,Lightning-AI/torchmetrics,训练 / 通用,40,18,22,0.45,0,0,18,0.0,0.0,0,,,,,0,,,9,323721661,https://github.com/Lightning-AI/torchmetrics/pulls
+LitGPT,Lightning-AI/litgpt,建模 / 语言,38,17,21,0.4473684210526316,0,0,17,0.0,0.0,0,,,,,0,,,11,636372163,https://github.com/Lightning-AI/litgpt/pulls
+Ignite,pytorch/ignite,训练 / 通用,64,15,49,0.234375,0,7,8,0.0,0.4666666666666667,0,,,,29,0,,,10,111835796,https://github.com/pytorch/ignite/pulls
+neural-compressor,intel/neural-compressor,优化 / 通用,75,15,60,0.2,15,0,0,1.0,0.0,0,,,15,,0,,,11,281528773,https://github.com/intel/neural-compressor/pulls
+GPyTorch,cornellius-gp/gpytorch,训练 / 概率建模与优化,22,14,8,0.6363636363636364,0,8,6,0.0,0.5714285714285714,0,,,,28,0,,,8,93868719,https://github.com/cornellius-gp/gpytorch/pulls
+MONAI,Project-MONAI/MONAI,建模 / 医学与生命科学,58,13,45,0.22413793103448276,1,0,12,0.07692307692307693,0.0,0,,,22,,0,,,12,214485001,https://github.com/Project-MONAI/MONAI/pulls
+Safetensors,safetensors/safetensors,优化 / 机器学习工程,24,12,12,0.5,0,3,9,0.0,0.25,0,,,,36,0,,,9,540033828,https://github.com/safetensors/safetensors/pulls
+LitServe,Lightning-AI/LitServe,优化 / 通用,22,10,12,0.45454545454545453,1,1,8,0.1,0.1,0,,,22,41,0,,,7,730728120,https://github.com/Lightning-AI/LitServe/pulls
+ivy,djl11/ivy,优化 / 通用,13,8,5,0.6153846153846154,0,0,8,0.0,0.0,0,,,,,0,,,3,330914717,https://github.com/djl11/ivy/pulls
+einops,arogozhnikov/einops,优化 / 通用,7,6,1,0.8571428571428571,0,6,0,0.0,1.0,0,,,,30,0,,,5,149832847,https://github.com/arogozhnikov/einops/pulls
+KTransformers,kvcache-ai/ktransformers,优化 / 通用,87,5,82,0.05747126436781609,3,1,1,0.6,0.2,0,,,20,41,0,,,9,833984877,https://github.com/kvcache-ai/ktransformers/pulls
+Lightly,lightly-ai/lightly,建模 / 计算机视觉,14,5,9,0.35714285714285715,0,1,4,0.0,0.2,0,,,,41,0,,,7,303705119,https://github.com/lightly-ai/lightly/pulls
+skorch,skorch-dev/skorch,训练 / 通用,7,5,2,0.7142857142857143,0,0,5,0.0,0.0,0,,,,,0,,,4,97533515,https://github.com/skorch-dev/skorch/pulls
+Stable Baselines3,DLR-RM/stable-baselines3,训练 / 强化学习,22,4,18,0.18181818181818182,0,0,4,0.0,0.0,0,,,,,0,,,10,261372860,https://github.com/DLR-RM/stable-baselines3/pulls
+torchrl,pytorch/rl,建模 / 强化学习,170,4,166,0.023529411764705882,1,3,0,0.25,0.75,0,,,22,36,0,,,11,454479855,https://github.com/pytorch/rl/pulls
+Hydra,hydra-ecosystem/hydra,优化 / 机器学习工程,14,3,11,0.21428571428571427,0,0,3,0.0,0.0,0,,,,,0,,,10,191632914,https://github.com/hydra-ecosystem/hydra/pulls
+tensordict,pytorch/tensordict,优化 / 通用,78,2,76,0.02564102564102564,1,1,0,0.5,0.5,0,,,22,41,0,,,10,554065369,https://github.com/pytorch/tensordict/pulls
+torchdata,meta-pytorch/data,训练 / 通用,7,2,5,0.2857142857142857,0,2,0,0.0,1.0,0,,,,39,0,,,5,366851479,https://github.com/meta-pytorch/data/pulls
+Clear ML,clearml/clearml,优化 / 机器学习工程,20,1,19,0.05,0,0,1,0.0,0.0,0,,,,,0,,,7,191126383,https://github.com/clearml/clearml/pulls
+ColossalAI,hpcaitech/ColossalAI,训练 / 通用,9,1,8,0.1111111111111111,0,1,0,0.0,1.0,0,,,,41,0,,,6,422274596,https://github.com/hpcaitech/ColossalAI/pulls
+Opacus,meta-pytorch/opacus,训练 / 隐私,11,1,10,0.09090909090909091,0,1,0,0.0,1.0,0,,,,41,0,,,7,226441159,https://github.com/meta-pytorch/opacus/pulls
+OpenCompass,open-compass/opencompass,建模 / 语言,69,1,68,0.014492753623188406,1,0,0,1.0,0.0,0,,,22,,0,,,10,654124617,https://github.com/open-compass/opencompass/pulls
+Perforated,PerforatedAI/PerforatedAI,优化 / 通用,42,1,41,0.023809523809523808,0,0,1,0.0,0.0,0,,,,,0,,,10,1004380510,https://github.com/PerforatedAI/PerforatedAI/pulls
+PyKale,pykale/pykale,训练 / 多模态,11,1,10,0.09090909090909091,0,0,1,0.0,0.0,0,,,,,0,,,5,276036730,https://github.com/pykale/pykale/pulls
+TIAToolbox,TissueImageAnalytics/tiatoolbox,建模 / 医学与生命科学,17,1,16,0.058823529411764705,0,1,0,0.0,1.0,0,,,,41,0,,,8,267705904,https://github.com/TissueImageAnalytics/tiatoolbox/pulls
+fastai,fastai/fastai,训练 / 通用,7,1,6,0.14285714285714285,0,0,1,0.0,0.0,0,,,,,0,,,4,102973646,https://github.com/fastai/fastai/pulls
+Captum,meta-pytorch/captum,建模 / 对抗与鲁棒性,78,0,78,0.0,0,0,0,,,0,,,,,0,,,10,204734444,https://github.com/meta-pytorch/captum/pulls
+FairScale,facebookresearch/fairscale,优化 / 分布式,1,0,1,0.0,0,0,0,,,0,,,,,0,,,1,277899703,https://github.com/facebookresearch/fairscale/pulls
+NeuralOperator,neuraloperator/neuraloperator,建模 / 科学与工程计算,29,0,29,0.0,0,0,0,,,0,,,,,0,,,7,303828458,https://github.com/neuraloperator/neuraloperator/pulls
+PyPOTS,WenjieDu/PyPOTS,建模 / 专门领域,9,0,9,0.0,0,0,0,,,0,,,,,0,,,7,475477908,https://github.com/WenjieDu/PyPOTS/pulls
+TensorLy,tensorly/tensorly,优化 / 通用,1,0,1,0.0,0,0,0,,,0,,,,,0,,,1,71603727,https://github.com/tensorly/tensorly/pulls
+TorchJD,SimplexLab/TorchJD,训练 / 通用,12,0,12,0.0,0,0,0,,,0,,,,,0,,,5,809057064,https://github.com/SimplexLab/TorchJD/pulls
+intel-extension-for-pytorch,intel/intel-extension-for-pytorch,优化 / 编译器与运行时,2,0,2,0.0,0,0,0,,,0,,,,,0,,,2,256061008,https://github.com/intel/intel-extension-for-pytorch/pulls

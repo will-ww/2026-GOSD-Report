@@ -1,0 +1,88 @@
+﻿项目,仓库,类别,有值月数,已记录月累计,年度比较,2025-07,2025-08,2025-09,2025-10,2025-11,2025-12,2026-01,2026-02,2026-03,2026-04,2026-05,2026-06,数据地址
+香山 XiangShan,OpenXiangShan/XiangShan,处理器核,12,895.8,入榜,73.88,69.86,69.09,66.84,76.13,81.08,73.65,63.66,68.08,77.94,88.27,87.32,https://oss.open-digger.cn/github/OpenXiangShan/XiangShan/openrank.json
+ISA 指令集手册,riscv/riscv-isa-manual,规范与接口,12,313.71,入榜,30.3,33.66,30.58,28.8,23.55,35.33,28.26,25.9,20.74,21.46,19.67,15.46,https://oss.open-digger.cn/github/riscv/riscv-isa-manual/openrank.json
+Sail RISC-V,riscv/sail-riscv,模型与模拟器,12,241.22,入榜,36.26,30.45,28.46,19.02,19.51,21.44,22.52,19.98,15.39,11.56,10.74,5.89,https://oss.open-digger.cn/github/riscv/sail-riscv/openrank.json
+架构一致性测试,riscv/riscv-arch-test,测试与验证,12,208.34,入榜,8.86,7.07,4.67,9.87,21.37,19.52,18.41,21.8,25.26,26.29,26.9,18.32,https://oss.open-digger.cn/github/riscv/riscv-arch-test/openrank.json
+CVA6,openhwgroup/cva6,处理器核,12,148.13,入榜,27.76,22.7,16.26,15.29,10.53,10.54,9.68,9.38,8.53,8.35,4.67,4.44,https://oss.open-digger.cn/github/openhwgroup/cva6/openrank.json
+CHERI 扩展,riscv/riscv-cheri,规范与接口,12,124.25,入榜,12.21,12.84,18.14,12.15,13.17,10.66,9.11,9.25,7.69,4.72,9.11,5.2,https://oss.open-digger.cn/github/riscv/riscv-cheri/openrank.json
+Spike,riscv-software-src/riscv-isa-sim,模型与模拟器,12,121.0,入榜,11.48,9.64,11.62,11.92,19.06,14.61,14.4,8.94,7.5,5.07,3.57,3.19,https://oss.open-digger.cn/github/riscv-software-src/riscv-isa-sim/openrank.json
+IOMMU 规范,riscv-non-isa/riscv-iommu,规范与接口,12,87.65,入榜,10.79,7.48,11.32,13.7,11.16,8.72,7.1,6.96,4.23,2.8,2.24,1.15,https://oss.open-digger.cn/github/riscv-non-isa/riscv-iommu/openrank.json
+RISC-V GNU Toolchain,riscv-collab/riscv-gnu-toolchain,编译与调试,12,62.56,入榜,8.25,9.1,8.42,8.97,4.89,7.66,5.59,3.17,1.46,1.27,2.3,1.48,https://oss.open-digger.cn/github/riscv-collab/riscv-gnu-toolchain/openrank.json
+CORE-V Wally,openhwgroup/cvw,处理器核,12,59.77,入榜,6.47,6.46,3.6,4.39,4.54,3.24,5.43,6.54,4.22,4.1,5.08,5.7,https://oss.open-digger.cn/github/openhwgroup/cvw/openrank.json
+Yocto meta-riscv,riscv/meta-riscv,系统发行与移植,12,58.36,入榜,3.89,1.81,2.79,4.6,4.5,4.11,8.22,4.69,5.69,3.69,6.46,7.91,https://oss.open-digger.cn/github/riscv/meta-riscv/openrank.json
+VexiiRiscv,SpinalHDL/VexiiRiscv,处理器核,12,42.85,入榜,3.33,4.23,5.34,2.85,5.57,2.3,3.52,4.36,2.11,2.23,1.47,5.54,https://oss.open-digger.cn/github/SpinalHDL/VexiiRiscv/openrank.json
+香山 NEMU,OpenXiangShan/NEMU,模型与模拟器,12,40.37,入榜,5.92,3.53,2.48,2.04,3.55,5.28,2.91,2.61,2.09,1.96,3.49,4.51,https://oss.open-digger.cn/github/OpenXiangShan/NEMU/openrank.json
+Ibex,lowRISC/ibex,处理器核,12,36.93,入榜,3.92,4.83,5.23,1.88,3.64,4.89,3.89,2.75,0.98,1.36,1.43,2.13,https://oss.open-digger.cn/github/lowRISC/ibex/openrank.json
+RISC-V C API,riscv-non-isa/riscv-c-api-doc,规范与接口,12,12.9,入榜,1.39,0.6,0.53,1.16,0.76,1.05,0.57,0.6,1.75,1.23,1.56,1.7,https://oss.open-digger.cn/github/riscv-non-isa/riscv-c-api-doc/openrank.json
+Unified DB,riscv/riscv-unified-db,规范与接口,11,240.69,缺月,31.19,38.9,36.74,27.63,18.86,17.12,21.54,15.55,14.67,10.65,7.84,,https://oss.open-digger.cn/github/riscv/riscv-unified-db/openrank.json
+Tezos RISC-V PVM,tezos/riscv-pvm,应用与工作负载,11,179.31,缺月,9.01,12.13,15.96,16.78,18.4,18.67,19.39,20.1,20.62,16.3,11.95,,https://oss.open-digger.cn/github/tezos/riscv-pvm/openrank.json
+香山 DiffTest,OpenXiangShan/difftest,测试与验证,11,81.16,缺月,8.92,5.69,8.42,6.22,7.49,7.72,10.09,8.88,6.24,5.41,6.08,,https://oss.open-digger.cn/github/OpenXiangShan/difftest/openrank.json
+NEORV32,stnolting/neorv32,片上系统,11,76.44,缺月,9.65,9.63,8.45,8.54,6.85,6.36,5.75,6.13,4.83,5.16,5.09,,https://oss.open-digger.cn/github/stnolting/neorv32/openrank.json
+UTOSS RISC-V,UTOSS/risc-v,处理器核,11,55.04,缺月,3.9,4.79,4.97,5.7,5.89,5.69,6.13,5.61,4.65,,4.57,3.14,https://oss.open-digger.cn/github/UTOSS/risc-v/openrank.json
+Olympia,riscv-software-src/riscv-perf-model,模型与模拟器,11,45.79,缺月,6.4,6.67,5.15,4.51,1.95,1.7,4.35,6.53,3.12,3.13,2.28,,https://oss.open-digger.cn/github/riscv-software-src/riscv-perf-model/openrank.json
+xv6-riscv,mit-pdos/xv6-riscv,内核与虚拟化,11,39.67,缺月,4.03,9.47,8.38,4.17,2.98,1.77,1.22,1.03,1.69,2.95,1.98,,https://oss.open-digger.cn/github/mit-pdos/xv6-riscv/openrank.json
+指令编码表,riscv/riscv-opcodes,规范与接口,11,25.24,缺月,3.72,1.71,3.3,3.49,4.24,2.83,1.88,2.04,0.96,0.73,0.34,,https://oss.open-digger.cn/github/riscv/riscv-opcodes/openrank.json
+VeeR EL2,chipsalliance/Cores-VeeR-EL2,处理器核,11,21.46,缺月,1.84,0.82,2.31,3.29,2.21,1.37,0.8,0.93,1.58,0.86,,5.45,https://oss.open-digger.cn/github/chipsalliance/Cores-VeeR-EL2/openrank.json
+RISC Zero zkVM,risc0/risc0,应用与工作负载,10,141.19,缺月,16.34,18.49,16.57,15.62,15.76,19.58,19.68,13.17,,4.44,1.54,,https://oss.open-digger.cn/github/risc0/risc0/openrank.json
+CLIC 中断,riscv/riscv-fast-interrupt,规范与接口,10,67.74,缺月,5.98,6.25,10.05,7.79,7.22,7.94,8.71,8.33,2.68,2.79,,,https://oss.open-digger.cn/github/riscv/riscv-fast-interrupt/openrank.json
+Rust Embedded RISC-V,rust-embedded/riscv,语言与基础库,10,55.99,缺月,10.18,4.56,7.09,6.09,8.73,6.16,5.28,2.81,3.19,1.9,,,https://oss.open-digger.cn/github/rust-embedded/riscv/openrank.json
+Smmtt 内存隔离,riscv/riscv-smmtt,规范与接口,10,46.31,缺月,7,10.52,6.99,4.09,4.47,2.73,1.68,2.37,4.25,2.21,,,https://oss.open-digger.cn/github/riscv/riscv-smmtt/openrank.json
+执行追踪规范,riscv-non-isa/riscv-trace-spec,规范与接口,10,43.24,缺月,4.1,4.94,3.38,3.55,2.91,2.53,4.3,5.46,6.17,5.9,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-trace-spec/openrank.json
+RISCVBusiness,Purdue-SoCET/RISCVBusiness,处理器核,10,41.95,缺月,2.84,4.97,5.13,4.1,4.52,4.83,3.59,4.19,3.93,3.85,,,https://oss.open-digger.cn/github/Purdue-SoCET/RISCVBusiness/openrank.json
+CORE-V 验证环境,openhwgroup/core-v-verif,测试与验证,10,39.94,缺月,4.06,5.29,2.75,2.31,,1.73,5.36,8.47,5,3.72,1.25,,https://oss.open-digger.cn/github/openhwgroup/core-v-verif/openrank.json
+RustSBI,rustsbi/rustsbi,固件与启动,10,36.04,缺月,4.88,4.11,4.38,3.01,2.4,6.09,3.88,3.01,2.28,2,,,https://oss.open-digger.cn/github/rustsbi/rustsbi/openrank.json
+RuyiSDK · ruyi,ruyisdk/ruyi,编译与调试,10,30.2,缺月,7.47,2.07,4.06,6.21,5.14,1.72,1.35,1.24,,0.6,0.34,,https://oss.open-digger.cn/github/ruyisdk/ruyi/openrank.json
+ELF psABI,riscv-non-isa/riscv-elf-psabi-doc,规范与接口,10,18.64,缺月,2.21,2.91,2.25,3.06,3.84,1.31,0.62,0.3,0.61,1.53,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-elf-psabi-doc/openrank.json
+Ara,pulp-platform/ara,缓存与加速器,10,14.08,缺月,4.55,1.71,0.85,0.66,1.6,0.75,,0.39,,1.44,1.12,1.01,https://oss.open-digger.cn/github/pulp-platform/ara/openrank.json
+T1 向量核,chipsalliance/t1,缓存与加速器,9,58.06,缺月,11.69,12.77,7.45,,8.7,7.5,4.33,3.13,1.44,1.05,,,https://oss.open-digger.cn/github/chipsalliance/t1/openrank.json
+内存标记扩展,riscv/riscv-memory-tagging,规范与接口,9,35.62,缺月,4.49,3.75,4.15,5.05,4.28,3.7,,,4.44,2.95,2.81,,https://oss.open-digger.cn/github/riscv/riscv-memory-tagging/openrank.json
+外部调试安全,riscv-non-isa/riscv-external-debug-security,规范与接口,9,33.2,缺月,4.42,3.95,5.52,4.91,5,3.52,1.27,2.31,2.3,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-external-debug-security/openrank.json
+硬件线程追踪,riscv-non-isa/riscv-hart-trace-interface,规范与接口,9,31.98,缺月,3.36,3.28,3.89,3.78,4.59,5,4.57,2.22,1.29,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-hart-trace-interface/openrank.json
+EESSI 构建环境,EESSI/dev.eessi.io-riscv,构建与协作设施,9,21.21,缺月,,,0.4,0.22,0.19,0.3,4.14,3.65,5.07,4.17,3.07,,https://oss.open-digger.cn/github/EESSI/dev.eessi.io-riscv/openrank.json
+Toolchain Conventions,riscv-non-isa/riscv-toolchain-conventions,编译与调试,9,13.47,缺月,2.62,0.92,0.8,0.53,2.41,2.18,0.88,1.11,2.02,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-toolchain-conventions/openrank.json
+riscv-tests,riscv-software-src/riscv-tests,测试与验证,9,12.17,缺月,1.61,,0.72,0.63,1.82,0.97,3.05,1.33,0.51,1.53,,,https://oss.open-digger.cn/github/riscv-software-src/riscv-tests/openrank.json
+Rocket Chip,chipsalliance/rocket-chip,片上系统,9,11.43,缺月,1.5,,1.17,2.08,1.26,1.3,1.1,,0.99,1.06,0.97,,https://oss.open-digger.cn/github/chipsalliance/rocket-chip/openrank.json
+IOPMP 规范,riscv-non-isa/iopmp-spec,规范与接口,8,46.71,缺月,3.5,5.94,6.1,4.67,7.79,6.17,6.36,6.18,,,,,https://oss.open-digger.cn/github/riscv-non-isa/iopmp-spec/openrank.json
+服务器平台规范,riscv-non-isa/riscv-server-platform,规范与接口,8,27.85,缺月,8.12,6.35,5.42,2.68,2.25,1.9,,,0.65,,0.48,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-server-platform/openrank.json
+sPMP 内存保护,riscv/riscv-spmp,规范与接口,8,24.87,缺月,3.12,4.83,3.74,3.55,3.58,3.16,2.12,0.77,,,,,https://oss.open-digger.cn/github/riscv/riscv-spmp/openrank.json
+librpmi,riscv-software-src/librpmi,语言与基础库,8,22.86,缺月,,2.8,1.97,3.43,4.56,3.94,,2.08,,,2.19,1.89,https://oss.open-digger.cn/github/riscv-software-src/librpmi/openrank.json
+RISC-V Debug,riscv/riscv-debug-spec,规范与接口,8,18.37,缺月,,3.38,3.37,2.95,3.53,1.62,0.8,1.75,0.97,,,,https://oss.open-digger.cn/github/riscv/riscv-debug-spec/openrank.json
+CORE-V MCU,openhwgroup/core-v-mcu,片上系统,8,16.35,缺月,4.99,3.02,2.11,1.62,0.92,1.81,0.97,0.91,,,,,https://oss.open-digger.cn/github/openhwgroup/core-v-mcu/openrank.json
+OpenSBI,riscv-software-src/opensbi,固件与启动,8,7.3,缺月,1.84,1.21,,1.3,0.73,,1.02,0.45,0.32,,0.43,,https://oss.open-digger.cn/github/riscv-software-src/opensbi/openrank.json
+向量内建函数,riscv-non-isa/rvv-intrinsic-doc,规范与接口,7,12.93,缺月,2.79,1.98,1.26,0.87,,0.6,1.59,3.84,,,,,https://oss.open-digger.cn/github/riscv-non-isa/rvv-intrinsic-doc/openrank.json
+RISC-V Profiles,riscv/riscv-profiles,规范与接口,7,10.07,缺月,0.45,,1.68,1.89,1.64,,0.93,1.5,1.98,,,,https://oss.open-digger.cn/github/riscv/riscv-profiles/openrank.json
+VexRiscv,SpinalHDL/VexRiscv,处理器核,7,8.4,缺月,0.76,,,0.87,1.35,2.28,1.21,1.05,0.88,,,,https://oss.open-digger.cn/github/SpinalHDL/VexRiscv/openrank.json
+riscv-dv,chipsalliance/riscv-dv,测试与验证,7,5.9,缺月,1.2,0.75,1.4,,,0.91,0.64,0.58,0.42,,,,https://oss.open-digger.cn/github/chipsalliance/riscv-dv/openrank.json
+RISCOF,riscv-software-src/riscof,测试与验证,6,5.54,缺月,1.08,1.43,0.74,0.7,1.2,,,,,0.39,,,https://oss.open-digger.cn/github/riscv-software-src/riscof/openrank.json
+riscv-config,riscv-software-src/riscv-config,测试与验证,6,3.24,缺月,0.58,0.61,,,0.67,0.54,0.58,,,0.26,,,https://oss.open-digger.cn/github/riscv-software-src/riscv-config/openrank.json
+Wally 架构验证,openhwgroup/cvw-arch-verif,测试与验证,5,43.39,缺月,18.49,14.17,7.19,2.81,,,0.73,,,,,,https://oss.open-digger.cn/github/openhwgroup/cvw-arch-verif/openrank.json
+BOOM,riscv-boom/riscv-boom,处理器核,5,4.92,缺月,1.23,,,,,1.62,0.99,,,0.67,0.41,,https://oss.open-digger.cn/github/riscv-boom/riscv-boom/openrank.json
+PULPissimo,pulp-platform/pulpissimo,片上系统,5,3.4,缺月,1.56,,,,0.55,0.29,0.62,0.38,,,,,https://oss.open-digger.cn/github/pulp-platform/pulpissimo/openrank.json
+CV32E40P,openhwgroup/cv32e40p,处理器核,5,2.65,缺月,0.81,,0.56,,,0.41,,0.44,0.43,,,,https://oss.open-digger.cn/github/openhwgroup/cv32e40p/openrank.json
+P 扩展草案,riscv/riscv-p-spec,规范与接口,4,15.71,缺月,,,,,,,,1.97,6.48,4.28,2.98,,https://oss.open-digger.cn/github/riscv/riscv-p-spec/openrank.json
+K 形式语义,runtimeverification/riscv-semantics,模型与模拟器,4,8.63,缺月,4.96,1.93,,0.86,,,0.88,,,,,,https://oss.open-digger.cn/github/runtimeverification/riscv-semantics/openrank.json
+果壳 NutShell,OSCPU/NutShell,处理器核,4,4.14,缺月,0.55,,0.68,,1.13,1.78,,,,,,,https://oss.open-digger.cn/github/OSCPU/NutShell/openrank.json
+PLCT 持续集成,plctlab/riscv-ci,构建与协作设施,3,14.04,缺月,1.67,6.99,5.38,,,,,,,,,,https://oss.open-digger.cn/github/plctlab/riscv-ci/openrank.json
+SBI 规范,riscv-non-isa/riscv-sbi-doc,规范与接口,3,5.51,缺月,2.19,,1.95,,,,,,1.37,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-sbi-doc/openrank.json
+riscv-pk,riscv-software-src/riscv-pk,固件与启动,3,1.79,缺月,0.61,0.76,,,,0.42,,,,,,,https://oss.open-digger.cn/github/riscv-software-src/riscv-pk/openrank.json
+SERV,olofk/serv,处理器核,3,1.71,缺月,0.65,,,,0.44,0.62,,,,,,,https://oss.open-digger.cn/github/olofk/serv/openrank.json
+Nuclei SDK,Nuclei-Software/nuclei-sdk,板卡与开发套件,2,4.21,缺月,,1.86,,,,2.35,,,,,,,https://oss.open-digger.cn/github/Nuclei-Software/nuclei-sdk/openrank.json
+riscv-formal,YosysHQ/riscv-formal,测试与验证,2,3.84,缺月,0.74,,3.1,,,,,,,,,,https://oss.open-digger.cn/github/YosysHQ/riscv-formal/openrank.json
+Salus,rivosinc/salus,内核与虚拟化,2,2.83,缺月,,1.95,0.88,,,,,,,,,,https://oss.open-digger.cn/github/rivosinc/salus/openrank.json
+PicoRV32,YosysHQ/picorv32,处理器核,2,1.41,缺月,,,0.34,1.07,,,,,,,,,https://oss.open-digger.cn/github/YosysHQ/picorv32/openrank.json
+DarkRISCV,darklife/darkriscv,处理器核,1,3.52,缺月,3.52,,,,,,,,,,,,https://oss.open-digger.cn/github/darklife/darkriscv/openrank.json
+CV32E40S,openhwgroup/cv32e40s,处理器核,1,0.47,缺月,,,0.47,,,,,,,,,,https://oss.open-digger.cn/github/openhwgroup/cv32e40s/openrank.json
+Dromajo,chipsalliance/dromajo,模型与模拟器,1,0.47,缺月,,,,0.47,,,,,,,,,https://oss.open-digger.cn/github/chipsalliance/dromajo/openrank.json
+RISE 测试节点,riseproject-dev/riscv-runner-app,构建与协作设施,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riseproject-dev/riscv-runner-app/openrank.json
+玄铁 C910,XUANTIE-RV/openc910,处理器核,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/XUANTIE-RV/openc910/openrank.json
+玄铁 C906,XUANTIE-RV/openc906,处理器核,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/XUANTIE-RV/openc906/openrank.json
+玄铁 E902,XUANTIE-RV/opene902,处理器核,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/XUANTIE-RV/opene902/openrank.json
+RISC-V UEFI,riscv-non-isa/riscv-uefi,规范与接口,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-uefi/openrank.json
+RISC-V ACPI,riscv-non-isa/riscv-acpi,规范与接口,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riscv-non-isa/riscv-acpi/openrank.json
+Snitch,pulp-platform/snitch,处理器核,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/pulp-platform/snitch/openrank.json
+riscv-isac,riscv-software-src/riscv-isac,测试与验证,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riscv-software-src/riscv-isac/openrank.json
+riscv-ctg,riscv-software-src/riscv-ctg,测试与验证,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riscv-software-src/riscv-ctg/openrank.json
+Freedom E SDK,sifive/freedom-e-sdk,板卡与开发套件,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/sifive/freedom-e-sdk/openrank.json
+NMSIS,Nuclei-Software/NMSIS,语言与基础库,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/Nuclei-Software/NMSIS/openrank.json
+Andes libvec,andestech/libvec,语言与基础库,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/andestech/libvec/openrank.json
+蜂鸟 E203,riscv-mcu/e203_hbirdv2,处理器核,0,,未获公开数列,,,,,,,,,,,,,https://oss.open-digger.cn/github/riscv-mcu/e203_hbirdv2/openrank.json

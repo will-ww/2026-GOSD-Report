@@ -1,0 +1,94 @@
+﻿项目,仓库,GitHub ID,对应或核对过的产品,主期热度月数,主期协作月数,处理,边界说明,仓库链接
+Elasticsearch,elastic/elasticsearch,507775,Elasticsearch,12,12,入图,,https://github.com/elastic/elasticsearch
+ClickHouse,ClickHouse/ClickHouse,60246359,ClickHouse,12,12,入图,,https://github.com/ClickHouse/ClickHouse
+YDB,ydb-platform/ydb,456549280,YDB,12,12,入图,,https://github.com/ydb-platform/ydb
+Apache Doris,apache/doris,99919302,Apache Doris,12,12,入图,,https://github.com/apache/doris
+CockroachDB,cockroachdb/cockroach,16563587,CockroachDB,12,12,入图,,https://github.com/cockroachdb/cockroach
+Apache Spark,apache/spark,17165658,Apache Spark (SQL),12,12,产品与仓库范围不同,热度对应 Spark SQL 模块，协作分覆盖整个 Spark 仓库,https://github.com/apache/spark
+StarRocks,StarRocks/starrocks,402945349,StarRocks,12,12,入图,,https://github.com/StarRocks/starrocks
+ScyllaDB,scylladb/scylladb,28449431,ScyllaDB,12,12,入图,,https://github.com/scylladb/scylladb
+Trino,trinodb/trino,166515022,Trino,12,12,入图,,https://github.com/trinodb/trino
+TiDB,pingcap/tidb,41986369,TiDB,12,12,入图,,https://github.com/pingcap/tidb
+DataFusion,apache/datafusion,358917318,,0,12,归档内未匹配独立产品,,https://github.com/apache/datafusion
+Grafana Mimir,grafana/mimir,385634291,,0,12,归档内未匹配独立产品,,https://github.com/grafana/mimir
+Milvus,milvus-io/milvus,208728772,Milvus,12,12,入图,,https://github.com/milvus-io/milvus
+YugabyteDB,yugabyte/yugabyte-db,105944401,YugabyteDB,12,12,入图,,https://github.com/yugabyte/yugabyte-db
+Prometheus,prometheus/prometheus,6838921,Prometheus,12,12,入图,,https://github.com/prometheus/prometheus
+Apache Pinot,apache/pinot,19961085,Apache Pinot,12,12,入图,,https://github.com/apache/pinot
+OpenSearch,opensearch-project/OpenSearch,334274271,OpenSearch,12,12,入图,,https://github.com/opensearch-project/OpenSearch
+Velox,facebookincubator/velox,388946490,,0,12,归档内未匹配独立产品,,https://github.com/facebookincubator/velox
+DuckDB,duckdb/duckdb,138754790,DuckDB,12,12,入图,,https://github.com/duckdb/duckdb
+PrestoDB,prestodb/presto,5349565,Presto,12,12,入图,,https://github.com/prestodb/presto
+TDengine,taosdata/TDengine,196353673,TDengine,12,11,月值不全,,https://github.com/taosdata/TDengine
+MariaDB,MariaDB/server,19816070,MariaDB,12,12,入图,,https://github.com/MariaDB/server
+RisingWave,risingwavelabs/risingwave,453068084,RisingWave,12,12,入图,,https://github.com/risingwavelabs/risingwave
+Apache Lucene,apache/lucene,341631350,,0,12,归档内未匹配独立产品,,https://github.com/apache/lucene
+WiredTiger,wiredtiger/wiredtiger,2944302,,0,12,归档内未匹配独立产品,,https://github.com/wiredtiger/wiredtiger
+VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,150954997,VictoriaMetrics,12,12,入图,,https://github.com/VictoriaMetrics/VictoriaMetrics
+Apache HBase,apache/hbase,20089857,Apache HBase,12,12,入图,,https://github.com/apache/hbase
+CUBRID,CUBRID/cubrid,52080367,Cubrid,12,12,入图,,https://github.com/CUBRID/cubrid
+Apache Flink,apache/flink,20587599,Apache Flink,12,12,入图,,https://github.com/apache/flink
+etcd,etcd-io/etcd,11225014,etcd,12,12,入图,,https://github.com/etcd-io/etcd
+Valkey,valkey-io/valkey,775743011,Valkey,12,12,入图,,https://github.com/valkey-io/valkey
+Apache Ignite 3,apache/ignite-3,315377678,Apache Ignite,12,10,产品与仓库范围不同,同一产品热度覆盖两代独立仓库，该版本主期协作记录也缺月,https://github.com/apache/ignite-3
+SpacetimeDB,clockworklabs/SpacetimeDB,654870350,,0,12,归档内未匹配独立产品,,https://github.com/clockworklabs/SpacetimeDB
+Venice,linkedin/venice,349172057,,0,12,归档内未匹配独立产品,,https://github.com/linkedin/venice
+Delta Lake,delta-io/delta,182849188,,0,12,归档内未匹配独立产品,,https://github.com/delta-io/delta
+Weaviate,weaviate/weaviate,55072677,Weaviate,12,12,入图,,https://github.com/weaviate/weaviate
+Qdrant,qdrant/qdrant,268163609,Qdrant,12,12,入图,,https://github.com/qdrant/qdrant
+Chroma,chroma-core/chroma,546206616,Chroma,12,12,入图,,https://github.com/chroma-core/chroma
+RavenDB,ravendb/ravendb,542714,RavenDB,12,12,入图,,https://github.com/ravendb/ravendb
+TimescaleDB,timescale/timescaledb,84240850,TimescaleDB,12,12,入图,,https://github.com/timescale/timescaledb
+Apache IoTDB,apache/iotdb,158975124,Apache IoTDB,12,12,入图,,https://github.com/apache/iotdb
+Apache Hive,apache/hive,206444,Apache Hive,12,12,入图,,https://github.com/apache/hive
+RocksDB,facebook/rocksdb,6934395,RocksDB,12,12,入图,,https://github.com/facebook/rocksdb
+QuestDB,questdb/questdb,19257422,QuestDB,12,12,入图,,https://github.com/questdb/questdb
+Apache Druid,apache/druid,6358188,Apache Druid,12,12,入图,,https://github.com/apache/druid
+DragonflyDB,dragonflydb/dragonfly,437245741,Dragonfly,12,12,入图,,https://github.com/dragonflydb/dragonfly
+Tarantool,tarantool/tarantool,911980,Tarantool,12,12,入图,,https://github.com/tarantool/tarantool
+Vespa,vespa-engine/vespa,60377070,Vespa,12,12,入图,,https://github.com/vespa-engine/vespa
+GreptimeDB,GreptimeTeam/greptimedb,480217156,GreptimeDB,12,12,入图,,https://github.com/GreptimeTeam/greptimedb
+Apache Cassandra,apache/cassandra,206424,Apache Cassandra,12,12,入图,,https://github.com/apache/cassandra
+ShardingSphere,apache/shardingsphere,49876476,,0,12,归档内未匹配独立产品,,https://github.com/apache/shardingsphere
+Vitess,vitessio/vitess,11008207,Vitess,12,12,入图,,https://github.com/vitessio/vitess
+ArangoDB,arangodb/arangodb,2649214,Arango,12,12,入图,,https://github.com/arangodb/arangodb
+Redis,redis/redis,156018,Redis,12,12,入图,,https://github.com/redis/redis
+MatrixOne,matrixorigin/matrixone,339993112,MatrixOne,12,12,入图,,https://github.com/matrixorigin/matrixone
+Manticore Search,manticoresoftware/manticoresearch,95614931,Manticore Search,12,12,入图,,https://github.com/manticoresoftware/manticoresearch
+Comdb2,bloomberg/comdb2,91593042,Comdb2,12,12,入图,,https://github.com/bloomberg/comdb2
+Databend,databendlabs/databend,302827809,Databend,12,12,入图,,https://github.com/databendlabs/databend
+SurrealDB,surrealdb/surrealdb,436658287,SurrealDB,12,12,入图,,https://github.com/surrealdb/surrealdb
+Apache Ignite,apache/ignite,31006158,Apache Ignite,12,12,产品与仓库范围不同,一个产品热度条目覆盖两代独立仓库，无法逐版本拆分,https://github.com/apache/ignite
+DataFusion Comet,apache/datafusion-comet,743651128,,0,12,归档内未匹配独立产品,,https://github.com/apache/datafusion-comet
+Memgraph,memgraph/memgraph,297302063,Memgraph,12,12,入图,,https://github.com/memgraph/memgraph
+InfluxDB,influxdata/influxdb,13124802,InfluxDB,12,12,入图,,https://github.com/influxdata/influxdb
+FoundationDB,apple/foundationdb,114187903,FoundationDB,12,12,入图,,https://github.com/apple/foundationdb
+CrateDB,crate/crate,9342529,CrateDB,12,12,入图,,https://github.com/crate/crate
+ParadeDB,paradedb/paradedb,660776503,,0,12,归档内未匹配独立产品,,https://github.com/paradedb/paradedb
+ArcticDB,man-group/ArcticDB,564689243,,0,12,归档内未匹配独立产品,,https://github.com/man-group/ArcticDB
+Garnet,microsoft/garnet,681372871,,0,12,归档内未匹配独立产品,,https://github.com/microsoft/garnet
+Elasticsearch Spec,elastic/elasticsearch-specification,52318322,Elasticsearch,12,11,产品与仓库范围不同,接口规范与核心引擎属不同仓库，产品热度已与引擎对应,https://github.com/elastic/elasticsearch-specification
+Firebird,FirebirdSQL/firebird,54005538,Firebird,12,12,入图,,https://github.com/FirebirdSQL/firebird
+Dolt,dolthub/dolt,198683574,Dolt,12,12,入图,,https://github.com/dolthub/dolt
+Infinispan,infinispan/infinispan,1050944,Infinispan,12,12,入图,,https://github.com/infinispan/infinispan
+TigerBeetle,tigerbeetle/tigerbeetle,254418044,,0,12,归档内未匹配独立产品,,https://github.com/tigerbeetle/tigerbeetle
+SlateDB,slatedb/slatedb,777912773,,0,12,归档内未匹配独立产品,,https://github.com/slatedb/slatedb
+DataFusion SQL Parser,apache/datafusion-sqlparser-rs,120538653,,0,12,归档内未匹配独立产品,,https://github.com/apache/datafusion-sqlparser-rs
+Meilisearch,meilisearch/meilisearch,130688011,Meilisearch,12,12,入图,,https://github.com/meilisearch/meilisearch
+TiKV,tikv/tikv,48833910,,0,12,归档内未匹配独立产品,,https://github.com/tikv/tikv
+Neon,neondatabase/neon,351806852,,0,12,归档内未匹配独立产品,,https://github.com/neondatabase/neon
+SpiceDB,authzed/spicedb,396856161,,0,12,归档内未匹配独立产品,,https://github.com/authzed/spicedb
+H2,h2database/h2database,33745913,H2,12,11,月值不全,,https://github.com/h2database/h2database
+Apache Cloudberry,apache/cloudberry,644742603,,0,12,归档内未匹配独立产品,,https://github.com/apache/cloudberry
+LanceDB,lancedb/lancedb,607441698,,0,12,归档内未匹配独立产品,,https://github.com/lancedb/lancedb
+Apache Accumulo,apache/accumulo,2524488,Apache Accumulo,12,12,入图,,https://github.com/apache/accumulo
+Typesense,typesense/typesense,79317191,Typesense,12,11,月值不全,,https://github.com/typesense/typesense
+Citus,citusdata/citus,50874442,Citus,12,12,入图,,https://github.com/citusdata/citus
+DefraDB,sourcenetwork/defradb,192631273,,0,12,归档内未匹配独立产品,,https://github.com/sourcenetwork/defradb
+Apache Kvrocks,apache/kvrocks,202483348,,0,12,归档内未匹配独立产品,,https://github.com/apache/kvrocks
+KurrentDB,kurrent-io/KurrentDB,5844474,KurrentDB (aka EventStoreDB),12,12,入图,,https://github.com/kurrent-io/KurrentDB
+Apache Phoenix,apache/phoenix,20473418,Apache Phoenix,12,12,入图,,https://github.com/apache/phoenix
+YTsaurus,ytsaurus/ytsaurus,574588439,YTsaurus,12,12,入图,,https://github.com/ytsaurus/ytsaurus
+Apache Sedona,apache/sedona,34533675,Apache Sedona,12,12,入图,,https://github.com/apache/sedona
+Kuzu,kuzudb/kuzu,298763623,Kuzu,12,4,月值不全,,https://github.com/kuzudb/kuzu
+Gel,geldata/gel,95817032,,0,8,归档内未匹配独立产品,,https://github.com/geldata/gel

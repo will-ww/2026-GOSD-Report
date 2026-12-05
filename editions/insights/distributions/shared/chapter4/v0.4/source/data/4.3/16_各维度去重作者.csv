@@ -1,0 +1,2912 @@
+﻿范围,范围标签,地域,作者数
+all,all,Andorra,1
+all,all,Antarctica,1
+all,all,Argentina,6
+all,all,Armenia,1
+all,all,Australia,65
+all,all,Austria,16
+all,all,Bangladesh,7
+all,all,Belgium,14
+all,all,Benin,2
+all,all,Bolivia Plurinational State of,1
+all,all,Brazil,34
+all,all,Bulgaria,5
+all,all,Cameroon,1
+all,all,Canada,86
+all,all,Chile,3
+all,all,China,292
+all,all,Colombia,7
+all,all,Congo the Democratic Republic of the,1
+all,all,Costa Rica,3
+all,all,Côte Divoire,1
+all,all,Croatia,2
+all,all,Cyprus,2
+all,all,Czech Republic,58
+all,all,Denmark,25
+all,all,Dominican Republic,2
+all,all,Egypt,8
+all,all,Estonia,4
+all,all,Finland,27
+all,all,France,116
+all,all,Georgia,2
+all,all,Germany,268
+all,all,Greece,5
+all,all,Hungary,16
+all,all,India,261
+all,all,Indonesia,8
+all,all,Iran Islamic Republic of,9
+all,all,Ireland,7
+all,all,Israel,39
+all,all,Italy,33
+all,all,Japan,66
+all,all,Kenya,1
+all,all,Korea Republic of,28
+all,all,Latvia,3
+all,all,Lithuania,4
+all,all,Luxembourg,1
+all,all,Madagascar,1
+all,all,Malaysia,2
+all,all,Malta,1
+all,all,Mauritius,3
+all,all,Mexico,10
+all,all,Moldova Republic of,1
+all,all,Morocco,1
+all,all,Nepal,2
+all,all,Netherlands,62
+all,all,New Zealand,9
+all,all,Nicaragua,36
+all,all,Nigeria,7
+all,all,Northern Mariana Islands,1
+all,all,Norway,23
+all,all,Pakistan,2
+all,all,Philippines,3
+all,all,Poland,44
+all,all,Portugal,14
+all,all,Romania,13
+all,all,Russian Federation,34
+all,all,Saudi Arabia,1
+all,all,Senegal,1
+all,all,Serbia,4
+all,all,Serbia and Montenegro,2
+all,all,Singapore,6
+all,all,Slovakia,5
+all,all,Slovenia,1
+all,all,South Africa,13
+all,all,Spain,85
+all,all,Sri Lanka,22
+all,all,Sweden,60
+all,all,Switzerland,69
+all,all,Syrian Arab Republic,1
+all,all,Tanzania United Republic of,1
+all,all,Thailand,2
+all,all,Turkey,18
+all,all,Uganda,1
+all,all,Ukraine,19
+all,all,United Arab Emirates,1
+all,all,United Kingdom,171
+all,all,United States,844
+all,all,Unlocated,8835
+all,all,Uruguay,2
+all,all,Venezuela Bolivarian Republic of,1
+all,all,Viet Nam,12
+category,C01,Argentina,1
+category,C01,Australia,12
+category,C01,Austria,2
+category,C01,Bangladesh,2
+category,C01,Belgium,4
+category,C01,Brazil,6
+category,C01,Canada,10
+category,C01,Chile,1
+category,C01,China,25
+category,C01,Colombia,1
+category,C01,Cyprus,1
+category,C01,Czech Republic,14
+category,C01,Denmark,7
+category,C01,Dominican Republic,1
+category,C01,Egypt,2
+category,C01,Finland,3
+category,C01,France,19
+category,C01,Georgia,1
+category,C01,Germany,28
+category,C01,Greece,1
+category,C01,Hungary,1
+category,C01,India,34
+category,C01,Iran Islamic Republic of,3
+category,C01,Ireland,1
+category,C01,Israel,5
+category,C01,Italy,1
+category,C01,Japan,5
+category,C01,Korea Republic of,1
+category,C01,Malaysia,2
+category,C01,Mexico,2
+category,C01,Morocco,1
+category,C01,Nepal,1
+category,C01,Netherlands,6
+category,C01,Nicaragua,2
+category,C01,Norway,1
+category,C01,Poland,8
+category,C01,Portugal,6
+category,C01,Romania,1
+category,C01,Russian Federation,7
+category,C01,South Africa,2
+category,C01,Spain,21
+category,C01,Sweden,19
+category,C01,Switzerland,4
+category,C01,Turkey,1
+category,C01,Ukraine,4
+category,C01,United Kingdom,27
+category,C01,United States,103
+category,C01,Unlocated,1037
+category,C01,Viet Nam,1
+category,C02,Australia,8
+category,C02,Austria,1
+category,C02,Bangladesh,3
+category,C02,Belgium,3
+category,C02,Brazil,3
+category,C02,Canada,10
+category,C02,China,14
+category,C02,Colombia,1
+category,C02,Czech Republic,2
+category,C02,Denmark,1
+category,C02,Egypt,2
+category,C02,Finland,3
+category,C02,France,10
+category,C02,Germany,18
+category,C02,Greece,2
+category,C02,Hungary,2
+category,C02,India,21
+category,C02,Indonesia,1
+category,C02,Ireland,1
+category,C02,Israel,5
+category,C02,Italy,1
+category,C02,Japan,7
+category,C02,Korea Republic of,5
+category,C02,Mexico,2
+category,C02,Netherlands,5
+category,C02,New Zealand,1
+category,C02,Nicaragua,2
+category,C02,Norway,2
+category,C02,Poland,1
+category,C02,Portugal,3
+category,C02,Romania,2
+category,C02,Russian Federation,4
+category,C02,Serbia,1
+category,C02,South Africa,1
+category,C02,Spain,8
+category,C02,Sri Lanka,21
+category,C02,Sweden,11
+category,C02,Switzerland,9
+category,C02,Turkey,3
+category,C02,Ukraine,2
+category,C02,United Kingdom,10
+category,C02,United States,52
+category,C02,Unlocated,654
+category,C03,Argentina,1
+category,C03,Australia,1
+category,C03,Austria,1
+category,C03,Brazil,2
+category,C03,Canada,3
+category,C03,China,20
+category,C03,Croatia,1
+category,C03,Estonia,1
+category,C03,Finland,1
+category,C03,France,5
+category,C03,Germany,11
+category,C03,Hungary,1
+category,C03,India,8
+category,C03,Italy,7
+category,C03,Japan,3
+category,C03,Mexico,1
+category,C03,Netherlands,7
+category,C03,New Zealand,1
+category,C03,Nicaragua,6
+category,C03,Norway,2
+category,C03,Poland,1
+category,C03,Portugal,1
+category,C03,Russian Federation,1
+category,C03,Serbia and Montenegro,1
+category,C03,Spain,2
+category,C03,Sweden,1
+category,C03,Ukraine,1
+category,C03,United Kingdom,2
+category,C03,United States,30
+category,C03,Unlocated,311
+category,C04,Austria,1
+category,C04,Bangladesh,1
+category,C04,Brazil,2
+category,C04,Canada,1
+category,C04,China,1
+category,C04,Czech Republic,2
+category,C04,Denmark,1
+category,C04,France,4
+category,C04,Germany,5
+category,C04,India,7
+category,C04,Israel,2
+category,C04,Italy,1
+category,C04,Japan,1
+category,C04,Lithuania,1
+category,C04,Malta,1
+category,C04,Netherlands,1
+category,C04,Nicaragua,1
+category,C04,Norway,1
+category,C04,Poland,1
+category,C04,Russian Federation,1
+category,C04,Serbia and Montenegro,1
+category,C04,Spain,4
+category,C04,Sweden,1
+category,C04,United Kingdom,7
+category,C04,United States,15
+category,C04,Unlocated,145
+category,C05,Argentina,1
+category,C05,Australia,2
+category,C05,Austria,1
+category,C05,Bangladesh,1
+category,C05,Belgium,2
+category,C05,Brazil,3
+category,C05,Bulgaria,4
+category,C05,Canada,14
+category,C05,China,105
+category,C05,Colombia,2
+category,C05,Czech Republic,12
+category,C05,Denmark,2
+category,C05,Egypt,4
+category,C05,Finland,8
+category,C05,France,15
+category,C05,Georgia,1
+category,C05,Germany,46
+category,C05,Greece,2
+category,C05,Hungary,1
+category,C05,India,64
+category,C05,Indonesia,1
+category,C05,Iran Islamic Republic of,3
+category,C05,Ireland,1
+category,C05,Israel,13
+category,C05,Italy,6
+category,C05,Japan,24
+category,C05,Korea Republic of,4
+category,C05,Latvia,2
+category,C05,Madagascar,1
+category,C05,Mauritius,1
+category,C05,Mexico,2
+category,C05,Nepal,1
+category,C05,Netherlands,6
+category,C05,New Zealand,3
+category,C05,Nicaragua,11
+category,C05,Nigeria,1
+category,C05,Norway,2
+category,C05,Pakistan,1
+category,C05,Poland,13
+category,C05,Romania,1
+category,C05,Russian Federation,6
+category,C05,Serbia,3
+category,C05,Singapore,2
+category,C05,Slovakia,1
+category,C05,South Africa,3
+category,C05,Spain,11
+category,C05,Sweden,6
+category,C05,Switzerland,8
+category,C05,Thailand,1
+category,C05,Turkey,5
+category,C05,Ukraine,2
+category,C05,United Arab Emirates,1
+category,C05,United Kingdom,31
+category,C05,United States,176
+category,C05,Unlocated,1697
+category,C05,Viet Nam,4
+category,C06,Australia,3
+category,C06,Canada,1
+category,C06,China,8
+category,C06,Congo the Democratic Republic of the,1
+category,C06,Costa Rica,1
+category,C06,Czech Republic,4
+category,C06,Denmark,1
+category,C06,Finland,2
+category,C06,France,5
+category,C06,Germany,6
+category,C06,India,11
+category,C06,Iran Islamic Republic of,1
+category,C06,Italy,2
+category,C06,Netherlands,3
+category,C06,New Zealand,2
+category,C06,Nicaragua,1
+category,C06,Nigeria,1
+category,C06,Poland,1
+category,C06,Portugal,1
+category,C06,Russian Federation,2
+category,C06,Slovakia,1
+category,C06,South Africa,1
+category,C06,Spain,2
+category,C06,Switzerland,3
+category,C06,Syrian Arab Republic,1
+category,C06,Ukraine,1
+category,C06,United Kingdom,1
+category,C06,United States,27
+category,C06,Unlocated,191
+category,C06,Viet Nam,1
+category,C07,Australia,2
+category,C07,Brazil,1
+category,C07,Canada,1
+category,C07,China,33
+category,C07,Czech Republic,1
+category,C07,Egypt,1
+category,C07,France,2
+category,C07,Germany,2
+category,C07,India,8
+category,C07,Ireland,1
+category,C07,Israel,1
+category,C07,Netherlands,1
+category,C07,Nicaragua,6
+category,C07,Poland,1
+category,C07,Spain,4
+category,C07,Sri Lanka,1
+category,C07,Ukraine,1
+category,C07,United Kingdom,9
+category,C07,United States,18
+category,C07,Unlocated,204
+category,C08,Argentina,1
+category,C08,Australia,3
+category,C08,Austria,1
+category,C08,Benin,2
+category,C08,Brazil,2
+category,C08,Canada,5
+category,C08,China,6
+category,C08,Czech Republic,1
+category,C08,Denmark,1
+category,C08,Egypt,1
+category,C08,Finland,2
+category,C08,France,6
+category,C08,Germany,6
+category,C08,India,14
+category,C08,Ireland,1
+category,C08,Israel,1
+category,C08,Italy,1
+category,C08,Japan,3
+category,C08,Korea Republic of,3
+category,C08,Nicaragua,1
+category,C08,Poland,3
+category,C08,Russian Federation,2
+category,C08,Singapore,1
+category,C08,Spain,3
+category,C08,Sri Lanka,1
+category,C08,Sweden,4
+category,C08,Switzerland,1
+category,C08,United Kingdom,9
+category,C08,United States,47
+category,C08,Unlocated,308
+category,C09,Australia,4
+category,C09,Belgium,1
+category,C09,Brazil,1
+category,C09,Bulgaria,1
+category,C09,Canada,3
+category,C09,Chile,1
+category,C09,China,16
+category,C09,Colombia,1
+category,C09,Czech Republic,1
+category,C09,Denmark,1
+category,C09,France,2
+category,C09,Germany,8
+category,C09,India,15
+category,C09,Indonesia,1
+category,C09,Ireland,1
+category,C09,Israel,1
+category,C09,Japan,1
+category,C09,Korea Republic of,4
+category,C09,Malaysia,1
+category,C09,Netherlands,2
+category,C09,New Zealand,1
+category,C09,Nicaragua,1
+category,C09,Norway,4
+category,C09,Poland,5
+category,C09,Romania,1
+category,C09,Russian Federation,1
+category,C09,Slovakia,1
+category,C09,Spain,2
+category,C09,United Kingdom,6
+category,C09,United States,33
+category,C09,Unlocated,245
+category,C09,Venezuela Bolivarian Republic of,1
+category,C09,Viet Nam,1
+category,C10,Canada,3
+category,C10,China,1
+category,C10,France,2
+category,C10,Germany,1
+category,C10,India,2
+category,C10,Netherlands,1
+category,C10,Singapore,1
+category,C10,Sweden,2
+category,C10,United Kingdom,1
+category,C10,United States,24
+category,C10,Unlocated,157
+category,C11,Australia,3
+category,C11,Austria,1
+category,C11,Bangladesh,1
+category,C11,Brazil,1
+category,C11,Canada,10
+category,C11,Chile,1
+category,C11,China,28
+category,C11,Colombia,2
+category,C11,Czech Republic,4
+category,C11,Finland,3
+category,C11,France,15
+category,C11,Germany,20
+category,C11,Greece,1
+category,C11,Hungary,1
+category,C11,India,27
+category,C11,Indonesia,1
+category,C11,Ireland,1
+category,C11,Italy,5
+category,C11,Japan,10
+category,C11,Korea Republic of,1
+category,C11,Malaysia,1
+category,C11,Mauritius,1
+category,C11,Mexico,1
+category,C11,Netherlands,6
+category,C11,Nicaragua,2
+category,C11,Nigeria,1
+category,C11,Philippines,1
+category,C11,Poland,2
+category,C11,Portugal,1
+category,C11,Romania,1
+category,C11,Russian Federation,5
+category,C11,Spain,5
+category,C11,Sweden,4
+category,C11,Switzerland,4
+category,C11,Turkey,1
+category,C11,Uganda,1
+category,C11,Ukraine,2
+category,C11,United Kingdom,13
+category,C11,United States,80
+category,C11,Unlocated,631
+category,C11,Viet Nam,1
+category,C12,Andorra,1
+category,C12,Australia,5
+category,C12,Austria,2
+category,C12,Belgium,1
+category,C12,Brazil,2
+category,C12,Canada,3
+category,C12,China,28
+category,C12,Costa Rica,1
+category,C12,Croatia,1
+category,C12,Czech Republic,3
+category,C12,Finland,1
+category,C12,France,6
+category,C12,Germany,23
+category,C12,India,13
+category,C12,Indonesia,2
+category,C12,Iran Islamic Republic of,1
+category,C12,Ireland,1
+category,C12,Italy,5
+category,C12,Japan,4
+category,C12,Korea Republic of,2
+category,C12,Netherlands,2
+category,C12,New Zealand,1
+category,C12,Nicaragua,2
+category,C12,Nigeria,2
+category,C12,Norway,1
+category,C12,Poland,2
+category,C12,Romania,2
+category,C12,Russian Federation,3
+category,C12,Serbia,1
+category,C12,Spain,5
+category,C12,Sri Lanka,1
+category,C12,Sweden,3
+category,C12,Switzerland,16
+category,C12,Turkey,3
+category,C12,Ukraine,1
+category,C12,United Kingdom,10
+category,C12,United States,52
+category,C12,Unlocated,513
+category,C12,Viet Nam,2
+category,C13,Antarctica,1
+category,C13,Armenia,1
+category,C13,Australia,1
+category,C13,Austria,1
+category,C13,Belgium,1
+category,C13,China,10
+category,C13,Czech Republic,1
+category,C13,Denmark,1
+category,C13,Finland,3
+category,C13,France,3
+category,C13,Germany,7
+category,C13,India,16
+category,C13,Iran Islamic Republic of,1
+category,C13,Japan,1
+category,C13,Korea Republic of,3
+category,C13,Netherlands,3
+category,C13,Nicaragua,1
+category,C13,Nigeria,1
+category,C13,Russian Federation,2
+category,C13,Singapore,1
+category,C13,Spain,4
+category,C13,Sweden,1
+category,C13,Switzerland,5
+category,C13,Ukraine,1
+category,C13,United Kingdom,4
+category,C13,United States,27
+category,C13,Unlocated,193
+category,C14,Australia,8
+category,C14,Bangladesh,1
+category,C14,Belgium,2
+category,C14,Brazil,2
+category,C14,Canada,9
+category,C14,Chile,1
+category,C14,China,12
+category,C14,Costa Rica,1
+category,C14,Czech Republic,5
+category,C14,Denmark,7
+category,C14,Dominican Republic,1
+category,C14,Finland,10
+category,C14,France,8
+category,C14,Germany,18
+category,C14,Hungary,2
+category,C14,India,34
+category,C14,Indonesia,3
+category,C14,Iran Islamic Republic of,1
+category,C14,Israel,2
+category,C14,Italy,1
+category,C14,Japan,8
+category,C14,Kenya,1
+category,C14,Korea Republic of,4
+category,C14,Lithuania,1
+category,C14,Mexico,2
+category,C14,Moldova Republic of,1
+category,C14,Netherlands,7
+category,C14,New Zealand,2
+category,C14,Nicaragua,2
+category,C14,Nigeria,1
+category,C14,Norway,2
+category,C14,Portugal,2
+category,C14,Romania,2
+category,C14,South Africa,4
+category,C14,Spain,8
+category,C14,Sweden,2
+category,C14,Switzerland,6
+category,C14,Turkey,4
+category,C14,Ukraine,4
+category,C14,United Kingdom,15
+category,C14,United States,65
+category,C14,Unlocated,1205
+category,C14,Uruguay,1
+category,C14,Viet Nam,1
+category,C15,Brazil,1
+category,C15,Germany,3
+category,C15,India,2
+category,C15,Italy,1
+category,C15,Netherlands,1
+category,C15,Norway,1
+category,C15,Romania,1
+category,C15,Spain,3
+category,C15,United Kingdom,5
+category,C15,United States,9
+category,C15,Unlocated,81
+category,C16,Argentina,2
+category,C16,Australia,10
+category,C16,Austria,2
+category,C16,Belgium,4
+category,C16,Brazil,8
+category,C16,Cameroon,1
+category,C16,Canada,9
+category,C16,China,11
+category,C16,Czech Republic,11
+category,C16,Denmark,5
+category,C16,Egypt,3
+category,C16,Estonia,2
+category,C16,Finland,5
+category,C16,France,31
+category,C16,Germany,52
+category,C16,Hungary,5
+category,C16,India,32
+category,C16,Iran Islamic Republic of,1
+category,C16,Israel,6
+category,C16,Italy,3
+category,C16,Japan,7
+category,C16,Korea Republic of,1
+category,C16,Latvia,2
+category,C16,Luxembourg,1
+category,C16,Mexico,2
+category,C16,Nepal,1
+category,C16,Netherlands,11
+category,C16,Nicaragua,2
+category,C16,Norway,7
+category,C16,Pakistan,1
+category,C16,Philippines,1
+category,C16,Poland,2
+category,C16,Portugal,2
+category,C16,Russian Federation,4
+category,C16,Saudi Arabia,1
+category,C16,Serbia,1
+category,C16,Slovakia,2
+category,C16,South Africa,1
+category,C16,Spain,12
+category,C16,Sweden,6
+category,C16,Switzerland,19
+category,C16,Thailand,1
+category,C16,Turkey,5
+category,C16,Ukraine,2
+category,C16,United Kingdom,20
+category,C16,United States,88
+category,C16,Unlocated,1257
+category,C16,Uruguay,1
+category,C16,Viet Nam,4
+category,C17,Argentina,1
+category,C17,Australia,3
+category,C17,Canada,1
+category,C17,China,13
+category,C17,France,2
+category,C17,Germany,11
+category,C17,India,6
+category,C17,Italy,1
+category,C17,Malaysia,1
+category,C17,Netherlands,2
+category,C17,Nicaragua,1
+category,C17,Norway,1
+category,C17,Poland,2
+category,C17,Russian Federation,1
+category,C17,South Africa,1
+category,C17,Spain,1
+category,C17,Sweden,1
+category,C17,Switzerland,1
+category,C17,Turkey,1
+category,C17,Ukraine,1
+category,C17,United Kingdom,6
+category,C17,United States,11
+category,C17,Unlocated,210
+category,C18,China,1
+category,C18,Unlocated,2
+category,C19,Brazil,1
+category,C19,Canada,1
+category,C19,Czech Republic,2
+category,C19,Germany,5
+category,C19,India,1
+category,C19,Spain,2
+category,C19,Turkey,1
+category,C19,United States,10
+category,C19,Unlocated,53
+category,C21,Australia,7
+category,C21,Austria,4
+category,C21,Bangladesh,1
+category,C21,Belgium,1
+category,C21,Brazil,3
+category,C21,Canada,8
+category,C21,China,11
+category,C21,Côte Divoire,1
+category,C21,Czech Republic,1
+category,C21,Denmark,1
+category,C21,Egypt,1
+category,C21,Estonia,1
+category,C21,France,13
+category,C21,Germany,45
+category,C21,Hungary,5
+category,C21,India,24
+category,C21,Iran Islamic Republic of,2
+category,C21,Israel,4
+category,C21,Italy,2
+category,C21,Japan,7
+category,C21,Korea Republic of,3
+category,C21,Lithuania,2
+category,C21,Netherlands,3
+category,C21,Nicaragua,2
+category,C21,Northern Mariana Islands,1
+category,C21,Norway,2
+category,C21,Philippines,1
+category,C21,Poland,3
+category,C21,Romania,1
+category,C21,Russian Federation,3
+category,C21,Senegal,1
+category,C21,Spain,15
+category,C21,Sweden,2
+category,C21,Switzerland,6
+category,C21,Tanzania United Republic of,1
+category,C21,Turkey,2
+category,C21,Ukraine,1
+category,C21,United Arab Emirates,1
+category,C21,United Kingdom,15
+category,C21,United States,71
+category,C21,Unlocated,945
+category,C21,Viet Nam,1
+category,C22,Canada,2
+category,C22,Unlocated,5
+category,C23,Germany,2
+category,C23,India,5
+category,C23,Spain,2
+category,C23,Sweden,1
+category,C23,United States,11
+category,C23,Unlocated,65
+category,C24,China,4
+category,C24,Colombia,1
+category,C24,Germany,1
+category,C24,India,10
+category,C24,Indonesia,1
+category,C24,Italy,1
+category,C24,Nicaragua,1
+category,C24,Nigeria,1
+category,C24,Poland,1
+category,C24,Spain,1
+category,C24,United Kingdom,1
+category,C24,United States,4
+category,C24,Unlocated,169
+category,C28,India,3
+category,C28,Poland,1
+category,C28,Unlocated,7
+category,C30,Cyprus,1
+category,C30,France,1
+category,C30,Unlocated,3
+category,C32,Australia,1
+category,C32,Canada,1
+category,C32,Denmark,1
+category,C32,Germany,2
+category,C32,Mauritius,1
+category,C32,Netherlands,1
+category,C32,Romania,1
+category,C32,Slovenia,1
+category,C32,United States,8
+category,C32,Unlocated,7
+category,C33,Romania,1
+category,C33,United States,1
+category,C33,Unlocated,10
+category,C34,Australia,1
+category,C34,Austria,1
+category,C34,Bangladesh,1
+category,C34,Bolivia Plurinational State of,1
+category,C34,Brazil,2
+category,C34,Canada,2
+category,C34,China,16
+category,C34,Denmark,2
+category,C34,Finland,1
+category,C34,France,3
+category,C34,Germany,2
+category,C34,India,15
+category,C34,Israel,5
+category,C34,Korea Republic of,6
+category,C34,Mexico,1
+category,C34,Netherlands,2
+category,C34,Singapore,2
+category,C34,Spain,4
+category,C34,Sweden,1
+category,C34,Switzerland,1
+category,C34,United Kingdom,5
+category,C34,United States,64
+category,C34,Unlocated,225
+module,App Definition and Development,Argentina,2
+module,App Definition and Development,Australia,21
+module,App Definition and Development,Austria,5
+module,App Definition and Development,Bangladesh,5
+module,App Definition and Development,Belgium,6
+module,App Definition and Development,Brazil,12
+module,App Definition and Development,Canada,24
+module,App Definition and Development,Chile,1
+module,App Definition and Development,China,59
+module,App Definition and Development,Colombia,2
+module,App Definition and Development,Croatia,1
+module,App Definition and Development,Cyprus,1
+module,App Definition and Development,Czech Republic,18
+module,App Definition and Development,Denmark,9
+module,App Definition and Development,Dominican Republic,1
+module,App Definition and Development,Egypt,3
+module,App Definition and Development,Estonia,1
+module,App Definition and Development,Finland,7
+module,App Definition and Development,France,35
+module,App Definition and Development,Georgia,1
+module,App Definition and Development,Germany,61
+module,App Definition and Development,Greece,3
+module,App Definition and Development,Hungary,4
+module,App Definition and Development,India,65
+module,App Definition and Development,Indonesia,1
+module,App Definition and Development,Iran Islamic Republic of,3
+module,App Definition and Development,Ireland,2
+module,App Definition and Development,Israel,11
+module,App Definition and Development,Italy,10
+module,App Definition and Development,Japan,16
+module,App Definition and Development,Korea Republic of,6
+module,App Definition and Development,Lithuania,1
+module,App Definition and Development,Malaysia,2
+module,App Definition and Development,Malta,1
+module,App Definition and Development,Mexico,5
+module,App Definition and Development,Morocco,1
+module,App Definition and Development,Nepal,1
+module,App Definition and Development,Netherlands,18
+module,App Definition and Development,New Zealand,2
+module,App Definition and Development,Nicaragua,11
+module,App Definition and Development,Norway,6
+module,App Definition and Development,Poland,11
+module,App Definition and Development,Portugal,10
+module,App Definition and Development,Romania,3
+module,App Definition and Development,Russian Federation,12
+module,App Definition and Development,Serbia,1
+module,App Definition and Development,Serbia and Montenegro,2
+module,App Definition and Development,South Africa,3
+module,App Definition and Development,Spain,31
+module,App Definition and Development,Sri Lanka,21
+module,App Definition and Development,Sweden,32
+module,App Definition and Development,Switzerland,13
+module,App Definition and Development,Turkey,3
+module,App Definition and Development,Ukraine,6
+module,App Definition and Development,United Kingdom,44
+module,App Definition and Development,United States,189
+module,App Definition and Development,Unlocated,2067
+module,App Definition and Development,Viet Nam,1
+module,Inference,Australia,1
+module,Inference,Austria,1
+module,Inference,Bangladesh,1
+module,Inference,Bolivia Plurinational State of,1
+module,Inference,Brazil,2
+module,Inference,Canada,2
+module,Inference,China,16
+module,Inference,Denmark,2
+module,Inference,Finland,1
+module,Inference,France,3
+module,Inference,Germany,2
+module,Inference,India,15
+module,Inference,Israel,5
+module,Inference,Korea Republic of,6
+module,Inference,Mexico,1
+module,Inference,Netherlands,2
+module,Inference,Singapore,2
+module,Inference,Spain,4
+module,Inference,Sweden,1
+module,Inference,Switzerland,1
+module,Inference,United Kingdom,5
+module,Inference,United States,64
+module,Inference,Unlocated,225
+module,Observability and Analysis,Australia,7
+module,Observability and Analysis,Austria,4
+module,Observability and Analysis,Bangladesh,1
+module,Observability and Analysis,Belgium,1
+module,Observability and Analysis,Brazil,3
+module,Observability and Analysis,Canada,10
+module,Observability and Analysis,China,15
+module,Observability and Analysis,Colombia,1
+module,Observability and Analysis,Côte Divoire,1
+module,Observability and Analysis,Czech Republic,1
+module,Observability and Analysis,Denmark,1
+module,Observability and Analysis,Egypt,1
+module,Observability and Analysis,Estonia,1
+module,Observability and Analysis,France,13
+module,Observability and Analysis,Germany,48
+module,Observability and Analysis,Hungary,5
+module,Observability and Analysis,India,38
+module,Observability and Analysis,Indonesia,1
+module,Observability and Analysis,Iran Islamic Republic of,2
+module,Observability and Analysis,Israel,4
+module,Observability and Analysis,Italy,3
+module,Observability and Analysis,Japan,7
+module,Observability and Analysis,Korea Republic of,3
+module,Observability and Analysis,Lithuania,2
+module,Observability and Analysis,Netherlands,3
+module,Observability and Analysis,Nicaragua,3
+module,Observability and Analysis,Nigeria,1
+module,Observability and Analysis,Northern Mariana Islands,1
+module,Observability and Analysis,Norway,2
+module,Observability and Analysis,Philippines,1
+module,Observability and Analysis,Poland,4
+module,Observability and Analysis,Romania,1
+module,Observability and Analysis,Russian Federation,3
+module,Observability and Analysis,Senegal,1
+module,Observability and Analysis,Spain,16
+module,Observability and Analysis,Sweden,3
+module,Observability and Analysis,Switzerland,6
+module,Observability and Analysis,Tanzania United Republic of,1
+module,Observability and Analysis,Turkey,2
+module,Observability and Analysis,Ukraine,1
+module,Observability and Analysis,United Arab Emirates,1
+module,Observability and Analysis,United Kingdom,16
+module,Observability and Analysis,United States,84
+module,Observability and Analysis,Unlocated,1153
+module,Observability and Analysis,Viet Nam,1
+module,Orchestration & Management,Argentina,2
+module,Orchestration & Management,Australia,14
+module,Orchestration & Management,Austria,2
+module,Orchestration & Management,Bangladesh,1
+module,Orchestration & Management,Belgium,3
+module,Orchestration & Management,Benin,2
+module,Orchestration & Management,Brazil,5
+module,Orchestration & Management,Bulgaria,5
+module,Orchestration & Management,Canada,23
+module,Orchestration & Management,Chile,1
+module,Orchestration & Management,China,152
+module,Orchestration & Management,Colombia,3
+module,Orchestration & Management,Congo the Democratic Republic of the,1
+module,Orchestration & Management,Costa Rica,1
+module,Orchestration & Management,Czech Republic,18
+module,Orchestration & Management,Denmark,4
+module,Orchestration & Management,Egypt,6
+module,Orchestration & Management,Finland,11
+module,Orchestration & Management,France,29
+module,Orchestration & Management,Georgia,1
+module,Orchestration & Management,Germany,63
+module,Orchestration & Management,Greece,2
+module,Orchestration & Management,Hungary,1
+module,Orchestration & Management,India,98
+module,Orchestration & Management,Indonesia,2
+module,Orchestration & Management,Iran Islamic Republic of,3
+module,Orchestration & Management,Ireland,3
+module,Orchestration & Management,Israel,15
+module,Orchestration & Management,Italy,8
+module,Orchestration & Management,Japan,26
+module,Orchestration & Management,Korea Republic of,10
+module,Orchestration & Management,Latvia,2
+module,Orchestration & Management,Madagascar,1
+module,Orchestration & Management,Malaysia,1
+module,Orchestration & Management,Mauritius,1
+module,Orchestration & Management,Mexico,2
+module,Orchestration & Management,Nepal,1
+module,Orchestration & Management,Netherlands,13
+module,Orchestration & Management,New Zealand,6
+module,Orchestration & Management,Nicaragua,19
+module,Orchestration & Management,Nigeria,1
+module,Orchestration & Management,Norway,6
+module,Orchestration & Management,Pakistan,1
+module,Orchestration & Management,Poland,21
+module,Orchestration & Management,Portugal,1
+module,Orchestration & Management,Romania,2
+module,Orchestration & Management,Russian Federation,10
+module,Orchestration & Management,Serbia,3
+module,Orchestration & Management,Singapore,4
+module,Orchestration & Management,Slovakia,3
+module,Orchestration & Management,South Africa,4
+module,Orchestration & Management,Spain,21
+module,Orchestration & Management,Sri Lanka,2
+module,Orchestration & Management,Sweden,12
+module,Orchestration & Management,Switzerland,11
+module,Orchestration & Management,Syrian Arab Republic,1
+module,Orchestration & Management,Thailand,1
+module,Orchestration & Management,Turkey,5
+module,Orchestration & Management,Ukraine,4
+module,Orchestration & Management,United Arab Emirates,1
+module,Orchestration & Management,United Kingdom,55
+module,Orchestration & Management,United States,291
+module,Orchestration & Management,Unlocated,2636
+module,Orchestration & Management,Venezuela Bolivarian Republic of,1
+module,Orchestration & Management,Viet Nam,6
+module,Platform,Brazil,1
+module,Platform,Canada,1
+module,Platform,China,1
+module,Platform,Czech Republic,2
+module,Platform,Germany,5
+module,Platform,India,1
+module,Platform,Spain,2
+module,Platform,Turkey,1
+module,Platform,United States,10
+module,Platform,Unlocated,55
+module,Provisioning,Argentina,3
+module,Provisioning,Australia,21
+module,Provisioning,Austria,2
+module,Provisioning,Bangladesh,1
+module,Provisioning,Belgium,6
+module,Provisioning,Brazil,11
+module,Provisioning,Cameroon,1
+module,Provisioning,Canada,19
+module,Provisioning,Chile,1
+module,Provisioning,China,34
+module,Provisioning,Costa Rica,1
+module,Provisioning,Czech Republic,16
+module,Provisioning,Denmark,12
+module,Provisioning,Dominican Republic,1
+module,Provisioning,Egypt,3
+module,Provisioning,Estonia,2
+module,Provisioning,Finland,14
+module,Provisioning,France,41
+module,Provisioning,Germany,82
+module,Provisioning,Hungary,7
+module,Provisioning,India,65
+module,Provisioning,Indonesia,3
+module,Provisioning,Iran Islamic Republic of,2
+module,Provisioning,Israel,8
+module,Provisioning,Italy,6
+module,Provisioning,Japan,15
+module,Provisioning,Kenya,1
+module,Provisioning,Korea Republic of,4
+module,Provisioning,Latvia,2
+module,Provisioning,Lithuania,1
+module,Provisioning,Luxembourg,1
+module,Provisioning,Malaysia,1
+module,Provisioning,Mexico,4
+module,Provisioning,Moldova Republic of,1
+module,Provisioning,Nepal,1
+module,Provisioning,Netherlands,21
+module,Provisioning,New Zealand,2
+module,Provisioning,Nicaragua,4
+module,Provisioning,Nigeria,1
+module,Provisioning,Norway,10
+module,Provisioning,Pakistan,1
+module,Provisioning,Philippines,1
+module,Provisioning,Poland,4
+module,Provisioning,Portugal,4
+module,Provisioning,Romania,3
+module,Provisioning,Russian Federation,5
+module,Provisioning,Saudi Arabia,1
+module,Provisioning,Serbia,1
+module,Provisioning,Slovakia,2
+module,Provisioning,South Africa,6
+module,Provisioning,Spain,20
+module,Provisioning,Sweden,9
+module,Provisioning,Switzerland,26
+module,Provisioning,Thailand,1
+module,Provisioning,Turkey,8
+module,Provisioning,Ukraine,7
+module,Provisioning,United Kingdom,44
+module,Provisioning,United States,162
+module,Provisioning,Unlocated,2644
+module,Provisioning,Uruguay,2
+module,Provisioning,Viet Nam,5
+module,Runtime,Andorra,1
+module,Runtime,Antarctica,1
+module,Runtime,Armenia,1
+module,Runtime,Australia,9
+module,Runtime,Austria,4
+module,Runtime,Bangladesh,1
+module,Runtime,Belgium,2
+module,Runtime,Brazil,3
+module,Runtime,Canada,13
+module,Runtime,Chile,1
+module,Runtime,China,62
+module,Runtime,Colombia,2
+module,Runtime,Costa Rica,1
+module,Runtime,Croatia,1
+module,Runtime,Czech Republic,7
+module,Runtime,Denmark,1
+module,Runtime,Finland,5
+module,Runtime,France,23
+module,Runtime,Germany,48
+module,Runtime,Greece,1
+module,Runtime,Hungary,1
+module,Runtime,India,53
+module,Runtime,Indonesia,3
+module,Runtime,Iran Islamic Republic of,2
+module,Runtime,Ireland,2
+module,Runtime,Italy,10
+module,Runtime,Japan,15
+module,Runtime,Korea Republic of,6
+module,Runtime,Malaysia,1
+module,Runtime,Mauritius,1
+module,Runtime,Mexico,1
+module,Runtime,Netherlands,11
+module,Runtime,New Zealand,1
+module,Runtime,Nicaragua,5
+module,Runtime,Nigeria,4
+module,Runtime,Norway,1
+module,Runtime,Philippines,1
+module,Runtime,Poland,4
+module,Runtime,Portugal,1
+module,Runtime,Romania,3
+module,Runtime,Russian Federation,8
+module,Runtime,Serbia,1
+module,Runtime,Singapore,1
+module,Runtime,Spain,13
+module,Runtime,Sri Lanka,1
+module,Runtime,Sweden,8
+module,Runtime,Switzerland,25
+module,Runtime,Turkey,4
+module,Runtime,Uganda,1
+module,Runtime,Ukraine,4
+module,Runtime,United Kingdom,25
+module,Runtime,United States,155
+module,Runtime,Unlocated,1298
+module,Runtime,Viet Nam,3
+module,Serverless,Cyprus,1
+module,Serverless,France,1
+module,Serverless,India,3
+module,Serverless,Poland,1
+module,Serverless,Unlocated,10
+module,Wasm,Australia,1
+module,Wasm,Canada,1
+module,Wasm,Denmark,1
+module,Wasm,Germany,2
+module,Wasm,Mauritius,1
+module,Wasm,Netherlands,1
+module,Wasm,Romania,1
+module,Wasm,Slovenia,1
+module,Wasm,United States,8
+module,Wasm,Unlocated,17
+repo,100061496,Brazil,1
+repo,100061496,Germany,3
+repo,100061496,India,2
+repo,100061496,Netherlands,1
+repo,100061496,Romania,1
+repo,100061496,Spain,3
+repo,100061496,United Kingdom,4
+repo,100061496,United States,7
+repo,100061496,Unlocated,53
+repo,1012930447,Japan,2
+repo,1012930447,Unlocated,1
+repo,105262714,Australia,1
+repo,105262714,Belgium,1
+repo,105262714,Canada,1
+repo,105262714,Estonia,1
+repo,105262714,France,2
+repo,105262714,Germany,7
+repo,105262714,Netherlands,1
+repo,105262714,Nicaragua,1
+repo,105262714,Serbia,1
+repo,105262714,South Africa,1
+repo,105262714,Sweden,1
+repo,105262714,Switzerland,1
+repo,105262714,United Kingdom,2
+repo,105262714,United States,6
+repo,105262714,Unlocated,56
+repo,105809298,Germany,1
+repo,105809298,Israel,1
+repo,105809298,United Kingdom,1
+repo,105809298,Unlocated,5
+repo,108462822,France,1
+repo,108462822,India,1
+repo,108462822,Italy,1
+repo,108462822,Singapore,1
+repo,108462822,Sweden,1
+repo,108462822,United Kingdom,1
+repo,108462822,United States,3
+repo,108462822,Unlocated,17
+repo,109145553,Austria,1
+repo,109145553,Brazil,1
+repo,109145553,China,2
+repo,109145553,Colombia,1
+repo,109145553,Czech Republic,2
+repo,109145553,France,6
+repo,109145553,Germany,6
+repo,109145553,India,7
+repo,109145553,Indonesia,1
+repo,109145553,Italy,1
+repo,109145553,Japan,1
+repo,109145553,Mauritius,1
+repo,109145553,Netherlands,3
+repo,109145553,Nicaragua,1
+repo,109145553,Nigeria,1
+repo,109145553,Philippines,1
+repo,109145553,Spain,2
+repo,109145553,Sweden,3
+repo,109145553,Switzerland,2
+repo,109145553,Ukraine,1
+repo,109145553,United Kingdom,5
+repo,109145553,United States,19
+repo,109145553,Unlocated,190
+repo,109162639,Australia,2
+repo,109162639,Canada,3
+repo,109162639,France,3
+repo,109162639,Germany,4
+repo,109162639,India,3
+repo,109162639,Italy,1
+repo,109162639,Japan,1
+repo,109162639,Lithuania,1
+repo,109162639,Nicaragua,2
+repo,109162639,Norway,1
+repo,109162639,Poland,1
+repo,109162639,Romania,1
+repo,109162639,Russian Federation,2
+repo,109162639,Spain,2
+repo,109162639,Switzerland,1
+repo,109162639,United Kingdom,2
+repo,109162639,United States,5
+repo,109162639,Unlocated,80
+repo,110027931,Denmark,1
+repo,110027931,Finland,2
+repo,110027931,Germany,3
+repo,110027931,Korea Republic of,1
+repo,110027931,Russian Federation,1
+repo,110027931,Switzerland,1
+repo,110027931,United States,3
+repo,110027931,Unlocated,37
+repo,11008207,Brazil,1
+repo,11008207,Canada,1
+repo,11008207,Germany,2
+repo,11008207,India,3
+repo,11008207,Japan,1
+repo,11008207,Netherlands,3
+repo,11008207,Portugal,1
+repo,11008207,Spain,1
+repo,11008207,Sweden,1
+repo,11008207,United States,14
+repo,11008207,Unlocated,79
+repo,11125589,Australia,3
+repo,11125589,Austria,1
+repo,11125589,Brazil,4
+repo,11125589,Cameroon,1
+repo,11125589,Canada,1
+repo,11125589,China,1
+repo,11125589,Czech Republic,7
+repo,11125589,Denmark,2
+repo,11125589,Egypt,1
+repo,11125589,Estonia,1
+repo,11125589,France,6
+repo,11125589,Germany,15
+repo,11125589,Hungary,2
+repo,11125589,India,3
+repo,11125589,Israel,1
+repo,11125589,Japan,5
+repo,11125589,Latvia,1
+repo,11125589,Luxembourg,1
+repo,11125589,Netherlands,2
+repo,11125589,Norway,3
+repo,11125589,Poland,1
+repo,11125589,Portugal,1
+repo,11125589,Russian Federation,1
+repo,11125589,Saudi Arabia,1
+repo,11125589,Slovakia,1
+repo,11125589,Spain,3
+repo,11125589,Switzerland,5
+repo,11125589,Turkey,4
+repo,11125589,Ukraine,2
+repo,11125589,United Kingdom,3
+repo,11125589,United States,10
+repo,11125589,Unlocated,360
+repo,111599187,India,2
+repo,111599187,Netherlands,1
+repo,111599187,Spain,1
+repo,111599187,United Kingdom,1
+repo,111599187,United States,2
+repo,111599187,Unlocated,16
+repo,11225014,Australia,2
+repo,11225014,Canada,1
+repo,11225014,China,5
+repo,11225014,Costa Rica,1
+repo,11225014,Czech Republic,2
+repo,11225014,Denmark,1
+repo,11225014,France,2
+repo,11225014,Germany,3
+repo,11225014,India,8
+repo,11225014,Iran Islamic Republic of,1
+repo,11225014,Italy,2
+repo,11225014,New Zealand,1
+repo,11225014,Nigeria,1
+repo,11225014,Poland,1
+repo,11225014,Portugal,1
+repo,11225014,Russian Federation,1
+repo,11225014,Spain,1
+repo,11225014,Switzerland,2
+repo,11225014,United States,19
+repo,11225014,Unlocated,127
+repo,11225014,Viet Nam,1
+repo,112634512,Morocco,1
+repo,112634512,United States,3
+repo,112634512,Unlocated,2
+repo,112647343,Canada,1
+repo,112647343,Russian Federation,1
+repo,112647343,Spain,1
+repo,112647343,United States,2
+repo,112647343,Unlocated,6
+repo,113086028,China,1
+repo,113086028,Ireland,1
+repo,113086028,Portugal,1
+repo,113086028,United States,1
+repo,113086028,Unlocated,7
+repo,113106184,Colombia,1
+repo,113106184,India,1
+repo,113106184,Indonesia,1
+repo,113106184,Japan,1
+repo,113106184,Korea Republic of,1
+repo,113106184,Malaysia,1
+repo,113106184,Netherlands,1
+repo,113106184,Romania,1
+repo,113106184,Spain,1
+repo,113106184,United States,2
+repo,113106184,Unlocated,27
+repo,113473682,Canada,1
+repo,113473682,China,1
+repo,113473682,Czech Republic,1
+repo,113473682,Germany,2
+repo,113473682,India,2
+repo,113473682,Japan,1
+repo,113473682,Mexico,1
+repo,113473682,Poland,1
+repo,113473682,South Africa,1
+repo,113473682,Turkey,1
+repo,113473682,United States,6
+repo,113473682,Unlocated,36
+repo,113701924,Nicaragua,1
+repo,113701924,United States,1
+repo,113701924,Unlocated,5
+repo,118510171,Australia,1
+repo,118510171,Brazil,1
+repo,118510171,Canada,1
+repo,118510171,China,5
+repo,118510171,Egypt,1
+repo,118510171,France,2
+repo,118510171,Germany,2
+repo,118510171,India,6
+repo,118510171,Israel,1
+repo,118510171,Netherlands,1
+repo,118510171,Poland,1
+repo,118510171,Sri Lanka,1
+repo,118510171,Ukraine,1
+repo,118510171,United Kingdom,4
+repo,118510171,United States,12
+repo,118510171,Unlocated,111
+repo,118828329,Canada,2
+repo,118828329,France,1
+repo,118828329,Germany,1
+repo,118828329,India,1
+repo,118828329,Iran Islamic Republic of,1
+repo,118828329,Japan,1
+repo,118828329,South Africa,1
+repo,118828329,Spain,1
+repo,118828329,United States,2
+repo,118828329,Unlocated,23
+repo,120519269,Australia,1
+repo,120519269,Belgium,1
+repo,120519269,Brazil,1
+repo,120519269,Canada,3
+repo,120519269,Chile,1
+repo,120519269,China,1
+repo,120519269,Czech Republic,1
+repo,120519269,France,1
+repo,120519269,Germany,5
+repo,120519269,Japan,2
+repo,120519269,Korea Republic of,1
+repo,120519269,Mexico,1
+repo,120519269,Moldova Republic of,1
+repo,120519269,Netherlands,3
+repo,120519269,Romania,1
+repo,120519269,South Africa,1
+repo,120519269,Switzerland,3
+repo,120519269,Ukraine,1
+repo,120519269,United Kingdom,2
+repo,120519269,United States,7
+repo,120519269,Unlocated,91
+repo,120519269,Uruguay,1
+repo,120650407,France,1
+repo,120650407,Poland,1
+repo,120650407,Russian Federation,1
+repo,120650407,Spain,1
+repo,120650407,United Kingdom,1
+repo,120650407,United States,2
+repo,120650407,Unlocated,8
+repo,120896210,Australia,5
+repo,120896210,Austria,1
+repo,120896210,Bangladesh,3
+repo,120896210,Belgium,3
+repo,120896210,Brazil,2
+repo,120896210,Canada,10
+repo,120896210,China,5
+repo,120896210,Colombia,1
+repo,120896210,Czech Republic,1
+repo,120896210,Egypt,2
+repo,120896210,Finland,2
+repo,120896210,France,9
+repo,120896210,Germany,13
+repo,120896210,Greece,2
+repo,120896210,Hungary,1
+repo,120896210,India,14
+repo,120896210,Indonesia,1
+repo,120896210,Israel,5
+repo,120896210,Italy,1
+repo,120896210,Japan,5
+repo,120896210,Korea Republic of,5
+repo,120896210,Mexico,2
+repo,120896210,Netherlands,4
+repo,120896210,New Zealand,1
+repo,120896210,Norway,2
+repo,120896210,Poland,1
+repo,120896210,Portugal,2
+repo,120896210,Russian Federation,2
+repo,120896210,Serbia,1
+repo,120896210,South Africa,1
+repo,120896210,Spain,6
+repo,120896210,Sweden,11
+repo,120896210,Switzerland,8
+repo,120896210,Turkey,2
+repo,120896210,Ukraine,1
+repo,120896210,United Kingdom,7
+repo,120896210,United States,44
+repo,120896210,Unlocated,455
+repo,123948145,Canada,1
+repo,123948145,Germany,2
+repo,123948145,United States,2
+repo,123948145,Unlocated,2
+repo,124260244,Canada,1
+repo,124260244,India,1
+repo,124260244,Unlocated,7
+repo,124260244,Viet Nam,1
+repo,127344362,United States,2
+repo,127344362,Unlocated,5
+repo,132556280,China,1
+repo,132556280,Czech Republic,1
+repo,132556280,Germany,1
+repo,132556280,Spain,1
+repo,132556280,Switzerland,1
+repo,132556280,United States,2
+repo,132556280,Unlocated,7
+repo,135516270,Brazil,1
+repo,135516270,Czech Republic,2
+repo,135516270,Germany,3
+repo,135516270,India,1
+repo,135516270,Spain,2
+repo,135516270,Turkey,1
+repo,135516270,United States,8
+repo,135516270,Unlocated,51
+repo,137922416,United States,2
+repo,137922416,Unlocated,5
+repo,138544269,China,1
+repo,138544269,Colombia,1
+repo,138544269,Germany,1
+repo,138544269,Greece,1
+repo,138544269,India,1
+repo,138544269,United States,5
+repo,138544269,Unlocated,15
+repo,138716355,Estonia,1
+repo,138716355,France,1
+repo,138716355,Germany,3
+repo,138716355,Hungary,2
+repo,138716355,Spain,2
+repo,138716355,Unlocated,14
+repo,145153231,Argentina,1
+repo,145153231,Germany,2
+repo,145153231,United States,2
+repo,145153231,Unlocated,6
+repo,147886080,Canada,2
+repo,147886080,China,1
+repo,147886080,Colombia,1
+repo,147886080,Germany,2
+repo,147886080,India,1
+repo,147886080,Italy,1
+repo,147886080,Netherlands,1
+repo,147886080,New Zealand,1
+repo,147886080,Nigeria,1
+repo,147886080,Norway,1
+repo,147886080,Russian Federation,1
+repo,147886080,Spain,1
+repo,147886080,Sweden,1
+repo,147886080,Turkey,1
+repo,147886080,United States,16
+repo,147886080,Unlocated,71
+repo,150713223,China,2
+repo,150713223,Germany,1
+repo,150713223,India,1
+repo,150713223,Japan,1
+repo,150713223,Korea Republic of,1
+repo,150713223,United States,3
+repo,150713223,Unlocated,70
+repo,155893691,Denmark,1
+repo,155893691,Sweden,1
+repo,155893691,Unlocated,4
+repo,157133149,China,1
+repo,157133149,France,1
+repo,157133149,Germany,2
+repo,157133149,India,1
+repo,157133149,Indonesia,1
+repo,157133149,Israel,2
+repo,157133149,Sweden,1
+repo,157133149,United Kingdom,3
+repo,157133149,United States,8
+repo,157133149,Unlocated,32
+repo,157554479,Australia,1
+repo,157554479,Bangladesh,1
+repo,157554479,China,1
+repo,157554479,Costa Rica,1
+repo,157554479,India,11
+repo,157554479,Indonesia,2
+repo,157554479,Japan,2
+repo,157554479,Kenya,1
+repo,157554479,Korea Republic of,1
+repo,157554479,Mexico,1
+repo,157554479,Netherlands,1
+repo,157554479,Nigeria,1
+repo,157554479,South Africa,1
+repo,157554479,United States,8
+repo,157554479,Unlocated,667
+repo,162945532,Canada,1
+repo,162945532,China,4
+repo,162945532,India,1
+repo,162945532,Mexico,1
+repo,162945532,Sweden,1
+repo,162945532,United Kingdom,1
+repo,162945532,United States,2
+repo,162945532,Unlocated,14
+repo,166203864,Belgium,1
+repo,166203864,Germany,1
+repo,166203864,Netherlands,1
+repo,166203864,Switzerland,4
+repo,166203864,United States,1
+repo,166203864,Unlocated,11
+repo,167096776,Australia,2
+repo,167096776,Brazil,1
+repo,167096776,Canada,2
+repo,167096776,Czech Republic,1
+repo,167096776,Finland,8
+repo,167096776,France,3
+repo,167096776,Germany,2
+repo,167096776,India,2
+repo,167096776,Norway,1
+repo,167096776,Switzerland,1
+repo,167096776,Turkey,2
+repo,167096776,Ukraine,1
+repo,167096776,United States,2
+repo,167096776,Unlocated,21
+repo,169108858,Belgium,1
+repo,169108858,Brazil,2
+repo,169108858,Canada,1
+repo,169108858,China,3
+repo,169108858,Czech Republic,1
+repo,169108858,Egypt,2
+repo,169108858,Finland,2
+repo,169108858,France,2
+repo,169108858,Germany,8
+repo,169108858,India,9
+repo,169108858,Japan,1
+repo,169108858,Latvia,1
+repo,169108858,Mexico,1
+repo,169108858,Netherlands,1
+repo,169108858,Spain,3
+repo,169108858,Sweden,1
+repo,169108858,Switzerland,4
+repo,169108858,United Kingdom,1
+repo,169108858,United States,7
+repo,169108858,Unlocated,191
+repo,170411418,Argentina,1
+repo,170411418,Brazil,1
+repo,170411418,Canada,2
+repo,170411418,China,1
+repo,170411418,Czech Republic,2
+repo,170411418,France,1
+repo,170411418,Germany,4
+repo,170411418,India,2
+repo,170411418,Israel,4
+repo,170411418,Japan,2
+repo,170411418,Nicaragua,1
+repo,170411418,Russian Federation,1
+repo,170411418,Singapore,1
+repo,170411418,Spain,3
+repo,170411418,United Kingdom,2
+repo,170411418,United States,5
+repo,170411418,Unlocated,114
+repo,170411418,Viet Nam,1
+repo,171396748,China,1
+repo,171396748,Nicaragua,1
+repo,171396748,Unlocated,24
+repo,172811550,France,2
+repo,172811550,India,3
+repo,172811550,Mexico,1
+repo,172811550,Spain,1
+repo,172811550,United States,6
+repo,172811550,Unlocated,64
+repo,173207060,India,2
+repo,173207060,Unlocated,7
+repo,175095528,France,1
+repo,175095528,United States,2
+repo,175095528,Unlocated,7
+repo,175192867,China,1
+repo,175192867,Unlocated,2
+repo,175425051,China,1
+repo,175425051,France,1
+repo,175425051,Germany,1
+repo,175425051,India,2
+repo,175425051,Norway,1
+repo,175425051,Poland,3
+repo,175425051,Russian Federation,1
+repo,175425051,United Kingdom,2
+repo,175425051,Unlocated,13
+repo,175592968,Austria,1
+repo,175592968,China,12
+repo,175592968,France,1
+repo,175592968,Germany,1
+repo,175592968,India,1
+repo,175592968,Nicaragua,3
+repo,175592968,Ukraine,1
+repo,175592968,United States,6
+repo,175592968,Unlocated,141
+repo,177010499,Australia,1
+repo,177010499,Germany,1
+repo,177010499,Netherlands,1
+repo,177010499,Norway,1
+repo,177010499,United States,4
+repo,177010499,Unlocated,7
+repo,177068961,China,7
+repo,177068961,Czech Republic,1
+repo,177068961,India,1
+repo,177068961,Korea Republic of,1
+repo,177068961,Switzerland,1
+repo,177068961,Ukraine,1
+repo,177068961,United Kingdom,1
+repo,177068961,United States,3
+repo,177068961,Unlocated,46
+repo,178075572,Bolivia Plurinational State of,1
+repo,178075572,Brazil,1
+repo,178075572,Canada,2
+repo,178075572,China,6
+repo,178075572,Denmark,2
+repo,178075572,France,3
+repo,178075572,Germany,1
+repo,178075572,India,6
+repo,178075572,Korea Republic of,5
+repo,178075572,Mexico,1
+repo,178075572,Netherlands,2
+repo,178075572,Singapore,1
+repo,178075572,Spain,1
+repo,178075572,Sweden,1
+repo,178075572,Switzerland,1
+repo,178075572,United Kingdom,3
+repo,178075572,United States,24
+repo,178075572,Unlocated,98
+repo,178079595,Germany,2
+repo,178079595,India,5
+repo,178079595,Spain,2
+repo,178079595,Sweden,1
+repo,178079595,United States,11
+repo,178079595,Unlocated,65
+repo,181724380,Germany,5
+repo,181724380,India,1
+repo,181724380,Israel,1
+repo,181724380,Italy,1
+repo,181724380,Switzerland,1
+repo,181724380,United Kingdom,1
+repo,181724380,Unlocated,34
+repo,183834521,Germany,1
+repo,183834521,United States,4
+repo,183834521,Unlocated,9
+repo,184620732,Australia,1
+repo,184620732,Austria,2
+repo,184620732,Brazil,2
+repo,184620732,Canada,1
+repo,184620732,Côte Divoire,1
+repo,184620732,Denmark,1
+repo,184620732,France,1
+repo,184620732,Germany,3
+repo,184620732,Northern Mariana Islands,1
+repo,184620732,Spain,3
+repo,184620732,United Kingdom,1
+repo,184620732,United States,16
+repo,184620732,Unlocated,28
+repo,189490177,China,7
+repo,189490177,Germany,2
+repo,189490177,India,1
+repo,189490177,Nicaragua,1
+repo,189490177,Unlocated,55
+repo,1918677,Japan,3
+repo,1918677,Korea Republic of,1
+repo,1918677,Ukraine,1
+repo,1918677,Unlocated,13
+repo,192632000,Brazil,1
+repo,192632000,Canada,1
+repo,192632000,China,3
+repo,192632000,Denmark,2
+repo,192632000,Germany,1
+repo,192632000,India,1
+repo,192632000,Japan,1
+repo,192632000,Malaysia,1
+repo,192632000,Nicaragua,1
+repo,192632000,Portugal,1
+repo,192632000,Spain,5
+repo,192632000,United Kingdom,6
+repo,192632000,United States,5
+repo,192632000,Unlocated,49
+repo,192768713,Serbia,2
+repo,192768713,United Kingdom,2
+repo,192768713,United States,2
+repo,192768713,Unlocated,26
+repo,193163140,Canada,1
+repo,193163140,France,1
+repo,193163140,Germany,7
+repo,193163140,Norway,1
+repo,193163140,Poland,1
+repo,193163140,Spain,1
+repo,193163140,Turkey,1
+repo,193163140,United Kingdom,4
+repo,193163140,United States,4
+repo,193163140,Unlocated,28
+repo,197192301,Bangladesh,1
+repo,197192301,Brazil,1
+repo,197192301,France,1
+repo,197192301,Germany,1
+repo,197192301,India,1
+repo,197192301,Japan,1
+repo,197192301,Lithuania,1
+repo,197192301,Netherlands,1
+repo,197192301,Norway,1
+repo,197192301,Russian Federation,1
+repo,197192301,Serbia and Montenegro,1
+repo,197192301,Spain,2
+repo,197192301,United Kingdom,1
+repo,197192301,United States,2
+repo,197192301,Unlocated,17
+repo,198912722,Austria,1
+repo,198912722,Unlocated,5
+repo,199763479,China,1
+repo,199763479,Unlocated,4
+repo,20580498,Argentina,1
+repo,20580498,Bangladesh,1
+repo,20580498,Belgium,1
+repo,20580498,Brazil,1
+repo,20580498,Bulgaria,4
+repo,20580498,Canada,5
+repo,20580498,China,48
+repo,20580498,Colombia,1
+repo,20580498,Czech Republic,7
+repo,20580498,Denmark,2
+repo,20580498,Egypt,3
+repo,20580498,Finland,6
+repo,20580498,France,8
+repo,20580498,Germany,24
+repo,20580498,Greece,2
+repo,20580498,India,39
+repo,20580498,Iran Islamic Republic of,3
+repo,20580498,Israel,3
+repo,20580498,Italy,5
+repo,20580498,Japan,15
+repo,20580498,Korea Republic of,3
+repo,20580498,Latvia,2
+repo,20580498,Mauritius,1
+repo,20580498,Nepal,1
+repo,20580498,Netherlands,2
+repo,20580498,New Zealand,2
+repo,20580498,Nicaragua,1
+repo,20580498,Norway,1
+repo,20580498,Poland,10
+repo,20580498,Romania,1
+repo,20580498,Russian Federation,1
+repo,20580498,Serbia,2
+repo,20580498,Singapore,1
+repo,20580498,South Africa,1
+repo,20580498,Spain,5
+repo,20580498,Sweden,4
+repo,20580498,Switzerland,5
+repo,20580498,Turkey,2
+repo,20580498,United Arab Emirates,1
+repo,20580498,United Kingdom,20
+repo,20580498,United States,104
+repo,20580498,Unlocated,770
+repo,20580498,Viet Nam,2
+repo,206213815,China,4
+repo,206213815,Germany,1
+repo,206213815,India,2
+repo,206213815,Nicaragua,1
+repo,206213815,Poland,1
+repo,206213815,United Kingdom,1
+repo,206213815,United States,3
+repo,206213815,Unlocated,46
+repo,208908993,Hungary,2
+repo,208908993,United Kingdom,2
+repo,208908993,Unlocated,22
+repo,211798430,Spain,1
+repo,217420145,Canada,1
+repo,217420145,China,3
+repo,217420145,India,1
+repo,217420145,Turkey,1
+repo,217420145,United States,2
+repo,217420145,Unlocated,51
+repo,220546758,Australia,1
+repo,220546758,Austria,1
+repo,220546758,China,2
+repo,220546758,Egypt,1
+repo,220546758,France,1
+repo,220546758,Germany,8
+repo,220546758,India,10
+repo,220546758,Israel,1
+repo,220546758,Japan,1
+repo,220546758,Korea Republic of,3
+repo,220546758,Netherlands,1
+repo,220546758,Norway,1
+repo,220546758,Philippines,1
+repo,220546758,Poland,1
+repo,220546758,Senegal,1
+repo,220546758,Spain,2
+repo,220546758,Turkey,1
+repo,220546758,United Kingdom,3
+repo,220546758,United States,12
+repo,220546758,Unlocated,218
+repo,224421982,Czech Republic,2
+repo,224421982,Netherlands,1
+repo,224421982,South Africa,1
+repo,224421982,Spain,1
+repo,224421982,United States,1
+repo,224421982,Unlocated,15
+repo,224908244,China,7
+repo,224908244,India,2
+repo,224908244,Spain,1
+repo,224908244,United States,1
+repo,224908244,Unlocated,91
+repo,226084465,Unlocated,1
+repo,233809604,France,1
+repo,233809604,Spain,1
+repo,233809604,Unlocated,8
+repo,236095576,Australia,3
+repo,236095576,Austria,2
+repo,236095576,Belgium,3
+repo,236095576,Brazil,3
+repo,236095576,Canada,5
+repo,236095576,China,2
+repo,236095576,Cyprus,1
+repo,236095576,Czech Republic,1
+repo,236095576,Denmark,1
+repo,236095576,Dominican Republic,1
+repo,236095576,Finland,3
+repo,236095576,France,5
+repo,236095576,Germany,10
+repo,236095576,India,11
+repo,236095576,Iran Islamic Republic of,1
+repo,236095576,Korea Republic of,1
+repo,236095576,Netherlands,3
+repo,236095576,Poland,1
+repo,236095576,Portugal,2
+repo,236095576,South Africa,1
+repo,236095576,Spain,1
+repo,236095576,Sweden,17
+repo,236095576,Switzerland,3
+repo,236095576,Ukraine,1
+repo,236095576,United Kingdom,11
+repo,236095576,United States,19
+repo,236095576,Unlocated,386
+repo,237778673,China,1
+repo,237778673,Croatia,1
+repo,237778673,Germany,6
+repo,237778673,New Zealand,1
+repo,237778673,Poland,1
+repo,237778673,Switzerland,1
+repo,237778673,United Kingdom,2
+repo,237778673,United States,2
+repo,237778673,Unlocated,26
+repo,238597776,India,3
+repo,238597776,Mexico,1
+repo,238597776,Switzerland,1
+repo,238597776,Turkey,1
+repo,238597776,United States,1
+repo,238597776,Unlocated,8
+repo,243394576,Turkey,1
+repo,243394576,United States,2
+repo,243394576,Unlocated,4
+repo,257085677,India,3
+repo,257085677,Indonesia,1
+repo,257085677,Italy,1
+repo,257085677,Nigeria,1
+repo,257085677,United States,1
+repo,257085677,Unlocated,47
+repo,257347648,United Kingdom,1
+repo,257347648,Unlocated,2
+repo,258469100,Czech Republic,1
+repo,258469100,Denmark,1
+repo,258469100,Finland,1
+repo,258469100,France,1
+repo,258469100,Germany,1
+repo,258469100,Hungary,1
+repo,258469100,India,2
+repo,258469100,Netherlands,1
+repo,258469100,Romania,1
+repo,258469100,Switzerland,1
+repo,258469100,Ukraine,1
+repo,258469100,United Kingdom,2
+repo,258469100,United States,3
+repo,258469100,Unlocated,26
+repo,264246502,Brazil,1
+repo,264246502,Spain,1
+repo,264246502,United Kingdom,1
+repo,264246502,Unlocated,10
+repo,265800635,China,1
+repo,265800635,India,1
+repo,265800635,Nicaragua,1
+repo,265800635,Unlocated,17
+repo,269202949,France,1
+repo,269202949,United States,1
+repo,269202949,Unlocated,4
+repo,271250363,China,3
+repo,271250363,Czech Republic,1
+repo,271250363,Finland,2
+repo,271250363,Germany,5
+repo,271250363,India,1
+repo,271250363,Japan,1
+repo,271250363,Spain,1
+repo,271250363,Ukraine,1
+repo,271250363,United Kingdom,2
+repo,271250363,United States,3
+repo,271250363,Unlocated,39
+repo,271714774,India,1
+repo,271714774,Japan,3
+repo,271714774,Turkey,1
+repo,271714774,United States,2
+repo,271714774,Unlocated,69
+repo,275918955,Madagascar,1
+repo,275918955,Switzerland,2
+repo,275918955,Unlocated,12
+repo,276822250,China,1
+repo,276822250,India,4
+repo,276822250,Nicaragua,1
+repo,276822250,Spain,1
+repo,276822250,United Kingdom,2
+repo,276822250,United States,2
+repo,276822250,Unlocated,41
+repo,27729880,Canada,2
+repo,27729880,France,1
+repo,27729880,Germany,1
+repo,27729880,India,2
+repo,27729880,Singapore,1
+repo,27729880,Sweden,2
+repo,27729880,United States,20
+repo,27729880,Unlocated,147
+repo,278954673,China,6
+repo,278954673,India,2
+repo,278954673,United States,1
+repo,278954673,Unlocated,124
+repo,28366058,Argentina,1
+repo,28366058,Australia,1
+repo,28366058,China,2
+repo,28366058,Germany,3
+repo,28366058,Netherlands,1
+repo,28366058,Sweden,1
+repo,28366058,Ukraine,1
+repo,28366058,United Kingdom,1
+repo,28366058,United States,5
+repo,28366058,Unlocated,40
+repo,291571443,Australia,1
+repo,291571443,India,2
+repo,291571443,Spain,1
+repo,291571443,United States,1
+repo,291571443,Unlocated,15
+repo,292393392,Australia,1
+repo,292393392,Brazil,1
+repo,292393392,China,1
+repo,292393392,Germany,1
+repo,292393392,India,5
+repo,292393392,Nicaragua,1
+repo,292393392,Romania,1
+repo,292393392,Spain,2
+repo,292393392,United Kingdom,1
+repo,292393392,United States,3
+repo,292393392,Unlocated,19
+repo,302703576,Germany,1
+repo,302703576,India,1
+repo,302703576,United States,2
+repo,302703576,Unlocated,6
+repo,304403692,Brazil,1
+repo,304403692,Canada,1
+repo,304403692,China,2
+repo,304403692,France,1
+repo,304403692,Germany,2
+repo,304403692,India,1
+repo,304403692,Japan,1
+repo,304403692,Netherlands,1
+repo,304403692,Spain,1
+repo,304403692,Turkey,1
+repo,304403692,United States,5
+repo,304403692,Unlocated,23
+repo,306060886,Unlocated,2
+repo,306631211,China,1
+repo,306631211,India,1
+repo,306631211,Unlocated,3
+repo,309874357,China,5
+repo,309874357,Malaysia,1
+repo,309874357,Nicaragua,1
+repo,309874357,United States,1
+repo,309874357,Unlocated,28
+repo,311639195,China,7
+repo,311639195,Egypt,1
+repo,311639195,India,5
+repo,311639195,Korea Republic of,1
+repo,311639195,Mexico,1
+repo,311639195,Netherlands,1
+repo,311639195,Nicaragua,2
+repo,311639195,United States,5
+repo,311639195,Unlocated,103
+repo,31214867,France,1
+repo,31214867,India,1
+repo,31214867,Portugal,1
+repo,31214867,Unlocated,38
+repo,313628863,Australia,1
+repo,313628863,Belgium,1
+repo,313628863,Brazil,2
+repo,313628863,Canada,2
+repo,313628863,France,11
+repo,313628863,Germany,14
+repo,313628863,Hungary,2
+repo,313628863,India,4
+repo,313628863,Israel,3
+repo,313628863,Latvia,1
+repo,313628863,Nepal,1
+repo,313628863,Netherlands,4
+repo,313628863,Nicaragua,1
+repo,313628863,Norway,3
+repo,313628863,Philippines,1
+repo,313628863,Portugal,1
+repo,313628863,Russian Federation,1
+repo,313628863,Slovakia,1
+repo,313628863,Spain,3
+repo,313628863,Sweden,1
+repo,313628863,Switzerland,3
+repo,313628863,United Kingdom,6
+repo,313628863,United States,13
+repo,313628863,Unlocated,178
+repo,313628863,Viet Nam,1
+repo,316098156,Denmark,1
+repo,316098156,India,6
+repo,316098156,Turkey,1
+repo,316098156,United Kingdom,1
+repo,316098156,United States,2
+repo,316098156,Unlocated,60
+repo,318490971,Czech Republic,1
+repo,318490971,Germany,1
+repo,318490971,India,1
+repo,318490971,Netherlands,1
+repo,318490971,Spain,1
+repo,318490971,United States,2
+repo,318490971,Unlocated,10
+repo,333211722,Austria,1
+repo,333211722,China,1
+repo,333211722,France,4
+repo,333211722,Germany,2
+repo,333211722,India,2
+repo,333211722,Spain,1
+repo,333211722,Sweden,1
+repo,333211722,United States,3
+repo,333211722,Unlocated,42
+repo,33429211,China,1
+repo,33429211,Germany,1
+repo,33429211,Japan,1
+repo,33429211,Spain,1
+repo,33429211,United Kingdom,1
+repo,33429211,Unlocated,8
+repo,340522752,India,1
+repo,340522752,Turkey,1
+repo,340522752,United States,10
+repo,340522752,Unlocated,16
+repo,352051262,India,1
+repo,352051262,Italy,1
+repo,352051262,Japan,4
+repo,352051262,Mexico,1
+repo,352051262,Russian Federation,1
+repo,352051262,Spain,1
+repo,352051262,Ukraine,1
+repo,352051262,United States,1
+repo,352051262,Unlocated,36
+repo,352051262,Viet Nam,1
+repo,353364259,Bulgaria,1
+repo,353364259,France,2
+repo,353364259,Germany,5
+repo,353364259,Hungary,1
+repo,353364259,India,3
+repo,353364259,Ireland,1
+repo,353364259,Poland,1
+repo,353364259,Russian Federation,1
+repo,353364259,Serbia,1
+repo,353364259,Slovakia,1
+repo,353364259,United Kingdom,1
+repo,353364259,United States,2
+repo,353364259,Unlocated,16
+repo,367284699,Australia,2
+repo,367284699,Bangladesh,1
+repo,367284699,Canada,3
+repo,367284699,China,1
+repo,367284699,France,1
+repo,367284699,Germany,2
+repo,367284699,Hungary,1
+repo,367284699,India,5
+repo,367284699,Japan,1
+repo,367284699,Korea Republic of,1
+repo,367284699,Mexico,1
+repo,367284699,Poland,1
+repo,367284699,Russian Federation,2
+repo,367284699,Sweden,1
+repo,367284699,Switzerland,2
+repo,367284699,Turkey,1
+repo,367284699,United Kingdom,1
+repo,367284699,United States,8
+repo,367284699,Unlocated,79
+repo,371564104,Nicaragua,2
+repo,371564104,United States,1
+repo,371564104,Unlocated,2
+repo,371786808,Unlocated,1
+repo,374587785,China,3
+repo,374587785,India,1
+repo,374587785,Unlocated,1
+repo,384241097,Unlocated,1
+repo,391127422,Germany,1
+repo,391127422,Spain,1
+repo,391127422,United States,1
+repo,391127422,Unlocated,6
+repo,391811592,Canada,1
+repo,391811592,China,1
+repo,391811592,France,1
+repo,391811592,Netherlands,1
+repo,391811592,United Kingdom,1
+repo,391811592,United States,4
+repo,391811592,Unlocated,10
+repo,395283401,India,1
+repo,395283401,Israel,2
+repo,395283401,Spain,1
+repo,395283401,Switzerland,1
+repo,395283401,United States,1
+repo,395283401,Unlocated,40
+repo,395717930,China,4
+repo,395717930,Spain,1
+repo,395717930,United States,1
+repo,395717930,Unlocated,9
+repo,403802153,Belgium,1
+repo,403802153,Unlocated,4
+repo,406346103,Australia,1
+repo,406346103,China,14
+repo,406346103,Germany,1
+repo,406346103,India,1
+repo,406346103,Japan,3
+repo,406346103,Korea Republic of,1
+repo,406346103,Nicaragua,1
+repo,406346103,Poland,1
+repo,406346103,United States,2
+repo,406346103,Unlocated,52
+repo,40684033,Australia,1
+repo,40684033,China,2
+repo,40684033,France,1
+repo,40684033,Germany,1
+repo,40684033,Spain,1
+repo,40684033,Switzerland,1
+repo,40684033,United Kingdom,1
+repo,40684033,United States,3
+repo,40684033,Unlocated,35
+repo,40916314,Argentina,1
+repo,40916314,Australia,1
+repo,40916314,Belgium,1
+repo,40916314,Germany,2
+repo,40916314,Hungary,1
+repo,40916314,India,3
+repo,40916314,Korea Republic of,1
+repo,40916314,Netherlands,1
+repo,40916314,Russian Federation,2
+repo,40916314,Spain,2
+repo,40916314,Sweden,1
+repo,40916314,Switzerland,2
+repo,40916314,Thailand,1
+repo,40916314,United Kingdom,1
+repo,40916314,United States,6
+repo,40916314,Unlocated,42
+repo,411456245,Canada,1
+repo,411456245,China,1
+repo,411456245,United States,1
+repo,412113556,Canada,1
+repo,412113556,China,4
+repo,412113556,France,1
+repo,412113556,India,1
+repo,412113556,Japan,1
+repo,412113556,Nicaragua,2
+repo,412113556,Spain,1
+repo,412113556,United Kingdom,1
+repo,412113556,United States,3
+repo,412113556,Unlocated,22
+repo,414642631,Sweden,2
+repo,414642631,United States,1
+repo,414642631,Unlocated,2
+repo,414827833,India,1
+repo,414827833,Unlocated,2
+repo,42194129,Unlocated,3
+repo,423679664,Australia,1
+repo,423679664,Canada,1
+repo,423679664,Denmark,1
+repo,423679664,Germany,2
+repo,423679664,Mauritius,1
+repo,423679664,Netherlands,1
+repo,423679664,Romania,1
+repo,423679664,Slovenia,1
+repo,423679664,United States,8
+repo,423679664,Unlocated,7
+repo,427741627,Finland,1
+repo,427741627,Italy,1
+repo,427741627,Nicaragua,1
+repo,427741627,Spain,1
+repo,427741627,United States,1
+repo,427741627,Unlocated,6
+repo,434304858,Unlocated,4
+repo,435440409,Australia,1
+repo,435440409,Czech Republic,1
+repo,435440409,India,1
+repo,435440409,Ireland,1
+repo,435440409,Spain,4
+repo,435440409,United Kingdom,4
+repo,435440409,United States,2
+repo,435440409,Unlocated,14
+repo,43723161,Australia,2
+repo,43723161,Bangladesh,1
+repo,43723161,Brazil,1
+repo,43723161,Canada,1
+repo,43723161,China,8
+repo,43723161,Denmark,1
+repo,43723161,Egypt,1
+repo,43723161,France,5
+repo,43723161,Georgia,1
+repo,43723161,Germany,6
+repo,43723161,Hungary,1
+repo,43723161,India,6
+repo,43723161,Iran Islamic Republic of,2
+repo,43723161,Israel,2
+repo,43723161,Italy,1
+repo,43723161,Japan,1
+repo,43723161,Mexico,1
+repo,43723161,Netherlands,1
+repo,43723161,Poland,5
+repo,43723161,Portugal,1
+repo,43723161,Romania,1
+repo,43723161,Russian Federation,3
+repo,43723161,Spain,6
+repo,43723161,United Kingdom,4
+repo,43723161,United States,15
+repo,43723161,Unlocated,197
+repo,43723161,Viet Nam,1
+repo,454528656,Brazil,1
+repo,454528656,Germany,2
+repo,454528656,India,2
+repo,454528656,Japan,1
+repo,454528656,United Kingdom,1
+repo,454528656,United States,3
+repo,454528656,Unlocated,15
+repo,454981666,China,1
+repo,454981666,Nicaragua,1
+repo,454981666,United Kingdom,1
+repo,454981666,United States,1
+repo,454981666,Unlocated,3
+repo,458191677,Canada,2
+repo,458191677,Unlocated,5
+repo,460579961,Czech Republic,1
+repo,460579961,Spain,2
+repo,460579961,United States,6
+repo,460579961,Unlocated,6
+repo,46089560,Canada,4
+repo,46089560,Chile,1
+repo,46089560,China,12
+repo,46089560,Colombia,1
+repo,46089560,France,8
+repo,46089560,Germany,9
+repo,46089560,India,6
+repo,46089560,Italy,1
+repo,46089560,Japan,4
+repo,46089560,Netherlands,3
+repo,46089560,Nicaragua,1
+repo,46089560,Poland,2
+repo,46089560,Russian Federation,2
+repo,46089560,United Kingdom,4
+repo,46089560,United States,38
+repo,46089560,Unlocated,116
+repo,465844859,Australia,2
+repo,465844859,Bangladesh,1
+repo,465844859,Belgium,1
+repo,465844859,Canada,1
+repo,465844859,China,1
+repo,465844859,Czech Republic,5
+repo,465844859,France,4
+repo,465844859,India,2
+repo,465844859,Ireland,1
+repo,465844859,Japan,1
+repo,465844859,Spain,3
+repo,465844859,Sweden,1
+repo,465844859,Ukraine,1
+repo,465844859,United States,2
+repo,465844859,Unlocated,51
+repo,466932812,China,5
+repo,466932812,Unlocated,5
+repo,466948543,China,2
+repo,466948543,Unlocated,8
+repo,468311851,Argentina,1
+repo,468311851,Austria,1
+repo,468311851,Brazil,1
+repo,468311851,Canada,2
+repo,468311851,Estonia,1
+repo,468311851,Finland,1
+repo,468311851,France,5
+repo,468311851,Germany,8
+repo,468311851,Hungary,1
+repo,468311851,India,2
+repo,468311851,Italy,7
+repo,468311851,Japan,1
+repo,468311851,Mexico,1
+repo,468311851,Netherlands,3
+repo,468311851,New Zealand,1
+repo,468311851,Norway,2
+repo,468311851,Poland,1
+repo,468311851,Russian Federation,1
+repo,468311851,Spain,1
+repo,468311851,United Kingdom,2
+repo,468311851,United States,10
+repo,468311851,Unlocated,106
+repo,470472185,China,5
+repo,470472185,Germany,1
+repo,470472185,India,2
+repo,470472185,Nicaragua,2
+repo,470472185,Unlocated,59
+repo,48109239,Andorra,1
+repo,48109239,Australia,4
+repo,48109239,Austria,2
+repo,48109239,Belgium,1
+repo,48109239,Brazil,2
+repo,48109239,Canada,2
+repo,48109239,China,11
+repo,48109239,Costa Rica,1
+repo,48109239,Czech Republic,3
+repo,48109239,Finland,1
+repo,48109239,France,4
+repo,48109239,Germany,13
+repo,48109239,India,7
+repo,48109239,Indonesia,2
+repo,48109239,Iran Islamic Republic of,1
+repo,48109239,Ireland,1
+repo,48109239,Italy,4
+repo,48109239,Japan,3
+repo,48109239,Korea Republic of,1
+repo,48109239,Netherlands,2
+repo,48109239,Nicaragua,2
+repo,48109239,Nigeria,2
+repo,48109239,Norway,1
+repo,48109239,Poland,1
+repo,48109239,Romania,1
+repo,48109239,Russian Federation,3
+repo,48109239,Serbia,1
+repo,48109239,Spain,2
+repo,48109239,Sri Lanka,1
+repo,48109239,Sweden,2
+repo,48109239,Switzerland,13
+repo,48109239,Turkey,2
+repo,48109239,United Kingdom,5
+repo,48109239,United States,36
+repo,48109239,Unlocated,312
+repo,48109239,Viet Nam,2
+repo,48714685,Australia,1
+repo,48714685,China,1
+repo,48714685,Finland,1
+repo,48714685,France,1
+repo,48714685,Germany,3
+repo,48714685,Poland,1
+repo,48714685,Sweden,1
+repo,48714685,United Kingdom,3
+repo,48714685,United States,6
+repo,48714685,Unlocated,61
+repo,48833910,Australia,1
+repo,48833910,China,19
+repo,48833910,Netherlands,1
+repo,48833910,Nicaragua,4
+repo,48833910,United States,1
+repo,48833910,Unlocated,75
+repo,488865524,China,1
+repo,488865524,India,1
+repo,488865524,Spain,1
+repo,488865524,Unlocated,5
+repo,488866928,India,1
+repo,488866928,Spain,1
+repo,49986046,Denmark,1
+repo,49986046,France,1
+repo,49986046,Italy,2
+repo,49986046,Switzerland,1
+repo,49986046,United States,1
+repo,49986046,Unlocated,24
+repo,501372599,Argentina,1
+repo,501372599,France,1
+repo,501372599,India,2
+repo,501372599,Netherlands,1
+repo,501372599,Pakistan,1
+repo,501372599,Sweden,1
+repo,501372599,United Kingdom,1
+repo,501372599,United States,5
+repo,501372599,Unlocated,40
+repo,501372599,Uruguay,1
+repo,501372599,Viet Nam,1
+repo,501966672,India,1
+repo,501966672,Unlocated,2
+repo,50365232,Portugal,1
+repo,50365232,Russian Federation,2
+repo,50365232,Spain,1
+repo,50365232,United States,1
+repo,50365232,Unlocated,13
+repo,504365279,China,1
+repo,504365279,Unlocated,2
+repo,50613991,Australia,2
+repo,50613991,China,6
+repo,50613991,France,1
+repo,50613991,Germany,2
+repo,50613991,India,6
+repo,50613991,Italy,1
+repo,50613991,Malaysia,1
+repo,50613991,Netherlands,1
+repo,50613991,Poland,1
+repo,50613991,Russian Federation,1
+repo,50613991,South Africa,1
+repo,50613991,Switzerland,1
+repo,50613991,United Kingdom,1
+repo,50613991,United States,2
+repo,50613991,Unlocated,117
+repo,507759939,Unlocated,3
+repo,507829396,China,1
+repo,507829396,Nicaragua,2
+repo,507829396,Unlocated,2
+repo,510636979,China,1
+repo,510636979,United States,1
+repo,510636979,Unlocated,3
+repo,515087779,Germany,1
+repo,515087779,United States,3
+repo,515087779,Unlocated,2
+repo,516271574,Unlocated,5
+repo,520314738,China,4
+repo,520314738,Spain,1
+repo,520314738,Unlocated,6
+repo,52837350,Czech Republic,1
+repo,52837350,Japan,1
+repo,52837350,South Africa,1
+repo,52837350,Switzerland,1
+repo,52837350,Turkey,1
+repo,52837350,United Kingdom,2
+repo,52837350,United States,8
+repo,52837350,Unlocated,59
+repo,54230994,Australia,1
+repo,54230994,China,2
+repo,54230994,Congo the Democratic Republic of the,1
+repo,54230994,Finland,2
+repo,54230994,France,3
+repo,54230994,Germany,3
+repo,54230994,India,3
+repo,54230994,Netherlands,2
+repo,54230994,New Zealand,1
+repo,54230994,Russian Federation,1
+repo,54230994,Slovakia,1
+repo,54230994,Switzerland,1
+repo,54230994,Syrian Arab Republic,1
+repo,54230994,Ukraine,1
+repo,54230994,United States,7
+repo,54230994,Unlocated,48
+repo,558188628,China,28
+repo,558188628,Nicaragua,4
+repo,558188628,Unlocated,71
+repo,560046427,Australia,2
+repo,560046427,India,1
+repo,560046427,South Africa,1
+repo,561356395,China,1
+repo,561356395,India,3
+repo,561356395,United States,5
+repo,561356395,Unlocated,62
+repo,56342508,Australia,1
+repo,56342508,Bangladesh,1
+repo,56342508,China,2
+repo,56342508,France,1
+repo,56342508,India,1
+repo,56342508,Nicaragua,1
+repo,56342508,United States,3
+repo,56342508,Unlocated,183
+repo,572685958,Canada,1
+repo,572685958,China,2
+repo,572685958,Czech Republic,1
+repo,572685958,France,2
+repo,572685958,Germany,1
+repo,572685958,India,3
+repo,572685958,Japan,1
+repo,572685958,Spain,1
+repo,572685958,Sweden,1
+repo,572685958,United Kingdom,2
+repo,572685958,United States,7
+repo,572685958,Unlocated,35
+repo,58194180,Brazil,1
+repo,58194180,China,1
+repo,58194180,Czech Republic,2
+repo,58194180,France,2
+repo,58194180,Germany,1
+repo,58194180,India,4
+repo,58194180,Israel,1
+repo,58194180,Italy,1
+repo,58194180,Spain,1
+repo,58194180,United Kingdom,4
+repo,58194180,United States,3
+repo,58194180,Unlocated,57
+repo,587859813,Australia,1
+repo,587859813,United States,5
+repo,587859813,Unlocated,18
+repo,59531400,Unlocated,1
+repo,601918925,Unlocated,6
+repo,610307777,Cyprus,1
+repo,610307777,France,1
+repo,610307777,Unlocated,3
+repo,617152691,China,1
+repo,617152691,India,1
+repo,617152691,Spain,1
+repo,617152691,United Kingdom,1
+repo,617152691,Unlocated,21
+repo,62921553,Antarctica,1
+repo,62921553,Armenia,1
+repo,62921553,Australia,1
+repo,62921553,China,2
+repo,62921553,Denmark,1
+repo,62921553,Finland,2
+repo,62921553,France,1
+repo,62921553,Germany,3
+repo,62921553,India,7
+repo,62921553,Japan,1
+repo,62921553,Korea Republic of,1
+repo,62921553,Netherlands,1
+repo,62921553,Nigeria,1
+repo,62921553,Russian Federation,1
+repo,62921553,Singapore,1
+repo,62921553,Spain,2
+repo,62921553,Sweden,1
+repo,62921553,United Kingdom,2
+repo,62921553,United States,8
+repo,62921553,Unlocated,64
+repo,632518057,Canada,1
+repo,632518057,Finland,1
+repo,632518057,Germany,2
+repo,632518057,United States,8
+repo,632518057,Unlocated,19
+repo,6443435,Austria,1
+repo,6443435,Denmark,1
+repo,6443435,France,1
+repo,6443435,Germany,3
+repo,6443435,India,2
+repo,6443435,Israel,1
+repo,6443435,Malta,1
+repo,6443435,Poland,1
+repo,6443435,Sweden,1
+repo,6443435,United Kingdom,2
+repo,6443435,United States,8
+repo,6443435,Unlocated,49
+repo,64654523,Germany,1
+repo,64654523,India,4
+repo,64654523,Iran Islamic Republic of,1
+repo,64654523,United Kingdom,1
+repo,64654523,Unlocated,8
+repo,651275904,Chile,1
+repo,651275904,Germany,1
+repo,651275904,India,2
+repo,651275904,United Kingdom,1
+repo,651275904,United States,9
+repo,651275904,Unlocated,10
+repo,65214191,Argentina,1
+repo,65214191,Australia,3
+repo,65214191,Austria,1
+repo,65214191,Benin,2
+repo,65214191,Brazil,2
+repo,65214191,Canada,5
+repo,65214191,China,5
+repo,65214191,Czech Republic,1
+repo,65214191,Egypt,1
+repo,65214191,France,5
+repo,65214191,Germany,3
+repo,65214191,India,13
+repo,65214191,Ireland,1
+repo,65214191,Israel,1
+repo,65214191,Japan,3
+repo,65214191,Korea Republic of,2
+repo,65214191,Nicaragua,1
+repo,65214191,Poland,3
+repo,65214191,Russian Federation,1
+repo,65214191,Spain,3
+repo,65214191,Sri Lanka,1
+repo,65214191,Sweden,3
+repo,65214191,United Kingdom,9
+repo,65214191,United States,42
+repo,65214191,Unlocated,250
+repo,65489927,Australia,1
+repo,65489927,China,3
+repo,65489927,France,1
+repo,65489927,Germany,4
+repo,65489927,India,4
+repo,65489927,Italy,1
+repo,65489927,Romania,1
+repo,65489927,Spain,4
+repo,65489927,Sweden,1
+repo,65489927,Switzerland,1
+repo,65489927,United Kingdom,1
+repo,65489927,United States,12
+repo,65489927,Unlocated,68
+repo,662594235,Germany,1
+repo,662594235,Italy,1
+repo,662594235,Unlocated,2
+repo,665383420,China,4
+repo,665383420,India,6
+repo,665383420,United States,1
+repo,665383420,Unlocated,62
+repo,67793333,Canada,5
+repo,67793333,China,2
+repo,67793333,India,1
+repo,67793333,Japan,1
+repo,67793333,Nicaragua,1
+repo,67793333,Switzerland,1
+repo,67793333,United States,3
+repo,67793333,Unlocated,41
+repo,67828134,Australia,1
+repo,67828134,Canada,1
+repo,67828134,China,1
+repo,67828134,Czech Republic,1
+repo,67828134,Finland,3
+repo,67828134,Germany,4
+repo,67828134,India,7
+repo,67828134,Indonesia,1
+repo,67828134,Malaysia,1
+repo,67828134,Sweden,1
+repo,67828134,United Kingdom,3
+repo,67828134,United States,11
+repo,67828134,Unlocated,37
+repo,679421146,Australia,1
+repo,679421146,Belgium,1
+repo,679421146,China,2
+repo,679421146,Finland,2
+repo,679421146,France,1
+repo,679421146,India,3
+repo,679421146,Japan,1
+repo,679421146,Romania,1
+repo,679421146,Spain,3
+repo,679421146,United Kingdom,1
+repo,679421146,United States,6
+repo,679421146,Unlocated,51
+repo,6838921,Australia,2
+repo,6838921,Belgium,1
+repo,6838921,Brazil,1
+repo,6838921,Canada,3
+repo,6838921,China,3
+repo,6838921,Czech Republic,1
+repo,6838921,France,4
+repo,6838921,Germany,19
+repo,6838921,Hungary,2
+repo,6838921,India,6
+repo,6838921,Iran Islamic Republic of,2
+repo,6838921,Japan,1
+repo,6838921,Lithuania,2
+repo,6838921,Netherlands,2
+repo,6838921,Nicaragua,1
+repo,6838921,Poland,1
+repo,6838921,Russian Federation,2
+repo,6838921,Spain,4
+repo,6838921,Switzerland,3
+repo,6838921,Tanzania United Republic of,1
+repo,6838921,United Arab Emirates,1
+repo,6838921,United Kingdom,6
+repo,6838921,United States,15
+repo,6838921,Unlocated,260
+repo,6838921,Viet Nam,1
+repo,689172674,Australia,1
+repo,689172674,Brazil,1
+repo,689172674,China,3
+repo,689172674,India,3
+repo,689172674,Korea Republic of,1
+repo,689172674,United Kingdom,1
+repo,689172674,United States,10
+repo,689172674,Unlocated,24
+repo,691671214,Canada,1
+repo,691671214,Germany,1
+repo,691671214,Greece,1
+repo,691671214,India,3
+repo,691671214,Mexico,1
+repo,691671214,Uganda,1
+repo,691671214,United States,1
+repo,691671214,Unlocated,64
+repo,71359873,Austria,1
+repo,71359873,Czech Republic,2
+repo,71359873,Germany,1
+repo,71359873,Spain,1
+repo,71359873,United States,2
+repo,71359873,Unlocated,7
+repo,721858229,Czech Republic,2
+repo,721858229,Georgia,1
+repo,721858229,India,2
+repo,721858229,Netherlands,1
+repo,721858229,Russian Federation,1
+repo,721858229,Switzerland,1
+repo,721858229,Thailand,1
+repo,721858229,United States,1
+repo,721858229,Unlocated,29
+repo,739103371,Croatia,1
+repo,739103371,India,3
+repo,739103371,Japan,1
+repo,739103371,Serbia and Montenegro,1
+repo,739103371,Ukraine,1
+repo,739103371,United States,1
+repo,739103371,Unlocated,43
+repo,73948366,Italy,1
+repo,73948366,Norway,1
+repo,73948366,United States,2
+repo,73948366,Unlocated,24
+repo,74175805,Australia,4
+repo,74175805,Brazil,1
+repo,74175805,Bulgaria,1
+repo,74175805,Canada,3
+repo,74175805,Chile,1
+repo,74175805,China,13
+repo,74175805,Czech Republic,1
+repo,74175805,Denmark,1
+repo,74175805,France,1
+repo,74175805,Germany,7
+repo,74175805,India,7
+repo,74175805,Ireland,1
+repo,74175805,Israel,1
+repo,74175805,Korea Republic of,3
+repo,74175805,Malaysia,1
+repo,74175805,Netherlands,1
+repo,74175805,New Zealand,1
+repo,74175805,Nicaragua,1
+repo,74175805,Norway,3
+repo,74175805,Poland,2
+repo,74175805,Slovakia,1
+repo,74175805,Spain,1
+repo,74175805,United Kingdom,4
+repo,74175805,United States,30
+repo,74175805,Unlocated,146
+repo,74175805,Venezuela Bolivarian Republic of,1
+repo,74175805,Viet Nam,1
+repo,751438064,Romania,1
+repo,751438064,United States,1
+repo,751438064,Unlocated,4
+repo,751983018,Australia,1
+repo,751983018,Canada,2
+repo,751983018,Dominican Republic,1
+repo,751983018,India,6
+repo,751983018,South Africa,1
+repo,751983018,United States,1
+repo,751983018,Unlocated,15
+repo,76686583,Australia,3
+repo,76686583,Canada,1
+repo,76686583,China,2
+repo,76686583,Czech Republic,7
+repo,76686583,Egypt,1
+repo,76686583,France,2
+repo,76686583,Germany,7
+repo,76686583,India,4
+repo,76686583,Israel,3
+repo,76686583,Japan,1
+repo,76686583,Malaysia,1
+repo,76686583,Nepal,1
+repo,76686583,Poland,1
+repo,76686583,Portugal,1
+repo,76686583,Russian Federation,3
+repo,76686583,Spain,3
+repo,76686583,Ukraine,2
+repo,76686583,United Kingdom,2
+repo,76686583,United States,17
+repo,76686583,Unlocated,145
+repo,775583251,United States,1
+repo,791841347,India,3
+repo,791841347,Poland,1
+repo,791841347,Unlocated,7
+repo,7942805,Finland,1
+repo,7942805,United States,1
+repo,7942805,Unlocated,4
+repo,806791498,Canada,1
+repo,806791498,India,1
+repo,806791498,United States,1
+repo,806791498,Unlocated,19
+repo,808146034,Australia,1
+repo,808146034,Canada,1
+repo,808146034,China,3
+repo,808146034,France,1
+repo,808146034,Germany,4
+repo,808146034,Hungary,1
+repo,808146034,India,3
+repo,808146034,Israel,2
+repo,808146034,Sweden,1
+repo,808146034,United Kingdom,1
+repo,808146034,United States,9
+repo,808146034,Unlocated,61
+repo,82700090,Denmark,6
+repo,82700090,India,1
+repo,82700090,Nicaragua,1
+repo,82700090,Ukraine,1
+repo,82700090,United States,9
+repo,82700090,Unlocated,37
+repo,82700090,Viet Nam,1
+repo,82933315,Denmark,1
+repo,82933315,Germany,1
+repo,82933315,Japan,1
+repo,82933315,Netherlands,1
+repo,82933315,Poland,1
+repo,82933315,Portugal,1
+repo,82933315,United States,1
+repo,82933315,Unlocated,16
+repo,848790267,China,5
+repo,848790267,India,2
+repo,848790267,Nicaragua,1
+repo,848790267,United States,2
+repo,848790267,Unlocated,7
+repo,85039965,Colombia,1
+repo,85039965,India,5
+repo,85039965,Spain,1
+repo,85039965,Unlocated,80
+repo,86740149,India,1
+repo,86740149,United Kingdom,1
+repo,86740149,United States,4
+repo,86740149,Unlocated,7
+repo,88298561,China,3
+repo,88298561,Finland,1
+repo,88298561,France,1
+repo,88298561,Korea Republic of,2
+repo,88298561,Russian Federation,1
+repo,88298561,Spain,2
+repo,88298561,United States,6
+repo,88298561,Unlocated,27
+repo,883829350,Italy,1
+repo,883829350,Mexico,1
+repo,883829350,Romania,1
+repo,883829350,United States,3
+repo,883829350,Unlocated,10
+repo,88608345,Belgium,1
+repo,88608345,France,1
+repo,88608345,Germany,1
+repo,88608345,India,1
+repo,88608345,United States,1
+repo,88608345,Unlocated,6
+repo,920159501,Australia,2
+repo,920159501,Canada,2
+repo,920159501,China,3
+repo,920159501,Czech Republic,1
+repo,920159501,Denmark,1
+repo,920159501,France,2
+repo,920159501,Germany,5
+repo,920159501,India,10
+repo,920159501,Indonesia,1
+repo,920159501,Israel,1
+repo,920159501,Italy,1
+repo,920159501,Japan,1
+repo,920159501,Korea Republic of,1
+repo,920159501,Lithuania,1
+repo,920159501,Netherlands,2
+repo,920159501,New Zealand,1
+repo,920159501,Norway,1
+repo,920159501,Portugal,2
+repo,920159501,Spain,1
+repo,920159501,Sweden,2
+repo,920159501,Turkey,1
+repo,920159501,United Kingdom,6
+repo,920159501,United States,18
+repo,920159501,Unlocated,125
+repo,92313258,Canada,1
+repo,92313258,Denmark,2
+repo,92313258,France,4
+repo,92313258,Germany,6
+repo,92313258,India,3
+repo,92313258,Iran Islamic Republic of,1
+repo,92313258,Israel,1
+repo,92313258,Japan,1
+repo,92313258,Norway,1
+repo,92313258,Sweden,1
+repo,92313258,Switzerland,1
+repo,92313258,United Kingdom,3
+repo,92313258,United States,9
+repo,92313258,Unlocated,72
+repo,92313258,Viet Nam,1
+repo,923682882,France,1
+repo,923682882,Germany,1
+repo,923682882,India,1
+repo,923682882,Iran Islamic Republic of,1
+repo,923682882,Netherlands,1
+repo,923682882,New Zealand,1
+repo,923682882,Ukraine,2
+repo,923682882,United Kingdom,1
+repo,923682882,United States,2
+repo,923682882,Unlocated,19
+repo,939618155,China,2
+repo,939618155,Germany,1
+repo,939618155,India,3
+repo,939618155,Israel,5
+repo,939618155,Pakistan,1
+repo,939618155,Singapore,1
+repo,939618155,United Kingdom,1
+repo,939618155,United States,8
+repo,939618155,Unlocated,33
+repo,939618155,Viet Nam,1
+repo,940073303,Australia,1
+repo,940073303,China,1
+repo,940073303,France,1
+repo,940073303,India,1
+repo,940073303,Turkey,1
+repo,940073303,United States,4
+repo,940073303,Unlocated,11
+repo,940640976,Australia,2
+repo,940640976,China,1
+repo,940640976,Germany,2
+repo,940640976,Ireland,1
+repo,940640976,Sri Lanka,21
+repo,940640976,Turkey,1
+repo,940640976,United States,1
+repo,940640976,Unlocated,29
+repo,950972501,Unlocated,1
+repo,975070903,Austria,1
+repo,975070903,Bangladesh,1
+repo,975070903,Canada,1
+repo,975070903,China,7
+repo,975070903,Finland,1
+repo,975070903,Germany,1
+repo,975070903,India,7
+repo,975070903,Israel,5
+repo,975070903,Singapore,1
+repo,975070903,Spain,3
+repo,975070903,Sweden,1
+repo,975070903,United Kingdom,1
+repo,975070903,United States,37
+repo,975070903,Unlocated,108
+repo,98263285,Denmark,1
+repo,98263285,United States,2
+repo,98263285,Unlocated,10
+repo,99143276,China,2
+repo,99143276,Czech Republic,1
+repo,99143276,France,1
+repo,99143276,Germany,2
+repo,99143276,India,2
+repo,99143276,Switzerland,1
+repo,99143276,Ukraine,1
+repo,99143276,United States,11
+repo,99143276,Unlocated,34
+repo,99618772,Germany,1
+repo,99618772,Romania,1
+repo,99618772,United Kingdom,1
+repo,99618772,United States,1
+repo,99618772,Unlocated,7

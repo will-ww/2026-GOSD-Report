@@ -1,0 +1,20 @@
+﻿观察量,数值或日期,定义与覆盖,依据
+主统计期,2025.07.01—2026.06.30,UTC；按期末托管名录回看整年，可能包括项目获托管前的活动。,https://github.com/cncf/landscape/blob/5cef32577c8afd3cbb9dd10b53a211988237a4b4/landscape.yml
+期末正式托管项目,225,所有带 graduated、incubating、sandbox 阶段的条目，每个项目使用一个主位置和代表仓。,https://github.com/cncf/landscape/blob/5cef32577c8afd3cbb9dd10b53a211988237a4b4/landscape.yml
+毕业 / 孵化 / 沙箱,36 / 36 / 153,与两个全景页逐项对应，归档、成员、供应商及仅有收录关系的条目不列。,https://github.com/cncf/landscape/blob/5cef32577c8afd3cbb9dd10b53a211988237a4b4/landscape.yml
+技术板块 / 子类,9 / 28,有正式托管项目的原始板块、子类。C 编号为报告检索号，保留非连续位置。,https://github.com/cncf/landscape/blob/5cef32577c8afd3cbb9dd10b53a211988237a4b4/landscape.yml
+十二月可比项目数,137,在 OpenDigger 留有整整十二个主期月值的代表仓。,https://open-digger.cn/en/docs/user_docs/metrics/openrank/
+缺 1—11 月的仓数,81,保留已有月值，年度主榜留空。,https://open-digger.cn/en/docs/user_docs/metrics/openrank/
+主期无可核验分值的仓数,7,未获取到主期值或无法核对到正确仓库 ID。,https://open-digger.cn/en/docs/user_docs/metrics/openrank/
+记录到的修改提案,89191,CNCF All DevStats 中，按 PR 创建时间、数字仓 ID、作者归集；剔除已知机器人。,https://all.devstats.cncf.io/
+作者所在地可识别,40754,有一致的非空公开所在地。国家和地区份额均以可定位提案为分母。,https://all.devstats.cncf.io/
+作者所在地未知,48437,无对应记录、无所在地或多个已知所在地相互冲突。,https://all.devstats.cncf.io/
+所在地可识别的比例,45.7%,个人所在地用于地域统计，不代表国籍及企业所属地。,https://all.devstats.cncf.io/
+中国提案 / 去重作者,"3,145 / 292",包括香港、澳门及台湾。作者按公开账号去重。,https://all.devstats.cncf.io/
+有中国提案的项目 / 子类,96 / 20,计已记录且可定位的中国作者提案。,https://all.devstats.cncf.io/
+中国发起 / 跨境共同发起,34 / 3,起源由早期团队、项目或捐赠材料确认。证据表逐项附来源，其他条目保留未核实状态。,https://www.cncf.io/blog/2021/04/28/cncf-cloud-native-survey-china-2020/
+地域榜可定位 PR 下限,50,图 4-8e、f 采用同一组 93 个主仓。须有 12 个月明细，各月均少于 100 人，贡献分可定位，并有至少 50 份可定位 PR。,https://all.devstats.cncf.io/
+地域榜可比主仓,93,225 个期末项目中，217 仓有分值明细，136 仓有 12 个非空月，124 仓各月均少于 100 人，123 仓两项均可定位。,https://open-digger.cn/en/docs/user_docs/metrics/community_openrank
+93 仓贡献分 / PR 可定位率,49.5% / 48.4%,分值与 PR 各自先汇总可定位量，再计算份额。其余贡献保留为未知。,https://all.devstats.cncf.io/
+225 仓 PR 底表,工作表 4–9,工作表 4–9 可查全部托管项目的提案、作者与地域记录。图 5、6 使用 93 个同期可比主仓，详见工作表 10–16。,https://all.devstats.cncf.io/
+中美项目占比前十,工作表 15、16,两国按各自贡献分占同一仓全部可定位分的比例独立排序。全量表列出 93 仓的国别分、可定位分和总分，可复算两套排名。,https://all.devstats.cncf.io/

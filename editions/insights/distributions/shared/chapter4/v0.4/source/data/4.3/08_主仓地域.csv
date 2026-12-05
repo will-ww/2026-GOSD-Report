@@ -1,0 +1,226 @@
+﻿中国提案名次,主仓,代表仓,数字 ID,技术子类,全部提案,已定位,未知,可定位率,中国提案,中国作者,中国份额,中国仓内名次,美国提案,美国作者,美国份额,中国份额榜名次,发起沿革,主仓网址
+1,Kubernetes,kubernetes/kubernetes,20580498,调度与编排,5278,2889,2389,0.5473664266767715,361,48,0.12495673243336795,2,1162,104,0.4022152994115611,18,未核实为中国发起,https://github.com/kubernetes/kubernetes
+2,Kube-OVN,kubeovn/kube-ovn,177068961,云原生网络,682,352,330,0.5161290322580645,334,7,0.9488636363636364,1,5,3,0.014204545454545454,5,中国发起,https://github.com/kubeovn/kube-ovn
+3,WasmEdge,WasmEdge/WasmEdge,224908244,容器运行时,460,204,256,0.4434782608695652,197,7,0.9656862745098039,1,2,1,0.00980392156862745,3,未核实为中国发起,https://github.com/WasmEdge/WasmEdge
+4,Spiderpool,spidernet-io/spiderpool,466932812,云原生网络,175,165,10,0.9428571428571428,165,5,1.0,1,0,0,0.0,1,中国发起,https://github.com/spidernet-io/spiderpool
+5,Longhorn,longhorn/longhorn,88298561,云原生存储,239,175,64,0.7322175732217573,142,3,0.8114285714285714,1,15,6,0.08571428571428572,6,未核实为中国发起,https://github.com/longhorn/longhorn
+6,Higress,higress-group/higress,558188628,API 网关,496,145,351,0.2923387096774194,138,28,0.9517241379310345,1,0,0,0.0,4,中国发起,https://github.com/higress-group/higress
+7,KAITO,kaito-project/kaito,689172674,推理框架,527,240,287,0.45540796963946867,128,3,0.5333333333333333,1,83,10,0.3458333333333333,16,未核实为中国发起,https://github.com/kaito-project/kaito
+8,Harbor,goharbor/harbor,50613991,容器镜像仓库,594,192,402,0.32323232323232326,116,6,0.6041666666666666,1,2,2,0.010416666666666666,15,中国发起,https://github.com/goharbor/harbor
+9,Volcano,volcano-sh/volcano,175592968,调度与编排,559,153,406,0.2737030411449016,108,12,0.7058823529411765,1,10,6,0.06535947712418301,11,中国发起,https://github.com/volcano-sh/volcano
+10,NMstate,nmstate/nmstate,132556280,自动化与配置,169,130,39,0.7692307692307693,103,1,0.7923076923076923,1,13,2,0.1,9,未核实为中国发起,https://github.com/nmstate/nmstate
+11,Karmada,karmada-io/karmada,311639195,调度与编排,741,135,606,0.18218623481781376,94,7,0.6962962962962963,1,23,5,0.17037037037037037,12,中国发起,https://github.com/karmada-io/karmada
+12,Dragonfly,dragonflyoss/dragonfly,309874357,容器镜像仓库,167,95,72,0.5688622754491018,92,5,0.968421052631579,1,1,1,0.010526315789473684,2,中国发起,https://github.com/dragonflyoss/dragonfly
+13,TiKV,tikv/tikv,48833910,数据库,483,122,361,0.2525879917184265,87,19,0.7131147540983607,1,2,1,0.01639344262295082,10,中国发起,https://github.com/tikv/tikv
+14,HAMi,Project-HAMi/HAMi,406346103,调度与编排,344,114,230,0.3313953488372093,77,14,0.6754385964912281,1,2,2,0.017543859649122806,13,中国发起,https://github.com/Project-HAMi/HAMi
+15,Fluid,fluid-cloudnative/fluid,278954673,调度与编排,594,94,500,0.15824915824915825,76,6,0.8085106382978723,1,1,1,0.010638297872340425,8,共同发起,https://github.com/fluid-cloudnative/fluid
+16,Istio,istio/istio,74175805,服务网格,1156,689,467,0.5960207612456747,72,13,0.10449927431059507,3,217,30,0.3149492017416546,21,未核实为中国发起,https://github.com/istio/istio
+17,Open Cluster Management,open-cluster-management-io/ocm,412113556,调度与编排,235,90,145,0.3829787234042553,55,4,0.6111111111111112,1,7,3,0.07777777777777778,14,未核实为中国发起,https://github.com/open-cluster-management-io/ocm
+18,Chaos Mesh,chaos-mesh/chaos-mesh,206213815,混沌工程,134,58,76,0.43283582089552236,47,4,0.8103448275862069,1,5,3,0.08620689655172414,7,中国发起,https://github.com/chaos-mesh/chaos-mesh
+19,KubeClipper,kubeclipper/kubeclipper,504365279,Kubernetes 安装器,45,43,2,0.9555555555555556,43,1,1.0,1,0,0,0.0,,中国发起,https://github.com/kubeclipper/kubeclipper
+20,HolmesGPT,HolmesGPT/holmesgpt,808146034,可观测性,1059,582,477,0.5495750708215298,42,3,0.07216494845360824,3,16,9,0.027491408934707903,24,未核实为中国发起,https://github.com/HolmesGPT/holmesgpt
+21,containerd,containerd/containerd,46089560,容器运行时,866,556,310,0.6420323325635104,39,12,0.07014388489208633,4,294,38,0.5287769784172662,25,未核实为中国发起,https://github.com/containerd/containerd
+21,etcd,etcd-io/etcd,11225014,协调与服务发现,1016,418,598,0.41141732283464566,39,5,0.09330143540669857,4,111,19,0.26555023923444976,22,未核实为中国发起,https://github.com/etcd-io/etcd
+23,Envoy,envoyproxy/envoy,65214191,服务代理,3351,1365,1986,0.40734109221128023,36,5,0.026373626373626374,6,840,42,0.6153846153846154,32,未核实为中国发起,https://github.com/envoyproxy/envoy
+24,OVN-Kubernetes,ovn-kubernetes/ovn-kubernetes,65489927,云原生网络,841,306,535,0.3638525564803805,32,3,0.10457516339869281,3,163,12,0.5326797385620915,20,未核实为中国发起,https://github.com/ovn-kubernetes/ovn-kubernetes
+24,Ratify,ratify-project/ratify,395717930,安全与合规,66,34,32,0.5151515151515151,32,4,0.9411764705882353,1,1,1,0.029411764705882353,,未核实为中国发起,https://github.com/ratify-project/ratify
+26,Cilium,cilium/cilium,48109239,云原生网络,3825,1925,1900,0.5032679738562091,31,11,0.016103896103896103,11,442,36,0.2296103896103896,39,未核实为中国发起,https://github.com/cilium/cilium
+27,OpenKruise,openkruise/kruise,189490177,持续集成与交付,190,33,157,0.1736842105263158,29,7,0.8787878787878788,1,0,0,0.0,,中国发起,https://github.com/openkruise/kruise
+28,KCL,kcl-lang/kcl,488865524,自动化与配置,41,29,12,0.7073170731707317,27,1,0.9310344827586207,1,0,0,0.0,,中国发起,https://github.com/kcl-lang/kcl
+29,ORAS,oras-project/oras,162945532,应用定义与镜像构建,103,84,19,0.8155339805825242,25,4,0.2976190476190476,2,2,2,0.023809523809523808,17,未核实为中国发起,https://github.com/oras-project/oras
+30,bootc,bootc-dev/bootc,572685958,容器运行时,499,290,209,0.5811623246492986,24,2,0.08275862068965517,2,231,7,0.7965517241379311,23,未核实为中国发起,https://github.com/bootc-dev/bootc
+31,Kubean,kubean-io/kubean,510636979,自动化与配置,60,24,36,0.4,23,1,0.9583333333333334,1,1,1,0.041666666666666664,,中国发起,https://github.com/kubean-io/kubean
+32,Antrea,antrea-io/antrea,217420145,云原生网络,548,41,507,0.07481751824817519,20,3,0.4878048780487805,1,8,2,0.1951219512195122,,未核实为中国发起,https://github.com/antrea-io/antrea
+32,Kuma,kumahq/kuma,175425051,服务网格,1037,990,47,0.9546769527483124,20,1,0.020202020202020204,5,0,0,0.0,36,未核实为中国发起,https://github.com/kumahq/kuma
+32,ModelPack,modelpack/model-spec,848790267,应用定义与镜像构建,61,39,22,0.639344262295082,20,5,0.5128205128205128,1,3,2,0.07692307692307693,,未核实为中国发起,https://github.com/modelpack/model-spec
+35,Kgateway,kgateway-dev/kgateway,118510171,API 网关,1659,422,1237,0.2543701024713683,19,5,0.045023696682464455,4,247,12,0.5853080568720379,26,未核实为中国发起,https://github.com/kgateway-dev/kgateway
+35,llm-d,llm-d/llm-d,975070903,推理框架,912,566,346,0.6206140350877193,19,7,0.03356890459363958,3,462,37,0.8162544169611308,30,未核实为中国发起,https://github.com/llm-d/llm-d
+35,Velero,velero-io/velero,99143276,云原生存储,435,157,278,0.36091954022988504,19,2,0.12101910828025478,3,99,11,0.6305732484076433,19,未核实为中国发起,https://github.com/velero-io/velero
+38,Kmesh,kmesh-net/kmesh,665383420,服务网格,197,35,162,0.17766497461928935,18,4,0.5142857142857142,1,1,1,0.02857142857142857,,中国发起,https://github.com/kmesh-net/kmesh
+39,KServe,kserve/kserve,178075572,推理框架,729,409,320,0.5610425240054869,17,6,0.04156479217603912,5,148,24,0.36185819070904646,28,未核实为中国发起,https://github.com/kserve/kserve
+40,Helm,helm/helm,43723161,应用定义与镜像构建,622,292,330,0.4694533762057878,13,8,0.04452054794520548,5,56,15,0.1917808219178082,27,未核实为中国发起,https://github.com/helm/helm
+41,HwameiStor,hwameistor/hwameistor,466948543,云原生存储,56,12,44,0.21428571428571427,12,2,1.0,1,0,0,0.0,,中国发起,https://github.com/hwameistor/hwameistor
+42,Kyverno,kyverno/kyverno,169108858,安全与合规,1347,331,1016,0.2457312546399406,10,3,0.030211480362537766,6,39,7,0.11782477341389729,31,未核实为中国发起,https://github.com/kyverno/kyverno
+43,Clusternet,clusternet/clusternet,374587785,调度与编排,11,10,1,0.9090909090909091,9,3,0.9,1,0,0,0.0,,中国发起,https://github.com/clusternet/clusternet
+43,Prometheus,prometheus/prometheus,6838921,可观测性,1288,750,538,0.5822981366459627,9,3,0.012,11,41,15,0.05466666666666667,42,未核实为中国发起,https://github.com/prometheus/prometheus
+45,Koordinator,koordinator-sh/koordinator,470472185,调度与编排,374,14,360,0.0374331550802139,8,5,0.5714285714285714,1,0,0,0.0,,中国发起,https://github.com/koordinator-sh/koordinator
+46,kagent,kagent-dev/kagent,920159501,自动化与配置,884,435,449,0.4920814479638009,7,3,0.016091954022988506,10,137,18,0.31494252873563217,40,未核实为中国发起,https://github.com/kagent-dev/kagent
+47,ChaosBlade,chaosblade-io/chaosblade,175192867,混沌工程,33,6,27,0.18181818181818182,6,1,1.0,1,0,0,0.0,,中国发起,https://github.com/chaosblade-io/chaosblade
+47,Kuasar,kuasar-io/kuasar,520314738,容器运行时,37,7,30,0.1891891891891892,6,4,0.8571428571428571,1,0,0,0.0,,共同发起,https://github.com/kuasar-io/kuasar
+47,KubeEdge,kubeedge/kubeedge,150713223,自动化与配置,310,17,293,0.054838709677419356,6,2,0.35294117647058826,1,5,3,0.29411764705882354,,中国发起,https://github.com/kubeedge/kubeedge
+50,Argo,argoproj/argo-cd,120896210,持续集成与交付,1992,759,1233,0.3810240963855422,5,5,0.006587615283267457,16,331,44,0.43610013175230566,52,未核实为中国发起,https://github.com/argoproj/argo-cd
+50,CRI-O,cri-o/cri-o,67828134,容器运行时,381,264,117,0.6929133858267716,5,1,0.01893939393939394,6,144,11,0.5454545454545454,38,未核实为中国发起,https://github.com/cri-o/cri-o
+50,Jaeger,jaegertracing/jaeger,56342508,可观测性,813,249,564,0.3062730627306273,5,2,0.020080321285140562,3,233,3,0.9357429718875502,37,未核实为中国发起,https://github.com/jaegertracing/jaeger
+50,Meshery,meshery/meshery,157554479,自动化与配置,3065,576,2489,0.18792822185970637,5,1,0.008680555555555556,9,254,8,0.4409722222222222,45,未核实为中国发起,https://github.com/meshery/meshery
+54,Dapr,dapr/dapr,192632000,应用定义与镜像构建,752,579,173,0.7699468085106383,4,3,0.0069084628670120895,6,98,5,0.1692573402417962,48,未核实为中国发起,https://github.com/dapr/dapr
+54,KAI Scheduler,kai-scheduler/KAI-Scheduler,939618155,调度与编排,832,360,472,0.4326923076923077,4,2,0.011111111111111112,6,18,8,0.05,43,未核实为中国发起,https://github.com/kai-scheduler/KAI-Scheduler
+56,CoreDNS,coredns/coredns,54230994,协调与服务发现,281,190,91,0.6761565836298933,3,2,0.015789473684210527,5,58,7,0.30526315789473685,41,未核实为中国发起,https://github.com/coredns/coredns
+56,Headlamp,kubernetes-sigs/headlamp,220546758,可观测性,1451,627,824,0.4321157822191592,3,2,0.004784688995215311,8,193,12,0.3078149920255183,59,未核实为中国发起,https://github.com/kubernetes-sigs/headlamp
+56,k0s,k0sproject/k0s,271250363,调度与编排,519,437,82,0.8420038535645472,3,3,0.006864988558352402,6,4,3,0.009153318077803204,49,未核实为中国发起,https://github.com/k0sproject/k0s
+56,KubeVirt,kubevirt/kubevirt,76686583,应用定义与镜像构建,2064,769,1295,0.37257751937984496,3,2,0.0039011703511053317,12,181,17,0.235370611183355,60,未核实为中国发起,https://github.com/kubevirt/kubevirt
+56,OpenTofu,opentofu/opentofu,679421146,自动化与配置,774,508,266,0.6563307493540051,3,2,0.005905511811023622,6,238,6,0.468503937007874,55,未核实为中国发起,https://github.com/opentofu/opentofu
+56,Podman,containers/podman,109145553,容器运行时,1057,483,574,0.45695364238410596,3,2,0.006211180124223602,12,82,19,0.16977225672877846,54,未核实为中国发起,https://github.com/containers/podman
+56,wasmCloud,wasmCloud/wasmCloud,304403692,调度与编排,222,148,74,0.6666666666666666,3,2,0.02027027027027027,3,129,5,0.8716216216216216,35,未核实为中国发起,https://github.com/wasmCloud/wasmCloud
+63,Backstage,backstage/backstage,236095576,应用定义与镜像构建,2319,1119,1200,0.48253557567917205,2,2,0.0017873100983020554,18,72,19,0.064343163538874,66,未核实为中国发起,https://github.com/backstage/backstage
+63,Buildpacks,buildpacks/pack,138544269,应用定义与镜像构建,56,36,20,0.6428571428571429,2,1,0.05555555555555555,4,11,5,0.3055555555555556,,未核实为中国发起,https://github.com/buildpacks/pack
+63,Cortex,cortexproject/cortex,67793333,可观测性,507,97,410,0.1913214990138067,2,2,0.020618556701030927,4,24,3,0.24742268041237114,34,未核实为中国发起,https://github.com/cortexproject/cortex
+63,CubeFS,cubeFS/cubefs,171396748,云原生存储,78,4,74,0.05128205128205128,2,1,0.5,1,0,0,0.0,,中国发起,https://github.com/cubeFS/cubefs
+63,Distribution,distribution/distribution,28366058,容器镜像仓库,85,36,49,0.4235294117647059,2,2,0.05555555555555555,5,9,5,0.25,,未核实为中国发起,https://github.com/distribution/distribution
+63,kube-vip,kube-vip/kube-vip,237778673,云原生网络,139,90,49,0.6474820143884892,2,1,0.022222222222222223,5,3,2,0.03333333333333333,33,未核实为中国发起,https://github.com/kube-vip/kube-vip
+63,Open Policy Containers,opcr-io/policy,411456245,安全与合规,19,19,0,1.0,2,1,0.10526315789473684,2,16,1,0.8421052631578947,,未核实为中国发起,https://github.com/opcr-io/policy
+63,OpenChoreo,openchoreo/openchoreo,940640976,持续集成与交付,1577,756,821,0.47939124920735576,2,1,0.0026455026455026454,5,19,1,0.02513227513227513,64,未核实为中国发起,https://github.com/openchoreo/openchoreo
+63,Rook,rook/rook,62921553,云原生存储,620,405,215,0.6532258064516129,2,2,0.0049382716049382715,9,186,8,0.45925925925925926,57,未核实为中国发起,https://github.com/rook/rook
+63,SOPS,getsops/sops,40684033,安全与合规,101,56,45,0.5544554455445545,2,2,0.03571428571428571,3,4,3,0.07142857142857142,29,未核实为中国发起,https://github.com/getsops/sops
+73,Agones,agones-dev/agones,113473682,调度与编排,246,132,114,0.5365853658536586,1,1,0.007575757575757576,7,88,6,0.6666666666666666,46,未核实为中国发起,https://github.com/agones-dev/agones
+73,Atlantis,runatlantis/atlantis,120519269,自动化与配置,270,106,164,0.3925925925925926,1,1,0.009433962264150943,11,8,7,0.07547169811320754,44,未核实为中国发起,https://github.com/runatlantis/atlantis
+73,BFE,bfenetworks/bfe,199763479,服务代理,9,1,8,0.1111111111111111,1,1,1.0,1,0,0,0.0,,中国发起,https://github.com/bfenetworks/bfe
+73,CNI,containernetworking/cni,33429211,云原生网络,14,6,8,0.42857142857142855,1,1,0.16666666666666666,2,0,0,0.0,,未核实为中国发起,https://github.com/containernetworking/cni
+73,Connect RPC,connectrpc/connect-go,391811592,远程调用,48,36,12,0.75,1,1,0.027777777777777776,5,12,4,0.3333333333333333,,未核实为中国发起,https://github.com/connectrpc/connect-go
+73,Crossplane,crossplane/crossplane,147886080,调度与编排,359,190,169,0.5292479108635098,1,1,0.005263157894736842,6,143,16,0.7526315789473684,56,未核实为中国发起,https://github.com/crossplane/crossplane
+73,K8sGPT,k8sgpt-ai/k8sgpt,617152691,可观测性,40,9,31,0.225,1,1,0.1111111111111111,2,0,0,0.0,,未核实为中国发起,https://github.com/k8sgpt-ai/k8sgpt
+73,KEDA,kedacore/keda,170411418,调度与编排,418,150,268,0.3588516746411483,1,1,0.006666666666666667,12,17,5,0.11333333333333333,51,未核实为中国发起,https://github.com/kedacore/keda
+73,Keycloak,keycloak/keycloak,11125589,安全与合规,3647,1732,1915,0.4749108856594461,1,1,0.0005773672055427252,24,298,10,0.1720554272517321,68,未核实为中国发起,https://github.com/keycloak/keycloak
+73,Kube-burner,kube-burner/kube-burner,292393392,持续集成与交付,197,138,59,0.700507614213198,1,1,0.007246376811594203,6,26,3,0.18840579710144928,47,未核实为中国发起,https://github.com/kube-burner/kube-burner
+73,kube-rs,kube-rs/kube,157133149,调度与编排,125,49,76,0.392,1,1,0.02040816326530612,5,13,8,0.2653061224489796,,未核实为中国发起,https://github.com/kube-rs/kube
+73,KubeFleet,kubefleet-dev/kubefleet,940073303,调度与编排,341,157,184,0.4604105571847507,1,1,0.006369426751592357,4,146,4,0.9299363057324841,53,未核实为中国发起,https://github.com/kubefleet-dev/kubefleet
+73,KubeStellar,kubestellar/kubestellar,561356395,调度与编排,453,208,245,0.45916114790286977,1,1,0.004807692307692308,3,155,5,0.7451923076923077,58,未核实为中国发起,https://github.com/kubestellar/kubestellar
+73,KubeVela,kubevela/kubevela,276822250,应用定义与镜像构建,199,26,173,0.1306532663316583,1,1,0.038461538461538464,4,5,2,0.19230769230769232,,中国发起,https://github.com/kubevela/kubevela
+73,Lima,lima-vm/lima,367284699,容器运行时,678,378,300,0.5575221238938053,1,1,0.0026455026455026454,14,9,8,0.023809523809523808,64,未核实为中国发起,https://github.com/lima-vm/lima
+73,Open Policy Agent,open-policy-agent/opa,48714685,安全与合规,548,347,201,0.6332116788321168,1,1,0.002881844380403458,6,9,6,0.025936599423631124,63,未核实为中国发起,https://github.com/open-policy-agent/opa
+73,openGemini,openGemini/openGemini,507829396,数据库,10,4,6,0.4,1,1,0.25,2,0,0,0.0,,中国发起,https://github.com/openGemini/openGemini
+73,OpenYurt,openyurtio/openyurt,265800635,自动化与配置,56,7,49,0.125,1,1,0.14285714285714285,3,0,0,0.0,,中国发起,https://github.com/openyurtio/openyurt
+73,Oxia,oxia-db/oxia,454981666,协调与服务发现,304,292,12,0.9605263157894737,1,1,0.003424657534246575,3,91,1,0.3116438356164384,61,未核实为中国发起,https://github.com/oxia-db/oxia
+73,Perses,perses/perses,333211722,可观测性,525,146,379,0.2780952380952381,1,1,0.00684931506849315,7,11,3,0.07534246575342465,50,未核实为中国发起,https://github.com/perses/perses
+73,Podman Desktop,podman-desktop/podman-desktop,465844859,应用定义与镜像构建,1766,1122,644,0.6353340883352209,1,1,0.00089126559714795,12,2,2,0.0017825311942959,67,未核实为中国发起,https://github.com/podman-desktop/podman-desktop
+73,Strimzi,strimzi/strimzi-kafka-operator,58194180,流与消息,658,338,320,0.513677811550152,1,1,0.0029585798816568047,9,81,3,0.23964497041420119,62,未核实为中国发起,https://github.com/strimzi/strimzi-kafka-operator
+73,Vineyard,v6d-io/v6d,306631211,云原生存储,6,3,3,0.5,1,1,0.3333333333333333,2,0,0,0.0,,中国发起,https://github.com/v6d-io/v6d
+73,Virtual Kubelet,virtual-kubelet/virtual-kubelet,113086028,容器运行时,14,6,8,0.42857142857142855,1,1,0.16666666666666666,3,2,1,0.3333333333333333,,未核实为中国发起,https://github.com/virtual-kubelet/virtual-kubelet
+,Aeraki Mesh,aeraki-mesh/aeraki,310173647,服务网格,0,0,0,,0,0,,,0,0,,,中国发起,https://github.com/aeraki-mesh/aeraki
+,Akri,project-akri/akri,302703576,自动化与配置,23,17,6,0.7391304347826086,0,0,0.0,,3,2,0.17647058823529413,,未核实为中国发起,https://github.com/project-akri/akri
+,Apicurio Registry,Apicurio/apicurio-registry,197192301,流与消息,347,232,115,0.6685878962536023,0,0,0.0,,14,2,0.0603448275862069,69,未核实为中国发起,https://github.com/Apicurio/apicurio-registry
+,Armada,armadaproject/armada,192768713,调度与编排,384,107,277,0.2786458333333333,0,0,0.0,,4,2,0.037383177570093455,69,未核实为中国发起,https://github.com/armadaproject/armada
+,Artifact Hub,artifacthub/hub,233809604,应用定义与镜像构建,46,25,21,0.5434782608695652,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/artifacthub/hub
+,Athenz,AthenZ/athenz,73948366,密钥管理,238,16,222,0.06722689075630252,0,0,0.0,,14,2,0.875,,未核实为中国发起,https://github.com/AthenZ/athenz
+,Bank-Vaults,bank-vaults/bank-vaults,124260244,安全与合规,15,4,11,0.26666666666666666,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/bank-vaults/bank-vaults
+,bpfman,bpfman/bpfman,434304858,安全与合规,21,0,21,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/bpfman/bpfman
+,Cadence,cadence-workflow/cadence,82700090,自动化与配置,1024,443,581,0.4326171875,0,0,0.0,,223,9,0.5033860045146726,69,未核实为中国发起,https://github.com/cadence-workflow/cadence
+,Capsule,projectcapsule/capsule,275918955,调度与编排,93,70,23,0.7526881720430108,0,0,0.0,,0,0,0.0,69,未核实为中国发起,https://github.com/projectcapsule/capsule
+,Carina,carina-io/carina,397563881,云原生存储,0,0,0,,0,0,,,0,0,,,中国发起,https://github.com/carina-io/carina
+,Cartography,cartography-cncf/cartography,172811550,安全与合规,826,330,496,0.39951573849878935,0,0,0.0,,87,6,0.2636363636363636,69,未核实为中国发起,https://github.com/cartography-cncf/cartography
+,Carvel,carvel-dev/ytt,173207060,应用定义与镜像构建,16,5,11,0.3125,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/carvel-dev/ytt
+,CDK for Kubernetes,cdk8s-team/cdk8s,105809298,自动化与配置,17,3,14,0.17647058823529413,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/cdk8s-team/cdk8s
+,Cedar,cedar-policy/cedar,632518057,安全与合规,521,126,395,0.2418426103646833,0,0,0.0,,114,8,0.9047619047619048,69,未核实为中国发起,https://github.com/cedar-policy/cedar
+,cert-manager,cert-manager/cert-manager,92313258,安全与合规,368,216,152,0.5869565217391305,0,0,0.0,,54,9,0.25,69,未核实为中国发起,https://github.com/cert-manager/cert-manager
+,Cloud Custodian,cloud-custodian/cloud-custodian,52837350,自动化与配置,276,46,230,0.16666666666666666,0,0,0.0,,33,8,0.717391304347826,,未核实为中国发起,https://github.com/cloud-custodian/cloud-custodian
+,CloudEvents,cloudevents/spec,113701924,流与消息,19,4,15,0.21052631578947367,0,0,0.0,,3,1,0.75,,未核实为中国发起,https://github.com/cloudevents/spec
+,CloudNativePG,cloudnative-pg/cloudnative-pg,468311851,数据库,751,423,328,0.563249001331558,0,0,0.0,,17,10,0.04018912529550828,69,未核实为中国发起,https://github.com/cloudnative-pg/cloudnative-pg
+,Clusterpedia,clusterpedia-io/clusterpedia,414827833,调度与编排,11,2,9,0.18181818181818182,0,0,0.0,,0,0,0.0,,中国发起,https://github.com/clusterpedia-io/clusterpedia
+,CoHDI,CoHDI/composable-dra-driver,1012930447,调度与编排,20,19,1,0.95,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/CoHDI/composable-dra-driver
+,composefs,containers/composefs,414642631,容器运行时,5,3,2,0.6,0,0,0.0,,1,1,0.3333333333333333,,未核实为中国发起,https://github.com/containers/composefs
+,Confidential Containers,confidential-containers/confidential-containers,427741627,安全与合规,29,21,8,0.7241379310344828,0,0,0.0,,16,1,0.7619047619047619,,未核实为中国发起,https://github.com/confidential-containers/confidential-containers
+,container2wasm,container2wasm/container2wasm,601918925,Wasm 编排与管理,23,0,23,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/container2wasm/container2wasm
+,ContainerSSH,containerssh/containerssh,269202949,安全与合规,10,6,4,0.6,0,0,0.0,,4,1,0.6666666666666666,,未核实为中国发起,https://github.com/containerssh/containerssh
+,Contour,projectcontour/contour,108462822,服务代理,111,11,100,0.0990990990990991,0,0,0.0,,4,3,0.36363636363636365,,未核实为中国发起,https://github.com/projectcontour/contour
+,Copa,project-copacetic/copacetic,587859813,安全与合规,151,72,79,0.4768211920529801,0,0,0.0,,38,5,0.5277777777777778,69,未核实为中国发起,https://github.com/project-copacetic/copacetic
+,Cozystack,cozystack/cozystack,721858229,调度与编排,1051,588,463,0.5594671741198858,0,0,0.0,,2,1,0.003401360544217687,69,未核实为中国发起,https://github.com/cozystack/cozystack
+,Dalec,project-dalec/dalec,651275904,应用定义与镜像构建,189,140,49,0.7407407407407407,0,0,0.0,,133,9,0.95,69,未核实为中国发起,https://github.com/project-dalec/dalec
+,Devfile,devfile/api,226084465,应用定义与镜像构建,1,0,1,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/devfile/api
+,DevSpace,devspace-sh/devspace,145153231,应用定义与镜像构建,141,80,61,0.5673758865248227,0,0,0.0,,77,2,0.9625,69,未核实为中国发起,https://github.com/devspace-sh/devspace
+,Dex,dexidp/dex,40916314,安全与合规,162,97,65,0.5987654320987654,0,0,0.0,,6,6,0.061855670103092786,69,未核实为中国发起,https://github.com/dexidp/dex
+,Drasi,drasi-project/drasi-platform,806791498,流与消息,82,44,38,0.5365853658536586,0,0,0.0,,19,1,0.4318181818181818,,未核实为中国发起,https://github.com/drasi-project/drasi-platform
+,Easegress,easegress-io/easegress,371564104,API 网关,27,20,7,0.7407407407407407,0,0,0.0,,2,1,0.1,,未核实为中国发起,https://github.com/easegress-io/easegress
+,Emissary-Ingress,emissary-ingress/emissary,86740149,API 网关,57,19,38,0.3333333333333333,0,0,0.0,,17,4,0.8947368421052632,,未核实为中国发起,https://github.com/emissary-ingress/emissary
+,Eraser,eraser-dev/eraser,371786808,调度与编排,3,0,3,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/eraser-dev/eraser
+,external-secrets,external-secrets/external-secrets,313628863,安全与合规,673,307,366,0.4561664190193165,0,0,0.0,,23,13,0.0749185667752443,69,未核实为中国发起,https://github.com/external-secrets/external-secrets
+,Falco,falcosecurity/falco,49986046,安全与合规,137,34,103,0.24817518248175183,0,0,0.0,,1,1,0.029411764705882353,,未核实为中国发起,https://github.com/falcosecurity/falco
+,Flatcar,flatcar/Flatcar,123948145,Kubernetes 发行版,19,8,11,0.42105263157894735,0,0,0.0,,2,2,0.25,,未核实为中国发起,https://github.com/flatcar/Flatcar
+,Fluentd,fluent/fluentd,1918677,可观测性,130,45,85,0.34615384615384615,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/fluent/fluentd
+,Flux,fluxcd/flux2,258469100,持续集成与交付,126,91,35,0.7222222222222222,0,0,0.0,,3,3,0.03296703296703297,69,未核实为中国发起,https://github.com/fluxcd/flux2
+,gRPC,grpc/grpc,27729880,远程调用,1356,196,1160,0.14454277286135694,0,0,0.0,,186,20,0.9489795918367347,69,未核实为中国发起,https://github.com/grpc/grpc
+,Hyperlight,hyperlight-dev/hyperlight,883829350,容器运行时,294,105,189,0.35714285714285715,0,0,0.0,,82,3,0.780952380952381,69,未核实为中国发起,https://github.com/hyperlight-dev/hyperlight
+,in-toto,in-toto/in-toto,59531400,安全与合规,1,0,1,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/in-toto/in-toto
+,Inclavare Containers,inclavare-containers/inclavare-containers,263214582,容器运行时,0,0,0,,0,0,,,0,0,,,中国发起,https://github.com/inclavare-containers/inclavare-containers
+,Inspektor Gadget,inspektor-gadget/inspektor-gadget,181724380,可观测性,319,97,222,0.30407523510971785,0,0,0.0,,0,0,0.0,69,未核实为中国发起,https://github.com/inspektor-gadget/inspektor-gadget
+,Interlink,interlink-hq/interLink,662594235,容器运行时,31,23,8,0.7419354838709677,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/interlink-hq/interLink
+,K3s,k3s-io/k3s,135516270,Kubernetes 发行版,682,478,204,0.7008797653958945,0,0,0.0,,408,8,0.8535564853556485,69,未核实为中国发起,https://github.com/k3s-io/k3s
+,k8gb,k8gb-io/k8gb,224421982,协调与服务发现,172,79,93,0.45930232558139533,0,0,0.0,,1,1,0.012658227848101266,69,未核实为中国发起,https://github.com/k8gb-io/k8gb
+,K8up,k8up-io/k8up,166203864,云原生存储,60,40,20,0.6666666666666666,0,0,0.0,,2,1,0.05,,未核实为中国发起,https://github.com/k8up-io/k8up
+,Kairos,kairos-io/kairos,391127422,自动化与配置,90,64,26,0.7111111111111111,0,0,0.0,,1,1,0.015625,69,未核实为中国发起,https://github.com/kairos-io/kairos
+,Kanister,kanisterio/kanister,111599187,云原生存储,119,35,84,0.29411764705882354,0,0,0.0,,2,2,0.05714285714285714,,未核实为中国发起,https://github.com/kanisterio/kanister
+,kcp,kcp-dev/kcp,353364259,调度与编排,440,376,64,0.8545454545454545,0,0,0.0,,3,2,0.007978723404255319,69,未核实为中国发起,https://github.com/kcp-dev/kcp
+,Kepler,sustainable-computing-io/kepler,454528656,可观测性,178,117,61,0.6573033707865169,0,0,0.0,,5,3,0.042735042735042736,69,未核实为中国发起,https://github.com/sustainable-computing-io/kepler
+,Keylime,keylime/keylime,71359873,安全与合规,76,30,46,0.39473684210526316,0,0,0.0,,3,2,0.1,,未核实为中国发起,https://github.com/keylime/keylime
+,KitOps,kitops-ml/kitops,751983018,自动化与配置,119,90,29,0.7563025210084033,0,0,0.0,,1,1,0.011111111111111112,69,未核实为中国发起,https://github.com/kitops-ml/kitops
+,Knative,knative/serving,118828329,调度与编排,145,97,48,0.6689655172413793,0,0,0.0,,2,2,0.020618556701030927,69,未核实为中国发起,https://github.com/knative/serving
+,ko,ko-build/ko,177010499,应用定义与镜像构建,21,14,7,0.6666666666666666,0,0,0.0,,10,4,0.7142857142857143,,未核实为中国发起,https://github.com/ko-build/ko
+,Konveyor,konveyor/operator,460579961,应用定义与镜像构建,75,41,34,0.5466666666666666,0,0,0.0,,36,6,0.8780487804878049,,未核实为中国发起,https://github.com/konveyor/operator
+,kpt,kptdev/kpt,208908993,自动化与配置,164,63,101,0.38414634146341464,0,0,0.0,,0,0,0.0,69,未核实为中国发起,https://github.com/kptdev/kpt
+,Krkn,krkn-chaos/krkn,257085677,混沌工程,314,39,275,0.12420382165605096,0,0,0.0,,5,1,0.1282051282051282,,未核实为中国发起,https://github.com/krkn-chaos/krkn
+,Kuadrant,kuadrant/kuadrant-operator,435440409,API 网关,284,159,125,0.5598591549295775,0,0,0.0,,5,2,0.031446540880503145,69,未核实为中国发起,https://github.com/kuadrant/kuadrant-operator
+,KubeArmor,kubearmor/kubearmor,316098156,安全与合规,254,20,234,0.07874015748031496,0,0,0.0,,2,2,0.1,,未核实为中国发起,https://github.com/kubearmor/kubearmor
+,KubeElasti,truefoundry/KubeElasti,791841347,无服务器框架,85,29,56,0.3411764705882353,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/truefoundry/KubeElasti
+,Kubeflow,kubeflow/kubeflow,112647343,调度与编排,18,10,8,0.5555555555555556,0,0,0.0,,6,2,0.6,,未核实为中国发起,https://github.com/kubeflow/kubeflow
+,Kuberhealthy,kuberhealthy/kuberhealthy,137922416,可观测性,177,171,6,0.9661016949152542,0,0,0.0,,171,2,1.0,69,未核实为中国发起,https://github.com/kuberhealthy/kuberhealthy
+,Kubescape,kubescape/kubescape,395283401,安全与合规,291,32,259,0.10996563573883161,0,0,0.0,,1,1,0.03125,,未核实为中国发起,https://github.com/kubescape/kubescape
+,KubeSlice,kubeslice/kubeslice,516271574,调度与编排,18,0,18,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/kubeslice/kubeslice
+,Kubewarden,kubewarden/kubewarden-controller,318490971,安全与合规,165,153,12,0.9272727272727272,0,0,0.0,,89,2,0.5816993464052288,69,未核实为中国发起,https://github.com/kubewarden/kubewarden-controller
+,KUDO,kudobuilder/kudo,158545617,应用定义与镜像构建,0,0,0,,0,0,,,0,0,,,未核实为中国发起,https://github.com/kudobuilder/kudo
+,Kured,kubereboot/kured,88608345,调度与编排,42,36,6,0.8571428571428571,0,0,0.0,,1,1,0.027777777777777776,,未核实为中国发起,https://github.com/kubereboot/kured
+,KusionStack,KusionStack/kusion,488866928,自动化与配置,3,3,0,1.0,0,0,0.0,,0,0,0.0,,中国发起,https://github.com/KusionStack/kusion
+,Linkerd,linkerd/linkerd2,113106184,服务网格,184,72,112,0.391304347826087,0,0,0.0,,24,2,0.3333333333333333,69,未核实为中国发起,https://github.com/linkerd/linkerd2
+,Litmus,litmuschaos/litmus,85039965,混沌工程,182,25,157,0.13736263736263737,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/litmuschaos/litmus
+,Logging Operator,kube-logging/logging-operator,138716355,可观测性,60,16,44,0.26666666666666666,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/kube-logging/logging-operator
+,LoxiLB,loxilb-io/loxilb,507759939,服务代理,28,0,28,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/loxilb-io/loxilb
+,metal3-io,metal3-io/baremetal-operator,167096776,自动化与配置,359,284,75,0.7910863509749304,0,0,0.0,,2,2,0.007042253521126761,69,未核实为中国发起,https://github.com/metal3-io/baremetal-operator
+,MetalLB,metallb/metallb,110027931,服务代理,127,29,98,0.2283464566929134,0,0,0.0,,3,3,0.10344827586206896,,未核实为中国发起,https://github.com/metallb/metallb
+,Microcks,microcks/microcks,31214867,应用定义与镜像构建,139,10,129,0.07194244604316546,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/microcks/microcks
+,NATS,nats-io/nats-server,6443435,流与消息,786,293,493,0.3727735368956743,0,0,0.0,,75,8,0.25597269624573377,69,未核实为中国发起,https://github.com/nats-io/nats-server
+,Network Service Mesh,networkservicemesh/api,236017020,云原生网络,0,0,0,,0,0,,,0,0,,,未核实为中国发起,https://github.com/networkservicemesh/api
+,Notary Project,notaryproject/notation,257347648,安全与合规,6,4,2,0.6666666666666666,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/notaryproject/notation
+,OAuth2 Proxy,oauth2-proxy/oauth2-proxy,105262714,安全与合规,117,52,65,0.4444444444444444,0,0,0.0,,8,6,0.15384615384615385,69,未核实为中国发起,https://github.com/oauth2-proxy/oauth2-proxy
+,OpenCost,opencost/opencost,178079595,持续优化,362,135,227,0.3729281767955801,0,0,0.0,,94,11,0.6962962962962963,69,未核实为中国发起,https://github.com/opencost/opencost
+,OpenEBS,openebs/openebs,64654523,云原生存储,85,67,18,0.788235294117647,0,0,0.0,,0,0,0.0,69,未核实为中国发起,https://github.com/openebs/openebs
+,OpenEverest,openeverest/openeverest,739103371,数据库,431,144,287,0.33410672853828305,0,0,0.0,,1,1,0.006944444444444444,69,未核实为中国发起,https://github.com/openeverest/openeverest
+,OpenFeature,open-feature/spec,458191677,功能开关,24,11,13,0.4583333333333333,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/open-feature/spec
+,OpenFGA,openfga/openfga,501372599,安全与合规,423,146,277,0.34515366430260047,0,0,0.0,,25,5,0.17123287671232876,69,未核实为中国发起,https://github.com/openfga/openfga
+,OpenFunction,OpenFunction/OpenFunction,322168077,调度与编排,0,0,0,,0,0,,,0,0,,,中国发起,https://github.com/OpenFunction/OpenFunction
+,OpenGitOps,open-gitops/project,384241097,持续集成与交付,1,0,1,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/open-gitops/project
+,OpenTelemetry,open-telemetry/community,184620732,可观测性,206,151,55,0.7330097087378641,0,0,0.0,,81,16,0.5364238410596026,69,未核实为中国发起,https://github.com/open-telemetry/community
+,Operator Framework,operator-framework/operator-sdk,120650407,应用定义与镜像构建,37,29,8,0.7837837837837838,0,0,0.0,,20,2,0.6896551724137931,,未核实为中国发起,https://github.com/operator-framework/operator-sdk
+,OSCAL-COMPASS,oscal-compass/compliance-trestle,291571443,安全与合规,132,71,61,0.5378787878787878,0,0,0.0,,55,1,0.7746478873239436,69,未核实为中国发起,https://github.com/oscal-compass/compliance-trestle
+,Paralus,paralus/paralus,501966672,安全与合规,6,3,3,0.5,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/paralus/paralus
+,Parsec,parallaxsecond/parsec,183445613,安全与合规,0,0,0,,0,0,,,0,0,,,未核实为中国发起,https://github.com/parallaxsecond/parsec
+,PipeCD,pipe-cd/pipecd,271714774,持续集成与交付,602,231,371,0.38372093023255816,0,0,0.0,,36,2,0.15584415584415584,69,未核实为中国发起,https://github.com/pipe-cd/pipecd
+,Piraeus Datastore,piraeusdatastore/piraeus-operator,198912722,云原生存储,46,38,8,0.8260869565217391,0,0,0.0,,0,0,0.0,,共同发起,https://github.com/piraeusdatastore/piraeus-operator
+,Pixie,pixie-io/pixie,243394576,可观测性,54,50,4,0.9259259259259259,0,0,0.0,,49,2,0.98,69,未核实为中国发起,https://github.com/pixie-io/pixie
+,Porter,getporter/porter,155893691,应用定义与镜像构建,58,45,13,0.7758620689655172,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/getporter/porter
+,Radius,radius-project/radius,340522752,应用定义与镜像构建,544,378,166,0.6948529411764706,0,0,0.0,,372,10,0.9841269841269841,69,未核实为中国发起,https://github.com/radius-project/radius
+,Runme Notebooks,runmedev/runme,515087779,自动化与配置,80,74,6,0.925,0,0,0.0,,72,3,0.972972972972973,69,未核实为中国发起,https://github.com/runmedev/runme
+,SchemaHero,schemahero/schemahero,183834521,数据库,69,52,17,0.7536231884057971,0,0,0.0,,50,4,0.9615384615384616,69,未核实为中国发起,https://github.com/schemahero/schemahero
+,Score,score-spec/spec,560046427,应用定义与镜像构建,7,7,0,1.0,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/score-spec/spec
+,Sermant,sermant-io/Sermant,403802153,服务网格,7,1,6,0.14285714285714285,0,0,0.0,,0,0,0.0,,中国发起,https://github.com/sermant-io/Sermant
+,Serverless Devs,serverless-devs/serverless-devs,306060886,调度与编排,8,0,8,0.0,0,0,,,0,0,,,中国发起,https://github.com/serverless-devs/serverless-devs
+,Serverless Workflow,serverlessworkflow/specification,264246502,应用定义与镜像构建,19,4,15,0.21052631578947367,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/serverlessworkflow/specification
+,Shipwright,shipwright-io/build,238597776,应用定义与镜像构建,70,18,52,0.2571428571428571,0,0,0.0,,5,1,0.2777777777777778,,未核实为中国发起,https://github.com/shipwright-io/build
+,SlimFaaS,SlimPlanet/SlimFaas,610307777,无服务器可安装平台,77,60,17,0.7792207792207793,0,0,0.0,,0,0,0.0,69,未核实为中国发起,https://github.com/SlimPlanet/SlimFaas
+,SlimToolkit,slimtoolkit/slim,42194129,安全与合规,3,0,3,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/slimtoolkit/slim
+,SPIFFE,spiffe/spiffe,99618772,密钥管理,18,10,8,0.5555555555555556,0,0,0.0,,1,1,0.1,,未核实为中国发起,https://github.com/spiffe/spiffe
+,Spin,spinframework/spin,423679664,Wasm 应用框架,258,123,135,0.47674418604651164,0,0,0.0,,106,8,0.8617886178861789,69,未核实为中国发起,https://github.com/spinframework/spin
+,SpinKube,spinframework/spin-operator,751438064,Wasm 编排与管理,16,11,5,0.6875,0,0,0.0,,10,1,0.9090909090909091,,未核实为中国发起,https://github.com/spinframework/spin-operator
+,SPIRE,spiffe/spire,100061496,密钥管理,288,99,189,0.34375,0,0,0.0,,18,7,0.18181818181818182,69,未核实为中国发起,https://github.com/spiffe/spire
+,Stacker,project-stacker/stacker,112634512,应用定义与镜像构建,28,14,14,0.5,0,0,0.0,,13,3,0.9285714285714286,,未核实为中国发起,https://github.com/project-stacker/stacker
+,Submariner,submariner-io/submariner,175095528,云原生网络,228,99,129,0.4342105263157895,0,0,0.0,,65,2,0.6565656565656566,69,未核实为中国发起,https://github.com/submariner-io/submariner
+,Telepresence,telepresenceio/telepresence,82933315,应用定义与镜像构建,125,14,111,0.112,0,0,0.0,,1,1,0.07142857142857142,,未核实为中国发起,https://github.com/telepresenceio/telepresence
+,Thanos,thanos-io/thanos,109162639,可观测性,293,157,136,0.5358361774744027,0,0,0.0,,13,5,0.08280254777070063,69,未核实为中国发起,https://github.com/thanos-io/thanos
+,The Update Framework (TUF),theupdateframework/python-tuf,7942805,安全与合规,11,6,5,0.5454545454545454,0,0,0.0,,1,1,0.16666666666666666,,未核实为中国发起,https://github.com/theupdateframework/python-tuf
+,Tinkerbell,tinkerbell/tinkerbell,923682882,自动化与配置,160,127,33,0.79375,0,0,0.0,,107,2,0.84251968503937,69,未核实为中国发起,https://github.com/tinkerbell/tinkerbell
+,Tokenetes,tokenetes/tokenetes,775583251,安全与合规,1,1,0,1.0,0,0,0.0,,1,1,1.0,,未核实为中国发起,https://github.com/tokenetes/tokenetes
+,Tremor,tremor-rs/tremor-runtime,211798430,流与消息,1,1,0,1.0,0,0,0.0,,0,0,0.0,,未核实为中国发起,https://github.com/tremor-rs/tremor-runtime
+,Trickster,trickstercache/trickster,127344362,可观测性,91,22,69,0.24175824175824176,0,0,0.0,,22,2,1.0,,未核实为中国发起,https://github.com/trickstercache/trickster
+,urunc,urunc-dev/urunc,691671214,容器运行时,243,36,207,0.14814814814814814,0,0,0.0,,1,1,0.027777777777777776,,未核实为中国发起,https://github.com/urunc-dev/urunc
+,Vitess,vitessio/vitess,11008207,数据库,866,547,319,0.6316397228637414,0,0,0.0,,178,14,0.32541133455210236,69,未核实为中国发起,https://github.com/vitessio/vitess
+,VS Code Kubernetes Tools,vscode-kubernetes-tools/vscode-kubernetes-tools,98263285,应用定义与镜像构建,63,26,37,0.4126984126984127,0,0,0.0,,25,2,0.9615384615384616,,未核实为中国发起,https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools
+,werf,werf/werf,50365232,持续集成与交付,387,175,212,0.45219638242894056,0,0,0.0,,1,1,0.005714285714285714,69,未核实为中国发起,https://github.com/werf/werf
+,xRegistry,xregistry/server,950972501,应用定义与镜像构建,4,0,4,0.0,0,0,,,0,0,,,未核实为中国发起,https://github.com/xregistry/server
+,youki,youki-dev/youki,352051262,容器运行时,170,65,105,0.38235294117647056,0,0,0.0,,1,1,0.015384615384615385,69,未核实为中国发起,https://github.com/youki-dev/youki
+,zot,project-zot/zot,193163140,容器镜像仓库,295,36,259,0.12203389830508475,0,0,0.0,,4,4,0.1111111111111111,,未核实为中国发起,https://github.com/project-zot/zot

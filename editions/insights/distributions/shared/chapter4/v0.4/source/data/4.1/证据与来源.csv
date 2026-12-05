@@ -1,0 +1,54 @@
+﻿编号,机构,证据,时间与口径,用途,链接
+01,蚂蚁开源（Ant Open Source）与 inclusionAI,Agentic AI Landscape · 固定版项目 CSV,2026-09-27 分类快照，提交 e330d75,取 keep 或 add 的 145 个 GitHub 仓库。仓库 ID、名称及两级分类均与报告底稿逐项一致。,https://github.com/antgroup/agentic-ai-landscape/blob/e330d75ea4ca314bc81f6868df63425c8acca5e3/data/agentic-ai-projects.csv
+41,蚂蚁开源（Ant Open Source）与 inclusionAI,Agentic AI Landscape · 原始全景,原项目署名与制作说明,仓库 About 列明出品方。README 说明 Agent Infra、Model Infra 两大类及项目表。,https://github.com/antgroup/agentic-ai-landscape
+02,GOSD 编制组,报告底稿的 145 仓与分类映射,同一固定样本,与原图逐项核对仓库 ID、仓库名、大类和功能子类。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/classification.json
+42,GOSD 编制组,第四章制作记录 · 历史底稿,2026-11-10 归档，工作仓库固定提交,第四章合稿记录了 4.1 使用的上游分类版本 e330d75。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/README.md
+03,OpenDigger / GOSD,GitHub 仓库逐月 OpenRank 冻结响应,2025-07-01 至 2026-06-30；2026-11-10 提取,"1,529 条仓库月记录。同主仓 ID 的已记录月份累计。",https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/43/raw/project-monthly.json
+04,OpenDigger,全域 OpenRank 定义,指标说明,开发者和项目之间的协作网络、活跃度与网络位置。,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+05,OpenDigger / GOSD,公开标签地域贡献数据与去重范围,2026-11-10 读取，各文件为滚动年度,逐标签汇总已识别地域的贡献分；各文件精确起止不齐。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/43/country-public-subset.json
+09,vLLM,v0.10.0 Quickstart · Online serving,2025-07，主期内版本,官方快速入门给出 vLLM 装载 Qwen2.5-1.5B-Instruct 并通过兼容接口返回文字的可复核示例。,https://docs.vllm.ai/en/v0.10.0/getting_started/quickstart.html
+10,vLLM,v0.10.0 发布记录,2025-07，主期内版本,固定快速入门对应的项目版本。,https://github.com/vllm-project/vllm/releases/tag/v0.10.0
+13,GOSD 编制组,OpenRank 逐月提取 SQL,2025-07-01 至 2026-06-30,按稳定仓库 ID 及月查询，覆盖 GitHub 平台 Repo 类型。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/data/43/sql/project-monthly.sql
+14,Agentic AI Landscape / GOSD,项目与维护账号头像的逐项映射,e330d75 固定版本,143 项有原维护账号头像，另外两项使用文字；126 个不同图像文件。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/source/assets/project_asset_mapping.json
+16,Anthropic,Claude Code 公开仓库与使用条款,2026-11-27 查阅；项目属性说明,该仓库的许可文件指向 Anthropic 商业条款。公开仓库用于观察协作，许可需逐项识别。,https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+20,CNCF,Landscape2 数据结构,设计参照,类别、子类、项目和标志的组织方式。,https://github.com/cncf/landscape2/blob/main/docs/config/data.yml
+21,LF AI & Data,LF AI & Data Landscape,设计参照,第二个功能全景实例。,https://github.com/lfai/lfai-landscape/blob/main/landscape.yml
+22,openJiuwen,openJiuwen Core,2026-11-28 核对功能,SDK、智能体开发和运行。,https://gitcode.com/openJiuwen/agent-core
+23,openJiuwen,openJiuwen Studio,2026-11-28 核对功能,低代码工作流搭建。,https://gitcode.com/openJiuwen/agent-studio
+24,OpenDigger,Core 的 AtomGit 月度 OpenRank,2025-07 至 2026-06；2026-11-28 提取,主期 6 个有记录月，采用 AtomGit 官方数据键。,https://oss.open-digger.cn/atomgit/openJiuwen/agent-core/openrank.json
+25,OpenDigger,Studio 的 AtomGit 月度 OpenRank,同上,主期 6 个有记录月。,https://oss.open-digger.cn/atomgit/openJiuwen/agent-studio/openrank.json
+26,LangChain,Deep Agents 开发框架,2026-11-28 核对功能,规划、子智能体、文件系统工具。,https://github.com/langchain-ai/deepagents
+27,OpenDigger,Deep Agents 的 GitHub 月度 OpenRank,2025-07 至 2026-06；公开文件逐月保留两位小数,与 3.5 主仓底表核对。,https://oss.open-digger.cn/github/langchain-ai/deepagents/openrank.json
+28,OpenShare / GOSD,3.4 P-Ranking 2026 年度全球项目榜,2026-11-26 21:36 北京时间的原图,开源九问按项目，非单仓。原图见证据索引。,https://open-share.com/insight/open-leaderboard?scope=Global&unit=Project&timeType=year&time=2026
+29,OpenShare / GOSD,3.4 P-Ranking 2026 年度中国项目榜,同上,开源九问中国第 6；同一行注明全球第 35。,https://open-share.com/insight/open-leaderboard?scope=China&unit=Project&timeType=year&time=2026
+30,GOSD Series 14 / OpenDigger,3.5 新仓库与新项目榜底表,同一主统计期 2025-07 至 2026-06,"主仓 deepagents 为新仓库榜第 9、新项目榜第 3，主期累计 1,017.25。",https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-1_new_repo_openrank_top30.csv
+31,GOSD Series 13 / OpenShare,全球开源项目百强_2026年度.png,2026-11-26 21:36（北京时间）,第三章 P-Ranking 更新原图，可核对项目单位与更新时点。,https://chatgpt.com/library?file_id=libfile_fde3_f-69c39489cd90819191770aa854a38b63_e37dd84c09788191bf0e3132b7afd5ef&account_id=personal
+32,GOSD Series 13 / OpenShare,中国开源项目百强_2026年度.png,2026-11-26 21:36（北京时间）,第三章 P-Ranking 更新原图，可核对项目单位与更新时点。,https://chatgpt.com/library?file_id=libfile_fde3_f-7c3838328d1481919166f215017e794a_e37dd84c09788191bf0e3132b7afd5ef&account_id=personal
+33,GOSD 编制组,精要版获准版登记,2026-11-18,宪法、主张与基线见版本登记。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/editions/insights/current.json
+34,GOSD / OpenDigger,3.5 新项目前 30 底表,同一主统计期，项目为仓库集合,DeepAgents 以单仓计，新项目榜第 3。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-2_new_project_openrank_top30.csv
+C18R,OpenDigger,CANN ops-transformer 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/cann/ops-transformer/openrank.json
+C18D,cann,CANN ops-transformer 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/cann/ops-transformer
+T07R,OpenDigger,MindSpore 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/mindspore/mindspore/openrank.json
+T07D,mindspore,MindSpore 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://www.mindspore.cn/news/zh/2025-12-08
+T09R,OpenDigger,MindCluster 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/Ascend/mind-cluster/openrank.json
+T09D,Ascend,MindCluster 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/Ascend/mind-cluster
+B05R,OpenDigger,MindSpeed-LLM 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/Ascend/MindSpeed-LLM/openrank.json
+B05D,Ascend,MindSpeed-LLM 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/Ascend/MindSpeed-LLM
+C13R,OpenDigger,MindIE-LLM 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/Ascend/MindIE-LLM/openrank.json
+C13D,Ascend,MindIE-LLM 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/Ascend/MindIE-LLM
+T08R,OpenDigger,MindStudio Probe 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/Ascend/msprobe/openrank.json
+T08D,Ascend,MindStudio Probe 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/Ascend/msprobe
+B08R,OpenDigger,HyperParallel 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/mindspore/hyper-parallel/openrank.json
+B08D,mindspore,HyperParallel 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/mindspore/hyper-parallel
+T01R,OpenDigger,AtomCode CLI 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/atomgit_atomcode/atomcode/openrank.json
+T01D,atomgit_atomcode,AtomCode CLI 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://atomcode.atomgit.com/docs/zh/
+J01R,OpenDigger,openJiuwen Core 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/openJiuwen/agent-core/openrank.json
+J01D,openJiuwen,openJiuwen Core 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/openJiuwen/agent-core
+J02R,OpenDigger,openJiuwen Studio 月度 OpenRank,2025-07 至 2026-06，2026-11-28 取数,以主期 YYYY-MM 键复算，原始响应附于数据包。,https://oss.open-digger.cn/atomgit/openJiuwen/agent-studio/openrank.json
+J02D,openJiuwen,openJiuwen Studio 项目资料,2026-11-28 核对功能与主仓,确定组件边界或主要功能。,https://gitcode.com/openJiuwen/agent-studio
+35,昇腾,CANN 8.5.0 版本说明，第 2 节,主期内版本，2026-03-03,ops-transformer 等算子库支持独立发布、升级。,https://www.hiascend.com/doc_center/source/zh/canncommercial/850/releasenote/CANN%E5%95%86%E7%94%A8%E7%89%88%208.5.0%20%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E%E4%B9%A6%2001.pdf
+36,GOSD,第三章 3.5.2 新项目榜,主期项目级聚合,"CANN 统计集合共 68 个仓库，合计 14,719.47。",https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/
+37,OpenDigger,指标使用指南,公开数据接口,主平台/组织/仓库/openrank.json。,https://open-digger.cn/docs/user_docs/metrics/metrics_usage_guide
+38,MindSpore,HyperParallel 独立安装说明,2026-11-28 核对独立组件,可单独安装和调用的并行计算工具包。,https://gitcode.com/mindspore/hyper-parallel/blob/master/docs/installation.md
+39,cann/ops-transformer,CANN Open Software License Agreement Version 2.0 · 根目录文件,2026-11-28 读取当前文件,仅记录根目录名称与 blob 标识，按组件使用时需核对具体文件。,https://gitcode.com/cann/ops-transformer/blob/master/LICENSE
+40,Ascend/MindIE-LLM,木兰宽松许可证（第 2 版） · 根目录文件,2026-11-28 读取当前文件,仅记录根目录名称与 blob 标识，按组件使用时需核对具体文件。,https://gitcode.com/Ascend/MindIE-LLM/blob/master/LICENSE.md

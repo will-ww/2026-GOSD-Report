@@ -1,0 +1,7 @@
+{
+  "source": "https://www.openubmc.cn/docs/zh/latest/feature_dev/component_interface_spec/manifest.html",
+  "retrieved": "2026-12-04",
+  "title": "manifest 配置指南 | 文档中心 | openUBMC",
+  "raw_sha256": "cf7b30166713f42bba6f0026d1a2e697a8deae88a5047e950b8cecc41c1c8c0f",
+  "摘录": "本信息\n​\n项目\n内容\n组件版本\n26.09\n首发版本\n26.09\n文档作者\n马思雨\n最后更新\n2026-07-23\n1. 组件概述\n​\n1.1 组件简介\n​\nmanifest 是 openUBMC 的产品集成配置仓，不含组件业务代码，但包含产品层定制代码（\nbuild/customization/\n）和声明式配置（YAML），是构建系统的唯一入口。\n1.2 解决什么问题\n​\nopenUBMC 由多个组件构成，组件之间存在层级依赖关系，每种芯片平台需要不同的工具链、bootloader 和组件组合。开发者面对的核心挑战是：如何将这套相互依赖的组件体系组装为一个可刷机的完整固件包，并保证每次构建结果一致。manifest 解决的就是这个\n产品集成\n问题——它作为构建系统的唯一入口，通过声明式配置和产品层裁剪代码，将分散的组件、SDK"
+}

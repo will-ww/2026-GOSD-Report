@@ -1,0 +1,9 @@
+﻿下载名次,发布方地域,发布账户数,入图仓数,占入图仓数,配对近 30 天下载,占入图仓下载,覆盖任务域数,MR 居首展示仓,其 MR 全球名次,下载最多展示仓,其下载次数
+1,美国,18,54,0.574468085106383,327411091,0.6653243102698257,6,krea/Krea-2-Turbo,4,sentence-transformers/all-MiniLM-L6-v2,244738593
+2,中国,8,30,0.3191489361702128,160709412,0.32657378333212683,5,Qwen/Qwen2.5-7B,3,BAAI/bge-m3,32213391
+3,英国,1,1,0.010638297872340425,1329761,0.0027021757798324363,1,stabilityai/stable-diffusion-xl-base-1.0,2,stabilityai/stable-diffusion-xl-base-1.0,1329761
+4,德国,2,3,0.031914893617021274,1022469,0.0020777349970629994,2,black-forest-labs/FLUX.1-dev,1,black-forest-labs/FLUX.1-dev,958501
+5,以色列,1,1,0.010638297872340425,494244,0.0010043415065771237,1,Lightricks/LTX-Video,64,Lightricks/LTX-Video,494244
+6,韩国,3,3,0.031914893617021274,279205,0.0005673658564269183,3,OnomaAIResearch/Illustrious-xl-early-release-v0,14,naver-clova-ix/donut-base,162310
+7,法国,1,1,0.010638297872340425,5387,1.0946794894689598e-05,1,kyutai/hibiki-zero-3b-pytorch-bf16,336,kyutai/hibiki-zero-3b-pytorch-bf16,5387
+,未识别,1,1,0.010638297872340425,855943,0.0017393414632532575,1,indobenchmark/indobert-base-p1,308,indobenchmark/indobert-base-p1,855943

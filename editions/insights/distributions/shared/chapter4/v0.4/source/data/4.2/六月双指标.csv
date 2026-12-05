@@ -1,0 +1,21 @@
+﻿展示顺位,按 MR 排序的仓库,其 MR 全球名次,MR 分值,该仓近 30 天下载,其在 94 仓内下载名次,按下载排序的仓库,其六月下载次数,该仓 MR 全球名次,该仓 MR 分值
+1,black-forest-labs/FLUX.1-dev,1,19362.28,958501,38,sentence-transformers/all-MiniLM-L6-v2,244738593,154,818.5
+2,stabilityai/stable-diffusion-xl-base-1.0,2,14365.8,1329761,36,BAAI/bge-m3,32213391,51,2854.9
+3,Qwen/Qwen2.5-7B,3,13908.83,544225,42,Qwen/Qwen3-8B,16001721,17,6186.41
+4,krea/Krea-2-Turbo,4,13586.03,89384,63,Qwen/Qwen2.5-7B-Instruct,12834959,6,12230.34
+5,krea/Krea-2-Raw,5,12488.29,57473,68,intfloat/multilingual-e5-large,12188485,62,2591.27
+6,Qwen/Qwen2.5-7B-Instruct,6,12230.34,12834959,4,google/gemma-4-31B-it,11248247,33,3851.24
+7,meta-llama/Llama-3.1-8B,7,9868.43,1534918,32,Qwen/Qwen2.5-1.5B-Instruct,11194051,25,5071.02
+8,meta-llama/Llama-3.1-8B-Instruct,8,9476.78,9285862,10,intfloat/multilingual-e5-small,10390289,60,2649.63
+9,lerobot/smolvla_base,9,8223.09,48237,70,Qwen/Qwen3-Embedding-0.6B,10351571,78,2024.12
+10,unsloth/Qwen2.5-7B-Instruct,10,7912.53,142856,59,meta-llama/Llama-3.1-8B-Instruct,9285862,8,9476.78
+11,Qwen/Qwen3.5-9B,11,7777.26,8837513,11,Qwen/Qwen3.5-9B,8837513,11,7777.26
+12,Qwen/Qwen3.5-9B-Base,12,7403.03,192718,55,distilbert/distilbert-base-uncased,8552826,38,3562.27
+13,Qwen/Qwen2.5-VL-3B-Instruct,13,6966.59,5430102,20,Qwen/Qwen3.5-4B,7754612,29,4573.35
+14,OnomaAIResearch/Illustrious-xl-early-release-v0,14,6707.53,76786,64,openai/whisper-large-v3-turbo,6897141,67,2503.56
+15,Qwen/Qwen3-8B-Base,15,6591.92,428867,48,intfloat/multilingual-e5-base,6443306,57,2715.43
+16,Qwen/Qwen2.5-1.5B,16,6208.56,1198831,37,openai/whisper-base,6398213,75,2096.67
+17,Qwen/Qwen3-8B,17,6186.41,16001721,3,openai/whisper-large-v3,5795548,54,2815.19
+18,Qwen/Qwen3.6-27B,18,6035.39,4930935,23,Qwen/Qwen3.6-35B-A3B,5752919,27,4871.09
+19,google/gemma-4-12B,19,6033.54,407200,49,google/vit-base-patch16-224,5612726,292,346.21
+20,google/gemma-4-12B-it,20,6026.69,2990453,26,Qwen/Qwen2.5-VL-3B-Instruct,5430102,13,6966.59

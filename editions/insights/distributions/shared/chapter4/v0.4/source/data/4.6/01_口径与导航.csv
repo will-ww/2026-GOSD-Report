@@ -1,0 +1,12 @@
+﻿图号,统计对象,数量,如何理解,数据来源,补充来源
+4-11a,全景图中的项目,75,按 2026 年 6 月底官方目录归类。69 个生态收录项目和 6 个基金会托管项目分属 21 个技术子类。,https://github.com/pytorch-fdn/landscape/blob/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml,https://pytorch.org/join-ecosystem/
+4-11b,托管项目的年度协作,6,每个项目取一个主要代码仓库。OpenRank 衡量协作影响力，年度分是 12 个月得分之和。,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank,https://open-digger.cn/en/docs/user-docs/metrics/activity
+4-11c,项目影响力榜,36,75 项中有 36 项可比。热图每格代表一个月，全表共用色阶。空白是缺值，实测零保留为零。,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank,https://oss.open-digger.cn/github/pytorch/pytorch/openrank.json
+4-11d,技术子类,21,16 类至少有一个项目具备完整年度分。先算本类占全部得分的比例，再算各项目占本类得分的比例。,https://github.com/pytorch-fdn/landscape/blob/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank
+4-11e,中美提案占比榜,21,PR 是新发起的一次代码修改提案。每项至少 50 份提案可确认作者所在地，且占本项目提案的 30% 以上。,https://clickhouse.com/docs/getting-started/example-datasets/github-events,https://github.com/cncf/devstats
+4-11f,有地区数据的技术子类,13,按 21 个入榜项目汇总作者地区。每类先加总提案份数，再算各国占本类地区已知提案的比例。,https://clickhouse.com/docs/getting-started/example-datasets/github-events,https://docs.pytorch.org/docs/stable/community/governance
+回望,第四章六节,6,各节分别记录观察对象、取数来源与可以回答的问题。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-6-1_pytorch_landscape.csv,https://github.com/pytorch-fdn/landscape/blob/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml
+4-11b,六个项目的 52 周提交,41273,官网仓库统计生成于 2026-11-29。四段各数 13 周内新增的提交，按最早到最近排列。,https://landscape.pytorch.org/?item=pytorch-projects--foundation--pytorch,https://docs.github.com/en/rest/metrics/statistics#get-the-weekly-commit-count
+4-11c,逐月热图,15,前 15 个项目共用六档色阶，由浅到深的分界是 25、75、150、300 和 600 分。,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank,https://github.com/pytorch-fdn/landscape/blob/e0b1e6b32cdfe37e7176383af0f4529a37d749eb/landscape.yml
+4-11e,中美提案数榜,75,在 75 个项目中按已知作者来自中国或美国的提案数独立排名。中国合计含香港、澳门、台湾地区。,https://clickhouse.com/docs/getting-started/example-datasets/github-events,https://www.gharchive.org/
+4-11f,地区与协作得分,29,在同一个项目内比较所在地已知的提案占比与所在地已知的开发者协作得分占比。,https://open-digger.cn/en/docs/user-docs/metrics/community-openrank,https://open-digger.cn/en/docs/user-docs/metrics/global-openrank
