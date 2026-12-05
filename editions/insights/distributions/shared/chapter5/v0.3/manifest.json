@@ -1,0 +1,63 @@
+{
+  "content_id": "gosd-2026-essential-chapter5-zh-v0.3",
+  "parent_content_id": "gosd-2026-essential-content-v1.7",
+  "edition": "essential",
+  "distribution": "cossi",
+  "language": "zh-CN",
+  "version": "0.3",
+  "status": "accepted_section",
+  "approved_on": "2026-12-05",
+  "publication_date": null,
+  "scope": "第五章 5.1—5.3，正文第 95—109 页，共 15 页 A4",
+  "main_window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "source_repository_commit": "ed8d9686141a98b184275a0f6c3a07aece4476da",
+  "sync_scope": {
+    "cossi/zh-CN": "accepted_section",
+    "cossi/en": "not_applied",
+    "community/zh-CN": "not_applied",
+    "community/en": "planned"
+  },
+  "pdf_in_repository": false,
+  "review": "../../../../reviews/2026-12-05-chapter5-cossi-print.md",
+  "sources": "source/data/source-links.json",
+  "validation": "source/evidence/validation.json",
+  "reference_outputs": [
+    {
+      "role": "approved_section",
+      "filename": "GOSD_2026_第五章_全球开源大模型发展洞察_正文评审稿_v0.3.pdf",
+      "bytes": 6111812,
+      "sha256": "f4da39ce006ebd27d87739bd74cd18d045383b4c625e44cb047a6bb43269a3c5",
+      "pages": 15
+    },
+    {
+      "role": "review_excerpt",
+      "filename": "GOSD_2026_第五章_本轮修订页_105-109_v0.3.pdf",
+      "bytes": 1599439,
+      "sha256": "99478c590b14df5aa2b745a74f63469a3e935ec6efd97893c039799903be4f9c",
+      "pages": 5
+    },
+    {
+      "role": "approved_source_bundle",
+      "filename": "GOSD_2026_第五章_全球开源大模型发展洞察_可编辑源包_v0.3.zip",
+      "bytes": 3942628,
+      "sha256": "86ae43b58f729d4a5d764a0307381eaba59daf8b147372dc368aa78264a07b94",
+      "includes_pdf": false,
+      "in_repository": false
+    }
+  ],
+  "external_inputs": [
+    {
+      "role": "approved_full_print_baseline",
+      "filename": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+      "sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+      "physical_page": 99,
+      "derived_path": "source/assets/chapter-background.jpg",
+      "derived_sha256": "8f45a9bd0b77ec02aa6aa94d979a7d0b7f6bcd7d95a8f96e2124910c12471d72",
+      "generator": "source/prepare_inputs.py",
+      "in_repository": false
+    }
+  ]
+}

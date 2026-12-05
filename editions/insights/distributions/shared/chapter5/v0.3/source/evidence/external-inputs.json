@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "filename": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+    "sha256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+    "physical_page": 99
+  },
+  "approved_bundle": {
+    "filename": "GOSD_2026_第五章_全球开源大模型发展洞察_可编辑源包_v0.3.zip",
+    "sha256": "86ae43b58f729d4a5d764a0307381eaba59daf8b147372dc368aa78264a07b94"
+  },
+  "reconstructed": {
+    "assets/chapter-background.jpg": "8f45a9bd0b77ec02aa6aa94d979a7d0b7f6bcd7d95a8f96e2124910c12471d72",
+    "assets/deepseek.svg": "ac13bdc805820c46bf0faf053aa5d31f72b051794abfe1dd72a682f09de2966b",
+    "assets/huggingface.png": "dde1ea4693a9c4c91169a8ab65a16f615480c07aec3631dbb921ed1a16709a49",
+    "assets/qwen.svg": "a158a0e3ed5b541e4f91384ece02c3acf0a0d81b7b11a46d77bafb248b09e32c"
+  }
+}

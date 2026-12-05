@@ -1,0 +1,7 @@
+__pycache__/
+排版输出/
+assets/chapter-background.jpg
+assets/deepseek.svg
+assets/qwen.svg
+assets/huggingface.png
+data/network-*.csv.gz

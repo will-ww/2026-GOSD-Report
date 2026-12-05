@@ -1,0 +1,37 @@
+{
+  "pages": 15,
+  "printed_range": [
+    95,
+    109
+  ],
+  "bookmarks": 18,
+  "internal_links": 7,
+  "external_links": 39,
+  "rebuilt_pages_identical_at_72_dpi": 15,
+  "searchable_text_matches_on_all_pages": true,
+  "bookmarks_page_labels_and_link_targets_match": true,
+  "global_rating_counts": {
+    "versions": 889,
+    "high_license": 617,
+    "high_material": 175,
+    "both": 117
+  },
+  "china_rating_counts": {
+    "versions": 415,
+    "high_license": 354,
+    "high_material": 68,
+    "both": 56
+  },
+  "repository_checks": {
+    "brand_master": "pass",
+    "brand_identity": "pass",
+    "annual_changes": "pass",
+    "preexisting_reference_errors": 9,
+    "locations": [
+      "chapter4/v0.4/source/evidence/4.2",
+      "chapter4/v0.4/source/evidence/4.3",
+      "chapter4/v0.4/source/evidence/4.4"
+    ],
+    "source_check_comparison": "父提交与新增第五章后的全库来源检查输出逐行一致。本分册的文件、链接及发行登记未新增错误。"
+  }
+}
