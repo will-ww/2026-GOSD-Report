@@ -1,0 +1,102 @@
+{
+  "view": "2026 年年度项目榜",
+  "as_of": "2026-12-01T22:23:52+08:00",
+  "retrieved_at": "2026-12-05T08:35:53+08:00",
+  "raw_coverage": {
+    "global": 300,
+    "china": 287
+  },
+  "global_tier_percentages": [
+    "39.13288374983804854600454027",
+    "25.52130843005042870975232537",
+    "35.34580782011152274424313435"
+  ],
+  "global_tier_display": [
+    "39.1",
+    "25.5",
+    "35.3"
+  ],
+  "china_top10_percentage": "76.8",
+  "intersection": 10,
+  "china_org_seats": 10,
+  "organizations": 40,
+  "organization_groups": [
+    [
+      31,
+      31
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      60
+    ]
+  ],
+  "org_project_counts": {
+    "蚂蚁集团": 18,
+    "阿里巴巴": 16,
+    "华为": 12,
+    "字节跳动": 9,
+    "飞致云": 5,
+    "开放原子开源基金会": 3,
+    "百度": 2,
+    "PingCAP": 2,
+    "Moonshot AI": 2,
+    "LF AI & Data Foundation": 1,
+    "智源研究院": 1,
+    "中国科学院": 1,
+    "StarRocks": 1,
+    "Infinity Flow": 1,
+    "北京大学": 1,
+    "腾讯": 1,
+    "映云科技": 1,
+    "香港大学": 1,
+    "深圳开源共创科技有限公司": 1,
+    "KVCache.AI": 1,
+    "涛思数据": 1,
+    "粤港澳大湾区数字经济研究院": 1,
+    "科大讯飞": 1,
+    "数澈软件": 1,
+    "矩阵起源": 1,
+    "Databend Labs": 1,
+    "天谋科技": 1,
+    "Yahoo": 1,
+    "书生大模型": 1,
+    "API7": 1,
+    "果汁数据": 1,
+    "上海睿赛德电子科技有限公司": 1,
+    "SphereEx": 1,
+    "面壁智能": 1,
+    "环际云": 1,
+    "Apache 软件基金会": 1,
+    "道客云": 1,
+    "VMWare": 1,
+    "Xorbits AI": 1,
+    "WhaleOps": 1
+  },
+  "other_countries": [
+    "以色列",
+    "俄罗斯",
+    "保加利亚",
+    "冰岛",
+    "南非",
+    "日本",
+    "比利时",
+    "爱沙尼亚"
+  ],
+  "china_top100_membership_changes_from_nov26": {
+    "added": [
+      "openUBMC"
+    ],
+    "removed": [
+      "dbgpt"
+    ]
+  },
+  "urls": {
+    "Global": "https://open-share.com/insight/open-leaderboard?scope=Global&unit=Project&timeType=year&time=2026",
+    "China": "https://open-share.com/insight/open-leaderboard?scope=China&unit=Project&timeType=year&time=2026"
+  },
+  "statistics_window": "年度 2026；公开榜表仅披露筛选与更新时间，未列逐日统计起止。"
+}

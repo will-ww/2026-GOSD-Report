@@ -1,0 +1,31 @@
+﻿名次,项目,平台,OpenRank,原榜活跃开发者数,原榜纳入仓库数,原表首仓创建日期,按主要用途分类,用途细分,公开入口
+1,CANN,AtomGit,14719.47,5460,68,2025-08-01,AI基础软件,AI 异构计算软件栈,https://www.hiascend.com/cann
+2,Hermes Agent,GitHub,1765.39,3960,1,2025-07-22,AI智能体与Agent工具,个人智能体与长期记忆,https://github.com/NousResearch/hermes-agent
+3,DeepAgents,GitHub,1017.25,786,1,2025-07-27,AI智能体与Agent工具,智能体执行框架,https://github.com/langchain-ai/deepagents
+4,ZeroClaw,GitHub,876.96,819,2,2026-02-13,AI智能体与Agent工具,轻量个人智能体基础设施,https://github.com/zeroclaw-labs/zeroclaw
+5,Paperclip,GitHub,778.06,1077,7,2026-02-27,AI智能体与Agent工具,智能体团队与工作管理,https://github.com/paperclipai/paperclip
+6,vLLM-Omni,GitHub,703.14,539,1,2025-09-11,AI基础软件,多模态模型推理,https://github.com/vllm-project/vllm-omni
+7,RLinf,GitHub,661.90,231,4,2025-08-14,AI基础软件,具身与智能体强化学习,https://github.com/RLinf/RLinf
+8,CLIProxyAPI,GitHub,617.39,1292,9,2025-07-01,AI智能体与Agent工具,模型服务代理与 API 兼容,https://github.com/router-for-me/CLIProxyAPI
+9,OpenViking,GitHub,595.71,635,1,2026-01-05,AI智能体与Agent工具,智能体上下文与记忆数据库,https://github.com/volcengine/OpenViking
+10,Pi Mono,GitHub,588.01,1152,1,2025-08-09,AI智能体与Agent工具,智能体工具链与编程终端,https://github.com/earendil-works/pi
+11,Hive,GitHub,587.11,434,2,2026-01-12,AI智能体与Agent工具,多智能体生产执行框架,https://github.com/aden-hive/hive
+12,CC Switch,GitHub,528.45,1512,1,2025-08-04,AI智能体与Agent工具,AI 编程工具配置管理,https://github.com/farion1231/cc-switch
+13,Oh My OpenAgent,GitHub,519.54,1358,1,2025-12-03,AI智能体与Agent工具,智能体编排与编程增强,https://github.com/code-yeongyu/oh-my-openagent
+14,Astron,GitHub,502.90,236,2,2025-09-19,AI智能体与Agent工具,企业智能体工作流,https://github.com/iflytek/astron-agent
+15,Lark CLI,GitHub,429.27,659,1,2026-03-25,AI智能体与Agent工具,办公应用与智能体接口,https://github.com/larksuite/cli
+16,Nanobot,GitHub,427.89,941,1,2026-02-01,AI智能体与Agent工具,轻量个人智能体框架,https://github.com/HKUDS/nanobot
+17,Beads,GitHub,389.70,726,1,2025-10-12,AI智能体与Agent工具,编程智能体记忆与任务管理,https://github.com/gastownhall/beads
+18,QwenPaw,GitHub,377.86,884,1,2026-02-24,AI智能体与Agent工具,个人 AI 助手与多渠道协作,https://github.com/agentscope-ai/QwenPaw
+19,Spec Kit,GitHub,349.31,1058,1,2025-08-21,AI智能体与Agent工具,规格驱动的 AI 软件开发,https://github.com/github/spec-kit
+20,Multica,GitHub,302.65,346,2,2026-01-13,AI智能体与Agent工具,人类与智能体协作工作区,https://github.com/multica-ai/multica
+21,Claude Mem,GitHub,295.36,740,1,2025-08-31,AI智能体与Agent工具,跨会话智能体上下文记忆,https://github.com/thedotmack/claude-mem
+22,T3 Code,GitHub,292.24,631,1,2026-02-08,AI智能体与Agent工具,AI 编程工作台,https://github.com/pingdotgg/t3code
+23,Eigent,GitHub,281.45,185,3,2025-07-29,AI智能体与Agent工具,桌面多智能体协作,https://github.com/eigent-ai/eigent
+24,Kimi CLI,GitHub,238.71,470,1,2025-10-15,AI智能体与Agent工具,终端 AI 编程助手,https://github.com/MoonshotAI/kimi-cli
+25,Agent Sandbox,GitHub,210.23,128,1,2025-08-12,AI基础软件,智能体隔离运行基础设施,https://github.com/kubernetes-sigs/agent-sandbox
+26,Superpowers,GitHub,206.30,627,1,2025-10-09,AI智能体与Agent工具,智能体技能与开发方法,https://github.com/obra/superpowers
+27,Parameter Golf,GitHub,171.48,370,1,2026-02-09,教育与开发者服务,小型语言模型训练竞赛,https://github.com/openai/parameter-golf
+28,RTK,GitHub,167.74,394,6,2026-01-22,AI智能体与Agent工具,开发命令输出压缩,https://github.com/rtk-ai/rtk
+29,OmniRoute,GitHub,141.08,328,1,2026-02-13,AI智能体与Agent工具,多模型 API 路由与网关,https://github.com/diegosouzapw/OmniRoute
+30,Everything Claude Code,GitHub,131.81,359,1,2026-01-18,AI智能体与Agent工具,编程智能体技能与工作流集合,https://github.com/affaan-m/ECC

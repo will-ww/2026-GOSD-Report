@@ -1,0 +1,14 @@
+name: North Carolina
+name_zh: 北卡罗来纳州
+type: Division-1
+meta:
+  alpha2: US-NC
+  includes:
+    - north carolina
+    - us-nc
+    - nc
+    - north carolina state
+  category: STATE
+data:
+  labels:
+    - ':companies/redhat'

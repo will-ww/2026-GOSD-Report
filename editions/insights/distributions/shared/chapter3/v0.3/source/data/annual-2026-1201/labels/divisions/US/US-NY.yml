@@ -1,0 +1,35 @@
+name: New York
+name_zh: 纽约州
+type: Division-1
+meta:
+  alpha2: US-NY
+  includes:
+    - new york
+    - us-ny
+    - ny
+    - new york state
+  category: STATE
+data:
+  labels:
+    - ':companies/agno'
+    - ':companies/bloomberg'
+    - ':companies/cockroachlabs'
+    - ':companies/comet_ml'
+    - ':companies/consensys'
+    - ':companies/datadog'
+    - ':companies/daytona'
+    - ':companies/etsy'
+    - ':companies/grafana'
+    - ':companies/grist_labs'
+    - ':companies/huggingface'
+    - ':companies/ibm'
+    - ':companies/kaltura'
+    - ':companies/kitware'
+    - ':companies/mckinsey'
+    - ':companies/mongodb'
+    - ':companies/nomic'
+    - ':companies/tigerdata'
+    - ':companies/trail_of_bits'
+    - ':companies/two_sigma'
+    - ':companies/warp'
+    - ':universities/nyu'

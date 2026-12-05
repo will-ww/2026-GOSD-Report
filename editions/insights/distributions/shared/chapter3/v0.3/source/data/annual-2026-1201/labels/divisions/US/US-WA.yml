@@ -1,0 +1,22 @@
+name: Washington
+name_zh: 华盛顿州
+type: Division-1
+meta:
+  alpha2: US-WA
+  includes:
+    - washington
+    - us-wa
+    - wa
+    - washington state
+  category: STATE
+data:
+  labels:
+    - ':companies/amazon'
+    - ':companies/bluesky'
+    - ':companies/copilotkit'
+    - ':companies/microsoft'
+    - ':companies/mifos'
+    - ':companies/stacklok'
+    - ':companies/upbound'
+    - ':companies/valve'
+    - ':universities/uw'

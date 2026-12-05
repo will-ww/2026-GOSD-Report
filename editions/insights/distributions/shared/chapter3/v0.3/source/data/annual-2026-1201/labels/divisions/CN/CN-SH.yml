@@ -1,0 +1,42 @@
+name: Shanghai
+name_zh: 上海市
+type: Division-1
+meta:
+  alpha2: CN-SH
+  includes:
+    - shanghai shi
+    - cn-sh
+    - sh
+    - shanghai shi municipality
+    - shang hai shi
+    - shanghai
+    - 上海市
+  category: MUNICIPALITY
+data:
+  labels:
+    - ':communities/kaiyuanshe'
+    - ':communities/xlab'
+    - ':companies/actiontech'
+    - ':companies/bilibili'
+    - ':companies/bytebase'
+    - ':companies/cssc'
+    - ':companies/ctrip'
+    - ':companies/daocloud'
+    - ':companies/dfrobot'
+    - ':companies/dreamnum'
+    - ':companies/espressif'
+    - ':companies/horizon_robotics'
+    - ':companies/infiniflow'
+    - ':companies/koderover'
+    - ':companies/kyligence'
+    - ':companies/minimax'
+    - ':companies/openkylin'
+    - ':companies/qiniu'
+    - ':companies/rtthread'
+    - ':companies/sensetime'
+    - ':companies/shinnytech'
+    - ':companies/slamtec'
+    - ':companies/thinkphp'
+    - ':companies/zilliz'
+    - ':companies/zstack'
+    - ':institutions/sh_ai_lab'

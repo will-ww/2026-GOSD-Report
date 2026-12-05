@@ -1,0 +1,62 @@
+{
+  "OpenHarmony": {
+    "文件": "month-OpenHarmony.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/openharmony.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "338191cd87e216e7d49493a35bed17f4c146912bad1f6b98cad7189f320c16a6"
+  },
+  "CANN": {
+    "文件": "month-CANN.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/cann.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "17348daff2f865398444afba3d501aec5d716ad437adaf6139b4313ac7fa90cf"
+  },
+  "Ascend": {
+    "文件": "month-Ascend.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/ascend.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "8c1d90c284b2589a4f0f61cc5983b3396c472ee75ae5d5b3928b13ac924a456d"
+  },
+  "openEuler": {
+    "文件": "month-openEuler.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/openeuler.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "2960f53df0272e361969cb3147ba7d1b41582048074446c894bf7f7256157955"
+  },
+  "openJiuwen": {
+    "文件": "month-openJiuwen.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/openjiuwen.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "a1c2c02a960a432e487a312f92d1c13b122a49143ab5cb7e7a5f6f2f785b5dfd"
+  },
+  "openUBMC": {
+    "文件": "month-openUBMC.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/openubmc.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "e937217d786f852bae7de8810feb36d9b9b93cf73f137b1d3d68bc4e432ea08c"
+  },
+  "Cangjie": {
+    "文件": "month-Cangjie.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/cangjie.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "a564031ba3cdf3074295a6306b7833d04fbe709c88a4e713628b486487d55996"
+  },
+  "FlagOS": {
+    "文件": "month-FlagOS.png",
+    "来源": "https://flagos.io/logo.svg",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "bfbfc7952003a4eaf8322deec9c3848bc876e8a23952cd514776889a5991047c"
+  },
+  "MindSpore": {
+    "文件": "month-MindSpore.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/huawei/mindspore.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "8ffd1b0d2de365526366370c8a385a56835e878297e0c826db0a31d63b45c5ee"
+  },
+  "AgentScope": {
+    "文件": "month-AgentScope.png",
+    "来源": "https://oss.open-digger.cn/logos/companies/alibaba/agent_scope.png",
+    "归档": "已通过的第二章 v0.2，第 24 页",
+    "SHA256": "a890833702e43e27a63affeaaa6cac8004d9234f64baae5f46cd1f69e54429c0"
+  }
+}

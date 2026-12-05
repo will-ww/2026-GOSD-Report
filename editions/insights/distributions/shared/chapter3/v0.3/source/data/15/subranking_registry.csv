@@ -1,0 +1,34 @@
+﻿series,code,name,classification,definition,eligible_versions,publishers,display
+M-Ranking / Task,T01,文本生成榜,text-generation,根据输入续写或回答,462,127,组内按全球原序
+M-Ranking / Task,T02,文本翻译榜,translation,在语言之间转换文本,11,5,组内按全球原序
+M-Ranking / Task,T03,语义相似度榜,sentence-similarity,比较文本意义的接近程度,18,11,组内按全球原序
+M-Ranking / Task,T04,文本重排榜,text-ranking,按相关程度重排候选段落,5,4,组内按全球原序
+M-Ranking / Task,T05,掩码填词榜,fill-mask,从上下文预测缺失词元,36,19,组内按全球原序
+M-Ranking / Task,T06,特征提取榜,feature-extraction,将输入转为可比较的特征表示,24,15,组内按全球原序
+M-Ranking / Task,T07,图文理解榜,image-text-to-text,结合图像和文字生成文字回答,156,43,组内按全球原序
+M-Ranking / Task,T08,文本生成图像榜,text-to-image,由文字提示生成图像,34,23,组内按全球原序
+M-Ranking / Task,T09,图像转换榜,image-to-image,将输入图像改绘或转换为另一幅图像,10,3,组内按全球原序
+M-Ranking / Task,T10,文本生成视频榜,text-to-video,由文字提示生成视频,5,2,组内按全球原序
+M-Ranking / Task,T11,图像生成视频榜,image-to-video,从输入画面生成视频,5,3,组内按全球原序
+M-Ranking / Task,T12,图像特征提取榜,image-feature-extraction,把图像编码成可复用的特征,5,3,组内按全球原序
+M-Ranking / Task,T13,目标检测榜,object-detection,找出画面中的物体和位置,5,3,组内按全球原序
+M-Ranking / Task,T14,图像转文本榜,image-to-text,从图像直接生成文字,3,3,组内按全球原序
+M-Ranking / Task,T15,语音转写榜,automatic-speech-recognition,将说话声转成文本,22,8,组内按全球原序
+M-Ranking / Task,T16,语音合成榜,text-to-speech,将文本转成说话声,20,15,组内按全球原序
+M-Ranking / Task,T17,音频转换榜,audio-to-audio,把一段音频转换为另一段音频,3,2,组内按全球原序
+M-Ranking / Task,T18,音频分类榜,audio-classification,识别音频中的类别,1,1,单例观察，暂不排序
+M-Ranking / Task,T19,文本生成音频榜,text-to-audio,根据文字提示生成音频,1,1,单例观察，暂不排序
+M-Ranking / Task,T20,机器人动作榜,robotics,根据观测或指令预测机器人动作,11,3,组内按全球原序
+M-Ranking / Task,T21,多模态互转榜,any-to-any,处理多种输入和输出模态,27,8,组内按全球原序
+M-Ranking / Task,T22,零样本图像分类榜,zero-shot-image-classification,按文字给定的候选类别识别图像,13,3,组内按全球原序
+M-Ranking / Task,T23,图像分类榜,image-classification,判断图像所属类别,2,2,组内按全球原序
+M-Ranking / Task,T24,视频分类榜,video-classification,判断视频所属类别,1,1,单例观察，暂不排序
+M-Ranking / Task,T25,图文生成视频榜,image-text-to-video,联合图像与文字生成视频,1,1,单例观察，暂不排序
+M-Ranking / Task,T26,文本分类榜,text-classification,判断文本或文本对所属类别,7,7,组内按全球原序
+M-Ranking / Task,T27,词元分类榜,token-classification,为文本中的词元逐一标注类别,3,3,组内按全球原序
+M-Ranking / Size,S01,小于 10 亿参数榜,P < 1B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,54,21,组内按全球原序
+M-Ranking / Size,S02,10 亿至不足 40 亿参数榜,1B ≤ P < 4B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,91,36,组内按全球原序
+M-Ranking / Size,S03,40 亿至不足 100 亿参数榜,4B ≤ P < 10B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,94,44,组内按全球原序
+M-Ranking / Size,S04,100 亿至不足 300 亿参数榜,10B ≤ P < 30B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,33,18,组内按全球原序
+M-Ranking / Size,S05,300 亿至不足 700 亿参数榜,30B ≤ P < 70B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,22,11,组内按全球原序
+M-Ranking / Size,S06,700 亿及以上参数榜,P ≥ 70B,限定主任务为文本生成，P 为总参数数。1B = 10 亿。,19,6,组内按全球原序

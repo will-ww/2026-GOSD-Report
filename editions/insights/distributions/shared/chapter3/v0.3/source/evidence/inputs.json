@@ -1,0 +1,160 @@
+{
+  "报告": [
+    {
+      "原件": "GOSD_2026_Essential_COSSI_zh-CN_v1.7.pdf",
+      "原件SHA256": "a0138bc7d4c4e00fc9a29c4587d8b95109fa682654ece5beea30ed521cbeeb41",
+      "提取物理页": [
+        59,
+        81
+      ],
+      "输入": "COSSI-v1.7-ch3.pdf",
+      "SHA256": "495d1df692432d3733ea910dcb4d6fd070da1a1174bf8acf65e697001ede1120"
+    },
+    {
+      "原件": "GOSD_2026_3.4与4.1_完整小节评审稿_v0.3.pdf",
+      "原件SHA256": "b027a62d0d9601ad6414017cd0a7583b59b04536ffec667a9a13e81bb2b42d80",
+      "提取物理页": [
+        1,
+        4
+      ],
+      "输入": "3.4-v0.3.pdf",
+      "SHA256": "5426420558199a4a3e3cd58b781f7a4ac27a084d67c26c1b78574591867b1f56"
+    }
+  ],
+  "海报合订本": {
+    "文件": "GOSD2026_系列海报合订本_第01-21期_105页_v1.0.pdf",
+    "SHA256": "b1ceb11c66e22da94d89244a61c5a7d44e5ab0af3c805130f8cee20cdab4f30d",
+    "物理页": "43—71"
+  },
+  "海报源包": [
+    {
+      "期": 10,
+      "文件": "GOSD_2026_Series10_Editable_v0.4.zip",
+      "SHA256": "dd1797418d8ded353c3fd20de6ec643c7b4680125a446ba64c3e109b94d72a00"
+    },
+    {
+      "期": 11,
+      "文件": "GOSD_2026_Series11_Editable_v0.3.zip",
+      "SHA256": "70971b9d88830d096e2bbc654cfa2a8f05934d35de980e39dfa0ecdf044c86af"
+    },
+    {
+      "期": 12,
+      "文件": "GOSD_2026_Series12_Editable_v1.0.zip",
+      "SHA256": "b7de1ba39a5a2145f056344ecb518fa3d2002ef14991f3c34538ed9f1d7797c3"
+    },
+    {
+      "期": 13,
+      "文件": "GOSD_2026_Series13_Editable_v0.4.zip",
+      "SHA256": "850edbe5d847503dc419e9b2066c5a3c804708af743d350fda7fcbca3e97120e"
+    },
+    {
+      "期": 14,
+      "文件": "GOSD_2026_Series14_Editable_v0.2.zip",
+      "SHA256": "6774a962ac3934bdfa0dde10f2be7d1b39507ebaf8737f6924863aa7b057d6e3"
+    },
+    {
+      "期": 15,
+      "文件": "GOSD_2026_Series15_M-Ranking_正式发布包_v1.0.zip",
+      "SHA256": "d19e83031a757ee9cacffa013ecdc206e0148c54834be7c1d6c186c27485abf3"
+    }
+  ],
+  "权威仓库": "https://github.com/will-ww/2026-GOSD-Report",
+  "第二章获批提交": "5ede243c4d024b63b85d7bfc06dcdd962eacade2",
+  "本轮七份原图": [
+    {
+      "文件": "inputs/review-v02/OpenDigger_项目标签共建海报.png",
+      "SHA256": "cc66bc0cc4c2687a23fa56d07b35a2c905a5771b70a75fd63f02f137040eba20"
+    },
+    {
+      "文件": "inputs/review-v02/image(20261204-233724).png",
+      "SHA256": "0606cb2efb5b3313228099b2b377a1e3b15e61c678eab68d7d8cb23d6edd2ada"
+    },
+    {
+      "文件": "inputs/review-v02/image(20261204-233742).png",
+      "SHA256": "d15cc54e98dad76e484004adf996bfb3ea8ef8d168dfcceab4f5db10ea2cbd9c"
+    },
+    {
+      "文件": "inputs/review-v02/image(20261204-233920).png",
+      "SHA256": "a949fb35bbe3b92883ad6fd12ed1796c4aa367600d44146be3c8c9b1d5f44777"
+    },
+    {
+      "文件": "inputs/review-v02/image(20261204-234737).png",
+      "SHA256": "17730cef429adfa00c29cee9d85ffb35e1aefac1fcba25ddbd5633e9000917fb"
+    },
+    {
+      "文件": "inputs/review-v02/中国开源项目百强_2026年度.png",
+      "SHA256": "a7b48b077b11acf91ef7419834cd8248939917ec8915cdfd8e5586820daa1931"
+    },
+    {
+      "文件": "inputs/review-v02/全球开源项目百强_2026年度.png",
+      "SHA256": "21c53af491365402f690fc696c15bd49eace9c94e27652d3ce6dbe3fa69fc0b9"
+    }
+  ],
+  "第三章上版源包": {
+    "版本": "v0.1",
+    "SHA256": "8a82bfc8e99aa420465674069a8da93b1466134b8d107c4d5e3ad28842f3c85b"
+  },
+  "本次承接的评审稿": {
+    "版本": "第三章 v0.2",
+    "整章PDF的SHA256": "654616c54c0c066a8c478afd3b9c7524484b17abb0d3ed3ba4704af7973c19ee",
+    "源包SHA256": "991e196e1c2f37aabac829710f076011cd9244e96be8ffe4fba789e09c888ea6"
+  },
+  "本次年度原表": {
+    "retrieved_at": "2026-12-05T08:35:53+08:00",
+    "published_at": "2026-12-01T22:23:52+08:00",
+    "sources": [
+      {
+        "name": "global",
+        "url": "https://selfoss.open-digger.cn/open_leaderboard/global/project/year/2026/data.json",
+        "file": "global.json",
+        "status": 200,
+        "bytes": 139826,
+        "sha256": "188766791febc1e9dc96d4a69eec0b980728fff2e7f98e11e36aebea3d2245ef",
+        "headers": {
+          "Last-Modified": "Tue, 01 Dec 2026 15:02:21 GMT",
+          "ETag": "\"8B603EB9E8548D710B90BB6510A43B3B\"",
+          "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+          "Content-Type": "application/json"
+        }
+      },
+      {
+        "name": "china",
+        "url": "https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json",
+        "file": "china.json",
+        "status": 200,
+        "bytes": 136809,
+        "sha256": "606facf28316281448d0d2bddd1c0a022ae46145ec5a29f7a37c91cec6e77717",
+        "headers": {
+          "Last-Modified": "Tue, 01 Dec 2026 15:02:01 GMT",
+          "ETag": "\"3AF2622F2CB96B9D69D6DD9EB2B579DC\"",
+          "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+          "Content-Type": "application/json"
+        }
+      },
+      {
+        "name": "meta",
+        "url": "https://selfoss.open-digger.cn/open_leaderboard/meta.json",
+        "file": "meta.json",
+        "status": 200,
+        "bytes": 715,
+        "sha256": "43aba3d91ae8e46a33becbe54c50764a5862e947cc96e116fe5d5d7afe868ae9",
+        "headers": {
+          "Last-Modified": "Tue, 01 Dec 2026 15:02:27 GMT",
+          "ETag": "\"1B985332C2FE0CE17F8F56B0278A9693\"",
+          "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+          "Content-Type": "application/json"
+        }
+      }
+    ],
+    "label_commit": "ef550a4e4ef236e5e588aa8878814dc79917b23d",
+    "label_tree_url": "https://github.com/X-lab2017/open-digger/tree/ef550a4e4ef236e5e588aa8878814dc79917b23d/labeled_data/",
+    "label_pr": {
+      "number": 1808,
+      "title": "label: add AtomCode, openJiuwen, and openUBMC",
+      "html_url": "https://github.com/X-lab2017/open-digger/pull/1808",
+      "merged_at": "2026-11-30T03:13:09Z",
+      "merge_commit_sha": "b878ef3993d76be8cd076fcf1aebf2c4c7e482bc"
+    },
+    "ranking_semantics": "OpenShare 全域及中国、Project、年度 2026。数据平台元数据的更新时间换算成北京时间。统计期的逐日起止未在两张榜表披露。"
+  }
+}

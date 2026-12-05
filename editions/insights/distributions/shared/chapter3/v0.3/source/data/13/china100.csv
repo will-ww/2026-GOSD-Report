@@ -1,0 +1,101 @@
+﻿rank,project,openrank,accounts,organization,logo_url
+1,OpenHarmony,75809.42,12640,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/huawei/openharmony.png
+2,openEuler,18950.48,9039,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/huawei/openeuler.png
+3,CANN,14719.47,5460,华为,https://oss.open-digger.cn/logos/companies/huawei/cann.png
+4,Ascend,12973.33,5798,华为,https://oss.open-digger.cn/logos/companies/huawei/ascend.png
+5,MindSpore,7321.46,3109,华为,https://oss.open-digger.cn/logos/companies/huawei/mindspore.png
+6,PaddlePaddle,6567.09,2135,百度,https://oss.open-digger.cn/logos/companies/baidu/paddle.png
+7,Cangjie,4806.20,3347,华为,https://oss.open-digger.cn/logos/companies/huawei/cangjie.png
+8,Ant Design,2657.10,2370,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/antd.png
+9,openGauss,2459.62,685,华为,https://oss.open-digger.cn/logos/companies/huawei/opengauss.png
+10,魔搭,2370.03,2488,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/modelscope.png
+11,TiDB,2255.32,446,PingCAP,https://oss.open-digger.cn/logos/companies/pingcap/tidb.png
+12,verl,2247.85,2297,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/verl.png
+13,1Panel,2002.13,1084,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/1panel.png
+14,openKylin,1757.69,582,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/openkylin/openkylin.png
+15,StarRocks,1716.00,568,StarRocks,https://oss.open-digger.cn/logos/companies/starrocks/starrocks.png
+16,RAGFlow,1595.34,1342,Infinity Flow,https://oss.open-digger.cn/logos/companies/infiniflow/ragflow.png
+17,香山处理器,1434.43,206,,https://oss.open-digger.cn/logos/institutions/cas/xiangshan.png
+18,龙蜥,1384.53,326,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/alibaba/anolis.png
+19,Coze,1306.74,1565,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/coze.png
+20,FlagOS,1305.86,470,,https://oss.open-digger.cn/logos/institutions/baai/flagos.png
+21,openFuyao,1247.62,192,华为,https://oss.open-digger.cn/logos/companies/huawei/openfuyao.png
+22,AntV,1160.66,1000,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/antv.png
+23,TDengine,1151.39,256,涛思数据,https://oss.open-digger.cn/logos/companies/taos/tdengine.png
+24,AgentScope,1146.00,1534,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/agent_scope.png
+25,ms-swift,1074.14,1283,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/ms_swift.png
+26,inclusionAI,1038.55,729,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/inclusionai.png
+27,DeerFlow,995.06,1423,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/deer_flow.png
+28,CloudWeGo,983.78,500,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/cloudwego.png
+29,KWDB,948.11,97,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/inspur/kwdb.png
+30,DataEase,927.63,399,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/dataease.png
+31,EMQX,919.71,252,映云科技,https://oss.open-digger.cn/logos/companies/emq/emqx.png
+32,Higress,891.18,613,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/higress.png
+33,SecretFlow,844.89,268,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/secretflow.png
+34,Lark,788.08,1382,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/lark.png
+35,Galacean,738.94,57,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/galacean.png
+36,Moonbit,727.59,163,,https://oss.open-digger.cn/logos/institutions/idea/moonbit.png
+37,Asterinas,673.61,127,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/asterinas.png
+38,Qwen Code,669.49,1371,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/qwen_code.png
+39,TileLang,653.85,321,北京大学,https://oss.open-digger.cn/logos/universities/pku/tilelang.png
+40,GPUStack,615.71,338,数澈软件,https://oss.open-digger.cn/logos/companies/gpustack/gpustack.png
+41,OceanBase,612.52,272,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/oceanbase.png
+42,OpenTiny,609.05,131,华为,https://oss.open-digger.cn/logos/companies/huawei/opentiny.png
+43,OpenViking,595.71,635,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/openviking.png
+44,DaoCloud Public Image Mirror,557.83,464,道客云,https://oss.open-digger.cn/logos/companies/daocloud/public_image_mirror.png
+45,MaxKB,557.73,200,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/maxkb.png
+46,Kata Containers,550.73,235,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/kata_container.png
+47,Nacos,536.22,606,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/nacos.png
+48,Apache APISIX,527.29,441,API7,https://oss.open-digger.cn/logos/companies/api7/apisix.png
+49,Seed,526.63,624,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/seed.png
+50,LMDeploy,515.91,277,,https://oss.open-digger.cn/logos/institutions/sh_ai_lab/internlm/lmdeploy.png
+51,Mooncake,509.34,311,KVCache.AI,https://oss.open-digger.cn/logos/universities/thu/kvcache/mooncake.png
+52,Astron,502.90,236,科大讯飞,https://oss.open-digger.cn/logos/companies/iflytek/astron.png
+53,JumpServer,497.27,329,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/jumpserver.png
+54,MatrixOne,484.23,62,矩阵起源,https://oss.open-digger.cn/logos/companies/matrix_origin/matrixone.png
+55,AReal,482.36,228,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/areal.png
+56,FastGPT,454.07,361,环际云,https://oss.open-digger.cn/logos/companies/huanjiyun/fastgpt.png
+57,RT-Thread,442.23,254,上海睿赛德电子科技有限公司,https://oss.open-digger.cn/logos/companies/rtthread/rtthread.png
+58,React Component,438.05,278,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/react_component.png
+59,Lark CLI,429.27,659,字节跳动,https://oss.open-digger.cn/logos/companies/bytedance/lark_cli.png
+60,Nanobot,427.89,941,香港大学,https://oss.open-digger.cn/logos/universities/hku/nanobot.png
+61,JuiceFS,407.83,157,果汁数据,https://oss.open-digger.cn/logos/companies/juicedata/juicefs.png
+62,amis,394.11,474,百度,https://oss.open-digger.cn/logos/companies/baidu/amis.png
+63,QwenPaw,377.86,884,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/qwenpaw.png
+64,Xinference,377.49,354,Xorbits AI,https://oss.open-digger.cn/logos/companies/xorbits/xinference.png
+65,OpenBMB,351.51,507,面壁智能,https://oss.open-digger.cn/logos/companies/modelbest/openbmb.png
+66,Ant Design X,326.84,313,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/ant_design_x.png
+67,思南评测体系,326.00,318,,https://oss.open-digger.cn/logos/institutions/sh_ai_lab/opencompass.png
+68,UBML,323.60,49,开放原子开源基金会,https://oss.open-digger.cn/logos/foundations/openatom/ubml.png
+69,Open Cluster Management,280.74,102,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/ocm.png
+70,Apache DolphinScheduler,259.21,243,WhaleOps,https://oss.open-digger.cn/logos/companies/whaleops/dolphinscheduler.png
+71,VSAG,246.52,63,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/vsag.png
+72,Kimi CLI,238.71,470,Moonshot AI,https://oss.open-digger.cn/logos/companies/moonshot/kimi_cli.png
+73,Halo,230.52,187,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/halo.png
+74,Fury,226.33,140,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/fury.png
+75,Utoo,225.00,56,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/utoo.png
+76,NeovateAI,223.81,128,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/neovateai.png
+77,Jeandle,219.13,45,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/jeandle.png
+78,CodeWave,201.64,22,网易,https://oss.open-digger.cn/logos/companies/netease/codewave.png
+79,TuGraph,196.55,87,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/tugraph.png
+80,KTransformers,196.54,242,KVCache.AI,https://oss.open-digger.cn/logos/universities/thu/kvcache/ktransformers.png
+81,Koordinator,196.14,91,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/koordinator.png
+82,UmiJS,186.65,341,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/umi.png
+83,Taro,185.30,276,开放原子开源基金会,https://oss.open-digger.cn/logos/foundations/openatom/taro.png
+84,Sealos,183.26,82,环际云,https://oss.open-digger.cn/logos/companies/huanjiyun/sealos.png
+85,NG-ZORRO,174.76,107,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/ng_zorro.png
+86,DTVM,173.68,18,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/dtvm.png
+87,agentUniverse,168.11,95,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/agent_universe.png
+88,dbgpt,167.38,207,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/dbgpt.png
+89,bRPC,167.07,122,百度,https://oss.open-digger.cn/logos/companies/baidu/brpc.png
+90,cnpm,164.17,178,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/cnpm.png
+91,DeepEP,162.09,195,深度求索,https://oss.open-digger.cn/logos/companies/deepseek/deepep.png
+92,OpenSolon,161.49,124,开放原子开源基金会,https://oss.open-digger.cn/logos/foundations/openatom/open_solon.png
+93,Sofastack,156.14,107,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/sofastack.png
+94,Fluid,138.12,85,阿里巴巴,https://oss.open-digger.cn/logos/companies/alibaba/fluid.png
+95,OpenSPG,134.79,183,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/openspg.png
+96,KusionStack,126.67,46,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/kusion_stack.png
+97,MeterSphere,110.65,111,飞致云,https://oss.open-digger.cn/logos/companies/fit2cloud/metersphere.png
+98,玲珑,107.80,41,开放原子开源基金会,https://oss.open-digger.cn/logos/companies/deepin/linglong.png
+99,Intelligent Machine Learning,107.03,32,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/intelligent_machine_learning.png
+100,Geaflow,99.52,49,蚂蚁集团,https://oss.open-digger.cn/logos/companies/antgroup/geaflow.png

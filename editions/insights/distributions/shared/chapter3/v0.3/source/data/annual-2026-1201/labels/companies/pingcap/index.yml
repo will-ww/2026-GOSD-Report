@@ -1,0 +1,14 @@
+name: PingCAP
+name_zh: PingCAP
+type: Company
+data:
+  labels:
+    - chaos_mesh
+    - tidb
+    - tikv
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 11855343
+          name: pingcap

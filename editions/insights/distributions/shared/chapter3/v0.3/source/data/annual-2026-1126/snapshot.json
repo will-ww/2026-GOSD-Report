@@ -1,0 +1,36 @@
+{
+  "年度筛选": "2026",
+  "数据更新时间_北京时间": "2026-11-26 21:36",
+  "数据更新时间_UTC偏移": "+08:00",
+  "原始海报": {
+    "全球": "全球开源项目百强_2026年度.png",
+    "中国": "中国开源项目百强_2026年度.png"
+  },
+  "全球百强分值分档百分比": [
+    39.4,
+    25.4,
+    35.2
+  ],
+  "中国前十分值占比": 76.9,
+  "中国榜组织分组_组织数和项目数": [
+    [
+      31,
+      31
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      60
+    ]
+  ],
+  "两榜共有项目数": 10,
+  "组织国别标为中国的全球席位": 9,
+  "统计起止日": "原图仅记载年度筛选与更新时间，未披露底表逐日边界。",
+  "年度链接": {
+    "Global": "https://open-share.com/insight/open-leaderboard?scope=Global&unit=Project&timeType=year&time=2026",
+    "China": "https://open-share.com/insight/open-leaderboard?scope=China&unit=Project&timeType=year&time=2026"
+  }
+}

@@ -1,0 +1,21 @@
+﻿rank,project,id,openrank,score_display,participants,global_rank,china_rank,in_both_100,org_country_group,country,organization,purpose,logo,url
+1,OpenHarmony,:companies/huawei/openharmony,66547.30,66547.3,7531,1,1,1,中国,中国,开放原子开源基金会,分布式操作系统,annual-china-01.png,https://open-share.com/insight/companies/huawei/openharmony?scope=China&unit=Project&timeType=year&time=2026
+2,CANN,:companies/huawei/cann,37017.28,37017.3,14345,2,2,1,中国,中国,华为,昇腾 AI 计算软件栈,annual-china-02.png,https://open-share.com/insight/companies/huawei/cann?scope=China&unit=Project&timeType=year&time=2026
+3,Ascend,:companies/huawei/ascend,21922.04,21922.0,6675,4,3,1,中国,中国,华为,昇腾 AI 软硬件生态,annual-china-03.png,https://open-share.com/insight/companies/huawei/ascend?scope=China&unit=Project&timeType=year&time=2026
+4,openEuler,:companies/huawei/openeuler,18640.18,18640.2,3481,6,4,1,中国,中国,开放原子开源基金会,服务器操作系统,annual-china-04.png,https://open-share.com/insight/companies/huawei/openeuler?scope=China&unit=Project&timeType=year&time=2026
+5,openUBMC,:companies/huawei/openubmc,5507.52,5507.5,696,29,5,1,中国,中国,华为,,month-openUBMC.png,https://open-share.com/insight/companies/huawei/openubmc?scope=China&unit=Project&timeType=year&time=2026
+6,开源九问,:companies/huawei/openjiuwen,5490.41,5490.4,1680,30,6,1,中国,中国,华为,,annual-china-06.png,https://open-share.com/insight/companies/huawei/openjiuwen?scope=China&unit=Project&timeType=year&time=2026
+7,Cangjie,:companies/huawei/cangjie,5112.71,5112.7,3160,36,7,1,中国,中国,华为,,annual-china-05.png,https://open-share.com/insight/companies/huawei/cangjie?scope=China&unit=Project&timeType=year&time=2026
+8,MindSpore,:companies/huawei/mindspore,4315.51,4315.5,811,43,8,1,中国,中国,华为,,annual-china-07.png,https://open-share.com/insight/companies/huawei/mindspore?scope=China&unit=Project&timeType=year&time=2026
+9,PaddlePaddle,:companies/baidu/paddle,2865.47,2865.5,1022,67,9,1,中国,中国,百度,,annual-china-08.png,https://open-share.com/insight/companies/baidu/paddle?scope=China&unit=Project&timeType=year&time=2026
+10,openGauss,:companies/huawei/opengauss,2242.33,2242.3,499,87,10,1,中国,中国,华为,,annual-china-09.png,https://open-share.com/insight/companies/huawei/opengauss?scope=China&unit=Project&timeType=year&time=2026
+11,Milvus,:companies/zilliz/milvus,2030.16,2030.2,549,101,11,0,美国,美国,LF AI & Data Foundation,,annual-china-10.png,https://open-share.com/insight/companies/zilliz/milvus?scope=China&unit=Project&timeType=year&time=2026
+12,Ant Design,:companies/antgroup/antd,1781.68,1781.7,1374,118,12,0,中国,中国,蚂蚁集团,,year-1201-antd.png,https://open-share.com/insight/companies/antgroup/antd?scope=China&unit=Project&timeType=year&time=2026
+13,AgentScope,:companies/alibaba/agent_scope,1643.60,1643.6,2470,133,13,0,中国,中国,阿里巴巴,,month-AgentScope.png,https://open-share.com/insight/companies/alibaba/agent_scope?scope=China&unit=Project&timeType=year&time=2026
+14,DeerFlow,:companies/bytedance/deer_flow,1631.12,1631.1,1911,135,14,0,中国,中国,字节跳动,,year-1201-deer_flow.png,https://open-share.com/insight/companies/bytedance/deer_flow?scope=China&unit=Project&timeType=year&time=2026
+15,openFuyao,:companies/huawei/openfuyao,1522.60,1522.6,216,143,15,0,中国,中国,华为,,year-1201-openfuyao.png,https://open-share.com/insight/companies/huawei/openfuyao?scope=China&unit=Project&timeType=year&time=2026
+16,FlagOS,:institutions/baai/flagos,1475.06,1475.1,698,147,16,0,中国,中国,智源研究院,,month-FlagOS.png,https://open-share.com/insight/institutions/baai/flagos?scope=China&unit=Project&timeType=year&time=2026
+17,Apache Doris,:companies/baidu/doris,1472.19,1472.2,538,149,17,0,中国,中国,百度,,year-1201-doris.png,https://open-share.com/insight/companies/baidu/doris?scope=China&unit=Project&timeType=year&time=2026
+18,Lark,:companies/bytedance/lark,1439.81,1439.8,1745,152,18,0,中国,中国,字节跳动,,year-1201-lark.png,https://open-share.com/insight/companies/bytedance/lark?scope=China&unit=Project&timeType=year&time=2026
+19,TiDB,:companies/pingcap/tidb,1404.54,1404.5,486,154,19,0,中国,中国,PingCAP,,year-1201-tidb.png,https://open-share.com/insight/companies/pingcap/tidb?scope=China&unit=Project&timeType=year&time=2026
+20,OpenViking,:companies/bytedance/openviking,1403.47,1403.5,1323,155,20,0,中国,中国,字节跳动,,year-1201-openviking.png,https://open-share.com/insight/companies/bytedance/openviking?scope=China&unit=Project&timeType=year&time=2026

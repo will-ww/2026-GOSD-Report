@@ -1,0 +1,43 @@
+name: Zhejiang
+name_zh: 浙江省
+type: Division-1
+meta:
+  alpha2: CN-ZJ
+  includes:
+    - zhejiang sheng
+    - cn-zj
+    - zj
+    - zhejiang sheng province
+    - zhe jiang sheng
+    - zhejiang
+    - 浙江省
+  category: PROVINCE
+data:
+  labels:
+    - ':companies/alibaba'
+    - ':companies/antgroup'
+    - ':companies/apecloud'
+    - ':companies/cnblogs'
+    - ':companies/datavane'
+    - ':companies/datawhale'
+    - ':companies/deepseek'
+    - ':companies/dtstack'
+    - ':companies/emq'
+    - ':companies/fit2cloud'
+    - ':companies/harmonycloud'
+    - ':companies/huanjiyun'
+    - ':companies/hundsun'
+    - ':companies/juicedata'
+    - ':companies/manycore'
+    - ':companies/netease'
+    - ':companies/noear'
+    - ':companies/ottermind'
+    - ':companies/perfma'
+    - ':companies/segmentfault'
+    - ':companies/stoneatom'
+    - ':companies/tongdun'
+    - ':companies/tuya'
+    - ':companies/unitree'
+    - ':companies/vesoft'
+    - ':companies/xorbits'
+    - ':companies/youzan'

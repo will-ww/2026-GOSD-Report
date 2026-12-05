@@ -1,0 +1,3 @@
+*.csv whitespace=cr-at-eol
+source/data/10/*.csv whitespace=cr-at-eol,-blank-at-eof
+source/assets/tech-postgresql.svg whitespace=cr-at-eol

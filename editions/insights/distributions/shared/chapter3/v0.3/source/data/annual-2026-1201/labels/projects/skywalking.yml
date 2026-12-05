@@ -1,0 +1,68 @@
+name: Apache SkyWalking
+description: 'Apache SkyWalking: An APM system for monitoring and tracing distributed systems.'
+description_zh: Apache SkyWalking：用于分布式系统监控与追踪的APM系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 45721011
+          name: apache/skywalking
+        - id: 274822766
+          name: apache/skywalking-nodejs
+        - id: 241621679
+          name: apache/skywalking-nginx-lua
+        - id: 400172901
+          name: apache/skywalking-java
+        - id: 117302788
+          name: apache/skywalking-website
+        - id: 153295119
+          name: apache/skywalking-rocketbot-ui
+        - id: 351637721
+          name: apache/skywalking-banyandb
+        - id: 154606109
+          name: apache/skywalking-kubernetes
+        - id: 154605982
+          name: apache/skywalking-docker
+        - id: 324770878
+          name: apache/skywalking-infra-e2e
+        - id: 147172434
+          name: apache/skywalking-query-protocol
+        - id: 261456329
+          name: apache/skywalking-python
+        - id: 226286903
+          name: apache/skywalking-client-js
+        - id: 241621162
+          name: apache/skywalking-swck
+        - id: 243660063
+          name: apache/skywalking-agent-test-tool
+        - id: 122565314
+          name: apache/skywalking-data-collect-protocol
+        - id: 323231688
+          name: apache/skywalking-eyes
+        - id: 308850825
+          name: apache/skywalking-satellite
+        - id: 218930575
+          name: apache/skywalking-cli
+        - id: 406666774
+          name: apache/skywalking-showcase
+        - id: 401558592
+          name: apache/skywalking-banyandb-java-client
+        - id: 243689974
+          name: apache/skywalking-rust
+        - id: 351349940
+          name: apache/skywalking-goapi
+        - id: 358578856
+          name: apache/skywalking-kong
+        - id: 351967756
+          name: apache/skywalking-kubernetes-event-exporter
+        - id: 435180749
+          name: apache/skywalking-booster-ui
+        - id: 83632281
+          name: apache/skywalking-ui
+        - id: 140874933
+          name: apache/skywalking-oal-tool
+      orgs:
+        - id: 32165127
+          name: SkyAPM

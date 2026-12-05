@@ -1,0 +1,28 @@
+name: VMWare
+type: Company
+data:
+  labels:
+    - contour
+    - harbor
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 473334
+          name: vmware
+        - id: 54452117
+          name: vmware-tanzu
+        - id: 40275816
+          name: goharbor
+        - id: 62078680
+          name: tern-tools
+        - id: 56945369
+          name: antrea-io
+        - id: 33104318
+          name: pivotal
+        - id: 96669
+          name: rabbitmq
+        - id: 7815877
+          name: spring-cloud
+        - id: 317776
+          name: spring-projects

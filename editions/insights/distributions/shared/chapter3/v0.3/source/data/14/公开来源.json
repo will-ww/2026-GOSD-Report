@@ -1,0 +1,71 @@
+{
+  "table-3-5-3_new_repo_domain_distribution.csv": {
+    "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-3_new_repo_domain_distribution.csv",
+    "git_blob_sha": "4714ff96482b9754059fdb624918110ba1d842bc"
+  },
+  "table-3-5-4_new_repo_language_distribution.csv": {
+    "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-4_new_repo_language_distribution.csv",
+    "git_blob_sha": "d22ac03a8f5e15e2d8ae873b4e5e1167e2641f39"
+  },
+  "table-3-5-2_new_project_openrank_top30.csv": {
+    "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-2_new_project_openrank_top30.csv",
+    "git_blob_sha": "1515f5a8a0b9c16a28e37c2e6f0ecf3dd5543d0f"
+  },
+  "table-3-5-1_new_repo_openrank_top30.csv": {
+    "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter3/table-3-5-1_new_repo_openrank_top30.csv",
+    "git_blob_sha": "3158761572989254cf1c1b85ec3a95bc73d764c9"
+  },
+  "emerging-reference.json": {
+    "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/content/gosr/emerging-reference.json",
+    "git_blob_sha": "61c8831ed1a28d8029f8c3eaf8d71676f1cdb400"
+  },
+  "data-checks.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/review/data-checks.json",
+    "git_blob_sha": "bf542ceee1b92ed2c2697757025a02669773cc53"
+  },
+  "cann-main68-aggregated.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/source/cann-main68-aggregated.json",
+    "git_blob_sha": "5df2eae080a7ca30ad9dede7548e5b54634395c5"
+  },
+  "cann-monthly-repos.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/source/cann-monthly-repos.json",
+    "git_blob_sha": "8147dab3af31b2a2336ef28f331ad0d5d21a7751"
+  },
+  "cann-monthly-contribution.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/source/cann-monthly-contribution.json",
+    "git_blob_sha": "d938642f2e0d18c2c882ede7e36dbf80124f1a02"
+  },
+  "cann-cohort.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/source/cann-cohort.json",
+    "git_blob_sha": "ce93373477662218aec0206b03f7899d26cd8932"
+  },
+  "macro_summary.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/35/macro_summary.json",
+    "git_blob_sha": "118649102a51178f5fd767e3d81e48797eb9aef8"
+  },
+  "rank_reconciliation.json": {
+    "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/35/rank_reconciliation.json",
+    "git_blob_sha": "a0768871edede2e87a7885d521babe408c0d3ec3"
+  },
+  "MindSpore 在码云正式开源（2020-03-28）": {
+    "url": "https://www.mindspore.cn/news/zh/175"
+  },
+  "MindSpore 托管平台切换公告（2025-12-08）": {
+    "url": "https://www.mindspore.cn/news/zh/2025-12-08"
+  },
+  "MindSpore 原仓迁移说明": {
+    "url": "https://gitee.com/mindspore/mindspore/blob/master/README_CN.md"
+  },
+  "Ascend/pytorch 原仓版本说明": {
+    "url": "https://gitee.com/ascend/pytorch/blob/master/README.zh.md"
+  },
+  "OpenHarmony 媒体库代码合并记录（2023）": {
+    "url": "https://gitee.com/openharmony/multimedia_media_library/pulls/2442"
+  },
+  "华为 CANN 历史回顾（2020-08-10）": {
+    "url": "https://www.huawei.com/cn/news/2020/8/huawei-hai-ascend"
+  },
+  "华为宣布 CANN 全面开源开放（2025-08-05）": {
+    "url": "https://www.huawei.com/cn/news/2025/8/ascend-summit-cann-open-source"
+  }
+}

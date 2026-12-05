@@ -1,0 +1,21 @@
+﻿model_id,global_rank,release_lower,release_upper,precision,source_ids,source_url,basis,month_label
+black-forest-labs/FLUX.1-dev,1,2024-08-01,2024-08-01,日,90,https://bfl.ai/blog/24-08-01-bfl,BFL 首发公告直接给出 dev 权重地址。,2024.08
+stabilityai/stable-diffusion-xl-base-1.0,2,2023-07-26,2023-07-26,日,91,https://github.com/Stability-AI/generative-models#news,仓库当日日志单列 SDXL-base-1.0。,2023.07
+Qwen/Qwen2.5-7B,3,2024-09-19,2024-09-19,日,61,https://qwenlm.github.io/blog/qwen2.5/,Qwen2.5 首批同尺寸普通基础与指令版本。Unsloth 的独立发布仓另核。,2024.09
+krea/Krea-2-Turbo,4,2026-06-23,2026-06-23,日,55|78,https://www.krea.ai/blog/krea-2-technical-report,发布方按日公告开放权重,2026.06
+krea/Krea-2-Raw,5,2026-06-23,2026-06-23,日,55|78,https://www.krea.ai/blog/krea-2-technical-report,发布方按日公告开放权重,2026.06
+Qwen/Qwen2.5-7B-Instruct,6,2024-09-19,2024-09-19,日,61,https://qwenlm.github.io/blog/qwen2.5/,Qwen2.5 首批同尺寸普通基础与指令版本。Unsloth 的独立发布仓另核。,2024.09
+meta-llama/Llama-3.1-8B,7,2024-07-23,2024-07-23,日,92,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Meta 官方 3.1 模型卡列出各规模基础版与指令版的发布日。,2024.07
+meta-llama/Llama-3.1-8B-Instruct,8,2024-07-23,2024-07-23,日,92,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Meta 官方 3.1 模型卡列出各规模基础版与指令版的发布日。,2024.07
+lerobot/smolvla_base,9,2025-06-03,2025-06-03,日,93,https://huggingface.co/blog/smolvla,LeRobot 正式发布说明与具体模型卡。,2025.06
+unsloth/Qwen2.5-7B-Instruct,10,2024-09-01,2024-09-30,月,99|16,https://github.com/unslothai/unsloth/releases/tag/September-2024,Unsloth 九月版本公告明确链接至 unsloth/Qwen2.5-7B-Instruct；匹配实际发布账号与非量化 Instruct 仓。,2024.09
+Qwen/Qwen3.5-9B,11,2026-03-01,2026-03-31,月,96|63|51,https://github.com/AlibabaCloud-Official/Qwen3.6#news,小尺寸公开批次与具体模型卡相互核对，基础版及训练后版本只列三月。,2026.03
+Qwen/Qwen3.5-9B-Base,12,2026-03-01,2026-03-31,月,96|63|51,https://github.com/AlibabaCloud-Official/Qwen3.6#news,小尺寸公开批次与具体模型卡相互核对，基础版及训练后版本只列三月。,2026.03
+Qwen/Qwen2.5-VL-3B-Instruct,13,2025-01-01,2025-01-31,月,95,https://qwenlm.github.io/blog/qwen2.5-vl/,发布方按批次开放 Qwen2.5-VL-3B-Instruct，以月记录。,2025.01
+OnomaAIResearch/Illustrious-xl-early-release-v0,14,2024-09-01,2024-09-30,月,100|101|17,https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0/commit/ac79e44b8364f07664243bd33fff19e2f779553d,九月权重修订和社区同期记录指向同一早期版，早期开放与正式发布均在九月。模型卡单列五月为训练月。,2024.09
+Qwen/Qwen3-8B-Base,15,2025-04-29,2025-04-29,日,94|62,https://qwenlm.github.io/blog/qwen3/,核对 Qwen3 首批尺寸与基础版、训练后版本 ID。,2025.04
+Qwen/Qwen2.5-1.5B,16,2024-09-19,2024-09-19,日,61,https://qwenlm.github.io/blog/qwen2.5/,Qwen2.5 首批同尺寸普通基础与指令版本。Unsloth 的独立发布仓另核。,2024.09
+Qwen/Qwen3-8B,17,2025-04-29,2025-04-29,日,94|62,https://qwenlm.github.io/blog/qwen3/,核对 Qwen3 首批尺寸与基础版、训练后版本 ID。,2025.04
+Qwen/Qwen3.6-27B,18,2026-04-22,2026-04-22,日,56|79,https://github.com/AlibabaCloud-Official/Qwen3.6#news,发布方按日公告开放权重,2026.04
+google/gemma-4-12B,19,2026-06-03,2026-06-03,日,58,https://developers.googleblog.com/gemma-4-12b-the-developer-guide/,发布方按日公告开放权重,2026.06
+google/gemma-4-12B-it,20,2026-06-03,2026-06-03,日,58,https://developers.googleblog.com/gemma-4-12b-the-developer-guide/,发布方按日公告开放权重,2026.06

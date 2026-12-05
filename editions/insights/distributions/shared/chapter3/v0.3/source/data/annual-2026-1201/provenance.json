@@ -1,0 +1,58 @@
+{
+  "retrieved_at": "2026-12-05T08:35:53+08:00",
+  "published_at": "2026-12-01T22:23:52+08:00",
+  "sources": [
+    {
+      "name": "global",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/global/project/year/2026/data.json",
+      "file": "global.json",
+      "status": 200,
+      "bytes": 139826,
+      "sha256": "188766791febc1e9dc96d4a69eec0b980728fff2e7f98e11e36aebea3d2245ef",
+      "headers": {
+        "Last-Modified": "Tue, 01 Dec 2026 15:02:21 GMT",
+        "ETag": "\"8B603EB9E8548D710B90BB6510A43B3B\"",
+        "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+        "Content-Type": "application/json"
+      }
+    },
+    {
+      "name": "china",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json",
+      "file": "china.json",
+      "status": 200,
+      "bytes": 136809,
+      "sha256": "606facf28316281448d0d2bddd1c0a022ae46145ec5a29f7a37c91cec6e77717",
+      "headers": {
+        "Last-Modified": "Tue, 01 Dec 2026 15:02:01 GMT",
+        "ETag": "\"3AF2622F2CB96B9D69D6DD9EB2B579DC\"",
+        "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+        "Content-Type": "application/json"
+      }
+    },
+    {
+      "name": "meta",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/meta.json",
+      "file": "meta.json",
+      "status": 200,
+      "bytes": 715,
+      "sha256": "43aba3d91ae8e46a33becbe54c50764a5862e947cc96e116fe5d5d7afe868ae9",
+      "headers": {
+        "Last-Modified": "Tue, 01 Dec 2026 15:02:27 GMT",
+        "ETag": "\"1B985332C2FE0CE17F8F56B0278A9693\"",
+        "Date": "Sat, 05 Dec 2026 00:35:52 GMT",
+        "Content-Type": "application/json"
+      }
+    }
+  ],
+  "label_commit": "ef550a4e4ef236e5e588aa8878814dc79917b23d",
+  "label_tree_url": "https://github.com/X-lab2017/open-digger/tree/ef550a4e4ef236e5e588aa8878814dc79917b23d/labeled_data/",
+  "label_pr": {
+    "number": 1808,
+    "title": "label: add AtomCode, openJiuwen, and openUBMC",
+    "html_url": "https://github.com/X-lab2017/open-digger/pull/1808",
+    "merged_at": "2026-11-30T03:13:09Z",
+    "merge_commit_sha": "b878ef3993d76be8cd076fcf1aebf2c4c7e482bc"
+  },
+  "ranking_semantics": "OpenShare 全域及中国、Project、年度 2026。数据平台元数据的更新时间换算成北京时间。统计期的逐日起止未在两张榜表披露。"
+}

@@ -1,0 +1,14 @@
+name: Illinois
+name_zh: 伊利诺伊州
+type: Division-1
+meta:
+  alpha2: US-IL
+  includes:
+    - illinois
+    - us-il
+    - il
+    - illinois state
+  category: STATE
+data:
+  labels:
+    - ':universities/illinois'

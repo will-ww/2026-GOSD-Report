@@ -1,0 +1,90 @@
+[
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "chapters/chapter3/3.1-全球行政区划影响力排行榜-R-Ranking.md",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/chapters/chapter3/3.1-全球行政区划影响力排行榜-R-Ranking.md",
+    "bytes": 8025,
+    "sha256": "d1fea3600d279a3faddbfb1a761b05b2b6208bdd21ae7a342d3911ee836fbf7b"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "preview/web/region_publication.py",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/preview/web/region_publication.py",
+    "bytes": 11954,
+    "sha256": "e3ffc447fab0059f1f27087bb1811349ac795f981e46738bcdde7e898fd392b5"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "preview/web/region_print.py",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/preview/web/region_print.py",
+    "bytes": 9623,
+    "sha256": "f4c9e6e7319f065e3591efacff1445d65ea83ec15362a45e5164144909880d34"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "preview/web/rankings.py",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/preview/web/rankings.py",
+    "bytes": 27767,
+    "sha256": "e0d7fe1cc16b6d6b0c6cea5ac8111df38acaf69e2a8d39c42ac4524b87d0d900"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "data/meta/indicators_influence.csv",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/data/meta/indicators_influence.csv",
+    "bytes": 494,
+    "sha256": "7bc1acabce290ba3fa6999c8d1b8f73ee8aab7e4b59e53d283719cdb9d7a9090"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "data/meta/dataset_inventory.csv",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/data/meta/dataset_inventory.csv",
+    "bytes": 30994,
+    "sha256": "69ec346961364aeb7a73af55e2a4d11603caec98516a73e7379d51a34ed15c97"
+  },
+  {
+    "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+    "ref": "c51e3441361407b68f10b339d97eff288319b503",
+    "path": "scripts/fetch_open_share.py",
+    "local": "evidence/method-sources/2026-Global-Open-Source-Development-Report/scripts/fetch_open_share.py",
+    "bytes": 2121,
+    "sha256": "8e4a8106255c25868908a1c9bd2259f0f0134149d9d4cb7da08e464ba37c95a9"
+  },
+  {
+    "repository": "X-lab2017/open-digger",
+    "ref": "ce3390cba956cbf5c4be5629c87a04ca7add69e2",
+    "path": "src/dataProduction/leaderborads.ts",
+    "local": "evidence/method-sources/open-digger/src/dataProduction/leaderborads.ts",
+    "bytes": 14768,
+    "sha256": "ac156d8c125980c48cd0abbfd34986672b3ea0a540ea10dc90152a4c2fd1fbb2"
+  },
+  {
+    "repository": "X-lab2017/open-digger",
+    "ref": "ce3390cba956cbf5c4be5629c87a04ca7add69e2",
+    "path": "src/dataProduction/chinaAnnualReport.ts",
+    "local": "evidence/method-sources/open-digger/src/dataProduction/chinaAnnualReport.ts",
+    "bytes": 15652,
+    "sha256": "f8b1b5320603d8e9bcd958a4d6cc03e7d91d6ede05777e44e687f903f440583f"
+  },
+  {
+    "repository": "X-lab2017/open-digger",
+    "ref": "ce3390cba956cbf5c4be5629c87a04ca7add69e2",
+    "path": "docs/zh-cn/metrics/global_openrank.md",
+    "local": "evidence/method-sources/open-digger/docs/zh-cn/metrics/global_openrank.md",
+    "bytes": 3651,
+    "sha256": "56f87dda09551543c1e97f417f2b63594f9acea98deb1d96f9ffdb0b6c796881"
+  },
+  {
+    "repository": "X-lab2017/open-digger",
+    "ref": "ce3390cba956cbf5c4be5629c87a04ca7add69e2",
+    "path": "docs/zh-cn/data.md",
+    "local": "evidence/method-sources/open-digger/docs/zh-cn/data.md",
+    "bytes": 1807,
+    "sha256": "7493fbc80f5f81b50dd30ac46535364cd69e467e401afc2435a88a9fabeafd01"
+  }
+]

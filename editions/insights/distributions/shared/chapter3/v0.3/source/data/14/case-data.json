@@ -1,0 +1,99 @@
+{
+  "project_rank": 1,
+  "project_openrank": 14719.47,
+  "project_rank_table_accounts": 5460,
+  "source_repo_count": 68,
+  "last_scored_month_by_repository": {
+    "2026-06": 63,
+    "2026-05": 4,
+    "2026-04": 1
+  },
+  "changed_repo_names_with_multiple_aliases": 3,
+  "audit_accounts": 5282,
+  "multi_repo_accounts": 1868,
+  "multi_repo_share": 35.4,
+  "at_least_three_months_accounts": 1869,
+  "twelve_largest_share": 77.4,
+  "eight_ranked_components_share": 68.1,
+  "eight_ranked_components_sum": 10028.22,
+  "monthly_main_period": [
+    {
+      "month": "2025-08",
+      "visible_repositories": 1,
+      "distinct_accounts": 3
+    },
+    {
+      "month": "2025-09",
+      "visible_repositories": 12,
+      "distinct_accounts": 311
+    },
+    {
+      "month": "2025-10",
+      "visible_repositories": 17,
+      "distinct_accounts": 442
+    },
+    {
+      "month": "2025-11",
+      "visible_repositories": 25,
+      "distinct_accounts": 576
+    },
+    {
+      "month": "2025-12",
+      "visible_repositories": 29,
+      "distinct_accounts": 385
+    },
+    {
+      "month": "2026-01",
+      "visible_repositories": 38,
+      "distinct_accounts": 1471
+    },
+    {
+      "month": "2026-02",
+      "visible_repositories": 39,
+      "distinct_accounts": 1496
+    },
+    {
+      "month": "2026-03",
+      "visible_repositories": 48,
+      "distinct_accounts": 2051
+    },
+    {
+      "month": "2026-04",
+      "visible_repositories": 60,
+      "distinct_accounts": 2067
+    },
+    {
+      "month": "2026-05",
+      "visible_repositories": 62,
+      "distinct_accounts": 2452
+    },
+    {
+      "month": "2026-06",
+      "visible_repositories": 63,
+      "distinct_accounts": 2843
+    }
+  ],
+  "international_single_repo_example": {
+    "label": "Hermes Agent",
+    "repo_name": "NousResearch/hermes-agent",
+    "project_position": 2,
+    "repo_position": 6,
+    "openrank": 1765.39,
+    "participant_accounts": 3960,
+    "first_repo_date": "2025-07-22",
+    "project_public_release": "2026-02-25",
+    "label_repo_count": 1
+  },
+  "sources": {
+    "CANN 2018 年公开介绍": "https://e.huawei.com/br/news/ebg/201810101135",
+    "全面开源开放公告": "https://www.huawei.com/cn/news/2025/8/ascend-summit-cann-open-source",
+    "技术指导委员会成立": "https://www.huawei.com/cn/news/2025/9/hc-shengten-opensource",
+    "CANN 8.5.0 版本说明书01（日期和第2章）": "https://www.hiascend.com/doc_center/source/zh/canncommercial/850/releasenote/CANN%E5%95%86%E7%94%A8%E7%89%88%208.5.0%20%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E%E4%B9%A6%2001.pdf",
+    "CANN 社区和组件": "https://gitcode.com/cann",
+    "Hermes 公开发布日期": "https://nousresearch.com/releases",
+    "Hermes 仓库": "https://github.com/NousResearch/hermes-agent",
+    "vLLM-Omni 2025-11-30 公开发布": "https://vllm.ai/blog/2025-11-30-vllm-omni",
+    "DeepAgents 的任务": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+    "报告关联口径": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/content/gosr/emerging-reference.json"
+  }
+}

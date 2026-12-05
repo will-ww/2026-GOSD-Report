@@ -1,0 +1,6 @@
+name: Timecho
+name_zh: 天谋科技
+type: Company
+data:
+  labels:
+    - iotdb

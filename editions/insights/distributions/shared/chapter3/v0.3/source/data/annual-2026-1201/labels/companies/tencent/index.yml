@@ -1,0 +1,34 @@
+name: Tencent
+name_zh: 腾讯
+type: Company
+data:
+  labels:
+    - opencloudos
+    - opentenbase
+    - ozone
+    - tkestack
+    - tobudos
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 18461506
+          name: Tencent
+        - id: 1503033
+          name: AlloyTeam
+        - id: 42138346
+          name: TarsCloud
+        - id: 14183739
+          name: weixin
+        - id: 12334581
+          name: tencentyun
+        - id: 42727075
+          name: Angel-ML
+        - id: 30144423
+          name: tnfe
+        - id: 20101770
+          name: TencentCloud
+        - id: 55096704
+          name: TencentBlueKing
+        - id: 210980732
+          name: Tencent-Hunyuan

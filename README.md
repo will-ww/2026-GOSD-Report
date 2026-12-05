@@ -1,5 +1,7 @@
 # 2026-GOSD-Report
 
+2026 年 12 月 5 日通过 COSSI 中文第三章 v0.3，书页 35—57，共 23 页。 [第三章源稿与批准记录](editions/insights/distributions/shared/chapter3/v0.3/README.md)
+
 作者于 2026 年 12 月 4 日通过 COSSI 中文第二章 v0.2。分册含六类生态地图，覆盖书页 13—34，共 22 页。 [第二章源稿与批准记录](editions/insights/distributions/shared/chapter2/v0.2/README.md)
 2026-Global-Open-Source-Development-Report 学术风格重构版
 

@@ -1,0 +1,101 @@
+﻿rank,project,id,openrank,score_display,participants,global_rank,china_rank,in_both_100,org_country_group,country,organization,purpose,logo,url
+1,OpenHarmony,:companies/huawei/openharmony,66547.30,66547.3,7531,1,1,1,中国,中国,开放原子开源基金会,分布式操作系统,annual-china-01.png,https://open-share.com/insight/companies/huawei/openharmony?scope=Global&unit=Project&timeType=year&time=2026
+2,CANN,:companies/huawei/cann,37017.28,37017.3,14345,2,2,1,中国,中国,华为,昇腾 AI 计算软件栈,annual-china-02.png,https://open-share.com/insight/companies/huawei/cann?scope=Global&unit=Project&timeType=year&time=2026
+3,OpenClaw,:projects/openclaw,23530.40,23530.4,26391,3,,0,未识别,未识别,,个人 AI 助手与智能体,annual-global-03.png,https://open-share.com/insight/projects/openclaw?scope=Global&unit=Project&timeType=year&time=2026
+4,Ascend,:companies/huawei/ascend,21922.04,21922.0,6675,4,3,1,中国,中国,华为,昇腾 AI 软硬件生态,annual-china-03.png,https://open-share.com/insight/companies/huawei/ascend?scope=Global&unit=Project&timeType=year&time=2026
+5,Azure,:companies/microsoft/azure,19232.75,19232.8,8250,5,,0,美国,美国,,云平台开源生态,annual-global-05.png,https://open-share.com/insight/companies/microsoft/azure?scope=Global&unit=Project&timeType=year&time=2026
+6,openEuler,:companies/huawei/openeuler,18640.18,18640.2,3481,6,4,1,中国,中国,开放原子开源基金会,服务器操作系统,annual-china-04.png,https://open-share.com/insight/companies/huawei/openeuler?scope=Global&unit=Project&timeType=year&time=2026
+7,vLLM,:universities/uc_berkeley/vllm,16873.19,16873.2,11216,7,,0,美国,美国,,大模型推理服务,annual-global-09.png,https://open-share.com/insight/universities/uc_berkeley/vllm?scope=Global&unit=Project&timeType=year&time=2026
+8,PyTorch,:companies/meta/pytorch,16262.37,16262.4,4588,8,,0,美国,美国,,机器学习与深度学习框架,annual-global-07.png,https://open-share.com/insight/companies/meta/pytorch?scope=Global&unit=Project&timeType=year&time=2026
+9,C#/.Net,:companies/microsoft/dotnet,15648.67,15648.7,6304,9,,0,美国,美国,,编程语言与应用运行时,annual-global-08.png,https://open-share.com/insight/companies/microsoft/dotnet?scope=Global&unit=Project&timeType=year&time=2026
+10,LLVM,:universities/illinois/llvm,14416.41,14416.4,5300,10,,0,美国,美国,,编译器与工具链,annual-global-10.png,https://open-share.com/insight/universities/illinois/llvm?scope=Global&unit=Project&timeType=year&time=2026
+11,NixOS,:foundations/nixos/nixos,12903.51,12903.5,7334,11,,0,荷兰,荷兰,,声明式 Linux 与包管理,annual-global-11.png,https://open-share.com/insight/foundations/nixos/nixos?scope=Global&unit=Project&timeType=year&time=2026
+12,DataDog,:companies/datadog/datadog,11885.42,11885.4,3262,12,,0,美国,美国,,监控与可观测性生态,annual-global-12.png,https://open-share.com/insight/companies/datadog/datadog?scope=Global&unit=Project&timeType=year&time=2026
+13,OpenShift,:companies/redhat/openshift,11585.74,11585.7,2308,13,,0,美国,美国,,容器应用平台,annual-global-13.png,https://open-share.com/insight/companies/redhat/openshift?scope=Global&unit=Project&timeType=year&time=2026
+14,SGLang,:universities/uc_berkeley/sglang,10244.03,10244.0,5063,14,,0,美国,美国,,大模型与多模态推理,annual-global-15.png,https://open-share.com/insight/universities/uc_berkeley/sglang?scope=Global&unit=Project&timeType=year&time=2026
+15,Rust,:companies/mozilla/rust,9514.93,9514.9,4329,15,,0,美国,美国,,系统编程语言,annual-global-14.png,https://open-share.com/insight/companies/mozilla/rust?scope=Global&unit=Project&timeType=year&time=2026
+16,VSCode,:companies/microsoft/vscode,8741.41,8741.4,15735,16,,0,美国,美国,,代码编辑器,annual-global-16.png,https://open-share.com/insight/companies/microsoft/vscode?scope=Global&unit=Project&timeType=year&time=2026
+17,Hermes Agent,:companies/nousresearch/hermes_agent,8540.22,8540.2,22833,17,,0,美国,美国,,持续记忆与自动化智能体,year-1201-hermes_agent.png,https://open-share.com/insight/companies/nousresearch/hermes_agent?scope=Global&unit=Project&timeType=year&time=2026
+18,Claude Code,:companies/anthropic/claude_code,8520.40,8520.4,44697,18,,0,美国,美国,,AI 编程工具公开协作仓库,annual-global-17.png,https://open-share.com/insight/companies/anthropic/claude_code?scope=Global&unit=Project&timeType=year&time=2026
+19,Odoo,:companies/odoo/odoo,8207.22,8207.2,1793,19,,0,其他 8 国,比利时,,企业资源与业务应用,annual-global-18.png,https://open-share.com/insight/companies/odoo/odoo?scope=Global&unit=Project&timeType=year&time=2026
+20,OpenTelemetry,:companies/google/opentelemetry,7896.72,7896.7,4212,20,,0,美国,美国,,遥测规范与采集工具,tech-otel.pdf,https://open-share.com/insight/companies/google/opentelemetry?scope=Global&unit=Project&timeType=year&time=2026
+21,Swift,:companies/apple/swift,7730.10,7730.1,1299,21,,0,美国,美国,,应用与系统编程语言,,https://open-share.com/insight/companies/apple/swift?scope=Global&unit=Project&timeType=year&time=2026
+22,Home Assistant,:companies/nabucasa/home_assistant,7549.76,7549.8,13516,22,,0,美国,美国,,,,https://open-share.com/insight/companies/nabucasa/home_assistant?scope=Global&unit=Project&timeType=year&time=2026
+23,Python,:foundations/python/python,7345.06,7345.1,3160,23,,0,美国,美国,,,,https://open-share.com/insight/foundations/python/python?scope=Global&unit=Project&timeType=year&time=2026
+24,JavaScript/TypeScript,:technology/programming_language/javascript,6932.80,6932.8,3394,24,,0,未识别,未识别,,,,https://open-share.com/insight/technology/programming_language/javascript?scope=Global&unit=Project&timeType=year&time=2026
+25,Codex,:companies/openai/codex,6304.44,6304.4,36902,25,,0,美国,美国,,,,https://open-share.com/insight/companies/openai/codex?scope=Global&unit=Project&timeType=year&time=2026
+26,Conda Forge,:projects/conda_forge,6235.76,6235.8,3391,26,,0,未识别,未识别,,,,https://open-share.com/insight/projects/conda_forge?scope=Global&unit=Project&timeType=year&time=2026
+27,Zephyr,:foundations/linux_foundation/zephyr,6176.53,6176.5,2498,27,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/zephyr?scope=Global&unit=Project&timeType=year&time=2026
+28,Kubernetes,:foundations/linux_foundation/cncf/kubernetes,5789.70,5789.7,3654,28,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/cncf/kubernetes?scope=Global&unit=Project&timeType=year&time=2026
+29,openUBMC,:companies/huawei/openubmc,5507.52,5507.5,696,29,5,1,中国,中国,华为,,month-openUBMC.png,https://open-share.com/insight/companies/huawei/openubmc?scope=Global&unit=Project&timeType=year&time=2026
+30,开源九问,:companies/huawei/openjiuwen,5490.41,5490.4,1680,30,6,1,中国,中国,华为,,annual-china-06.png,https://open-share.com/insight/companies/huawei/openjiuwen?scope=Global&unit=Project&timeType=year&time=2026
+31,OpenCode,:companies/anomaly/opencode,5464.29,5464.3,18554,31,,0,美国,美国,,,,https://open-share.com/insight/companies/anomaly/opencode?scope=Global&unit=Project&timeType=year&time=2026
+32,NextCloud,:companies/nextcloud/nextcloud,5415.00,5415.0,5054,32,,0,德国,德国,,,,https://open-share.com/insight/companies/nextcloud/nextcloud?scope=Global&unit=Project&timeType=year&time=2026
+33,Expensify,:companies/expensify/expensify,5375.71,5375.7,1191,33,,0,美国,美国,,,,https://open-share.com/insight/companies/expensify/expensify?scope=Global&unit=Project&timeType=year&time=2026
+34,Cloudflare,:companies/cloudflare/cloudflare,5369.46,5369.5,4987,34,,0,美国,美国,,,,https://open-share.com/insight/companies/cloudflare/cloudflare?scope=Global&unit=Project&timeType=year&time=2026
+35,LangChain,:companies/langchain/langchain,5288.86,5288.9,4997,35,,0,美国,美国,,,,https://open-share.com/insight/companies/langchain/langchain?scope=Global&unit=Project&timeType=year&time=2026
+36,Cangjie,:companies/huawei/cangjie,5112.71,5112.7,3160,36,7,1,中国,中国,华为,,annual-china-05.png,https://open-share.com/insight/companies/huawei/cangjie?scope=Global&unit=Project&timeType=year&time=2026
+37,LiteLLM,:companies/berriai/litellm,5061.60,5061.6,4977,37,,0,美国,美国,,,,https://open-share.com/insight/companies/berriai/litellm?scope=Global&unit=Project&timeType=year&time=2026
+38,Dynamo,:companies/nvidia/dynamo,4871.34,4871.3,1239,38,,0,美国,美国,,,,https://open-share.com/insight/companies/nvidia/dynamo?scope=Global&unit=Project&timeType=year&time=2026
+39,Kibana,:companies/elastic/kibana,4622.29,4622.3,866,39,,0,美国,美国,,,,https://open-share.com/insight/companies/elastic/kibana?scope=Global&unit=Project&timeType=year&time=2026
+40,MetaMask,:companies/consensys/metamask,4567.73,4567.7,2012,40,,0,美国,美国,,,,https://open-share.com/insight/companies/consensys/metamask?scope=Global&unit=Project&timeType=year&time=2026
+41,Java,:companies/oracle/java,4529.52,4529.5,889,41,,0,美国,美国,,,,https://open-share.com/insight/companies/oracle/java?scope=Global&unit=Project&timeType=year&time=2026
+42,n8n,:companies/n8n/n8n,4485.16,4485.2,2660,42,,0,德国,德国,,,,https://open-share.com/insight/companies/n8n/n8n?scope=Global&unit=Project&timeType=year&time=2026
+43,MindSpore,:companies/huawei/mindspore,4315.51,4315.5,811,43,8,1,中国,中国,华为,,annual-china-07.png,https://open-share.com/insight/companies/huawei/mindspore?scope=Global&unit=Project&timeType=year&time=2026
+44,ClickHouse,:companies/yandex/clickhouse,4298.52,4298.5,2301,44,,0,其他 8 国,俄罗斯,,,,https://open-share.com/insight/companies/yandex/clickhouse?scope=Global&unit=Project&timeType=year&time=2026
+45,OpenSearch,:companies/amazon/opensearch,3910.55,3910.6,1478,45,,0,美国,美国,,,,https://open-share.com/insight/companies/amazon/opensearch?scope=Global&unit=Project&timeType=year&time=2026
+46,SONiC,:foundations/linux_foundation/sonic,3847.69,3847.7,914,46,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/sonic?scope=Global&unit=Project&timeType=year&time=2026
+47,Is-a.dev,:projects/is_a_dev,3837.23,3837.2,8934,47,,0,未识别,未识别,,,,https://open-share.com/insight/projects/is_a_dev?scope=Global&unit=Project&timeType=year&time=2026
+48,TT-Metal,:companies/tenstorrent/tt_metal,3820.15,3820.2,966,48,,0,美国,美国,,,,https://open-share.com/insight/companies/tenstorrent/tt_metal?scope=Global&unit=Project&timeType=year&time=2026
+49,Supabase,:companies/supabase/supabase,3813.74,3813.7,3167,49,,0,美国,美国,,,,https://open-share.com/insight/companies/supabase/supabase?scope=Global&unit=Project&timeType=year&time=2026
+50,Flutter,:companies/google/flutter,3767.51,3767.5,2837,50,,0,美国,美国,,,,https://open-share.com/insight/companies/google/flutter?scope=Global&unit=Project&timeType=year&time=2026
+51,ESLint,:foundations/linux_foundation/openjs/eslint,3715.21,3715.2,534,51,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/openjs/eslint?scope=Global&unit=Project&timeType=year&time=2026
+52,Zed,:companies/zed/zed,3699.80,3699.8,6271,52,,0,美国,美国,,,,https://open-share.com/insight/companies/zed/zed?scope=Global&unit=Project&timeType=year&time=2026
+53,Dify,:companies/dify_ai/dify,3654.56,3654.6,2463,53,,0,美国,美国,,,,https://open-share.com/insight/companies/dify_ai/dify?scope=Global&unit=Project&timeType=year&time=2026
+54,Dart,:companies/google/dart,3487.62,3487.6,1050,54,,0,美国,美国,,,,https://open-share.com/insight/companies/google/dart?scope=Global&unit=Project&timeType=year&time=2026
+55,Rancher,:companies/rancher/rancher,3360.17,3360.2,864,55,269,0,美国,美国,,,,https://open-share.com/insight/companies/rancher/rancher?scope=Global&unit=Project&timeType=year&time=2026
+56,Kotlin,:companies/jetbrains/kotlin,3354.35,3354.4,426,56,,0,荷兰,荷兰,,,,https://open-share.com/insight/companies/jetbrains/kotlin?scope=Global&unit=Project&timeType=year&time=2026
+57,Grafana,:companies/grafana/grafana,3350.87,3350.9,1951,57,,0,美国,美国,,,,https://open-share.com/insight/companies/grafana/grafana?scope=Global&unit=Project&timeType=year&time=2026
+58,OpenVINO,:companies/intel/openvino,3337.95,3338.0,1070,58,,0,美国,美国,,,,https://open-share.com/insight/companies/intel/openvino?scope=Global&unit=Project&timeType=year&time=2026
+59,Godot Engine,:foundations/godot/godot_engine,3337.26,3337.3,3568,59,,0,荷兰,荷兰,,,,https://open-share.com/insight/foundations/godot/godot_engine?scope=Global&unit=Project&timeType=year&time=2026
+60,Pydantic,:projects/pydantic,3291.55,3291.6,2526,60,,0,未识别,未识别,,,,https://open-share.com/insight/projects/pydantic?scope=Global&unit=Project&timeType=year&time=2026
+61,Prometheus,:companies/soundcloud/prometheus,3283.23,3283.2,1515,61,,0,美国,美国,,,,https://open-share.com/insight/companies/soundcloud/prometheus?scope=Global&unit=Project&timeType=year&time=2026
+62,Camunda,:companies/camunda/camunda,2939.17,2939.2,425,62,,0,德国,德国,,,,https://open-share.com/insight/companies/camunda/camunda?scope=Global&unit=Project&timeType=year&time=2026
+63,Elasticsearch,:companies/elastic/elasticsearch,2923.06,2923.1,911,63,,0,美国,美国,,,,https://open-share.com/insight/companies/elastic/elasticsearch?scope=Global&unit=Project&timeType=year&time=2026
+64,Bitwarden,:companies/bitwarden/bitwarden,2919.80,2919.8,2057,64,,0,美国,美国,,,,https://open-share.com/insight/companies/bitwarden/bitwarden?scope=Global&unit=Project&timeType=year&time=2026
+65,New Relic,:companies/newrelic/newrelic,2918.33,2918.3,759,65,,0,美国,美国,,,,https://open-share.com/insight/companies/newrelic/newrelic?scope=Global&unit=Project&timeType=year&time=2026
+66,OpenWrt,:projects/openwrt,2908.44,2908.4,2714,66,,0,未识别,未识别,,,,https://open-share.com/insight/projects/openwrt?scope=Global&unit=Project&timeType=year&time=2026
+67,PaddlePaddle,:companies/baidu/paddle,2865.47,2865.5,1022,67,9,1,中国,中国,百度,,annual-china-08.png,https://open-share.com/insight/companies/baidu/paddle?scope=Global&unit=Project&timeType=year&time=2026
+68,webpack,:foundations/linux_foundation/openjs/webpack,2835.38,2835.4,569,68,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/openjs/webpack?scope=Global&unit=Project&timeType=year&time=2026
+69,Brave,:companies/brave/brave,2813.58,2813.6,2535,69,,0,美国,美国,,,,https://open-share.com/insight/companies/brave/brave?scope=Global&unit=Project&timeType=year&time=2026
+70,Spring,:companies/meta/spring_projects,2768.93,2768.9,3094,70,,0,美国,美国,,,,https://open-share.com/insight/companies/meta/spring_projects?scope=Global&unit=Project&timeType=year&time=2026
+71,FlashInfer,:universities/uw/flashinfer,2730.87,2730.9,1051,71,,0,美国,美国,,,,https://open-share.com/insight/universities/uw/flashinfer?scope=Global&unit=Project&timeType=year&time=2026
+72,TensorRT,:companies/nvidia/tensorrt,2694.77,2694.8,739,72,,0,美国,美国,,,,https://open-share.com/insight/companies/nvidia/tensorrt?scope=Global&unit=Project&timeType=year&time=2026
+73,Node.js,:foundations/linux_foundation/openjs/node.js,2669.51,2669.5,2049,73,,0,美国,美国,,,,https://open-share.com/insight/foundations/linux_foundation/openjs/node.js?scope=Global&unit=Project&timeType=year&time=2026
+74,YDB,:companies/yandex/ydb,2657.71,2657.7,368,74,,0,其他 8 国,俄罗斯,,,,https://open-share.com/insight/companies/yandex/ydb?scope=Global&unit=Project&timeType=year&time=2026
+75,Ruby,:foundations/ruby/ruby,2652.57,2652.6,931,75,,0,其他 8 国,日本,,,,https://open-share.com/insight/foundations/ruby/ruby?scope=Global&unit=Project&timeType=year&time=2026
+76,T3 Code,:companies/pingdotgg/t3code,2652.32,2652.3,8678,76,,0,未识别,未识别,,,,https://open-share.com/insight/companies/pingdotgg/t3code?scope=Global&unit=Project&timeType=year&time=2026
+77,Model Context Protocol,:companies/anthropic/modelcontextprotocol,2635.62,2635.6,3540,77,,0,美国,美国,,,,https://open-share.com/insight/companies/anthropic/modelcontextprotocol?scope=Global&unit=Project&timeType=year&time=2026
+78,Ceph,:companies/redhat/ceph,2628.95,2629.0,693,78,,0,美国,美国,,,,https://open-share.com/insight/companies/redhat/ceph?scope=Global&unit=Project&timeType=year&time=2026
+79,Comfy UI,:projects/comfyui,2602.98,2603.0,3211,79,,0,未识别,未识别,,,,https://open-share.com/insight/projects/comfyui?scope=Global&unit=Project&timeType=year&time=2026
+80,Paperclip,:projects/paperclip,2601.32,2601.3,3587,80,,0,未识别,未识别,,,,https://open-share.com/insight/projects/paperclip?scope=Global&unit=Project&timeType=year&time=2026
+81,Coder,:companies/coder/coder,2367.24,2367.2,712,81,,0,美国,美国,,,,https://open-share.com/insight/companies/coder/coder?scope=Global&unit=Project&timeType=year&time=2026
+82,Go,:companies/google/go,2364.30,2364.3,1828,82,,0,美国,美国,,,,https://open-share.com/insight/companies/google/go?scope=Global&unit=Project&timeType=year&time=2026
+83,Redis,:companies/redis/redis,2354.49,2354.5,1839,83,,0,美国,美国,,,,https://open-share.com/insight/companies/redis/redis?scope=Global&unit=Project&timeType=year&time=2026
+84,WooCommerce,:companies/woo/woocommerce,2340.08,2340.1,969,84,,0,其他 8 国,南非,,,,https://open-share.com/insight/companies/woo/woocommerce?scope=Global&unit=Project&timeType=year&time=2026
+85,llama.cpp,:companies/ggml.ai/llama.cpp,2337.02,2337.0,4402,85,,0,其他 8 国,保加利亚,,,,https://open-share.com/insight/companies/ggml.ai/llama.cpp?scope=Global&unit=Project&timeType=year&time=2026
+86,ScyllaDB,:companies/scylladb/scylladb,2278.27,2278.3,301,86,,0,其他 8 国,以色列,,,,https://open-share.com/insight/companies/scylladb/scylladb?scope=Global&unit=Project&timeType=year&time=2026
+87,openGauss,:companies/huawei/opengauss,2242.33,2242.3,499,87,10,1,中国,中国,华为,,annual-china-09.png,https://open-share.com/insight/companies/huawei/opengauss?scope=Global&unit=Project&timeType=year&time=2026
+88,Homebrew,:projects/homebrew,2207.62,2207.6,2421,88,,0,未识别,未识别,,,,https://open-share.com/insight/projects/homebrew?scope=Global&unit=Project&timeType=year&time=2026
+89,Ruff,:companies/astral/ruff,2205.61,2205.6,789,89,,0,美国,美国,,,,https://open-share.com/insight/companies/astral/ruff?scope=Global&unit=Project&timeType=year&time=2026
+90,DefiLlama,:companies/llama_corp/defillama,2204.88,2204.9,1946,90,,0,其他 8 国,冰岛,,,,https://open-share.com/insight/companies/llama_corp/defillama?scope=Global&unit=Project&timeType=year&time=2026
+91,Open WebUI,:projects/open_webui,2159.50,2159.5,2229,91,,0,美国,美国,,,,https://open-share.com/insight/projects/open_webui?scope=Global&unit=Project&timeType=year&time=2026
+92,Cilium,:companies/isovalent/cilium,2151.44,2151.4,1139,92,,0,美国,美国,,,,https://open-share.com/insight/companies/isovalent/cilium?scope=Global&unit=Project&timeType=year&time=2026
+93,Deckhouse,:companies/flant/deckhouse,2110.70,2110.7,204,93,,0,其他 8 国,爱沙尼亚,,,,https://open-share.com/insight/companies/flant/deckhouse?scope=Global&unit=Project&timeType=year&time=2026
+94,JAX,:companies/google/jax,2108.63,2108.6,876,94,,0,美国,美国,,,,https://open-share.com/insight/companies/google/jax?scope=Global&unit=Project&timeType=year&time=2026
+95,Apache Airflow,:companies/airbnb/airflow,2094.43,2094.4,1805,95,,0,美国,美国,,,,https://open-share.com/insight/companies/airbnb/airflow?scope=Global&unit=Project&timeType=year&time=2026
+96,Gemini CLI,:companies/google/gemini_cli,2080.69,2080.7,3482,96,,0,美国,美国,,,,https://open-share.com/insight/companies/google/gemini_cli?scope=Global&unit=Project&timeType=year&time=2026
+97,DuckDB,:companies/duckdb/duckdb,2080.54,2080.5,1876,97,,0,荷兰,荷兰,,,,https://open-share.com/insight/companies/duckdb/duckdb?scope=Global&unit=Project&timeType=year&time=2026
+98,Cherry Studio,:projects/cherry_studio,2055.29,2055.3,1487,98,,0,未识别,未识别,,,,https://open-share.com/insight/projects/cherry_studio?scope=Global&unit=Project&timeType=year&time=2026
+99,Expo,:companies/650_industries/expo,2047.09,2047.1,2370,99,,0,美国,美国,,,,https://open-share.com/insight/companies/650_industries/expo?scope=Global&unit=Project&timeType=year&time=2026
+100,Orca,:companies/stablyai/orca,2032.06,2032.1,6445,100,,0,未识别,未识别,,,,https://open-share.com/insight/companies/stablyai/orca?scope=Global&unit=Project&timeType=year&time=2026

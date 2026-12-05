@@ -1,0 +1,34 @@
+name: Baidu
+name_zh: 百度
+type: Company
+data:
+  labels:
+    - amis
+    - apollo
+    - brpc
+    - doris
+    - echarts
+    - huiyan
+    - mesalock
+    - paddle
+    - xuperchain
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 13245940
+          name: baidu
+        - id: 7857697
+          name: Clouda-team
+        - id: 19966931
+          name: mipengine
+        - id: 2268460
+          name: ecomfe
+        - id: 6668906
+          name: fex-team
+        - id: 8051311
+          name: baidu-research
+        - id: 8372490
+          name: be-fe
+        - id: 38243092
+          name: swan-team

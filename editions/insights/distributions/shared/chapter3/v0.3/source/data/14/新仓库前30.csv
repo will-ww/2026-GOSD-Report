@@ -1,0 +1,31 @@
+﻿名次,仓库,平台,OpenRank,原榜活跃开发者数,原表创建日期,按主要用途分类,用途细分,公开入口
+1,openclaw/openclaw,GitHub,7047.46,18624,2025-11-24,AI智能体与Agent工具,个人 AI 助手,https://github.com/openclaw/openclaw
+2,cann/ops-transformer,AtomGit,2607.14,1010,2025-09-01,AI基础软件,Transformer 与 MoE 算子,https://atomgit.com/cann/ops-transformer
+3,cann/ops-nn,AtomGit,2146.38,1006,2025-09-01,AI基础软件,神经网络算子,https://atomgit.com/cann/ops-nn
+4,Ascend/pytorch,AtomGit,1919.09,1050,2025-09-01,AI基础软件,PyTorch 昇腾适配,https://atomgit.com/Ascend/pytorch
+5,mindspore/mindspore,AtomGit,1823.15,1711,2025-12-01,AI基础软件,深度学习训练与推理框架,https://atomgit.com/mindspore/mindspore
+6,NousResearch/hermes-agent,GitHub,1765.39,3960,2025-07-22,AI智能体与Agent工具,个人智能体与长期记忆,https://github.com/NousResearch/hermes-agent
+7,cann/pypto,AtomGit,1224.15,431,2025-12-01,AI基础软件,张量与分块算子编程,https://atomgit.com/cann/pypto
+8,cann/ops-math,AtomGit,1096.59,713,2025-09-01,AI基础软件,基础数学算子,https://atomgit.com/cann/ops-math
+9,langchain-ai/deepagents,GitHub,1017.25,786,2025-07-27,AI智能体与Agent工具,智能体执行框架,https://github.com/langchain-ai/deepagents
+10,openharmony/multimedia_media_library,AtomGit,904.71,235,2025-07-01,操作系统与智能终端,媒体资源库,https://atomgit.com/openharmony/multimedia_media_library
+11,ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub,GitHub,883.12,2223,2025-09-04,教育与开发者服务,Git 与 GitHub 教学,https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
+12,cann/asc-devkit,AtomGit,879.20,480,2025-11-01,AI基础软件,Ascend C 算子开发工具,https://atomgit.com/cann/asc-devkit
+13,openharmony/ability_ability_runtime,AtomGit,769.24,408,2025-07-01,操作系统与智能终端,应用能力运行时,https://atomgit.com/openharmony/ability_ability_runtime
+14,aden-hive/hive,GitHub,769.19,1454,2026-01-12,AI智能体与Agent工具,多智能体生产执行框架,https://github.com/aden-hive/hive
+15,cann/runtime,AtomGit,761.13,347,2026-01-01,AI基础软件,NPU 运行时与维测,https://atomgit.com/cann/runtime
+16,Ascend/ModelZoo-PyTorch,AtomGit,703.95,863,2025-11-01,AI基础软件,PyTorch 模型适配与样例,https://atomgit.com/Ascend/ModelZoo-PyTorch
+17,vllm-project/vllm-omni,GitHub,703.14,539,2025-09-11,AI基础软件,多模态模型推理,https://github.com/vllm-project/vllm-omni
+18,Ascend/mind-cluster,AtomGit,691.49,279,2025-08-01,AI基础软件,AI 集群调度与故障诊断,https://atomgit.com/Ascend/mind-cluster
+19,Facepunch/sbox-public,GitHub,687.71,695,2025-11-24,应用与游戏平台,游戏引擎与创作平台,https://github.com/Facepunch/sbox-public
+20,cann/hcomm,AtomGit,684.72,292,2025-11-01,AI基础软件,集群通信基础库,https://atomgit.com/cann/hcomm
+21,Ascend/MindSpeed-LLM,AtomGit,671.85,606,2025-09-01,AI基础软件,大模型训练与微调,https://atomgit.com/Ascend/MindSpeed-LLM
+22,noctalia-dev/noctalia,GitHub,659.16,660,2025-07-11,桌面环境与开发者工具,Wayland 桌面 Shell,https://github.com/noctalia-dev/noctalia
+23,AvengeMedia/DankMaterialShell,GitHub,648.98,738,2025-07-10,桌面环境与开发者工具,Wayland 桌面 Shell,https://github.com/AvengeMedia/DankMaterialShell
+24,Ascend/op-plugin,AtomGit,647.23,791,2025-09-01,AI基础软件,PyTorch 昇腾算子适配,https://atomgit.com/Ascend/op-plugin
+25,openharmony/multimedia_av_codec,AtomGit,634.40,199,2025-07-01,操作系统与智能终端,音视频编解码,https://atomgit.com/openharmony/multimedia_av_codec
+26,cann/ge,AtomGit,628.91,434,2026-01-01,AI基础软件,计算图编译与执行,https://atomgit.com/cann/ge
+27,Ascend/torchair,AtomGit,603.00,602,2025-10-01,AI基础软件,PyTorch 图编译优化,https://atomgit.com/Ascend/torchair
+28,Ascend/MindSpeed-MM,AtomGit,602.54,289,2025-09-01,AI基础软件,多模态模型训练,https://atomgit.com/Ascend/MindSpeed-MM
+29,Ascend/RecSDK,AtomGit,598.00,121,2025-08-01,AI基础软件,推荐模型与训练工具,https://atomgit.com/Ascend/RecSDK
+30,PlatformNetwork/bounty-challenge,GitHub,596.41,543,2026-01-02,教育与开发者服务,缺陷赏金与开发者激励,https://github.com/PlatformNetwork/bounty-challenge

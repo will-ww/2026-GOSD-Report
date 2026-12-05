@@ -1,0 +1,254 @@
+[
+  {
+    "project_id": ":companies/huawei/openharmony",
+    "name": "OpenHarmony",
+    "file": "annual-china-01.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/openharmony.png",
+    "sha256": "aa0a67c40dac3d80e599b9e1f1bf75b39c529dcff5024824afb04afd0228732f"
+  },
+  {
+    "project_id": ":companies/huawei/cann",
+    "name": "CANN",
+    "file": "annual-china-02.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/cann.png",
+    "sha256": "e9c8f7d95ba93383dae3197ece6446860f2ef9e0cb0e916201b072e901628e51"
+  },
+  {
+    "project_id": ":projects/openclaw",
+    "name": "OpenClaw",
+    "file": "annual-global-03.png",
+    "source": "https://oss.open-digger.cn/logos/projects/openclaw.png",
+    "sha256": "d64463ac12223251bbb2baf5573d655ea88c54135fbd5fc9b525dc0ec215b91c"
+  },
+  {
+    "project_id": ":companies/huawei/ascend",
+    "name": "Ascend",
+    "file": "annual-china-03.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/ascend.png",
+    "sha256": "c080d450705cec97275a1506816ee62dd48ee20009cf0c8a02c01c8b40dbc83d"
+  },
+  {
+    "project_id": ":companies/microsoft/azure",
+    "name": "Azure",
+    "file": "annual-global-05.png",
+    "source": "https://oss.open-digger.cn/logos/companies/microsoft/azure.png",
+    "sha256": "765c9032433181d36f8d49f9eeaedf5319d5d9f91c2bd91605cc6ff7ec7f7f31"
+  },
+  {
+    "project_id": ":companies/huawei/openeuler",
+    "name": "openEuler",
+    "file": "annual-china-04.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/openeuler.png",
+    "sha256": "de88b23c8526f01c24f7e4f2ae7d8739828fc8a037978dd82182f8d1b253d182"
+  },
+  {
+    "project_id": ":universities/uc_berkeley/vllm",
+    "name": "vLLM",
+    "file": "annual-global-09.png",
+    "source": "https://oss.open-digger.cn/logos/universities/uc_berkeley/vllm.png",
+    "sha256": "1a0c17ec78a481b2846d8e4e8b75f7403c8c09915886e7d2bc61c4e41d18d068"
+  },
+  {
+    "project_id": ":companies/meta/pytorch",
+    "name": "PyTorch",
+    "file": "annual-global-07.png",
+    "source": "https://oss.open-digger.cn/logos/companies/meta/pytorch.png",
+    "sha256": "a360b0a5863e510585fb6a9870f6850ed8a2cd671885b0e93f351911ec46c08e"
+  },
+  {
+    "project_id": ":companies/microsoft/dotnet",
+    "name": "C#/.Net",
+    "file": "annual-global-08.png",
+    "source": "https://oss.open-digger.cn/logos/companies/microsoft/dotnet.png",
+    "sha256": "8c3ac58ed5d936d6f177ffa90f61ef3a1bafd1aa429b4fe2e1fe987c03cdd872"
+  },
+  {
+    "project_id": ":universities/illinois/llvm",
+    "name": "LLVM",
+    "file": "annual-global-10.png",
+    "source": "https://oss.open-digger.cn/logos/universities/illinois/llvm.png",
+    "sha256": "f6165a94a6b61b9f5d0b3c63181ba4edfcbe9673d665bc3f330666891ad8a5bb"
+  },
+  {
+    "project_id": ":foundations/nixos/nixos",
+    "name": "NixOS",
+    "file": "annual-global-11.png",
+    "source": "https://oss.open-digger.cn/logos/foundations/nixos/nixos.png",
+    "sha256": "c4586534b4ee8bf88fe39171361a522da449cb10648f51495279c7362ee97f3b"
+  },
+  {
+    "project_id": ":companies/datadog/datadog",
+    "name": "DataDog",
+    "file": "annual-global-12.png",
+    "source": "https://oss.open-digger.cn/logos/companies/datadog/datadog.png",
+    "sha256": "455903bc41712603d0e7a0db49f6d15c878b8bbe2db40d7d2708716009e2fcec"
+  },
+  {
+    "project_id": ":companies/redhat/openshift",
+    "name": "OpenShift",
+    "file": "annual-global-13.png",
+    "source": "https://oss.open-digger.cn/logos/companies/redhat/openshift.png",
+    "sha256": "c60454baf03e5928fc46c825c8563b94e6bfdfb53beb160612e8d427303a8660"
+  },
+  {
+    "project_id": ":universities/uc_berkeley/sglang",
+    "name": "SGLang",
+    "file": "annual-global-15.png",
+    "source": "https://oss.open-digger.cn/logos/universities/uc_berkeley/sglang.png",
+    "sha256": "ca4ac37686bd8c8c08cf8f8487a2595e54acdd5df326bb36c2dfed32a3f9dd17"
+  },
+  {
+    "project_id": ":companies/mozilla/rust",
+    "name": "Rust",
+    "file": "annual-global-14.png",
+    "source": "https://oss.open-digger.cn/logos/companies/mozilla/rust.png",
+    "sha256": "e69c82730000e48ca02677f01832d03684a3193b0895772e5daa68f348152ddb"
+  },
+  {
+    "project_id": ":companies/microsoft/vscode",
+    "name": "VSCode",
+    "file": "annual-global-16.png",
+    "source": "https://oss.open-digger.cn/logos/companies/microsoft/vscode.png",
+    "sha256": "7659bceef75174739995e21b9fa666ff403ba3d77590b6d83ef0137099469843"
+  },
+  {
+    "project_id": ":companies/nousresearch/hermes_agent",
+    "name": "Hermes Agent",
+    "file": "year-1201-hermes_agent.png",
+    "source": "https://oss.open-digger.cn/logos/companies/nousresearch/hermes_agent.png",
+    "sha256": "24938a7501a817a59ed0743f5e00cee71c326902e95ea7b14233d8e0564ea5e9"
+  },
+  {
+    "project_id": ":companies/anthropic/claude_code",
+    "name": "Claude Code",
+    "file": "annual-global-17.png",
+    "source": "https://oss.open-digger.cn/logos/companies/anthropic/claude_code.png",
+    "sha256": "1d9e9c6e575ff0612c106aa88f7c10792e2fa727e9fd44dfda76ca87d65fb877"
+  },
+  {
+    "project_id": ":companies/odoo/odoo",
+    "name": "Odoo",
+    "file": "annual-global-18.png",
+    "source": "https://oss.open-digger.cn/logos/companies/odoo/odoo.png",
+    "sha256": "cbf3be48533f55e6c936ef7715ae3997cab225432209c46c389f49aeb03c5f94"
+  },
+  {
+    "project_id": ":companies/google/opentelemetry",
+    "name": "OpenTelemetry",
+    "file": "tech-otel.svg",
+    "source": "https://raw.githubusercontent.com/cncf/artwork/main/projects/opentelemetry/icon/color/opentelemetry-icon-color.svg",
+    "sha256": "f19d3aa81895ba0d2102df6bbd76371e55664f8f6714c6ed355f971b7b013906"
+  },
+  {
+    "project_id": ":companies/huawei/openubmc",
+    "name": "openUBMC",
+    "file": "month-openUBMC.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/openubmc.png",
+    "sha256": "e937217d786f852bae7de8810feb36d9b9b93cf73f137b1d3d68bc4e432ea08c"
+  },
+  {
+    "project_id": ":companies/huawei/openjiuwen",
+    "name": "openJiuwen",
+    "file": "annual-china-06.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/openjiuwen.png",
+    "sha256": "5594100dba7b32cca5011af6a8d8aa4e5d61fc996f2ce27afc97919d9ac5ebe1"
+  },
+  {
+    "project_id": ":companies/huawei/cangjie",
+    "name": "Cangjie",
+    "file": "annual-china-05.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/cangjie.png",
+    "sha256": "43c22e299d68b23af659538d963d1fae2e387fe8e318ca00abdc06654893c84c"
+  },
+  {
+    "project_id": ":companies/huawei/mindspore",
+    "name": "MindSpore",
+    "file": "annual-china-07.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/mindspore.png",
+    "sha256": "4746fb24906db3d17b59bc5d2ecd472b9e1981bd8871716c288c075bc20f4ac1"
+  },
+  {
+    "project_id": ":companies/baidu/paddle",
+    "name": "PaddlePaddle",
+    "file": "annual-china-08.png",
+    "source": "https://oss.open-digger.cn/logos/companies/baidu/paddle.png",
+    "sha256": "3b260e5d66b25534651cc9c10ac1126a5f1cc7c7047830e41799111d9a24584e"
+  },
+  {
+    "project_id": ":companies/huawei/opengauss",
+    "name": "openGauss",
+    "file": "annual-china-09.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/opengauss.png",
+    "sha256": "57982ef0ad05bf14ff0fd0258a9430a96091380f895dd98078cefbe43550620a"
+  },
+  {
+    "project_id": ":companies/zilliz/milvus",
+    "name": "Milvus",
+    "file": "annual-china-10.png",
+    "source": "https://oss.open-digger.cn/logos/companies/zilliz/milvus.png",
+    "sha256": "a3d2f6f148e93a863e6e4eb7f29949aa8e7ff20b85829263cf10952ebe2d567b"
+  },
+  {
+    "project_id": ":companies/antgroup/antd",
+    "name": "Ant Design",
+    "file": "year-1201-antd.png",
+    "source": "https://oss.open-digger.cn/logos/companies/antgroup/antd.png",
+    "sha256": "e420a8ad3d3c3e99fec725996251f3fbe01b19ae7cd162b39b06e0de32cb957d"
+  },
+  {
+    "project_id": ":companies/alibaba/agent_scope",
+    "name": "AgentScope",
+    "file": "month-AgentScope.png",
+    "source": "https://oss.open-digger.cn/logos/companies/alibaba/agent_scope.png",
+    "sha256": "a890833702e43e27a63affeaaa6cac8004d9234f64baae5f46cd1f69e54429c0"
+  },
+  {
+    "project_id": ":companies/bytedance/deer_flow",
+    "name": "DeerFlow",
+    "file": "year-1201-deer_flow.png",
+    "source": "https://oss.open-digger.cn/logos/companies/bytedance/deer_flow.png",
+    "sha256": "f7f2beb7f00d3afb2ec5bf9372f348a62383aad785b4b15840742d4abbee8825"
+  },
+  {
+    "project_id": ":companies/huawei/openfuyao",
+    "name": "openFuyao",
+    "file": "year-1201-openfuyao.png",
+    "source": "https://oss.open-digger.cn/logos/companies/huawei/openfuyao.png",
+    "sha256": "d6394289994c0c9652eff38b56db0cf01a55d01e2221c4d54592278090ed72e5"
+  },
+  {
+    "project_id": ":institutions/baai/flagos",
+    "name": "FlagOS",
+    "file": "month-FlagOS.png",
+    "source": "https://flagos.io/logo.svg",
+    "sha256": "bfbfc7952003a4eaf8322deec9c3848bc876e8a23952cd514776889a5991047c"
+  },
+  {
+    "project_id": ":companies/baidu/doris",
+    "name": "Apache Doris",
+    "file": "year-1201-doris.png",
+    "source": "https://oss.open-digger.cn/logos/companies/baidu/doris.png",
+    "sha256": "5b2bdd2ea64dab28a524fb372c1f98a1fedc2bd7aa23c60988267303bddd1981"
+  },
+  {
+    "project_id": ":companies/bytedance/lark",
+    "name": "Lark",
+    "file": "year-1201-lark.png",
+    "source": "https://avatars.githubusercontent.com/u/54944174?s=240&v=4",
+    "sha256": "1d60556c718b783e7804a320c700ca6575fb33b66ba6086aa9ebe0fdc499a88c"
+  },
+  {
+    "project_id": ":companies/pingcap/tidb",
+    "name": "TiDB",
+    "file": "year-1201-tidb.png",
+    "source": "https://oss.open-digger.cn/logos/companies/pingcap/tidb.png",
+    "sha256": "33dc3687ada5124bc6c760bf40e4972f66ac0a18f9eb5ad25a5b7f8a205b8d03"
+  },
+  {
+    "project_id": ":companies/bytedance/openviking",
+    "name": "OpenViking",
+    "file": "year-1201-openviking.png",
+    "source": "https://oss.open-digger.cn/logos/companies/bytedance/openviking.png",
+    "sha256": "cf92fdf673f9d77e849f10bdeecf672843ddecf139cdceabb98f3490e088cce3"
+  }
+]

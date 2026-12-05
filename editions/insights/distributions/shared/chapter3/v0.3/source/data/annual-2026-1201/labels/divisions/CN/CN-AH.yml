@@ -1,0 +1,18 @@
+name: Anhui
+name_zh: 安徽省
+type: Division-1
+meta:
+  alpha2: CN-AH
+  includes:
+    - anhui sheng
+    - cn-ah
+    - ah
+    - anhui sheng province
+    - an hui sheng
+    - anhui
+    - 安徽省
+  category: PROVINCE
+data:
+  labels:
+    - ':companies/iflytek'
+    - ':companies/variflight'

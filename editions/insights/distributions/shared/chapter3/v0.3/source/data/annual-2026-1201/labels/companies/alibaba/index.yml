@@ -1,0 +1,134 @@
+name: Alibaba
+name_zh: 阿里巴巴
+type: Company
+data:
+  labels:
+    - agent_scope
+    - alios_things
+    - anolis
+    - arthas
+    - canal
+    - celeborn
+    - chaosblade
+    - datax
+    - dragonfly
+    - dragonwell
+    - dubbo
+    - easyexcel
+    - flink
+    - fluid
+    - fusion
+    - graphscope
+    - havenask
+    - higress
+    - ice
+    - inclavare_containers
+    - koordinator
+    - kubedl
+    - kubevela
+    - lowcode_engine
+    - mars
+    - midway
+    - modelscope
+    - ms_swift
+    - nacos
+    - noslate
+    - ocm
+    - open_messaging
+    - openkraken
+    - openkruise
+    - opensandbox
+    - opensergo
+    - opensumi
+    - openyurt
+    - page_agent
+    - paimon
+    - polardb-pg
+    - polardb-x
+    - qwen_code
+    - qwenpaw
+    - rocketmq
+    - sca
+    - sealer
+    - seata
+    - sentinel
+    - serverless_devs
+    - teambition
+    - vineyard
+    - weex
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 66622043
+          name: Alibaba-Sample
+        - id: 38934544
+          name: AlibabaCloudDocs
+        - id: 35217822
+          name: AlibabaPAI
+        - id: 16377432
+          name: AliyunContainerService
+        - id: 56627637
+          name: T-head-Semi
+        - id: 43160974
+          name: XianyuTech
+        - id: 1961952
+          name: alibaba
+        - id: 55121350
+          name: alibaba-edu
+        - id: 49384998
+          name: alibabacloud-go
+        - id: 44830995
+          name: alibabacloud-howto
+        - id: 70694200
+          name: alibabacloud-sdk-cpp
+        - id: 49896061
+          name: alibabacloud-sdk-php
+        - id: 61405193
+          name: alibabacloud-sdk-swift
+        - id: 7741285
+          name: aliqin
+        - id: 941070
+          name: aliyun
+        - id: 16096311
+          name: aliyun-beta
+        - id: 50716105
+          name: cloudnativeapp
+        - id: 13195604
+          name: hiloteam
+        - id: 328318
+          name: kissyteam
+        - id: 30042306
+          name: node-honeycomb
+        - id: 7125868
+          name: node-modules
+        - id: 83446609
+          name: oecp
+        - id: 1560507
+          name: taobao
+        - id: 102641885
+          name: alibaba-open-source-website
+        - id: 73396749
+          name: alibaba-incubator
+        - id: 125999365
+          name: damo-vilab
+        - id: 1201438
+          name: eleme
+        - id: 4538353
+          name: thx
+        - id: 142002476
+          name: alibabacloud-automation
+        - id: 121285115
+          name: alibaba-archive
+        - id: 141981933
+          name: aigc-apps
+        - id: 191138128
+          name: springaialibaba
+        - id: 223222708
+          name: datajuicer
+        - id: 131607948
+          name: tair-opensource
+        - id: 141221163
+          name: QwenLM
+        - id: 167062371
+          name: FunAudioLLM

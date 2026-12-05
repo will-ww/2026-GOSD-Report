@@ -1,0 +1,101 @@
+﻿rank,project,id,openrank,score_display,participants,global_rank,china_rank,in_both_100,org_country_group,country,organization,purpose,logo,url
+1,OpenHarmony,:companies/huawei/openharmony,66547.30,66547.3,7531,1,1,1,中国,中国,开放原子开源基金会,分布式操作系统,annual-china-01.png,https://open-share.com/insight/companies/huawei/openharmony?scope=China&unit=Project&timeType=year&time=2026
+2,CANN,:companies/huawei/cann,37017.28,37017.3,14345,2,2,1,中国,中国,华为,昇腾 AI 计算软件栈,annual-china-02.png,https://open-share.com/insight/companies/huawei/cann?scope=China&unit=Project&timeType=year&time=2026
+3,Ascend,:companies/huawei/ascend,21922.04,21922.0,6675,4,3,1,中国,中国,华为,昇腾 AI 软硬件生态,annual-china-03.png,https://open-share.com/insight/companies/huawei/ascend?scope=China&unit=Project&timeType=year&time=2026
+4,openEuler,:companies/huawei/openeuler,18640.18,18640.2,3481,6,4,1,中国,中国,开放原子开源基金会,服务器操作系统,annual-china-04.png,https://open-share.com/insight/companies/huawei/openeuler?scope=China&unit=Project&timeType=year&time=2026
+5,openUBMC,:companies/huawei/openubmc,5507.52,5507.5,696,29,5,1,中国,中国,华为,,month-openUBMC.png,https://open-share.com/insight/companies/huawei/openubmc?scope=China&unit=Project&timeType=year&time=2026
+6,开源九问,:companies/huawei/openjiuwen,5490.41,5490.4,1680,30,6,1,中国,中国,华为,,annual-china-06.png,https://open-share.com/insight/companies/huawei/openjiuwen?scope=China&unit=Project&timeType=year&time=2026
+7,Cangjie,:companies/huawei/cangjie,5112.71,5112.7,3160,36,7,1,中国,中国,华为,,annual-china-05.png,https://open-share.com/insight/companies/huawei/cangjie?scope=China&unit=Project&timeType=year&time=2026
+8,MindSpore,:companies/huawei/mindspore,4315.51,4315.5,811,43,8,1,中国,中国,华为,,annual-china-07.png,https://open-share.com/insight/companies/huawei/mindspore?scope=China&unit=Project&timeType=year&time=2026
+9,PaddlePaddle,:companies/baidu/paddle,2865.47,2865.5,1022,67,9,1,中国,中国,百度,,annual-china-08.png,https://open-share.com/insight/companies/baidu/paddle?scope=China&unit=Project&timeType=year&time=2026
+10,openGauss,:companies/huawei/opengauss,2242.33,2242.3,499,87,10,1,中国,中国,华为,,annual-china-09.png,https://open-share.com/insight/companies/huawei/opengauss?scope=China&unit=Project&timeType=year&time=2026
+11,Milvus,:companies/zilliz/milvus,2030.16,2030.2,549,101,11,0,美国,美国,LF AI & Data Foundation,,annual-china-10.png,https://open-share.com/insight/companies/zilliz/milvus?scope=China&unit=Project&timeType=year&time=2026
+12,Ant Design,:companies/antgroup/antd,1781.68,1781.7,1374,118,12,0,中国,中国,蚂蚁集团,,year-1201-antd.png,https://open-share.com/insight/companies/antgroup/antd?scope=China&unit=Project&timeType=year&time=2026
+13,AgentScope,:companies/alibaba/agent_scope,1643.60,1643.6,2470,133,13,0,中国,中国,阿里巴巴,,month-AgentScope.png,https://open-share.com/insight/companies/alibaba/agent_scope?scope=China&unit=Project&timeType=year&time=2026
+14,DeerFlow,:companies/bytedance/deer_flow,1631.12,1631.1,1911,135,14,0,中国,中国,字节跳动,,year-1201-deer_flow.png,https://open-share.com/insight/companies/bytedance/deer_flow?scope=China&unit=Project&timeType=year&time=2026
+15,openFuyao,:companies/huawei/openfuyao,1522.60,1522.6,216,143,15,0,中国,中国,华为,,year-1201-openfuyao.png,https://open-share.com/insight/companies/huawei/openfuyao?scope=China&unit=Project&timeType=year&time=2026
+16,FlagOS,:institutions/baai/flagos,1475.06,1475.1,698,147,16,0,中国,中国,智源研究院,,month-FlagOS.png,https://open-share.com/insight/institutions/baai/flagos?scope=China&unit=Project&timeType=year&time=2026
+17,Apache Doris,:companies/baidu/doris,1472.19,1472.2,538,149,17,0,中国,中国,百度,,year-1201-doris.png,https://open-share.com/insight/companies/baidu/doris?scope=China&unit=Project&timeType=year&time=2026
+18,Lark,:companies/bytedance/lark,1439.81,1439.8,1745,152,18,0,中国,中国,字节跳动,,year-1201-lark.png,https://open-share.com/insight/companies/bytedance/lark?scope=China&unit=Project&timeType=year&time=2026
+19,TiDB,:companies/pingcap/tidb,1404.54,1404.5,486,154,19,0,中国,中国,PingCAP,,year-1201-tidb.png,https://open-share.com/insight/companies/pingcap/tidb?scope=China&unit=Project&timeType=year&time=2026
+20,OpenViking,:companies/bytedance/openviking,1403.47,1403.5,1323,155,20,0,中国,中国,字节跳动,,year-1201-openviking.png,https://open-share.com/insight/companies/bytedance/openviking?scope=China&unit=Project&timeType=year&time=2026
+21,1Panel,:companies/fit2cloud/1panel,1243.60,1243.6,789,171,21,0,中国,中国,飞致云,,,https://open-share.com/insight/companies/fit2cloud/1panel?scope=China&unit=Project&timeType=year&time=2026
+22,香山处理器,:institutions/cas/xiangshan,1205.17,1205.2,290,178,22,0,中国,中国,中国科学院,,,https://open-share.com/insight/institutions/cas/xiangshan?scope=China&unit=Project&timeType=year&time=2026
+23,StarRocks,:companies/starrocks/starrocks,1160.76,1160.8,580,182,23,0,中国,中国,StarRocks,,,https://open-share.com/insight/companies/starrocks/starrocks?scope=China&unit=Project&timeType=year&time=2026
+24,inclusionAI,:companies/antgroup/inclusionai,1097.42,1097.4,790,191,24,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/inclusionai?scope=China&unit=Project&timeType=year&time=2026
+25,魔搭,:companies/alibaba/modelscope,1058.66,1058.7,1340,199,25,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/modelscope?scope=China&unit=Project&timeType=year&time=2026
+26,Lark CLI,:companies/bytedance/lark_cli,1050.10,1050.1,1008,201,26,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/lark_cli?scope=China&unit=Project&timeType=year&time=2026
+27,RAGFlow,:companies/infiniflow/ragflow,907.41,907.4,999,224,27,0,中国,中国,Infinity Flow,,,https://open-share.com/insight/companies/infiniflow/ragflow?scope=China&unit=Project&timeType=year&time=2026
+28,verl,:companies/bytedance/verl,866.08,866.1,963,228,28,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/verl?scope=China&unit=Project&timeType=year&time=2026
+29,Qwen Code,:companies/alibaba/qwen_code,785.38,785.4,1135,239,29,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/qwen_code?scope=China&unit=Project&timeType=year&time=2026
+30,TileLang,:universities/pku/tilelang,763.94,763.9,456,241,30,0,中国,中国,北京大学,,,https://open-share.com/insight/universities/pku/tilelang?scope=China&unit=Project&timeType=year&time=2026
+31,Asterinas,:companies/antgroup/asterinas,756.79,756.8,195,242,31,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/asterinas?scope=China&unit=Project&timeType=year&time=2026
+32,KWDB,:companies/inspur/kwdb,712.10,712.1,89,257,32,0,中国,中国,开放原子开源基金会,,,https://open-share.com/insight/companies/inspur/kwdb?scope=China&unit=Project&timeType=year&time=2026
+33,Volcano,:companies/huawei/volcano,705.43,705.4,420,258,33,0,中国,中国,华为,,,https://open-share.com/insight/companies/huawei/volcano?scope=China&unit=Project&timeType=year&time=2026
+34,OceanBase,:companies/antgroup/oceanbase,703.98,704.0,1030,260,34,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/oceanbase?scope=China&unit=Project&timeType=year&time=2026
+35,Apache Ozone,:companies/tencent/ozone,683.30,683.3,118,266,35,0,中国,中国,腾讯,,,https://open-share.com/insight/companies/tencent/ozone?scope=China&unit=Project&timeType=year&time=2026
+36,QwenPaw,:companies/alibaba/qwenpaw,682.44,682.4,1275,267,36,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/qwenpaw?scope=China&unit=Project&timeType=year&time=2026
+37,EMQX,:companies/emq/emqx,639.86,639.9,180,278,37,0,中国,中国,映云科技,,,https://open-share.com/insight/companies/emq/emqx?scope=China&unit=Project&timeType=year&time=2026
+38,Nanobot,:universities/hku/nanobot,597.61,597.6,1206,293,38,0,中国,中国,香港大学,,,https://open-share.com/insight/universities/hku/nanobot?scope=China&unit=Project&timeType=year&time=2026
+39,Galacean,:companies/antgroup/galacean,588.74,588.7,50,298,39,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/galacean?scope=China&unit=Project&timeType=year&time=2026
+40,Higress,:companies/alibaba/higress,583.88,583.9,506,299,40,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/higress?scope=China&unit=Project&timeType=year&time=2026
+41,AtomCode,:companies/atomgit/atomcode,577.45,577.5,659,,41,0,中国,中国,深圳开源共创科技有限公司,,,https://open-share.com/insight/companies/atomgit/atomcode?scope=China&unit=Project&timeType=year&time=2026
+42,AntV,:companies/antgroup/antv,573.23,573.2,526,,42,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/antv?scope=China&unit=Project&timeType=year&time=2026
+43,Apache Flink,:companies/alibaba/flink,556.01,556.0,330,,43,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/flink?scope=China&unit=Project&timeType=year&time=2026
+44,Mooncake,:universities/thu/kvcache/mooncake,533.89,533.9,551,,44,0,未识别,未识别,KVCache.AI,,,https://open-share.com/insight/universities/thu/kvcache/mooncake?scope=China&unit=Project&timeType=year&time=2026
+45,TDengine,:companies/taos/tdengine,521.94,521.9,132,,45,0,中国,中国,涛思数据,,,https://open-share.com/insight/companies/taos/tdengine?scope=China&unit=Project&timeType=year&time=2026
+46,DataEase,:companies/fit2cloud/dataease,511.70,511.7,202,,46,0,中国,中国,飞致云,,,https://open-share.com/insight/companies/fit2cloud/dataease?scope=China&unit=Project&timeType=year&time=2026
+47,Coze,:companies/bytedance/coze,508.08,508.1,336,,47,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/coze?scope=China&unit=Project&timeType=year&time=2026
+48,CloudWeGo,:companies/bytedance/cloudwego,485.90,485.9,415,,48,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/cloudwego?scope=China&unit=Project&timeType=year&time=2026
+49,TiKV,:companies/pingcap/tikv,454.36,454.4,276,,49,0,中国,中国,PingCAP,,,https://open-share.com/insight/companies/pingcap/tikv?scope=China&unit=Project&timeType=year&time=2026
+50,Moonbit,:institutions/idea/moonbit,441.38,441.4,131,,50,0,中国,中国,粤港澳大湾区数字经济研究院,,,https://open-share.com/insight/institutions/idea/moonbit?scope=China&unit=Project&timeType=year&time=2026
+51,Astron,:companies/iflytek/astron,440.51,440.5,210,,51,0,中国,中国,科大讯飞,,,https://open-share.com/insight/companies/iflytek/astron?scope=China&unit=Project&timeType=year&time=2026
+52,GPUStack,:companies/gpustack/gpustack,433.55,433.6,279,,52,0,中国,中国,数澈软件,,,https://open-share.com/insight/companies/gpustack/gpustack?scope=China&unit=Project&timeType=year&time=2026
+53,ms-swift,:companies/alibaba/ms_swift,408.86,408.9,618,,53,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/ms_swift?scope=China&unit=Project&timeType=year&time=2026
+54,MatrixOne,:companies/matrix_origin/matrixone,407.05,407.1,91,,54,0,中国,中国,矩阵起源,,,https://open-share.com/insight/companies/matrix_origin/matrixone?scope=China&unit=Project&timeType=year&time=2026
+55,Kata Containers,:companies/antgroup/kata_container,406.47,406.5,309,,55,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/kata_container?scope=China&unit=Project&timeType=year&time=2026
+56,React Component,:companies/antgroup/react_component,400.01,400.0,243,,56,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/react_component?scope=China&unit=Project&timeType=year&time=2026
+57,OpenTiny,:companies/huawei/opentiny,383.49,383.5,74,,57,0,中国,中国,华为,,,https://open-share.com/insight/companies/huawei/opentiny?scope=China&unit=Project&timeType=year&time=2026
+58,Apache Paimon,:companies/alibaba/paimon,382.27,382.3,248,,58,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/paimon?scope=China&unit=Project&timeType=year&time=2026
+59,Databend,:companies/databend/databend,372.17,372.2,99,,59,0,新加坡,新加坡,Databend Labs,,,https://open-share.com/insight/companies/databend/databend?scope=China&unit=Project&timeType=year&time=2026
+60,Apache IoTDB,:companies/timecho/iotdb,362.36,362.4,123,,60,0,中国,中国,天谋科技,,,https://open-share.com/insight/companies/timecho/iotdb?scope=China&unit=Project&timeType=year&time=2026
+61,AReal,:companies/antgroup/areal,344.04,344.0,197,,61,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/areal?scope=China&unit=Project&timeType=year&time=2026
+62,Apache Pulsar,:companies/yahoo/pulsar,340.14,340.1,314,,62,0,美国,美国,Yahoo,,,https://open-share.com/insight/companies/yahoo/pulsar?scope=China&unit=Project&timeType=year&time=2026
+63,Apache Dubbo,:companies/alibaba/dubbo,337.52,337.5,303,,63,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/dubbo?scope=China&unit=Project&timeType=year&time=2026
+64,SeekDB,:companies/antgroup/seekdb,336.05,336.1,791,,64,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/seekdb?scope=China&unit=Project&timeType=year&time=2026
+65,JumpServer,:companies/fit2cloud/jumpserver,315.70,315.7,290,,65,0,中国,中国,飞致云,,,https://open-share.com/insight/companies/fit2cloud/jumpserver?scope=China&unit=Project&timeType=year&time=2026
+66,LMDeploy,:institutions/sh_ai_lab/internlm/lmdeploy,307.51,307.5,184,,66,0,未识别,未识别,书生大模型,,,https://open-share.com/insight/institutions/sh_ai_lab/internlm/lmdeploy?scope=China&unit=Project&timeType=year&time=2026
+67,Kimi Code,:companies/moonshot/kimi_code,303.86,303.9,751,,67,0,中国,中国,Moonshot AI,,,https://open-share.com/insight/companies/moonshot/kimi_code?scope=China&unit=Project&timeType=year&time=2026
+68,Nacos,:companies/alibaba/nacos,303.45,303.5,363,,68,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/nacos?scope=China&unit=Project&timeType=year&time=2026
+69,MaxKB,:companies/fit2cloud/maxkb,298.19,298.2,170,,69,0,中国,中国,飞致云,,,https://open-share.com/insight/companies/fit2cloud/maxkb?scope=China&unit=Project&timeType=year&time=2026
+70,SecretFlow,:companies/antgroup/secretflow,296.64,296.6,117,,70,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/secretflow?scope=China&unit=Project&timeType=year&time=2026
+71,Seed,:companies/bytedance/seed,280.78,280.8,297,,71,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/seed?scope=China&unit=Project&timeType=year&time=2026
+72,Apache APISIX,:companies/api7/apisix,275.33,275.3,320,,72,0,中国,中国,API7,,,https://open-share.com/insight/companies/api7/apisix?scope=China&unit=Project&timeType=year&time=2026
+73,JuiceFS,:companies/juicedata/juicefs,267.12,267.1,160,,73,0,中国,中国,果汁数据,,,https://open-share.com/insight/companies/juicedata/juicefs?scope=China&unit=Project&timeType=year&time=2026
+74,RT-Thread,:companies/rtthread/rtthread,263.64,263.6,234,,74,0,中国,中国,上海睿赛德电子科技有限公司,,,https://open-share.com/insight/companies/rtthread/rtthread?scope=China&unit=Project&timeType=year&time=2026
+75,Apache ShardingSphere,:companies/sphereex/shardingsphere,259.63,259.6,143,,75,0,中国,中国,SphereEx,,,https://open-share.com/insight/companies/sphereex/shardingsphere?scope=China&unit=Project&timeType=year&time=2026
+76,OpenBMB,:companies/modelbest/openbmb,254.44,254.4,542,,76,0,中国,中国,面壁智能,,,https://open-share.com/insight/companies/modelbest/openbmb?scope=China&unit=Project&timeType=year&time=2026
+77,Jeandle,:companies/antgroup/jeandle,254.27,254.3,50,,77,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/jeandle?scope=China&unit=Project&timeType=year&time=2026
+78,FastGPT,:companies/huanjiyun/fastgpt,250.56,250.6,241,,78,0,中国,中国,环际云,,,https://open-share.com/insight/companies/huanjiyun/fastgpt?scope=China&unit=Project&timeType=year&time=2026
+79,VSAG,:companies/antgroup/vsag,249.66,249.7,79,,79,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/vsag?scope=China&unit=Project&timeType=year&time=2026
+80,Karmada,:companies/huawei/karmada,224.28,224.3,211,,80,0,中国,中国,华为,,,https://open-share.com/insight/companies/huawei/karmada?scope=China&unit=Project&timeType=year&time=2026
+81,Apache RocketMQ,:companies/alibaba/rocketmq,221.15,221.2,260,,81,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/rocketmq?scope=China&unit=Project&timeType=year&time=2026
+82,OpenKruise,:companies/alibaba/openkruise,217.25,217.3,204,,82,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/openkruise?scope=China&unit=Project&timeType=year&time=2026
+83,Dragonfly,:companies/alibaba/dragonfly,214.30,214.3,138,,83,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/dragonfly?scope=China&unit=Project&timeType=year&time=2026
+84,Utoo,:companies/antgroup/utoo,212.01,212.0,63,,84,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/utoo?scope=China&unit=Project&timeType=year&time=2026
+85,Apache SkyWalking,:projects/skywalking,206.87,206.9,112,,85,0,中国,中国,Apache 软件基金会,,,https://open-share.com/insight/projects/skywalking?scope=China&unit=Project&timeType=year&time=2026
+86,OpenSandbox,:companies/alibaba/opensandbox,206.56,206.6,302,,86,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/opensandbox?scope=China&unit=Project&timeType=year&time=2026
+87,DaoCloud Public Image Mirror,:companies/daocloud/public_image_mirror,202.00,202.0,243,,87,0,中国,中国,道客云,,,https://open-share.com/insight/companies/daocloud/public_image_mirror?scope=China&unit=Project&timeType=year&time=2026
+88,Open Cluster Management,:companies/alibaba/ocm,197.61,197.6,151,,88,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/ocm?scope=China&unit=Project&timeType=year&time=2026
+89,Ant Design X,:companies/antgroup/ant_design_x,196.83,196.8,189,,89,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/ant_design_x?scope=China&unit=Project&timeType=year&time=2026
+90,Harbor,:companies/vmware/harbor,191.86,191.9,387,,90,0,美国,美国,VMWare,,,https://open-share.com/insight/companies/vmware/harbor?scope=China&unit=Project&timeType=year&time=2026
+91,Kimi CLI,:companies/moonshot/kimi_cli,178.93,178.9,409,,91,0,中国,中国,Moonshot AI,,,https://open-share.com/insight/companies/moonshot/kimi_cli?scope=China&unit=Project&timeType=year&time=2026
+92,DTVM,:companies/antgroup/dtvm,170.42,170.4,14,,92,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/dtvm?scope=China&unit=Project&timeType=year&time=2026
+93,agentUniverse,:companies/antgroup/agent_universe,163.95,164.0,121,,93,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/agent_universe?scope=China&unit=Project&timeType=year&time=2026
+94,Xinference,:companies/xorbits/xinference,163.65,163.7,178,,94,0,中国,中国,Xorbits AI,,,https://open-share.com/insight/companies/xorbits/xinference?scope=China&unit=Project&timeType=year&time=2026
+95,Apache DolphinScheduler,:companies/whaleops/dolphinscheduler,160.02,160.0,165,,95,0,中国,中国,WhaleOps,,,https://open-share.com/insight/companies/whaleops/dolphinscheduler?scope=China&unit=Project&timeType=year&time=2026
+96,Apache Seata,:companies/alibaba/seata,156.50,156.5,133,,96,0,中国,中国,阿里巴巴,,,https://open-share.com/insight/companies/alibaba/seata?scope=China&unit=Project&timeType=year&time=2026
+97,cnpm,:companies/antgroup/cnpm,153.87,153.9,191,,97,0,中国,中国,蚂蚁集团,,,https://open-share.com/insight/companies/antgroup/cnpm?scope=China&unit=Project&timeType=year&time=2026
+98,KubeEdge,:companies/huawei/kubeedge,151.40,151.4,258,,98,0,中国,中国,华为,,,https://open-share.com/insight/companies/huawei/kubeedge?scope=China&unit=Project&timeType=year&time=2026
+99,TRAE,:companies/bytedance/trae,148.22,148.2,546,,99,0,中国,中国,字节跳动,,,https://open-share.com/insight/companies/bytedance/trae?scope=China&unit=Project&timeType=year&time=2026
+100,Halo,:companies/fit2cloud/halo,147.98,148.0,149,,100,0,中国,中国,飞致云,,,https://open-share.com/insight/companies/fit2cloud/halo?scope=China&unit=Project&timeType=year&time=2026

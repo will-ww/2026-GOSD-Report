@@ -1,0 +1,31 @@
+name: Guangdong
+name_zh: 广东省
+type: Division-1
+meta:
+  alpha2: CN-GD
+  includes:
+    - guangdong sheng
+    - cn-gd
+    - gd
+    - guangdong sheng province
+    - guang dong sheng
+    - guangdong
+    - guangdong province
+    - 广东省
+  category: PROVINCE
+data:
+  labels:
+    - ':companies/api7'
+    - ':companies/elephant_robotics'
+    - ':companies/gpustack'
+    - ':companies/huawei'
+    - ':companies/jiguang'
+    - ':companies/matrix_origin'
+    - ':companies/seeed'
+    - ':companies/sequoiadb'
+    - ':companies/sipeed'
+    - ':companies/tencent'
+    - ':companies/vipshop'
+    - ':companies/webank'
+    - ':companies/zlg'
+    - ':institutions/idea'

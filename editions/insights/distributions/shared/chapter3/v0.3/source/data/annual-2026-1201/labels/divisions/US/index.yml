@@ -1,0 +1,166 @@
+name: United States
+name_zh: 美国
+type: Division-0
+meta:
+  alpha2: US
+  includes:
+    - United States of America
+    - US
+    - '840'
+    - the United States of America
+    - 美国
+    - United States
+  name_full: the United States of America
+  developers:
+    - year: 2020
+      quarter: 1
+      count: 9763122
+    - year: 2020
+      quarter: 2
+      count: 10434232
+    - year: 2020
+      quarter: 3
+      count: 11086139
+    - year: 2020
+      quarter: 4
+      count: 11660333
+    - year: 2021
+      quarter: 1
+      count: 12307169
+    - year: 2021
+      quarter: 2
+      count: 12895305
+    - year: 2021
+      quarter: 3
+      count: 13515151
+    - year: 2021
+      quarter: 4
+      count: 14190290
+    - year: 2022
+      quarter: 1
+      count: 15137065
+    - year: 2022
+      quarter: 2
+      count: 15941648
+    - year: 2022
+      quarter: 3
+      count: 16686238
+    - year: 2022
+      quarter: 4
+      count: 17416689
+    - year: 2023
+      quarter: 1
+      count: 18326730
+    - year: 2023
+      quarter: 2
+      count: 19338656
+    - year: 2023
+      quarter: 3
+      count: 20226711
+    - year: 2023
+      quarter: 4
+      count: 21077020
+    - year: 2024
+      quarter: 1
+      count: 22233197
+    - year: 2024
+      quarter: 2
+      count: 23027788
+    - year: 2024
+      quarter: 3
+      count: 23845773
+    - year: 2024
+      quarter: 4
+      count: 24759357
+    - year: 2025
+      quarter: 1
+      count: 25853769
+    - year: 2025
+      quarter: 2
+      count: 27113067
+    - year: 2025
+      quarter: 3
+      count: 28629080
+    - year: 2025
+      quarter: 4
+      count: 30298253
+    - year: 2026
+      quarter: 1
+      count: 32410529
+data:
+  labels:
+    - ':companies/cvat_ai'
+    - ':companies/nrwl'
+    - ':companies/polarsignals'
+    - ':companies/pythagora'
+    - ':companies/quantum'
+    - ':companies/terminus'
+    - ':companies/unkeyed'
+    - ':foundations/apache'
+    - ':foundations/bevy'
+    - ':foundations/csa_iot'
+    - ':foundations/farama'
+    - ':foundations/free_ebook'
+    - ':foundations/gentoo'
+    - ':foundations/php'
+    - ':foundations/python'
+    - ':foundations/rust'
+    - ':foundations/trino'
+    - ':foundations/zig'
+    - US-AK
+    - US-AL
+    - US-AR
+    - US-AS
+    - US-AZ
+    - US-CA
+    - US-CO
+    - US-CT
+    - US-DC
+    - US-DE
+    - US-FL
+    - US-GA
+    - US-GU
+    - US-HI
+    - US-IA
+    - US-ID
+    - US-IL
+    - US-IN
+    - US-KS
+    - US-KY
+    - US-LA
+    - US-MA
+    - US-MD
+    - US-ME
+    - US-MI
+    - US-MN
+    - US-MO
+    - US-MP
+    - US-MS
+    - US-MT
+    - US-NC
+    - US-ND
+    - US-NE
+    - US-NH
+    - US-NJ
+    - US-NM
+    - US-NV
+    - US-NY
+    - US-OH
+    - US-OK
+    - US-OR
+    - US-PA
+    - US-PR
+    - US-RI
+    - US-SC
+    - US-SD
+    - US-TN
+    - US-TX
+    - US-UM
+    - US-UT
+    - US-VA
+    - US-VI
+    - US-VT
+    - US-WA
+    - US-WI
+    - US-WV
+    - US-WY

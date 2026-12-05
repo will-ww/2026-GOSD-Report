@@ -1,0 +1,56 @@
+name: ByteDance
+name_zh: 字节跳动
+type: Company
+data:
+  labels:
+    - byconity
+    - bytees
+    - cloudwego
+    - coze
+    - deer_flow
+    - lark
+    - lark_cli
+    - oceanengine
+    - openviking
+    - seed
+    - trae
+    - trae_agent
+    - verl
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 4158466
+          name: bytedance
+        - id: 86451563
+          name: byteplus-sdk
+        - id: 83933364
+          name: bytehouse-cloud
+        - id: 61349443
+          name: tiktok
+        - id: 109843179
+          name: Pico-Developer
+        - id: 116331991
+          name: byted-apaas
+        - id: 88025672
+          name: DouyinFE
+        - id: 108003076
+          name: kubewharf
+        - id: 109669302
+          name: perfsee
+        - id: 86103017
+          name: MBoxPlus
+        - id: 64576149
+          name: arco-design
+        - id: 87694465
+          name: web-infra-dev
+        - id: 126661221
+          name: visactor
+        - id: 134991647
+          name: BabitMF
+        - id: 133362294
+          name: Bio-OS
+        - id: 200909301
+          name: lynx-family
+        - id: 67365215
+          name: volcengine

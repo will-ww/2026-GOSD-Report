@@ -1,0 +1,51 @@
+﻿source_id,author,title,date_or_observation,locator_and_limit,url,checked_on
+01,OpenGauge / ModelRank,2026 年 6 月 Top 100 原始月榜,2026-06。原表归档 2026-10-17,data.rows，字段 rank、name、author、category、score_normalized。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/content/gosr/model-monthly-source/modelrank-2026-06-top100.raw.json,2026-11-27
+02,GOSD 编制组,ModelRank 指标释义及逐月存档清单,2026-10 固定输入,六月名次采用原榜月内归一化分。生产参数与方法手稿的逐项对应仍待核实。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/meta/indicators_modelrank.csv,2026-11-27
+06,Hugging Face,Model Cards,持续更新。访问 2026-11-27,Specifying a base model。base_model 为发布者填报，可为多值。,https://huggingface.co/docs/hub/model-cards,2026-11-27
+10,LeRobot,SmolVLA base 模型卡,截至 2026-06-30 的历史版,模型接受图像和指令并预测动作。团队公开机器人示范数据的训练说明。,https://huggingface.co/lerobot/smolvla_base/blob/c83c3163b8ca9b7e67c509fffd9121e66cb96205/README.md,2026-11-27
+13,北京智源人工智能研究院,BGE-M3 模型卡,截至 2026-06-30 的历史版,多语言文本检索，综合稠密、稀疏、多向量三种检索方式。,https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/README.md,2026-11-27
+16,Unsloth,Qwen2.5-7B-Instruct 模型卡,截至 2026-06-30 的历史版,头部元数据 base_model，声明对应 Qwen 仓。,https://huggingface.co/unsloth/Qwen2.5-7B-Instruct/blob/a75c9dc945567a9b6f568b8503a0307731607bee/README.md,2026-11-27
+17,OnomaAIResearch,Illustrious-XL early release v0 模型卡,截至 2026-06-30 的历史版,头部元数据 base_model = KBlueLeaf/kohaku-xl-beta5。,https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0/blob/dca0dac303e6dc4b0c31d8001bc685b89b5d0204/README.md,2026-11-27
+32,OpenGauge 原始存档,逐月抓取与 SHA-256 清单,2026-10-17,2026-06 归档总数和 SHA-256。6 月 Top 100 的文件指纹。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/content/gosr/model-monthly-source/manifest.json,2026-11-27
+35,OpenGauge / ModelRank,"2026 年 6 月全球前 1,000 个模型版本",2026-06 月榜，2026-11-27 按页回取,共 10 页，按 monthly_rank 复原原序。逐页 URL 与 SHA-256 见 june1000/manifest.json。,http://47.100.76.186:9529/api/modelrank/?sort_by=score_normalized&page=1&page_size=100&month=2026-06,2026-11-27
+36,Hugging Face,Hub API：历史修订、模型卡与 safetensors 元数据,文档持续更新，访问 2026-11-27,model_info、revision、expand。逐记录保留 SHA、版本日期、字段与链接。,https://huggingface.co/docs/huggingface_hub/package_reference/hf_api,2026-11-27
+37,Qwen,Qwen3-30B-A3B 模型卡,主期末以前可访问的版本，2026-11-27 回溯,Model Overview，305 亿总参数，33 亿激活。,https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/README.md,2026-11-27
+38,OpenAI,gpt-oss-20b 模型卡,主期末以前可访问的版本，2026-11-27 回溯,发布者说明 210 亿总参数、36 亿激活，并列出 120b 版本规格。,https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/README.md,2026-11-27
+39,Canopy Labs,Orpheus 3B 模型卡,主期末以前可访问的版本，2026-11-27 回溯,模型用途、语音合成系列的底座。,https://huggingface.co/canopylabs/orpheus-3b-0.1-pretrained/blob/bf0cce99761b2f5857b3d85829691f696bf20cb0/README.md,2026-11-27
+40,Kyutai,Hibiki-Zero 模型卡,主期末以前可访问的版本，2026-11-27 回溯,流式语音到语音翻译，区别于从文字生成语音。,https://huggingface.co/kyutai/hibiki-zero-3b-pytorch-bf16/blob/73175ce6243f8ad66b2138b0264a80044b35c1bd/README.md,2026-11-27
+44,万相团队,Wan2.2-T2V-A14B 模型卡,主期末以前可访问的版本，2026-11-27 回溯,文本生成视频和模型系列。,https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/blob/c8c270b13ee05bfa474194ac9fb07a5868a97cea/README.md,2026-11-27
+45,Ai2,MolmoAct2 模型卡,主期末以前可访问的版本，2026-11-27 回溯,从感知、语言到机器人动作的策略。,https://huggingface.co/allenai/MolmoAct2/blob/e432d85f6e039edca44afb93c262f3084ab72a9c/README.md,2026-11-27
+46,cross-encoder,MS MARCO MiniLM L12 模型卡,主期末以前可访问的版本，2026-11-27 回溯,给查询和段落打相关性分数，可重排候选。,https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2/blob/7b0235231ca2674cb8ca8f022859a6eba2b1c968/README.md,2026-11-27
+48,hexgrad,Kokoro-82M 模型卡,主期末以前可访问的版本，2026-11-27 回溯,小型文本转语音模型。,https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md,2026-11-27
+49,Hugging Face,Hub 的任务标签,访问 2026-11-27,标签的任务输入、输出定义。发布卡片可增补信息。,https://huggingface.co/tasks,2026-11-27
+50,Qwen,Qwen3-0.6B 模型卡,主期末以前可访问的版本，2026-11-27 回溯,Model Overview 写明总参数和非嵌入参数。,https://huggingface.co/Qwen/Qwen3-0.6B/blob/c1899de289a04d12100db370d81485cdf75e47ca/README.md,2026-11-27
+51,OpenGauge / GOSD,全球逐月百强原表,2025-07 至 2026-06,逐月百强原表的公开索引。用于交叉核对 Qwen3.5 两个具体版本的开放月份。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/preview/content/gosr/model-monthly-source/manifest.json,2026-11-27
+55,Krea,Krea 2 Technical Report,2026-06-23,技术报告附权重下载、代码和许可。两款 Krea 2 开放权重的发布公告同日。,https://www.krea.ai/blog/krea-2-technical-report,2026-11-27
+56,Qwen,Qwen3.6 发布日志,2026-04-16、04-22,News 记 35B-A3B 于 4 月 16 日、27B 于 4 月 22 日同时在 HF 与 ModelScope 可用。,https://github.com/AlibabaCloud-Official/Qwen3.6#news,2026-11-27
+58,Google DeepMind,Gemma 4 12B 发布,2026-06-03,12B 单独发布，开发者说明链接权重。,https://developers.googleblog.com/gemma-4-12b-the-developer-guide/,2026-11-27
+61,Qwen,Qwen2.5 开放权重发布,2024-09-19，历史发布,含 7B 具体版本。,https://qwenlm.github.io/blog/qwen2.5/,2026-11-27
+62,Qwen,Qwen3 与 2507 批次记录,2025-04 至 08,News 标明 Qwen3-4B-Instruct-2507 于 8 月 6 日发布。,https://github.com/QwenLM/Qwen3#news,2026-11-27
+63,Qwen,Qwen3.5 开放版本,2026-02 至 03,小尺寸和基础版本的公开发布批次，结合各版本历史记录判定区间。,https://huggingface.co/collections/Qwen/qwen35,2026-11-27
+78,Krea,Krea 2 开放权重公告,2026-06-23,两个版本以官方公告日期计算；许可文本署 6 月 22 日。,https://x.com/krea_ai/status/2069435590995812396,2026-11-27
+79,Qwen,Qwen3.6-27B 发布说明,2026-04-22,Qwen3.6-27B 的官方发布说明，核对具体版本的权重开放日期和用途。,https://qwen.ai/blog?id=qwen3.6-27b&lang=zh-CN,2026-11-27
+81,GOSD 编制组,行政区划前十,沿用第三章各自原榜口径,第三章相应小节的榜单资料。数值与分母见 transition_guide.json。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/31/data/global_divisions.csv,2026-11-27
+82,GOSD 编制组,全球企业百强,沿用第三章各自原榜口径,第三章相应小节的榜单资料。数值与分母见 transition_guide.json。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/32/data/32/company-top100-mainperiod.csv,2026-11-27
+83,GOSD 编制组,全球基金会前二十,沿用第三章各自原榜口径,第三章相应小节的榜单资料。数值与分母见 transition_guide.json。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/33/data/33/table-3-3-1_global_foundation_openrank.csv,2026-11-27
+84,GOSD 编制组,中国项目百强与 Kubernetes 接口实例,沿用第三章各自原榜口径,第三章 3.4 中国项目百强的发起组织字段。95 项已注明，涉及 29 家组织。,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/figures/chapter3/leaderboards/projects-cn.html,2026-11-27
+85,GOSD 编制组,CANN 的仓库与项目,沿用第三章各自原榜口径,第三章相应小节的榜单资料。数值与分母见 transition_guide.json。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/35/data/source/cann-main68-aggregated.json,2026-11-27
+86,GOSD 编制组,第三、四章正式标题与小节索引,本次核对工作树 cf424104f5b9,COSSI 中文章节书签；以第四章逐节源稿核对预告。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/editions/insights/distributions/shared/annual-changes/v1/review/zh-bookmarks.json,2026-11-27
+88,GOSD 编制组,第四章技术全景合稿及逐节底稿,按章内各自时期,合稿 README 与章节源稿；4.2 下载取 2026-10-02 期后快照，本海报只引主题。,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/README.md,2026-11-27
+89,Kubernetes,kubelet 调度循环与容器运行时接口,版本 1.35，系列 13 已采用,Kubernetes 官方文档。系列 13 第四张另以 containerd、CRI-O 说明可替换的容器运行时。,https://v1-35.docs.kubernetes.io/docs/reference/node/kubelet-sync-loop/,2026-11-27
+90,Black Forest Labs,FLUX.1 [dev] 权重首次公开,2024-08-01,发布公告列出 dev 版本及其 HF 权重入口。,https://bfl.ai/blog/24-08-01-bfl,2026-11-27
+91,Stability AI,SDXL base 1.0 发布日志,2023-07-26,"News 的 July 26, 2023 条目分别列 base、refiner 的公开权重。",https://github.com/Stability-AI/generative-models#news,2026-11-27
+92,Meta,Llama 3.1 官方模型卡,2024-07-23,Model Release Date。模型表涵盖预训练与指令版，按具体模型 ID 匹配。,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,2026-11-27
+93,Hugging Face / LeRobot,SmolVLA 发布,2025-06-03,发布页注明日期并链接具体的 smolvla_base 权重。,https://huggingface.co/blog/smolvla,2026-11-27
+94,Qwen 团队,Qwen3 首批开放模型,2025-04-29,团队公告、基础版本及训练后版本名录。海报按月展示。,https://qwenlm.github.io/blog/qwen3/,2026-11-27
+95,Qwen 团队,Qwen2.5-VL 开放公告,2025-01,原文注明 2025-01-26，宣布开放 3B、7B、72B。各地公开时间按月展示。,https://qwenlm.github.io/blog/qwen2.5-vl/,2026-11-27
+96,Qwen 团队,Qwen3.5 二月、三月开放批次与权重地址,2026-02 至 2026-03,二月发布含 35B-A3B 的中尺寸系列，3 月 2 日发布四个小尺寸。基础版对照各自同月历史榜及官方模型仓库，保留到月。,https://github.com/AlibabaCloud-Official/Qwen3.6#news,2026-11-27
+99,Unsloth,Qwen 2.5 Support，发布方原始版本公告,2024-09,9 月 23 日公开的说明在同一表内分列 Instruct 7b 与 4bit Instruct 7b。前者直接跳转本榜对应账号与版本。,https://github.com/unslothai/unsloth/releases/tag/September-2024,2026-11-27
+100,OnomaAIResearch,Illustrious-XL-v0.1 的原始权重记录,2024-09,九月历史修订及模型卡确认版本；权重文件已存在。与同月公开使用记录交叉核对，预告日与文件提交日均不直接作首次开放日。,https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0/commit/ac79e44b8364f07664243bd33fff19e2f779553d,2026-11-27
+101,としあきdiffusion 社区,Illustrious-XL-v0.1 的早期与正式公开记录,2024-09,九月社区日志记录 9 月 25 日早期版本、9 月 30 日正式发布，链接回具体 HF 仓库；配合发布方历史修订，月级登记。,https://wikiwiki.jp/sd_toshiaki/%E9%81%8E%E5%8E%BB%E3%81%AE%E5%87%BA%E6%9D%A5%E4%BA%8B06,2026-11-27
+102,Zhen Zhang、Jiaheng Peng、Fanyu Han、Feiyang Pan、Wei Wang,Beyond Download and Derivative Counts: Identifying Technical Starting Points in Open Model Ecosystems,2026-05 研究手稿。观察窗 2024-07 至 2026-02。,研究手稿第 3.3、4.2、4.3 与 7.2 节，第 24 页表 9。题录、版本指纹和取数位置见 modelrank_method.json。,,2026-11-28
+103,Qwen,Qwen2.5-7B-Instruct 历史模型卡,截至 2026-06-30 的历史版,元数据 base_model 指向 Qwen/Qwen2.5-7B。卡内 Introduction 与 Model Details 说明这个版本经过指令训练。,https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/a09a35458c702b33eeacc393d103063234e8bc28/README.md,2026-11-28
+104,GOSD 编制组,4.1 Agentic AI 全景洞察（A-Landscape）,技术分类与章节索引。,4.1.1 的 Agent Infra、Model Infra 两张全景图。本节仅预告两张图的技术分工。,https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/04/,2026-11-28

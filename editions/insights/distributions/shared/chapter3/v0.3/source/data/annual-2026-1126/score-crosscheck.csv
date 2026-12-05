@@ -1,0 +1,121 @@
+﻿scope,project,printed_score,later_year_view,november_month_view,difference
+china,OpenHarmony,60572.9,66547.3,5974.36,60572.94
+china,CANN,31237.6,37017.28,5779.67,31237.61
+china,Ascend,18992.1,21922.04,2929.95,18992.09
+china,openEuler,16417.2,18640.18,2222.99,16417.19
+china,Cangjie,4471.9,5112.71,640.77,4471.94
+china,开源九问,4467.5,5490.41,1022.94,4467.47
+china,MindSpore,4033.3,4315.51,282.18,4033.33
+china,PaddlePaddle,2759.1,2865.47,106.38,2759.09
+china,openGauss,2022.1,2242.33,220.28,2022.05
+china,Milvus,1804.9,2030.16,225.22,1804.94
+china,Ant Design,1711.2,1781.68,70.45,1711.23
+china,DeerFlow,1488.0,1631.12,143.14,1487.98
+china,AgentScope,1418.1,1643.6,225.52,1418.08
+china,Lark,1383.8,1439.81,56.05,1383.76
+china,openFuyao,1350.9,1522.6,171.7,1350.9
+china,Apache Doris,1329.0,1472.19,143.2,1328.99
+china,TiDB,1262.3,1404.54,142.22,1262.32
+china,OpenViking,1252.1,1403.47,151.39,1252.08
+china,FlagOS,1169.6,1475.06,305.43,1169.63
+china,1Panel,1129.9,1243.6,113.74,1129.86
+china,香山处理器,1052.6,1205.17,152.54,1052.63
+china,StarRocks,1028.1,1160.76,132.64,1028.12
+china,Lark CLI,1006.5,1050.1,43.56,1006.54
+china,魔搭,955.6,1058.66,103.04,955.62
+china,inclusionAI,949.9,1097.42,147.56,949.86
+china,RAGFlow,807.9,907.41,99.49,807.92
+china,verl,798.3,866.08,67.83,798.25
+china,Asterinas,685.5,756.79,71.3,685.49
+china,KWDB,658.5,712.1,53.58,658.52
+china,TileLang,653.8,763.94,110.18,653.76
+china,Qwen Code,641.1,785.38,144.27,641.11
+china,Volcano,619.0,705.43,86.47,618.96
+china,QwenPaw,599.2,682.44,83.28,599.16
+china,Apache Ozone,598.6,683.3,84.7,598.6
+china,EMQX,573.5,639.86,66.34,573.52
+china,Nanobot,566.4,597.61,31.24,566.37
+china,AntV,547.7,573.23,25.57,547.66
+china,Galacean,536.6,588.74,52.18,536.56
+china,Higress,535.8,583.88,48.12,535.76
+china,OceanBase,525.2,703.98,178.82,525.16
+china,AtomCode,520.4,577.45,57.03,520.42
+china,TDengine,502.3,521.94,19.6,502.34
+china,Coze,486.0,508.08,22.06,486.02
+china,Apache Flink,468.3,556.01,87.71,468.30
+china,DataEase,462.3,511.7,49.44,462.26
+china,CloudWeGo,454.2,485.9,31.69,454.21
+china,Mooncake,436.8,533.89,97.06,436.83
+china,Astron,428.4,440.51,12.1,428.41
+china,TiKV,405.6,454.36,48.79,405.57
+china,Moonbit,397.5,441.38,43.92,397.46
+china,GPUStack,385.9,433.55,47.66,385.89
+china,ms-swift,382.1,408.86,26.74,382.12
+china,React Component,378.7,400.01,21.32,378.69
+china,MatrixOne,355.4,407.05,51.64,355.41
+china,Kata Containers,346.2,406.47,60.25,346.22
+china,OpenTiny,345.6,383.49,37.86,345.63
+china,Databend,338.4,372.17,33.78,338.39
+china,Apache IoTDB,326.7,362.36,35.63,326.73
+china,Apache Paimon,323.4,382.27,58.9,323.37
+china,AReal,319.7,344.04,24.35,319.69
+china,Apache Dubbo,301.7,337.52,35.82,301.70
+china,SecretFlow,294.4,296.64,2.26,294.38
+china,Apache Pulsar,290.0,340.14,50.1,290.04
+china,LMDeploy,288.3,307.51,19.22,288.29
+china,Nacos,272.1,303.45,31.33,272.12
+china,MaxKB,268.9,298.19,29.34,268.85
+china,JumpServer,266.5,315.7,49.18,266.52
+china,Apache APISIX,247.4,275.33,27.97,247.36
+china,Seed,244.4,280.78,36.38,244.40
+china,Jeandle,243.2,254.27,11.08,243.19
+china,Apache ShardingSphere,238.0,259.63,21.68,237.95
+china,JuiceFS,230.7,267.12,36.47,230.65
+china,RT-Thread,228.3,263.64,35.31,228.33
+china,SeekDB,224.1,336.05,111.93,224.12
+china,VSAG,219.7,249.66,29.96,219.70
+china,OpenBMB,218.6,254.44,35.87,218.57
+china,FastGPT,218.6,250.56,32,218.56
+china,Kimi Code,215.1,303.86,88.76,215.10
+china,Karmada,207.2,224.28,17.12,207.16
+china,Utoo,200.3,212.01,11.71,200.30
+china,Ant Design X,193.6,196.83,3.25,193.58
+china,OpenKruise,188.5,217.25,28.8,188.45
+china,DaoCloud Public Image Mirror,187.5,202,14.47,187.53
+china,Apache SkyWalking,187.3,206.87,19.55,187.32
+china,Dragonfly,186.5,214.3,27.83,186.47
+china,Apache RocketMQ,185.2,221.15,35.95,185.20
+china,Kimi CLI,178.9,178.93,0,178.93
+china,Harbor,171.4,191.86,20.44,171.42
+china,Open Cluster Management,170.7,197.61,26.88,170.73
+china,DTVM,166.0,170.42,4.41,166.01
+china,OpenSandbox,165.5,206.56,41.06,165.50
+china,agentUniverse,151.0,163.95,12.98,150.97
+china,cnpm,149.4,153.87,4.46,149.41
+china,TRAE,146.5,148.22,1.73,146.49
+china,Xinference,144.1,163.65,19.51,144.14
+china,Apache DolphinScheduler,143.6,160.02,16.39,143.63
+china,Apache Seata,139.8,156.5,16.66,139.84
+china,Halo,134.4,147.98,13.59,134.39
+china,dbgpt,132.0,146.08,14.08,132.00
+china,KubeEdge,131.7,151.4,19.68,131.72
+global,OpenHarmony,60572.9,66547.3,5974.36,60572.94
+global,CANN,31237.6,37017.28,5779.67,31237.61
+global,OpenClaw,21102.3,23530.4,2428.13,21102.27
+global,Ascend,18992.1,21922.04,2929.95,18992.09
+global,Azure,17246.1,19232.75,1986.69,17246.06
+global,openEuler,16417.2,18640.18,2222.99,16417.19
+global,PyTorch,14472.8,16262.37,1789.58,14472.79
+global,C#/.Net,14233.4,15648.67,1415.31,14233.36
+global,vLLM,13869.9,16873.19,3003.26,13869.93
+global,LLVM,12575.4,14416.41,1841.06,12575.35
+global,NixOS,11356.4,12903.51,1547.13,11356.38
+global,DataDog,10452.8,11885.42,1432.59,10452.83
+global,OpenShift,10354.1,11585.74,1231.65,10354.09
+global,Rust,8561.7,9514.93,953.2,8561.73
+global,SGLang,8465.8,10244.03,1778.22,8465.81
+global,VSCode,7863.4,8741.41,877.99,7863.42
+global,Claude Code,7466.9,8520.4,1053.45,7466.95
+global,Odoo,7094.1,8207.22,1113.13,7094.09
+global,OpenTelemetry,7003.1,7896.72,893.61,7003.11
+global,Swift,6944.1,7730.1,785.99,6944.11
