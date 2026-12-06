@@ -1,13 +1,12 @@
 # 2026-GOSD-Report
 
-2026 年 12 月 5 日通过 COSSI 中文第三章 v0.3，书页 35—57，共 23 页。 [第三章源稿与批准记录](editions/insights/distributions/shared/chapter3/v0.3/README.md)
+2026 全球开源发展报告 · 学术风格重构版
 
-作者于 2026 年 12 月 4 日通过 COSSI 中文第二章 v0.2。分册含六类生态地图，覆盖书页 13—34，共 22 页。 [第二章源稿与批准记录](editions/insights/distributions/shared/chapter2/v0.2/README.md)
-2026-Global-Open-Source-Development-Report 学术风格重构版
+## COSSI 中文正文分册
 
-## 最新获批分册（2026 年 12 月 4 日）
+截至 2026 年 12 月 6 日，封面、前置与六章正文均已归档。最新分册为第六章 v0.5 口径校订稿，含十二项洞察、十项预测、十项政策建议与全书结语。
 
-2026 年 12 月 4 日，作者通过 COSSI 中文清洁印刷分册 v0.3，范围为封面、前置与第一章，共 36 页。分册保留约 370 万跨平台活跃开发者估计，目录细化到 27 个二级小节，更新第一章模型复用图解与图文编号。 [源稿与重建入口](editions/insights/distributions/shared/front-chapter1/v0.3/README.md) · [评审记录](editions/insights/reviews/2026-12-04-front-chapter1-clean-print.md)
+[六章分册目录及源稿](editions/insights/README.md#cossi-中文六章分册) · [第六章定稿与重建](editions/insights/distributions/shared/chapter6/v0.5/README.md)
 
 ## 当前发行版本（2026年11月18日）
 

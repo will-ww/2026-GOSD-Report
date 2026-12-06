@@ -1,0 +1,45 @@
+{
+  "content_id": "gosd-2026-essential-chapter6-zh-v0.5",
+  "parent_content_id": "gosd-2026-essential-content-v1.7",
+  "edition": "essential",
+  "distribution": "cossi",
+  "language": "zh-CN",
+  "version": "0.5",
+  "status": "accepted_section",
+  "approved_on": "2026-12-06",
+  "publication_date": null,
+  "scope": "第六章 6.1—6.3 与全书结语，正文第 111—124 页，共 14 页 A4",
+  "main_window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "source_repository_commit": "404c2f882cf38fa146dfe41b0088c1ee0bc41be9",
+  "research_baseline_commit": "fff392e957bab9fb6d89d49dea712af47484efaa",
+  "sync_scope": {
+    "cossi/zh-CN": "accepted_section",
+    "cossi/en": "not_applied",
+    "community/zh-CN": "not_applied",
+    "community/en": "planned"
+  },
+  "pdf_in_repository": false,
+  "review": "../../../../reviews/2026-12-06-chapter6-cossi-print.md",
+  "sources": "source/写作与政策依据.md",
+  "validation": "source/evidence/validation.json",
+  "reference_outputs": [
+    {
+      "role": "approved_section",
+      "filename": "GOSD_2026_第六章_正文清洁版_v0.5_口径校订.pdf",
+      "bytes": 6953961,
+      "sha256": "19ac5f422a8c3c0dcdadb599ecec735a1abf043bab66243e18fa9a64340492f0",
+      "pages": 14
+    },
+    {
+      "role": "source_bundle_before_folio_122_label_correction",
+      "filename": "GOSD_2026_第六章_关键洞察、前瞻预测与政策建议_可编辑源稿_v0.5.zip",
+      "bytes": 203484,
+      "sha256": "969196803e67211da303a73fb269d90952d71a88e283add09af31a5fd155692f",
+      "includes_pdf": false,
+      "in_repository": false
+    }
+  ]
+}

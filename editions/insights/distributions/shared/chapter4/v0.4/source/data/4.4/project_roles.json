@@ -1,0 +1,467 @@
+{
+  "Elasticsearch": {
+    "role": "全文检索与日志分析",
+    "url": "https://github.com/elastic/elasticsearch",
+    "purpose_source": "https://raw.githubusercontent.com/elastic/elasticsearch/HEAD/README.asciidoc"
+  },
+  "ClickHouse": {
+    "role": "按列存储，面向分析",
+    "url": "https://github.com/ClickHouse/ClickHouse",
+    "purpose_source": "https://raw.githubusercontent.com/ClickHouse/ClickHouse/HEAD/README.md"
+  },
+  "YDB": {
+    "role": "分布式 SQL 与事务",
+    "url": "https://github.com/ydb-platform/ydb",
+    "purpose_source": "https://raw.githubusercontent.com/ydb-platform/ydb/HEAD/README.md"
+  },
+  "Apache Doris": {
+    "role": "实时分析数据库",
+    "url": "https://github.com/apache/doris",
+    "purpose_source": "https://raw.githubusercontent.com/apache/doris/HEAD/README.md"
+  },
+  "CockroachDB": {
+    "role": "分布式 SQL 与事务",
+    "url": "https://github.com/cockroachdb/cockroach",
+    "purpose_source": "https://raw.githubusercontent.com/cockroachdb/cockroach/HEAD/README.md"
+  },
+  "Apache Spark": {
+    "role": "大规模数据处理引擎",
+    "url": "https://github.com/apache/spark",
+    "purpose_source": "https://raw.githubusercontent.com/apache/spark/HEAD/README.md"
+  },
+  "StarRocks": {
+    "role": "并行分析数据库",
+    "url": "https://github.com/StarRocks/starrocks",
+    "purpose_source": "https://raw.githubusercontent.com/StarRocks/starrocks/HEAD/README.md"
+  },
+  "ScyllaDB": {
+    "role": "分布式宽列数据库",
+    "url": "https://github.com/scylladb/scylladb",
+    "purpose_source": "https://raw.githubusercontent.com/scylladb/scylladb/HEAD/README.md"
+  },
+  "Trino": {
+    "role": "跨数据源 SQL 查询",
+    "url": "https://github.com/trinodb/trino",
+    "purpose_source": "https://raw.githubusercontent.com/trinodb/trino/HEAD/README.md"
+  },
+  "TiDB": {
+    "role": "分布式 SQL 与事务",
+    "url": "https://github.com/pingcap/tidb",
+    "purpose_source": "https://raw.githubusercontent.com/pingcap/tidb/HEAD/README.md"
+  },
+  "DataFusion": {
+    "role": "可嵌入的查询执行引擎",
+    "url": "https://github.com/apache/datafusion",
+    "purpose_source": "https://raw.githubusercontent.com/apache/datafusion/HEAD/README.md"
+  },
+  "Grafana Mimir": {
+    "role": "长期保存监测指标",
+    "url": "https://github.com/grafana/mimir",
+    "purpose_source": "https://raw.githubusercontent.com/grafana/mimir/HEAD/README.md"
+  },
+  "Milvus": {
+    "role": "向量相似性检索",
+    "url": "https://github.com/milvus-io/milvus",
+    "purpose_source": "https://raw.githubusercontent.com/milvus-io/milvus/HEAD/README.md"
+  },
+  "YugabyteDB": {
+    "role": "分布式 SQL 数据库",
+    "url": "https://github.com/yugabyte/yugabyte-db",
+    "purpose_source": "https://raw.githubusercontent.com/yugabyte/yugabyte-db/HEAD/README.md"
+  },
+  "Prometheus": {
+    "role": "监测与时序数据存储",
+    "url": "https://github.com/prometheus/prometheus",
+    "purpose_source": "https://raw.githubusercontent.com/prometheus/prometheus/HEAD/README.md"
+  },
+  "Apache Pinot": {
+    "role": "低延迟实时分析",
+    "url": "https://github.com/apache/pinot",
+    "purpose_source": "https://raw.githubusercontent.com/apache/pinot/HEAD/README.md"
+  },
+  "OpenSearch": {
+    "role": "搜索与日志分析",
+    "url": "https://github.com/opensearch-project/OpenSearch",
+    "purpose_source": "https://raw.githubusercontent.com/opensearch-project/OpenSearch/HEAD/README.md"
+  },
+  "Velox": {
+    "role": "分析查询执行引擎",
+    "url": "https://github.com/facebookincubator/velox",
+    "purpose_source": "https://raw.githubusercontent.com/facebookincubator/velox/HEAD/README.md"
+  },
+  "DuckDB": {
+    "role": "嵌入式分析数据库",
+    "url": "https://github.com/duckdb/duckdb",
+    "purpose_source": "https://raw.githubusercontent.com/duckdb/duckdb/HEAD/README.md"
+  },
+  "PrestoDB": {
+    "role": "分布式 SQL 查询引擎",
+    "url": "https://github.com/prestodb/presto",
+    "purpose_source": "https://raw.githubusercontent.com/prestodb/presto/HEAD/README.md"
+  },
+  "TDengine": {
+    "role": "工业时序数据管理",
+    "url": "https://github.com/taosdata/TDengine",
+    "purpose_source": "https://raw.githubusercontent.com/taosdata/TDengine/HEAD/README.md"
+  },
+  "MariaDB": {
+    "role": "关系型数据库",
+    "url": "https://github.com/MariaDB/server",
+    "purpose_source": "https://raw.githubusercontent.com/MariaDB/server/HEAD/README.md"
+  },
+  "RisingWave": {
+    "role": "用 SQL 做流式处理",
+    "url": "https://github.com/risingwavelabs/risingwave",
+    "purpose_source": "https://raw.githubusercontent.com/risingwavelabs/risingwave/HEAD/README.md"
+  },
+  "Apache Lucene": {
+    "role": "全文索引与检索库",
+    "url": "https://github.com/apache/lucene",
+    "purpose_source": "https://raw.githubusercontent.com/apache/lucene/HEAD/README.md"
+  },
+  "WiredTiger": {
+    "role": "嵌入式存储引擎",
+    "url": "https://github.com/wiredtiger/wiredtiger",
+    "purpose_source": "https://raw.githubusercontent.com/wiredtiger/wiredtiger/HEAD/README"
+  },
+  "VictoriaMetrics": {
+    "role": "时序指标存储与查询",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+    "purpose_source": "https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/HEAD/README.md"
+  },
+  "Apache HBase": {
+    "role": "分布式宽列表存储",
+    "url": "https://github.com/apache/hbase",
+    "purpose_source": "https://raw.githubusercontent.com/apache/hbase/HEAD/README.md"
+  },
+  "CUBRID": {
+    "role": "关系型数据库",
+    "url": "https://github.com/CUBRID/cubrid",
+    "purpose_source": "https://raw.githubusercontent.com/CUBRID/cubrid/HEAD/README.md"
+  },
+  "Apache Flink": {
+    "role": "有状态流计算",
+    "url": "https://github.com/apache/flink",
+    "purpose_source": "https://raw.githubusercontent.com/apache/flink/HEAD/README.md"
+  },
+  "etcd": {
+    "role": "一致性键值存储",
+    "url": "https://github.com/etcd-io/etcd",
+    "purpose_source": "https://raw.githubusercontent.com/etcd-io/etcd/HEAD/README.md"
+  },
+  "Valkey": {
+    "role": "内存键值存储",
+    "url": "https://github.com/valkey-io/valkey",
+    "purpose_source": "https://raw.githubusercontent.com/valkey-io/valkey/HEAD/README.md"
+  },
+  "Apache Ignite 3": {
+    "role": "分布式事务与分析",
+    "url": "https://github.com/apache/ignite-3",
+    "purpose_source": "https://raw.githubusercontent.com/apache/ignite-3/HEAD/README.md"
+  },
+  "SpacetimeDB": {
+    "role": "数据库与应用逻辑",
+    "url": "https://github.com/clockworklabs/SpacetimeDB",
+    "purpose_source": "https://raw.githubusercontent.com/clockworklabs/SpacetimeDB/HEAD/README.md"
+  },
+  "Venice": {
+    "role": "为在线服务提供数据",
+    "url": "https://github.com/linkedin/venice",
+    "purpose_source": "https://venicedb.org/"
+  },
+  "Delta Lake": {
+    "role": "数据湖事务存储层",
+    "url": "https://github.com/delta-io/delta",
+    "purpose_source": "https://raw.githubusercontent.com/delta-io/delta/HEAD/README.md"
+  },
+  "Weaviate": {
+    "role": "向量与关键词检索",
+    "url": "https://github.com/weaviate/weaviate",
+    "purpose_source": "https://raw.githubusercontent.com/weaviate/weaviate/HEAD/README.md"
+  },
+  "Qdrant": {
+    "role": "向量相似性检索",
+    "url": "https://github.com/qdrant/qdrant",
+    "purpose_source": "https://raw.githubusercontent.com/qdrant/qdrant/HEAD/README.md"
+  },
+  "Chroma": {
+    "role": "向量存储与检索",
+    "url": "https://github.com/chroma-core/chroma",
+    "purpose_source": "https://raw.githubusercontent.com/chroma-core/chroma/HEAD/README.md"
+  },
+  "RavenDB": {
+    "role": "分布式文档数据库",
+    "url": "https://github.com/ravendb/ravendb",
+    "purpose_source": "https://ravendb.net/docs"
+  },
+  "TimescaleDB": {
+    "role": "PostgreSQL 时序扩展",
+    "url": "https://github.com/timescale/timescaledb",
+    "purpose_source": "https://raw.githubusercontent.com/timescale/timescaledb/HEAD/README.md"
+  },
+  "Apache IoTDB": {
+    "role": "工业时序数据库",
+    "url": "https://github.com/apache/iotdb",
+    "purpose_source": "https://raw.githubusercontent.com/apache/iotdb/HEAD/README.md"
+  },
+  "Apache Hive": {
+    "role": "数据仓库 SQL 查询",
+    "url": "https://github.com/apache/hive",
+    "purpose_source": "https://raw.githubusercontent.com/apache/hive/HEAD/README.md"
+  },
+  "RocksDB": {
+    "role": "嵌入式键值引擎",
+    "url": "https://github.com/facebook/rocksdb",
+    "purpose_source": "https://raw.githubusercontent.com/facebook/rocksdb/HEAD/README.md"
+  },
+  "QuestDB": {
+    "role": "面向时序的 SQL 数据库",
+    "url": "https://github.com/questdb/questdb",
+    "purpose_source": "https://raw.githubusercontent.com/questdb/questdb/HEAD/README.md"
+  },
+  "Apache Druid": {
+    "role": "实时分析与聚合",
+    "url": "https://github.com/apache/druid",
+    "purpose_source": "https://raw.githubusercontent.com/apache/druid/HEAD/README.md"
+  },
+  "DragonflyDB": {
+    "role": "内存数据存储",
+    "url": "https://github.com/dragonflydb/dragonfly",
+    "purpose_source": "https://raw.githubusercontent.com/dragonflydb/dragonfly/HEAD/README.md"
+  },
+  "Tarantool": {
+    "role": "内存数据库与应用运行",
+    "url": "https://github.com/tarantool/tarantool",
+    "purpose_source": "https://raw.githubusercontent.com/tarantool/tarantool/HEAD/README.md"
+  },
+  "Vespa": {
+    "role": "大规模检索与排序",
+    "url": "https://github.com/vespa-engine/vespa",
+    "purpose_source": "https://raw.githubusercontent.com/vespa-engine/vespa/HEAD/README.md"
+  },
+  "GreptimeDB": {
+    "role": "时序数据存储与分析",
+    "url": "https://github.com/GreptimeTeam/greptimedb",
+    "purpose_source": "https://raw.githubusercontent.com/GreptimeTeam/greptimedb/HEAD/README.md"
+  },
+  "Apache Cassandra": {
+    "role": "分布式宽列数据库",
+    "url": "https://github.com/apache/cassandra",
+    "purpose_source": "https://cassandra.apache.org/_/index.html"
+  },
+  "ShardingSphere": {
+    "role": "数据库分片与中间件",
+    "url": "https://github.com/apache/shardingsphere",
+    "purpose_source": "https://raw.githubusercontent.com/apache/shardingsphere/HEAD/README.md"
+  },
+  "Vitess": {
+    "role": "MySQL 水平分片",
+    "url": "https://github.com/vitessio/vitess",
+    "purpose_source": "https://raw.githubusercontent.com/vitessio/vitess/HEAD/README.md"
+  },
+  "ArangoDB": {
+    "role": "文档与图数据管理",
+    "url": "https://github.com/arangodb/arangodb",
+    "purpose_source": "https://raw.githubusercontent.com/arangodb/arangodb/HEAD/README.md"
+  },
+  "Redis": {
+    "role": "内存数据结构存储",
+    "url": "https://github.com/redis/redis",
+    "purpose_source": "https://raw.githubusercontent.com/redis/redis/HEAD/README.md"
+  },
+  "MatrixOne": {
+    "role": "事务与分析一体化",
+    "url": "https://github.com/matrixorigin/matrixone",
+    "purpose_source": "https://raw.githubusercontent.com/matrixorigin/matrixone/HEAD/README.md"
+  },
+  "Manticore Search": {
+    "role": "全文检索引擎",
+    "url": "https://github.com/manticoresoftware/manticoresearch",
+    "purpose_source": "https://raw.githubusercontent.com/manticoresoftware/manticoresearch/HEAD/README.md"
+  },
+  "Comdb2": {
+    "role": "分布式关系型数据库",
+    "url": "https://github.com/bloomberg/comdb2",
+    "purpose_source": "https://raw.githubusercontent.com/bloomberg/comdb2/HEAD/README.md"
+  },
+  "Databend": {
+    "role": "云数据仓库",
+    "url": "https://github.com/databendlabs/databend",
+    "purpose_source": "https://raw.githubusercontent.com/databendlabs/databend/HEAD/README.md"
+  },
+  "SurrealDB": {
+    "role": "多模型数据库",
+    "url": "https://github.com/surrealdb/surrealdb",
+    "purpose_source": "https://raw.githubusercontent.com/surrealdb/surrealdb/HEAD/README.md"
+  },
+  "Apache Ignite": {
+    "role": "分布式内存计算与存储",
+    "url": "https://github.com/apache/ignite",
+    "purpose_source": "https://raw.githubusercontent.com/apache/ignite/HEAD/README.md"
+  },
+  "DataFusion Comet": {
+    "role": "加速 Spark SQL 执行",
+    "url": "https://github.com/apache/datafusion-comet",
+    "purpose_source": "https://raw.githubusercontent.com/apache/datafusion-comet/HEAD/README.md"
+  },
+  "Memgraph": {
+    "role": "图数据存储与查询",
+    "url": "https://github.com/memgraph/memgraph",
+    "purpose_source": "https://raw.githubusercontent.com/memgraph/memgraph/HEAD/README.md"
+  },
+  "InfluxDB": {
+    "role": "时序数据存储与分析",
+    "url": "https://github.com/influxdata/influxdb",
+    "purpose_source": "https://raw.githubusercontent.com/influxdata/influxdb/HEAD/README.md"
+  },
+  "FoundationDB": {
+    "role": "支持事务的键值存储",
+    "url": "https://github.com/apple/foundationdb",
+    "purpose_source": "https://raw.githubusercontent.com/apple/foundationdb/HEAD/README.md"
+  },
+  "CrateDB": {
+    "role": "分布式 SQL 分析",
+    "url": "https://github.com/crate/crate",
+    "purpose_source": "https://raw.githubusercontent.com/crate/crate/HEAD/README.rst"
+  },
+  "ParadeDB": {
+    "role": "PostgreSQL 全文搜索",
+    "url": "https://github.com/paradedb/paradedb",
+    "purpose_source": "https://raw.githubusercontent.com/paradedb/paradedb/HEAD/README.md"
+  },
+  "ArcticDB": {
+    "role": "支持版本管理的数据存储",
+    "url": "https://github.com/man-group/ArcticDB",
+    "purpose_source": "https://raw.githubusercontent.com/man-group/ArcticDB/HEAD/README.md"
+  },
+  "Garnet": {
+    "role": "内存键值存储",
+    "url": "https://github.com/microsoft/garnet",
+    "purpose_source": "https://raw.githubusercontent.com/microsoft/garnet/HEAD/README.md"
+  },
+  "Elasticsearch Spec": {
+    "role": "客户端接口规范",
+    "url": "https://github.com/elastic/elasticsearch-specification",
+    "purpose_source": "https://raw.githubusercontent.com/elastic/elasticsearch-specification/HEAD/README.md"
+  },
+  "Firebird": {
+    "role": "关系型数据库",
+    "url": "https://github.com/FirebirdSQL/firebird",
+    "purpose_source": "https://raw.githubusercontent.com/FirebirdSQL/firebird/HEAD/README.md"
+  },
+  "Dolt": {
+    "role": "带版本管理的 SQL 数据库",
+    "url": "https://github.com/dolthub/dolt",
+    "purpose_source": "https://raw.githubusercontent.com/dolthub/dolt/HEAD/README.md"
+  },
+  "Infinispan": {
+    "role": "分布式缓存与存储",
+    "url": "https://github.com/infinispan/infinispan",
+    "purpose_source": "https://raw.githubusercontent.com/infinispan/infinispan/HEAD/README.md"
+  },
+  "TigerBeetle": {
+    "role": "金融交易与记账",
+    "url": "https://github.com/tigerbeetle/tigerbeetle",
+    "purpose_source": "https://raw.githubusercontent.com/tigerbeetle/tigerbeetle/HEAD/README.md"
+  },
+  "SlateDB": {
+    "role": "基于对象存储的键值引擎",
+    "url": "https://github.com/slatedb/slatedb",
+    "purpose_source": "https://raw.githubusercontent.com/slatedb/slatedb/HEAD/README.md"
+  },
+  "DataFusion SQL Parser": {
+    "role": "SQL 语句解析器",
+    "url": "https://github.com/apache/datafusion-sqlparser-rs",
+    "purpose_source": "https://raw.githubusercontent.com/apache/datafusion-sqlparser-rs/HEAD/README.md"
+  },
+  "Meilisearch": {
+    "role": "应用内搜索",
+    "url": "https://github.com/meilisearch/meilisearch",
+    "purpose_source": "https://raw.githubusercontent.com/meilisearch/meilisearch/HEAD/README.md"
+  },
+  "TiKV": {
+    "role": "分布式事务键值存储",
+    "url": "https://github.com/tikv/tikv",
+    "purpose_source": "https://raw.githubusercontent.com/tikv/tikv/HEAD/README.md"
+  },
+  "Neon": {
+    "role": "存算分离的 PostgreSQL",
+    "url": "https://github.com/neondatabase/neon",
+    "purpose_source": "https://raw.githubusercontent.com/neondatabase/neon/HEAD/README.md"
+  },
+  "SpiceDB": {
+    "role": "权限关系与访问检查",
+    "url": "https://github.com/authzed/spicedb",
+    "purpose_source": "https://raw.githubusercontent.com/authzed/spicedb/HEAD/README.md"
+  },
+  "H2": {
+    "role": "嵌入式 Java 数据库",
+    "url": "https://github.com/h2database/h2database",
+    "purpose_source": "https://raw.githubusercontent.com/h2database/h2database/HEAD/README.md"
+  },
+  "Apache Cloudberry": {
+    "role": "并行分析与数据仓库",
+    "url": "https://github.com/apache/cloudberry",
+    "purpose_source": "https://raw.githubusercontent.com/apache/cloudberry/HEAD/README.md"
+  },
+  "LanceDB": {
+    "role": "向量检索数据库",
+    "url": "https://github.com/lancedb/lancedb",
+    "purpose_source": "https://raw.githubusercontent.com/lancedb/lancedb/HEAD/README.md"
+  },
+  "Apache Accumulo": {
+    "role": "分布式键值存储",
+    "url": "https://github.com/apache/accumulo",
+    "purpose_source": "https://raw.githubusercontent.com/apache/accumulo/HEAD/README.md"
+  },
+  "Typesense": {
+    "role": "面向应用的搜索引擎",
+    "url": "https://github.com/typesense/typesense",
+    "purpose_source": "https://raw.githubusercontent.com/typesense/typesense/HEAD/README.md"
+  },
+  "Citus": {
+    "role": "PostgreSQL 分布式扩展",
+    "url": "https://github.com/citusdata/citus",
+    "purpose_source": "https://raw.githubusercontent.com/citusdata/citus/HEAD/README.md"
+  },
+  "DefraDB": {
+    "role": "点对点文档数据库",
+    "url": "https://github.com/sourcenetwork/defradb",
+    "purpose_source": "https://raw.githubusercontent.com/sourcenetwork/defradb/HEAD/README.md"
+  },
+  "Apache Kvrocks": {
+    "role": "磁盘键值存储",
+    "url": "https://github.com/apache/kvrocks",
+    "purpose_source": "https://raw.githubusercontent.com/apache/kvrocks/HEAD/README.md"
+  },
+  "KurrentDB": {
+    "role": "事件存储与回放",
+    "url": "https://github.com/kurrent-io/KurrentDB",
+    "purpose_source": "https://raw.githubusercontent.com/kurrent-io/KurrentDB/HEAD/README.md"
+  },
+  "Apache Phoenix": {
+    "role": "用 SQL 访问 HBase",
+    "url": "https://github.com/apache/phoenix",
+    "purpose_source": "https://raw.githubusercontent.com/apache/phoenix/HEAD/README.md"
+  },
+  "YTsaurus": {
+    "role": "分布式数据存储与计算",
+    "url": "https://github.com/ytsaurus/ytsaurus",
+    "purpose_source": "https://raw.githubusercontent.com/ytsaurus/ytsaurus/HEAD/README.md"
+  },
+  "Apache Sedona": {
+    "role": "大规模地理空间计算",
+    "url": "https://github.com/apache/sedona",
+    "purpose_source": "https://raw.githubusercontent.com/apache/sedona/HEAD/README.md"
+  },
+  "Kuzu": {
+    "role": "嵌入式图数据库",
+    "url": "https://github.com/kuzudb/kuzu",
+    "purpose_source": "https://raw.githubusercontent.com/kuzudb/kuzu/HEAD/README.md"
+  },
+  "Gel": {
+    "role": "图关系型数据库",
+    "url": "https://github.com/geldata/gel",
+    "purpose_source": "https://raw.githubusercontent.com/geldata/gel/HEAD/README.md"
+  }
+}

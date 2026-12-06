@@ -1,18 +1,23 @@
 # 2026 全球开源发展报告·精要版
 
-2026 年 12 月 5 日通过 COSSI 中文第五章 v0.3，书页 95–109，共 15 页。 [第五章源稿与批准记录](distributions/shared/chapter5/v0.3/README.md)
+## COSSI 中文六章分册
 
-2026 年 12 月 5 日通过 COSSI 中文第三章 v0.3，书页 35—57，共 23 页。 [第三章源稿与批准记录](distributions/shared/chapter3/v0.3/README.md)
+截至 2026 年 12 月 6 日，封面、前置与六章正文均已按分册完成评审归档。表中书页沿用各分册的印刷页码。
 
-作者于 2026 年 12 月 4 日通过 COSSI 中文第二章 v0.2。分册含六类生态地图，覆盖书页 13—34，共 22 页。 [第二章源稿与批准记录](distributions/shared/chapter2/v0.2/README.md)
+| 获批分册与源稿 | 版本 | 书页 | 分册页数 |
+| --- | --- | --- | ---: |
+| [封面、前置与第一章](distributions/shared/front-chapter1/v0.3/README.md) | v0.3 | 前置及正文 1–12 | 36 |
+| [第二章　全球开源生态地图](distributions/shared/chapter2/v0.2/README.md) | v0.2 | 13–34 | 22 |
+| [第三章　全球开源影响力排行榜](distributions/shared/chapter3/v0.3/README.md) | v0.3 | 35–57 | 23 |
+| [第四章　全球开源技术全景洞察](distributions/shared/chapter4/v0.4/README.md) | v0.4 | 59–94 | 36 |
+| [第五章　全球开源大模型发展洞察](distributions/shared/chapter5/v0.3/README.md) | v0.3 | 95–109 | 15 |
+| [第六章　关键洞察、前瞻预测与政策建议](distributions/shared/chapter6/v0.5/README.md) | v0.5 口径校订 | 111–124 | 14 |
 
-管理基线 v2.0 · 2026-11-18。当前 COSSI 中文全文 v1.7（144 页，A4）和英文全文 v0.6（158 页，A3）已获作者认可。Community 中文保持此前四 Logo v1.4（140 页），英文仍在筹备。
-
-## 最新获批分册
-
-2026 年 12 月 4 日，作者通过 COSSI 中文清洁印刷分册 v0.3，范围为封面、前置与第一章，共 36 页。分册保留约 370 万跨平台活跃开发者估计，目录细化到 27 个二级小节，更新第一章模型复用图解与图文编号。 [中文分册及图表源](distributions/shared/front-chapter1/v0.3/README.md) · [评审记录](reviews/2026-12-04-front-chapter1-clean-print.md)
+[六章归档核验记录](reviews/2026-12-06-chapter6-cossi-print.md) · [分册版本登记](distributions/registry.json)
 
 ## 当前全文与发行版本
+
+管理基线 v2.0（2026 年 11 月 18 日）登记 COSSI 中文全文 v1.7（144 页，A4）、英文全文 v0.6（158 页，A3）及 Community 中文全文 v1.4（140 页）。
 
 [发行总入口](distributions/README.md) · [中文 COSSI](distributions/cossi/zh-CN/README.md) · [English COSSI](distributions/cossi/en/README.md) · [八大变化双语专题](distributions/shared/annual-changes/v1/README.md) · [全文批准记录](reviews/2026-11-18-bilingual-annual-changes.md)
 

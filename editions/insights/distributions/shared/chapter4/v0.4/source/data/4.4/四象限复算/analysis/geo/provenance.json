@@ -1,0 +1,44 @@
+{
+  "profile_snapshot_utc": "2026-11-29",
+  "primary_directory": "https://www.postgresql.org/community/people/",
+  "recognized_directory": "https://www.postgresql.org/community/contributors/",
+  "secondary_directory": "https://pgnexus.ai/hacker-profiles",
+  "secondary_directory_feed": "https://pgnexus.ai/api/contributors/profiles?limit=150&offset=0",
+  "secondary_rows": 129,
+  "official_profiles_matched": 113,
+  "secondary_profiles_with_country_matched": 86,
+  "matching": "Exact, unambiguous public credit name or an alias joined by the pinned Percona parser. Normalise accents, case, spacing and punctuation. No fuzzy, timezone, name-origin, employer or email-domain geocoding.",
+  "choice": "Use an identifiable official profile location first, then the country on the individual PGNexus profile. A country in a public directory is a profile observation as of the snapshot, not nationality or a historical location log.",
+  "observed_non_geographic_official_entries": [
+    "Nomadic",
+    "South Of Reality"
+  ],
+  "explicit_city_to_country": {
+    "Tokyo": "JP",
+    "Amsterdam": "NL",
+    "Berlin": "DE",
+    "Yekaterinburg": "RU",
+    "Clermont, FL": "US",
+    "Portland, Oregon": "US"
+  },
+  "Taipei, Taiwan": "CN / 中国（台湾地区）",
+  "conflicts": [
+    {
+      "display_name": "Greg Sabino Mullane",
+      "official": "US",
+      "secondary": "FR",
+      "selected": "US"
+    },
+    {
+      "display_name": "Heikki Linnakangas",
+      "official": "FI",
+      "secondary": "AQ",
+      "selected": "FI"
+    }
+  ],
+  "input_sha256": {
+    "recog.html": "47dd9ecb7ec4e9dd518bf3ddbe2ffae216061b087ccc7bfbbfae158a9893cb46",
+    "people.html": "d89a49fae5168d22a611a728bb5ca4fabdf277a6174142d7b6640507db09e1c1",
+    "nexus-0.json": "ecb483a909d51d074ae9af10a44853de6fa4c8a4f63648982e83fda59713a9b0"
+  }
+}

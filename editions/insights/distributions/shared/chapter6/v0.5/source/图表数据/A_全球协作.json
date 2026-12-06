@@ -1,0 +1,191 @@
+{
+  "01": {
+    "年度": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "全球活跃账号": [
+      15432666,
+      17943118,
+      20091095,
+      26440474.7,
+      28903652.45
+    ],
+    "29国样本内中美占比_百分数": {
+      "活跃人数": 34.136815983166876,
+      "开发者贡献": 37.10058012863871,
+      "项目影响": 89.08946285031038
+    },
+    "中美项目影响占比_前后两年_百分数": [
+      88.94038918418718,
+      89.08946285031038
+    ]
+  },
+  "02": {
+    "月份": [
+      202507,
+      202508,
+      202509,
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605,
+      202606
+    ],
+    "智能体协作榜前三": [
+      [
+        "Claude Code",
+        "Gemini CLI",
+        "Dify"
+      ],
+      [
+        "Claude Code",
+        "Gemini CLI",
+        "Dify"
+      ],
+      [
+        "Claude Code",
+        "Gemini CLI",
+        "Codex"
+      ],
+      [
+        "Claude Code",
+        "Gemini CLI",
+        "Codex"
+      ],
+      [
+        "Claude Code",
+        "Gemini CLI",
+        "Codex"
+      ],
+      [
+        "Claude Code",
+        "OpenCode",
+        "Codex"
+      ],
+      [
+        "Claude Code",
+        "OpenCode",
+        "OpenClaw"
+      ],
+      [
+        "OpenClaw",
+        "Claude Code",
+        "OpenCode"
+      ],
+      [
+        "OpenClaw",
+        "Claude Code",
+        "OpenCode"
+      ],
+      [
+        "OpenClaw",
+        "Claude Code",
+        "Hermes Agent"
+      ],
+      [
+        "OpenClaw",
+        "Claude Code",
+        "Hermes Agent"
+      ],
+      [
+        "OpenClaw",
+        "Hermes Agent",
+        "Codex"
+      ]
+    ],
+    "模型基础工具协作榜前三": [
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ],
+      [
+        "PyTorch",
+        "vLLM",
+        "SGLang"
+      ]
+    ]
+  },
+  "03": {
+    "新建仓库_上年及本年_个": {
+      "模型": [
+        1045469,
+        1126699
+      ],
+      "数据集": [
+        258829,
+        520355
+      ],
+      "应用空间": [
+        323530,
+        871277
+      ]
+    },
+    "各年三类合计": [
+      1627828,
+      2518331
+    ],
+    "数据集和应用空间的合计份额_百分数": [
+      35.775217037672284,
+      55.2600909094158
+    ]
+  }
+}

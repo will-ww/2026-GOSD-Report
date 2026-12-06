@@ -1,0 +1,179 @@
+{
+  "checked_on": "2026-12-06",
+  "basis": "第六章 v0.5 口径校订稿与当前仓库源稿独立重建件对照",
+  "pages": 14,
+  "printed_range": [
+    111,
+    124
+  ],
+  "items_checked_against_outline": {
+    "洞察": 12,
+    "预测": 10,
+    "建议": 10
+  },
+  "bookmarks": 47,
+  "internal_links": 152,
+  "hotspot_rectangles_and_destinations_match": true,
+  "referenced_fonts_embedded": true,
+  "original_attachment_sha256": {
+    "outlook-methods.csv": "0d7a303d587f49da27c345db662bb347555a44b8d4352f65a6c854572275f2b9",
+    "policy-actions.csv": "609850984225924462a2188c2e4693252c0b8a6d8ec0247ef48690d4e8aa637a",
+    "methods-and-sources.md": "78fdc3d3a3ed6ef25e280ea0e86beb83a484bce90646827cfd837819506b6ad9"
+  },
+  "editable_pages": 14,
+  "all_page_text_matches": true,
+  "raster_dpi": 72,
+  "pixel_identical_pages": 13,
+  "raster_note": "书页 122 的差异限于校订文字边缘，每个 RGB 通道最多相差 1/255。",
+  "page_checks": [
+    {
+      "folio": 111,
+      "internal_links": 4,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 112,
+      "internal_links": 17,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 113,
+      "internal_links": 5,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 114,
+      "internal_links": 5,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 115,
+      "internal_links": 5,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 116,
+      "internal_links": 5,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 117,
+      "internal_links": 15,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 118,
+      "internal_links": 11,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 119,
+      "internal_links": 15,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 120,
+      "internal_links": 14,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 121,
+      "internal_links": 15,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 122,
+      "internal_links": 14,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 1129,
+      "max_channel_delta_of_255": 1
+    },
+    {
+      "folio": 123,
+      "internal_links": 15,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    },
+    {
+      "folio": 124,
+      "internal_links": 12,
+      "same_sorted_text": true,
+      "changed_pixels_72dpi": 0,
+      "max_channel_delta_of_255": 0
+    }
+  ],
+  "osdi": {
+    "object": "全球活跃开发者账号估计",
+    "account_unit": "账号",
+    "periods": [
+      "2024-07—2025-06",
+      "2025-07—2026-06"
+    ],
+    "values_unrounded": [
+      26440474.7,
+      28903652.45
+    ],
+    "index_base": 100,
+    "index_one_decimal": 109.3
+  },
+  "previous_five_approved_sections": [
+    {
+      "content_id": "gosd-2026-essential-front-chapter1-zh-v0.3",
+      "version": "0.3",
+      "pages": 36,
+      "approved_pdf_sha256": "4718d40841bc752bd979f66f645b5bc7f84d67944aa41fa70123e266d28976b3",
+      "fingerprint_scope": "complete_file"
+    },
+    {
+      "content_id": "gosd-2026-essential-chapter2-zh-v0.2",
+      "version": "0.2",
+      "pages": 22,
+      "approved_pdf_sha256": "9646af409327261944c4a861b572e57761a789d03b48afb578615e70ad7b0450",
+      "fingerprint_scope": "approved_pdf_revision_before_appended_content_credentials"
+    },
+    {
+      "content_id": "gosd-2026-essential-chapter3-zh-v0.3",
+      "version": "0.3",
+      "pages": 23,
+      "approved_pdf_sha256": "e1d448689f320fac91e72846bca455024949377a03bb08c2ddccc844329c43c2",
+      "fingerprint_scope": "complete_file"
+    },
+    {
+      "content_id": "gosd-2026-essential-chapter4-zh-v0.4",
+      "version": "0.4",
+      "pages": 36,
+      "approved_pdf_sha256": "b9c5f5793ec645dfa9e95f6033fad3d1c8b6e661264c998aab3d85616a7e5d08",
+      "fingerprint_scope": "complete_file"
+    },
+    {
+      "content_id": "gosd-2026-essential-chapter5-zh-v0.3",
+      "version": "0.3",
+      "pages": 15,
+      "approved_pdf_sha256": "f4da39ce006ebd27d87739bd74cd18d045383b4c625e44cb047a6bb43269a3c5",
+      "fingerprint_scope": "approved_pdf_revision_before_appended_content_credentials"
+    }
+  ]
+}

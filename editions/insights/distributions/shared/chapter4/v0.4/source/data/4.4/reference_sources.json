@@ -1,0 +1,137 @@
+[
+ {
+  "file": "report-constitution.md",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "docs/report-constitution.md",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/docs/report-constitution.md",
+  "sha256": "5b1cbeae9869507cdb3bcbd049137a17bae22f4ae16481ee92b5602daf9f800b",
+  "git_blob": "a5375ddcea133f50e4406e09d070721d6d54870e"
+ },
+ {
+  "file": "claims-map.md",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "docs/claims-map.md",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/docs/claims-map.md",
+  "sha256": "77161de607705615ba5f46b7f0a4d4c856ee0849a1b7ca96ff7fc8fb01e57cfd",
+  "git_blob": "2117127eff62ba41f502f288fe31630c1be9fa2d"
+ },
+ {
+  "file": "material-inventory.md",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "docs/material-inventory.md",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/docs/material-inventory.md",
+  "sha256": "11ed7d2f0ffd235ef4801d06855a7b67a02ced2903f60e801630648c00e24489",
+  "git_blob": "d4edb89ce9109b40e1744059a71c3f89acb293fe"
+ },
+ {
+  "file": "review-checklist.md",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "docs/review-checklist.md",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/docs/review-checklist.md",
+  "sha256": "80ca4c0955b8f8f15c7cba4f109dfa62873b009f8634114813d4af0a8beb1ea7",
+  "git_blob": "1e33b57e472ac64ce24fcdce42bf6c87c11ceeea"
+ },
+ {
+  "file": "appendix-plan.md",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "docs/appendix-plan.md",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/docs/appendix-plan.md",
+  "sha256": "b549cec7fbec50c7e1ac4d123cd24132c7700adefa62cc11733d902b50f1d110",
+  "git_blob": "cb2e4a44d50bdcc29d9aea02b2d7b97fa6d32761"
+ },
+ {
+  "file": "section44.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/sections/44.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/sections/44.json",
+  "sha256": "f9adb048a5e31c7062bfbf5d17ab7e95e7afecb059caeb2cbc86b2073a665399",
+  "git_blob": "f24cd6c679e11f1d6352afa49bc08bc9caccca10"
+ },
+ {
+  "file": "computed_stats.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/computed_stats.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/computed_stats.json",
+  "sha256": "c89e301808a9e20b60aa3792a3de7e38e598f8fca6c1d7e6653f397de04a9615",
+  "git_blob": "e3c8c1815972fd69a1a1eabce15c7e149973b567"
+ },
+ {
+  "file": "source_database.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/source_database.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/source_database.json",
+  "sha256": "66d0de1662d5428fa6d4e4443ae630aaa27001c693b8e22a9bd1373ede6bb63c",
+  "git_blob": "545a3c8c858693cb4674d9fb2e296024f4675f40"
+ },
+ {
+  "file": "cutoff_evidence.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/cutoff_evidence.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/cutoff_evidence.json",
+  "sha256": "0c76ecaaa36c4c4e28af3ac1677dbf5929df385ba393d18ce9ea407bb794e936",
+  "git_blob": "33b97a55eafda5b40daa457933e5c040702954c4"
+ },
+ {
+  "file": "manifest.json",
+  "repository": "will-ww/2026-GOSD-Report",
+  "commit": "cf424104f5b9b677b16faf4f38a188edf072687e",
+  "path": "reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/manifest.json",
+  "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs/43-45/sources/44/manifest.json",
+  "sha256": "1da9fbdc0531a781bae51637594ea804fb62af59bf918e588b28caec2cb8912c",
+  "git_blob": "463c1562d071b46275dcd47b7ef883f71e2d7823"
+ },
+ {
+  "file": "fig-4-4-1_database_landscape.csv",
+  "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+  "commit": "d43b14a3850fffa6589b2ebe64bc257a0734ad6a",
+  "path": "data/processed/chapter4/fig-4-4-1_database_landscape.csv",
+  "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-4-1_database_landscape.csv",
+  "sha256": "53c311a81968fa1834998794d11480499fa369d783c950203a5751253b560459",
+  "git_blob": "e1b3afc618b46a9333794786204ba35cccc96c0a"
+ },
+ {
+  "file": "fig-4-4-2_database_top5_5y.csv",
+  "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+  "commit": "d43b14a3850fffa6589b2ebe64bc257a0734ad6a",
+  "path": "data/processed/chapter4/fig-4-4-2_database_top5_5y.csv",
+  "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-4-2_database_top5_5y.csv",
+  "sha256": "b19cac8043c0cdd76be7ccdcad6fc2a731661ee9fca9a0042e874c85b6ff7f2d",
+  "git_blob": "ccfc9a59f8045250610fb5749e3423b9dd13d293"
+ },
+ {
+  "file": "fig-4-4-3_database_subfield_5y.csv",
+  "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+  "commit": "d43b14a3850fffa6589b2ebe64bc257a0734ad6a",
+  "path": "data/processed/chapter4/fig-4-4-3_database_subfield_5y.csv",
+  "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-4-3_database_subfield_5y.csv",
+  "sha256": "83936c71e264b0fc72fac089ca0fbe157b5a152efed92cbeb4e66ae7e94377ca",
+  "git_blob": "70845715ad873e95d14bb8ec0866b7c154c6485d"
+ },
+ {
+  "file": "fig-4-4-4_database_country_top3.csv",
+  "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+  "commit": "d43b14a3850fffa6589b2ebe64bc257a0734ad6a",
+  "path": "data/processed/chapter4/fig-4-4-4_database_country_top3.csv",
+  "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-4-4_database_country_top3.csv",
+  "sha256": "233b9ef9153cd5621c2a476ce5b5da7719825c10f7f20acdd163e7a1d2dee2d3",
+  "git_blob": "64b0197a97432d92d1d7a5240f6f43c273efaa3b"
+ },
+ {
+  "file": "fig-4-4-5_database_scatter_top12.csv",
+  "repository": "X-lab2017/2026-Global-Open-Source-Development-Report",
+  "commit": "d43b14a3850fffa6589b2ebe64bc257a0734ad6a",
+  "path": "data/processed/chapter4/fig-4-4-5_database_scatter_top12.csv",
+  "url": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/d43b14a3850fffa6589b2ebe64bc257a0734ad6a/data/processed/chapter4/fig-4-4-5_database_scatter_top12.csv",
+  "sha256": "037420bc5268b47bf0806542e6f2e0eb4b366a17a1f587477e0a6ac7a80e3822",
+  "git_blob": "683f71eb0d8eaab79ba781ae98c1a18c2bd8e69f"
+ }
+]

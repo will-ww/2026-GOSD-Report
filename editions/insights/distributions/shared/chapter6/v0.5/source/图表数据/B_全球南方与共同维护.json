@@ -1,0 +1,164 @@
+{
+  "04": {
+    "南方六国": [
+      {
+        "code": "BR",
+        "name": "巴西",
+        "current_openrank": "434289.82",
+        "current_wan_openrank": "43.428982",
+        "contribution_share_pct": "58.12833846749898",
+        "current_active": "1934525.26",
+        "active_share_pct": "61.45851975626705",
+        "share_diff_pp": "-3.330181288768074",
+        "contribution_rank": "8",
+        "active_rank": "4"
+      },
+      {
+        "code": "ID",
+        "name": "印度尼西亚",
+        "current_openrank": "106580.2",
+        "current_wan_openrank": "10.65802",
+        "contribution_share_pct": "14.26542749616773",
+        "current_active": "486684.97",
+        "active_share_pct": "15.461642430982389",
+        "share_diff_pp": "-1.196214934814659",
+        "contribution_rank": "24",
+        "active_rank": "12"
+      },
+      {
+        "code": "VN",
+        "name": "越南",
+        "current_openrank": "89318.82",
+        "current_wan_openrank": "8.931882",
+        "contribution_share_pct": "11.955045597148967",
+        "current_active": "308091.84",
+        "active_share_pct": "9.78786311396351",
+        "share_diff_pp": "2.1671824831854565",
+        "contribution_rank": "28",
+        "active_rank": "21"
+      },
+      {
+        "code": "ZA",
+        "name": "南非",
+        "current_openrank": "39754.17",
+        "current_wan_openrank": "3.9754169999999998",
+        "contribution_share_pct": "5.320971717123126",
+        "current_active": "116904",
+        "active_share_pct": "3.7139586347849725",
+        "share_diff_pp": "1.6070130823381539",
+        "contribution_rank": "44",
+        "active_rank": "42"
+      },
+      {
+        "code": "PH",
+        "name": "菲律宾",
+        "current_openrank": "39173.06",
+        "current_wan_openrank": "3.917306",
+        "contribution_share_pct": "5.243191955288395",
+        "current_active": "127467.3",
+        "active_share_pct": "4.049547316496668",
+        "share_diff_pp": "1.193644638791727",
+        "contribution_rank": "45",
+        "active_rank": "41"
+      },
+      {
+        "code": "EG",
+        "name": "埃及",
+        "current_openrank": "38006.3",
+        "current_wan_openrank": "3.8006300000000004",
+        "contribution_share_pct": "5.087024766772812",
+        "current_active": "174019.2",
+        "active_share_pct": "5.528468747505415",
+        "share_diff_pp": "-0.44144398073260316",
+        "contribution_rank": "46",
+        "active_rank": "30"
+      }
+    ],
+    "印尼原版至各地改编版_对": {
+      "US": 74,
+      "GB": 2,
+      "CN": 2
+    }
+  },
+  "05": {
+    "开发者贡献与项目影响_两行依次为贡献和影响_各行中国美国_万OpenRank": [
+      [
+        442.92008300000003,
+        423.971005
+      ],
+      [
+        72.1,
+        175.13951699999998
+      ]
+    ],
+    "相对美国_百分数_两行对应贡献与影响": [
+      [
+        39.23699878787423,
+        59.82977773347229,
+        66.45569248428748,
+        77.26548016888172,
+        104.4694278091022
+      ],
+      [
+        20.668940790169803,
+        29.70127524849781,
+        31.032093323143705,
+        36.250108252441045,
+        41.16717987751446
+      ]
+    ],
+    "年份": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "五年贡献变化_小数": {
+      "India": 0.3137630983847284,
+      "Global South representatives": 0.32177462986198235
+    },
+    "新仓库前30名_按名次的平台": [
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "GitHub",
+      "GitHub",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "AtomGit",
+      "GitHub"
+    ]
+  },
+  "06": {
+    "全球前100中基金会关联项目_全部及其中LF体系与开放原子_席": [
+      22,
+      15
+    ],
+    "占百强OpenRank总分_前项同序_百分数": [
+      31.288001459710685,
+      23.326501940962327
+    ]
+  }
+}
